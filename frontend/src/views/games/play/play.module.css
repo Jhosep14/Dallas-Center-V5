@@ -1,0 +1,19 @@
+@reference "../../../styles/globals.css";
+
+@layer utilities {
+  .callToAction {
+    @apply mt-2 inline-flex items-center justify-center rounded-full bg-linear-to-br from-amber-500 to-amber-600 px-7 py-3 text-sm font-extrabold text-[#1a120b] shadow-[0_4px_12px_rgba(245,158,11,.3)] transition hover:-translate-y-px hover:shadow-[0_6px_16px_rgba(245,158,11,.4)];
+  }
+
+  .statusPage {
+    @apply flex min-h-[100svh] items-center justify-center bg-[radial-gradient(circle_at_50%_30%,#1c1917_0%,#09090b_100%)] px-6 py-8 text-white;
+  }
+
+  .statusCard {
+    @apply flex w-full max-w-[460px] flex-col items-center gap-4 rounded-3xl border border-zinc-700/80 bg-zinc-900/95 px-8 py-10 text-center shadow-[0_20px_40px_-10px_rgba(0,0,0,.5)];
+  }
+
+  .statusBadge {
+    @apply inline-flex rounded-full border border-amber-500/30 bg-amber-500/15 px-3.5 py-1.5 text-xs font-extrabold tracking-[.05em] text-amber-300;
+  }
+}

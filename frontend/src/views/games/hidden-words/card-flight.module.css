@@ -1,0 +1,87 @@
+.card-flight-layer {
+  position: fixed;
+  z-index: 100;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+}
+.card-flight-card {
+  position: absolute;
+  top: var(--flight-start-y);
+  left: var(--flight-start-x);
+  width: var(--flight-start-w);
+  height: var(--flight-start-h);
+  border: 2px solid #10b981;
+  border-radius: 14px;
+  background-position: center;
+  background-size: cover;
+  box-shadow:
+    0 0 25px rgba(16, 185, 129, 0.6),
+    0 10px 30px rgba(0, 0, 0, 0.45);
+  transform: translate(-50%, -50%);
+  transform-origin: center;
+}
+.card-flight-layer.is-flying .card-flight-card {
+  animation: matryoshka-card-flight 0.88s cubic-bezier(0.22, 0.9, 0.32, 1)
+    forwards;
+}
+.card-flight-label {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 10px 6px;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.85);
+  font: 700 10px/1 var(--technical, monospace);
+  text-align: center;
+  text-transform: uppercase;
+}
+.card-flight-trail {
+  position: absolute;
+  top: 50%;
+  right: 80%;
+  width: 90px;
+  height: 5px;
+  border-radius: 999px;
+  opacity: 0.7;
+  background: linear-gradient(90deg, transparent, #7be495);
+  filter: blur(2px);
+}
+.card-flight-glow {
+  position: absolute;
+  inset: -8px;
+  border-radius: inherit;
+  box-shadow: 0 0 24px rgba(110, 231, 183, 0.48);
+}
+@keyframes matryoshka-card-flight {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+  35% {
+    opacity: 1;
+    transform: translate(
+        calc(-50% + var(--flight-delta-x) * 0.35),
+        calc(-50% + var(--flight-delta-y) * 0.2 - 60px)
+      )
+      scale(0.85) rotate(12deg);
+  }
+  75% {
+    opacity: 0.95;
+    transform: translate(
+        calc(-50% + var(--flight-delta-x) * 0.8),
+        calc(-50% + var(--flight-delta-y) * 0.7 - 20px)
+      )
+      scale(0.5) rotate(-6deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(
+        calc(-50% + var(--flight-delta-x)),
+        calc(-50% + var(--flight-delta-y))
+      )
+      scale(0.2);
+  }
+}

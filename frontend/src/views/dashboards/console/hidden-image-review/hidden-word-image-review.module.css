@@ -1,0 +1,7 @@
+@reference "../../../../styles/globals.css";
+
+@layer utilities {
+  .searchTerms {
+    @apply mt-2 grid gap-1 text-xs text-stone-500 sm:grid-cols-2;
+  }
+}

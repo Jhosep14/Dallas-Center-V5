@@ -1,0 +1,827 @@
+{
+  "schema_version": "1.0",
+  "review_status": "pending_user_review_not_playable",
+  "game": "Wordle",
+  "game_key": "wordle",
+  "level": "A2+",
+  "source_book_id": "gateway-a2-proposed-a2plus",
+  "source_book_title": "Gateway to the World A2 Student's Book",
+  "printed_cefr": "A2",
+  "mapping_status": "proposed bridge mapping - requires user approval",
+  "sets_per_block": 8,
+  "blocks": [
+    {
+      "block": 1,
+      "progression_units": [
+        1,
+        2,
+        3
+      ],
+      "unmapped_progression_units": [],
+      "sets": [
+        {
+          "set_id": "wordle-a2-plus-b1-s01",
+          "block": 1,
+          "progression_units": [
+            1
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-00"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-plus-u01-curly-hair",
+            "english": "curly"
+          },
+          "hints": [
+            "Topic: Descriptions",
+            "First letter: C",
+            "Vowel pattern: _u___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-plus-b1-s02",
+          "block": 1,
+          "progression_units": [
+            1
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-00"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-plus-u01-brown-eyes",
+            "english": "brown"
+          },
+          "hints": [
+            "Topic: Descriptions",
+            "First letter: B",
+            "Vowel pattern: __o__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-plus-b1-s03",
+          "block": 1,
+          "progression_units": [
+            2
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-01"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-plus-u02-dance",
+            "english": "dance"
+          },
+          "hints": [
+            "Topic: Free-time activities",
+            "First letter: D",
+            "Vowel pattern: _a__e"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-plus-b1-s04",
+          "block": 1,
+          "progression_units": [
+            1
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-00"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-plus-u01-irish",
+            "english": "irish"
+          },
+          "hints": [
+            "Topic: English-speaking countries and nationalities",
+            "First letter: I",
+            "Vowel pattern: i_i__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-plus-b1-s05",
+          "block": 1,
+          "progression_units": [
+            2
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-01"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-plus-u02-do-sport",
+            "english": "sport"
+          },
+          "hints": [
+            "Topic: Free-time activities",
+            "First letter: S",
+            "Vowel pattern: __o__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-plus-b1-s06",
+          "block": 1,
+          "progression_units": [
+            3
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-02"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-plus-u03-table",
+            "english": "table"
+          },
+          "hints": [
+            "Topic: Household objects and furniture",
+            "First letter: T",
+            "Vowel pattern: _a__e"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-plus-b1-s07",
+          "block": 1,
+          "progression_units": [
+            2
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-01"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-plus-u02-brush-your-teeth",
+            "english": "teeth"
+          },
+          "hints": [
+            "Topic: Everyday activities",
+            "First letter: T",
+            "Vowel pattern: _ee__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-plus-b1-s08",
+          "block": 1,
+          "progression_units": [
+            1
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-00"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-plus-u01-uncle",
+            "english": "uncle"
+          },
+          "hints": [
+            "Topic: Family",
+            "First letter: U",
+            "Vowel pattern: u___e"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        }
+      ]
+    },
+    {
+      "block": 2,
+      "progression_units": [
+        4,
+        5,
+        6
+      ],
+      "unmapped_progression_units": [],
+      "sets": [
+        {
+          "set_id": "wordle-a2-plus-b2-s01",
+          "block": 2,
+          "progression_units": [
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-05"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-plus-u06-nurse",
+            "english": "nurse"
+          },
+          "hints": [
+            "Topic: Jobs",
+            "First letter: N",
+            "Vowel pattern: _u__e"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-plus-b2-s02",
+          "block": 2,
+          "progression_units": [
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-05"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-plus-u06-businessman-woman",
+            "english": "woman"
+          },
+          "hints": [
+            "Topic: Jobs",
+            "First letter: W",
+            "Vowel pattern: _o_a_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-plus-b2-s03",
+          "block": 2,
+          "progression_units": [
+            4
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-03"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-plus-u04-tooth-teeth",
+            "english": "teeth"
+          },
+          "hints": [
+            "Topic: Parts of the body",
+            "First letter: T",
+            "Vowel pattern: _ee__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-plus-b2-s04",
+          "block": 2,
+          "progression_units": [
+            5
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-04"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-plus-u05-greek",
+            "english": "greek"
+          },
+          "hints": [
+            "Topic: Countries and nationalities",
+            "First letter: G",
+            "Vowel pattern: __ee_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-plus-b2-s05",
+          "block": 2,
+          "progression_units": [
+            5
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-04"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-plus-u05-lorry",
+            "english": "lorry"
+          },
+          "hints": [
+            "Topic: Transport",
+            "First letter: L",
+            "Vowel pattern: _o___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-plus-b2-s06",
+          "block": 2,
+          "progression_units": [
+            5
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-04"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-plus-u05-italy",
+            "english": "italy"
+          },
+          "hints": [
+            "Topic: Countries and nationalities",
+            "First letter: I",
+            "Vowel pattern: i_a__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-plus-b2-s07",
+          "block": 2,
+          "progression_units": [
+            5
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-04"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-plus-u05-spain",
+            "english": "spain"
+          },
+          "hints": [
+            "Topic: Countries and nationalities",
+            "First letter: S",
+            "Vowel pattern: __ai_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-plus-b2-s08",
+          "block": 2,
+          "progression_units": [
+            4
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-03"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-plus-u04-dance",
+            "english": "dance"
+          },
+          "hints": [
+            "Topic: Physical activities",
+            "First letter: D",
+            "Vowel pattern: _a__e"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        }
+      ]
+    },
+    {
+      "block": 3,
+      "progression_units": [
+        7,
+        8,
+        9
+      ],
+      "unmapped_progression_units": [],
+      "sets": [
+        {
+          "set_id": "wordle-a2-plus-b3-s01",
+          "block": 3,
+          "progression_units": [
+            8
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-plus-u08-eagle",
+            "english": "eagle"
+          },
+          "hints": [
+            "Topic: Wild animals",
+            "First letter: E",
+            "Vowel pattern: ea__e"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-plus-b3-s02",
+          "block": 3,
+          "progression_units": [
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-08"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-plus-u09-upset",
+            "english": "upset"
+          },
+          "hints": [
+            "Topic: Feelings",
+            "First letter: U",
+            "Vowel pattern: u__e_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-plus-b3-s03",
+          "block": 3,
+          "progression_units": [
+            8
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-plus-u08-windy",
+            "english": "windy"
+          },
+          "hints": [
+            "Topic: The weather",
+            "First letter: W",
+            "Vowel pattern: _i___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-plus-b3-s04",
+          "block": 3,
+          "progression_units": [
+            8
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-plus-u08-hippo",
+            "english": "hippo"
+          },
+          "hints": [
+            "Topic: Wild animals",
+            "First letter: H",
+            "Vowel pattern: _i__o"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-plus-b3-s05",
+          "block": 3,
+          "progression_units": [
+            7
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-06"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-plus-u07-curry",
+            "english": "curry"
+          },
+          "hints": [
+            "Topic: Food and drink",
+            "First letter: C",
+            "Vowel pattern: _u___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-plus-b3-s06",
+          "block": 3,
+          "progression_units": [
+            8
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-plus-u08-tiger",
+            "english": "tiger"
+          },
+          "hints": [
+            "Topic: Wild animals",
+            "First letter: T",
+            "Vowel pattern: _i_e_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-plus-b3-s07",
+          "block": 3,
+          "progression_units": [
+            7
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-06"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-plus-u07-toast",
+            "english": "toast"
+          },
+          "hints": [
+            "Topic: Food and drink",
+            "First letter: T",
+            "Vowel pattern: _oa__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-plus-b3-s08",
+          "block": 3,
+          "progression_units": [
+            8
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-plus-u08-shark",
+            "english": "shark"
+          },
+          "hints": [
+            "Topic: Wild animals",
+            "First letter: S",
+            "Vowel pattern: __a__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        }
+      ]
+    },
+    {
+      "block": 4,
+      "progression_units": [
+        10,
+        11
+      ],
+      "unmapped_progression_units": [
+        12
+      ],
+      "sets": [
+        {
+          "set_id": "wordle-a2-plus-b4-s01",
+          "block": 4,
+          "progression_units": [
+            11
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-10"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-plus-u11-light-bulb",
+            "english": "light"
+          },
+          "hints": [
+            "Topic: Inventions",
+            "First letter: L",
+            "Vowel pattern: _i___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-plus-b4-s02",
+          "block": 4,
+          "progression_units": [
+            10
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-09"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-plus-u10-electrical-goods-shop",
+            "english": "goods"
+          },
+          "hints": [
+            "Topic: Shops",
+            "First letter: G",
+            "Vowel pattern: _oo__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-plus-b4-s03",
+          "block": 4,
+          "progression_units": [
+            10
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-09"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-plus-u10-watch",
+            "english": "watch"
+          },
+          "hints": [
+            "Topic: Accessories and jewellery",
+            "First letter: W",
+            "Vowel pattern: _a___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-plus-b4-s04",
+          "block": 4,
+          "progression_units": [
+            10
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-09"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-plus-u10-department-store",
+            "english": "store"
+          },
+          "hints": [
+            "Topic: Shops",
+            "First letter: S",
+            "Vowel pattern: __o_e"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-plus-b4-s05",
+          "block": 4,
+          "progression_units": [
+            10
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-09"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-plus-u10-shoes",
+            "english": "shoes"
+          },
+          "hints": [
+            "Topic: Clothes",
+            "First letter: S",
+            "Vowel pattern: __oe_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-plus-b4-s06",
+          "block": 4,
+          "progression_units": [
+            10
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-09"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-plus-u10-socks",
+            "english": "socks"
+          },
+          "hints": [
+            "Topic: Clothes",
+            "First letter: S",
+            "Vowel pattern: _o___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-plus-b4-s07",
+          "block": 4,
+          "progression_units": [
+            10
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-09"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-plus-u10-dress",
+            "english": "dress"
+          },
+          "hints": [
+            "Topic: Clothes",
+            "First letter: D",
+            "Vowel pattern: __e__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-plus-b4-s08",
+          "block": 4,
+          "progression_units": [
+            10
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-09"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-plus-u10-skirt",
+            "english": "skirt"
+          },
+          "hints": [
+            "Topic: Clothes",
+            "First letter: S",
+            "Vowel pattern: __i__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        }
+      ]
+    }
+  ]
+}

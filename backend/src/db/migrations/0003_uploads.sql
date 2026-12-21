@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS file_uploads(id TEXT PRIMARY KEY,user_id TEXT NOT NULL REFERENCES users(id),class_id TEXT NOT NULL REFERENCES classes(id),file_key TEXT NOT NULL UNIQUE,file_name TEXT NOT NULL,file_type TEXT NOT NULL,created_at TEXT NOT NULL);

@@ -1,0 +1,23 @@
+{
+  "references": [
+    {
+      "file": "cefrj-vocabulary-profile-1.5.csv",
+      "sha256": "b0dd3c635f1c9a4fdf1490c7e5b7c48e8bbe55b652ad0c9860a95f98e10ae498",
+      "url": "https://github.com/openlanguageprofiles/olp-en-cefrj/blob/d4e45b75b38f27b30dfc5c44d8c571aec7e7092f/cefrj-vocabulary-profile-1.5.csv"
+    },
+    {
+      "file": "octanove-vocabulary-profile-c1c2-1.0.csv",
+      "sha256": "18c33a407f2f89f7b8de9671c6d45fe3ea0bce45e7d2d7dcaab48d73e0f7b380",
+      "url": "https://github.com/openlanguageprofiles/olp-en-cefrj/blob/d4e45b75b38f27b30dfc5c44d8c571aec7e7092f/octanove-vocabulary-profile-c1c2-1.0.csv"
+    },
+    {
+      "file": "README.md",
+      "sha256": "8b69f7366fa3c7be328cb9ba02ceb7b3725697f36125bb75b85131d664b5e359",
+      "url": "https://github.com/openlanguageprofiles/olp-en-cefrj/blob/d4e45b75b38f27b30dfc5c44d8c571aec7e7092f/README.md"
+    }
+  ],
+  "profile_revision": "d4e45b75b38f27b30dfc5c44d8c571aec7e7092f",
+  "cefrj_attribution": "The CEFR-J Wordlist Version 1.5, compiled by Yukio Tono, Tokyo University of Foreign Studies; copyright Tono Laboratory at TUFS. Research/commercial use permitted with attribution.",
+  "octanove_attribution": "Octanove Vocabulary Profile C1/C2 1.0, Octanove Labs; CC BY-SA 4.0.",
+  "frequency_attribution": "wordfreq 3.1.1 by Robyn Speer; frequency measurements and derived numerical data CC BY-SA 4.0; see ../../sources/FREQUENCY-ATTRIBUTION.md."
+}

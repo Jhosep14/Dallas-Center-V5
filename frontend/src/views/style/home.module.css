@@ -1,0 +1,65 @@
+@reference "../../styles/globals.css";
+
+.heroSection {
+  @apply relative isolate flex min-h-[clamp(520px,43vw,680px)] w-full items-center overflow-hidden bg-[#c8b7a7] text-[#292f30] [--bee-offset-y:10.5px];
+}
+
+.heroVisual {
+  @apply absolute top-1/2 right-[-5%] w-[min(90%,1280px)] [mask-image:linear-gradient(to_right,transparent,black_24%,black_90%,transparent)] [transform:translateY(-50%)];
+}
+
+.heroContent {
+  @apply relative z-[1] ml-[clamp(24px,7vw,120px)] flex w-[min(42%,550px)] flex-col items-start py-12;
+}
+
+.heroTitle {
+  @apply m-0 max-w-[9ch] text-balance font-[family-name:Georgia,serif] text-[length:clamp(2.5rem,4.8vw,5rem)] leading-[1.04] font-medium tracking-[-0.045em];
+}
+
+.heroDescription {
+  @apply mt-6 mb-8 max-w-[27ch] text-[length:clamp(1rem,1.3vw,1.125rem)] leading-[1.6];
+}
+
+.heroButton {
+  @apply inline-flex min-h-12 items-center justify-center rounded-[999px] bg-[#292f30] px-8 py-3.5 text-[1rem] font-bold text-[#fff8e9] no-underline [transition:background_0.2s,transform_0.2s];
+}
+
+.heroButton:hover {
+  @apply bg-[#41494a] [transform:translateY(-2px)];
+}
+
+.heroButton:focus-visible {
+  @apply outline-[3px] outline-offset-4 outline-[#825313];
+}
+
+@media (max-width: 640px) {
+  .heroSection {
+    @apply min-h-0 flex-col items-stretch;
+  }
+
+  .heroContent {
+    @apply m-0 w-auto px-6 pt-10 pb-0;
+  }
+
+  .heroTitle {
+    @apply max-w-[12ch] text-[length:clamp(2.75rem,10vw,4rem)];
+  }
+
+  .heroDescription {
+    @apply mt-4 mb-5 max-w-none;
+  }
+
+  .heroVisual {
+    @apply relative top-auto right-auto order-2 ml-[-45%] w-[170%] mask-none transform-none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .heroButton {
+    @apply transition-none;
+  }
+
+  .heroButton:hover {
+    @apply transform-none;
+  }
+}

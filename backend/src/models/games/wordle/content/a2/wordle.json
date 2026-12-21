@@ -1,0 +1,826 @@
+{
+  "schema_version": "1.0",
+  "review_status": "pending_user_review_not_playable",
+  "game": "Wordle",
+  "game_key": "wordle",
+  "level": "A2",
+  "source_book_id": "voices-elementary-a2",
+  "source_book_title": "Voices Elementary Student's Book",
+  "printed_cefr": "A2",
+  "mapping_status": "direct",
+  "sets_per_block": 8,
+  "blocks": [
+    {
+      "block": 1,
+      "progression_units": [
+        1,
+        2,
+        3
+      ],
+      "unmapped_progression_units": [],
+      "sets": [
+        {
+          "set_id": "wordle-a2-b1-s01",
+          "block": 1,
+          "progression_units": [
+            1
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-01"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-u01-italy",
+            "english": "italy"
+          },
+          "hints": [
+            "Topic: Countries and nationalities",
+            "First letter: I",
+            "Vowel pattern: i_a__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-b1-s02",
+          "block": 1,
+          "progression_units": [
+            1
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-01"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-u01-omani",
+            "english": "omani"
+          },
+          "hints": [
+            "Topic: Countries and nationalities",
+            "First letter: O",
+            "Vowel pattern: o_a_i"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-b1-s03",
+          "block": 1,
+          "progression_units": [
+            3
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-03"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-u03-learn-a-musical-instrument",
+            "english": "learn"
+          },
+          "hints": [
+            "Topic: Doing a hobby",
+            "First letter: L",
+            "Vowel pattern: _ea__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-b1-s04",
+          "block": 1,
+          "progression_units": [
+            1
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-01"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-u01-spain",
+            "english": "spain"
+          },
+          "hints": [
+            "Topic: Countries and nationalities",
+            "First letter: S",
+            "Vowel pattern: __ai_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-b1-s05",
+          "block": 1,
+          "progression_units": [
+            2
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-02"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-u02-socks",
+            "english": "socks"
+          },
+          "hints": [
+            "Topic: Clothing and accessories",
+            "First letter: S",
+            "Vowel pattern: _o___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-b1-s06",
+          "block": 1,
+          "progression_units": [
+            1
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-01"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-u01-dutch",
+            "english": "dutch"
+          },
+          "hints": [
+            "Topic: Countries and nationalities",
+            "First letter: D",
+            "Vowel pattern: _u___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-b1-s07",
+          "block": 1,
+          "progression_units": [
+            1
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-01"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-u01-czech",
+            "english": "czech"
+          },
+          "hints": [
+            "Topic: Countries and nationalities",
+            "First letter: C",
+            "Vowel pattern: __e__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-b1-s08",
+          "block": 1,
+          "progression_units": [
+            2
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-02"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-u02-scarf",
+            "english": "scarf"
+          },
+          "hints": [
+            "Topic: Clothing and accessories",
+            "First letter: S",
+            "Vowel pattern: __a__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        }
+      ]
+    },
+    {
+      "block": 2,
+      "progression_units": [
+        4,
+        5,
+        6
+      ],
+      "unmapped_progression_units": [],
+      "sets": [
+        {
+          "set_id": "wordle-a2-b2-s01",
+          "block": 2,
+          "progression_units": [
+            6
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-06"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-u06-check-into-a-hotel",
+            "english": "check"
+          },
+          "hints": [
+            "Topic: Holiday activities",
+            "First letter: C",
+            "Vowel pattern: __e__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-b2-s02",
+          "block": 2,
+          "progression_units": [
+            6
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-06"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-u06-spend-time-doing-something",
+            "english": "doing"
+          },
+          "hints": [
+            "Topic: Holiday activities",
+            "First letter: D",
+            "Vowel pattern: _oi__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-b2-s03",
+          "block": 2,
+          "progression_units": [
+            5
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-05"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-u05-clear",
+            "english": "clear"
+          },
+          "hints": [
+            "Topic: Adjectives for places",
+            "First letter: C",
+            "Vowel pattern: __ea_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-b2-s04",
+          "block": 2,
+          "progression_units": [
+            4
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-04"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-u04-shelf",
+            "english": "shelf"
+          },
+          "hints": [
+            "Topic: Things in a house",
+            "First letter: S",
+            "Vowel pattern: __e__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-b2-s05",
+          "block": 2,
+          "progression_units": [
+            5
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-05"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-u05-quiet",
+            "english": "quiet"
+          },
+          "hints": [
+            "Topic: Adjectives for places",
+            "First letter: Q",
+            "Vowel pattern: _uie_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-b2-s06",
+          "block": 2,
+          "progression_units": [
+            5
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-05"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-u05-noisy",
+            "english": "noisy"
+          },
+          "hints": [
+            "Topic: Adjectives for places",
+            "First letter: N",
+            "Vowel pattern: _oi__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-b2-s07",
+          "block": 2,
+          "progression_units": [
+            5
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-05"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-u05-empty",
+            "english": "empty"
+          },
+          "hints": [
+            "Topic: Adjectives for places",
+            "First letter: E",
+            "Vowel pattern: e____"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-b2-s08",
+          "block": 2,
+          "progression_units": [
+            5
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-05"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-u05-dirty",
+            "english": "dirty"
+          },
+          "hints": [
+            "Topic: Adjectives for places",
+            "First letter: D",
+            "Vowel pattern: _i___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        }
+      ]
+    },
+    {
+      "block": 3,
+      "progression_units": [
+        7,
+        8,
+        9
+      ],
+      "unmapped_progression_units": [],
+      "sets": [
+        {
+          "set_id": "wordle-a2-b3-s01",
+          "block": 3,
+          "progression_units": [
+            9
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-09"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-u09-first-class",
+            "english": "first"
+          },
+          "hints": [
+            "Topic: Taking a train",
+            "First letter: F",
+            "Vowel pattern: _i___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-b3-s02",
+          "block": 3,
+          "progression_units": [
+            9
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-09"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-u09-coach",
+            "english": "coach"
+          },
+          "hints": [
+            "Topic: Taking a train",
+            "First letter: C",
+            "Vowel pattern: _oa__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-b3-s03",
+          "block": 3,
+          "progression_units": [
+            8
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-08"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-u08-three-years-ago",
+            "english": "three"
+          },
+          "hints": [
+            "Topic: Past time expressions",
+            "First letter: T",
+            "Vowel pattern: ___ee"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-b3-s04",
+          "block": 3,
+          "progression_units": [
+            8
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-08"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-u08-last-night",
+            "english": "night"
+          },
+          "hints": [
+            "Topic: Past time expressions",
+            "First letter: N",
+            "Vowel pattern: _i___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-b3-s05",
+          "block": 3,
+          "progression_units": [
+            8
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-08"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-u08-the-month-before-last",
+            "english": "month"
+          },
+          "hints": [
+            "Topic: Past time expressions",
+            "First letter: M",
+            "Vowel pattern: _o___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-b3-s06",
+          "block": 3,
+          "progression_units": [
+            8
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-08"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-u08-three-years-ago",
+            "english": "years"
+          },
+          "hints": [
+            "Topic: Past time expressions",
+            "First letter: Y",
+            "Vowel pattern: _ea__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-b3-s07",
+          "block": 3,
+          "progression_units": [
+            7
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-u07-change-coins",
+            "english": "coins"
+          },
+          "hints": [
+            "Topic: Some ...",
+            "First letter: C",
+            "Vowel pattern: _oi__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-b3-s08",
+          "block": 3,
+          "progression_units": [
+            7
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-u07-bottle-of-water",
+            "english": "water"
+          },
+          "hints": [
+            "Topic: A ...",
+            "First letter: W",
+            "Vowel pattern: _a_e_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        }
+      ]
+    },
+    {
+      "block": 4,
+      "progression_units": [
+        10,
+        11,
+        12
+      ],
+      "unmapped_progression_units": [],
+      "sets": [
+        {
+          "set_id": "wordle-a2-b4-s01",
+          "block": 4,
+          "progression_units": [
+            10
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-10"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-u10-solve-problems",
+            "english": "solve"
+          },
+          "hints": [
+            "Topic: Life skills",
+            "First letter: S",
+            "Vowel pattern: _o__e"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-b4-s02",
+          "block": 4,
+          "progression_units": [
+            11
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-11"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-u11-windy",
+            "english": "windy"
+          },
+          "hints": [
+            "Topic: The weather is ...",
+            "First letter: W",
+            "Vowel pattern: _i___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-b4-s03",
+          "block": 4,
+          "progression_units": [
+            12
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-12"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-u12-in-60-years",
+            "english": "years"
+          },
+          "hints": [
+            "Topic: Future time expressions",
+            "First letter: Y",
+            "Vowel pattern: _ea__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-b4-s04",
+          "block": 4,
+          "progression_units": [
+            12
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-12"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-u12-after-i-m-60",
+            "english": "after"
+          },
+          "hints": [
+            "Topic: Future time expressions",
+            "First letter: A",
+            "Vowel pattern: a__e_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-b4-s05",
+          "block": 4,
+          "progression_units": [
+            12
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-12"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-u12-until-i-m-60",
+            "english": "until"
+          },
+          "hints": [
+            "Topic: Future time expressions",
+            "First letter: U",
+            "Vowel pattern: u__i_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-b4-s06",
+          "block": 4,
+          "progression_units": [
+            10
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-10"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-u10-think-creatively",
+            "english": "think"
+          },
+          "hints": [
+            "Topic: Life skills",
+            "First letter: T",
+            "Vowel pattern: __i__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-b4-s07",
+          "block": 4,
+          "progression_units": [
+            11
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-11"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-u11-sunny",
+            "english": "sunny"
+          },
+          "hints": [
+            "Topic: The weather is ...",
+            "First letter: S",
+            "Vowel pattern: _u___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-a2-b4-s08",
+          "block": 4,
+          "progression_units": [
+            11
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-11"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "a2-u11-foggy",
+            "english": "foggy"
+          },
+          "hints": [
+            "Topic: The weather is ...",
+            "First letter: F",
+            "Vowel pattern: _o___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        }
+      ]
+    }
+  ]
+}

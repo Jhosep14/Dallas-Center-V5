@@ -1,0 +1,169 @@
+{
+  "results": [
+    {
+      "url": "/",
+      "status": 200,
+      "heading": "Sigue tu curiosidad.",
+      "overflow": false
+    },
+    {
+      "url": "/about",
+      "status": 200,
+      "heading": "El inglés se practica.",
+      "overflow": false
+    },
+    {
+      "url": "/courses",
+      "status": 200,
+      "heading": "Encuentra tu clase.",
+      "overflow": false
+    },
+    {
+      "url": "/games",
+      "status": 200,
+      "heading": "Juega en el nivel A2+",
+      "overflow": false
+    },
+    {
+      "url": "/admin-dashboard",
+      "status": 200,
+      "text": "Home\nAbout Us\nCourses\nGames\nBooks\nTest\nClassroom\nDark Mode\nBrowser\nAdministration.\n\nAccounts, classes, schedules and learning.\n\nDirectory\nCl",
+      "overflow": false
+    },
+    {
+      "url": "/teacher-dashboard",
+      "status": 200,
+      "text": "Home\nAbout Us\nCourses\nGames\nBooks\nTest\nClassroom\nDark Mode\nBrowser\nAccess unavailable\n\nThis section is not assigned to your account.\n\nDallas",
+      "overflow": false
+    },
+    {
+      "url": "/classroom",
+      "status": 200,
+      "text": "Home\nAbout Us\nCourses\nGames\nBooks\nTest\nClassroom\nDark Mode\nBrowser\nYour classes.\n\nClasswork, materials and conversations for your group.\n\nA2",
+      "overflow": false
+    },
+    {
+      "url": "/classroom/a2-basic/activities",
+      "status": 200,
+      "text": "Home\nAbout Us\nCourses\nGames\nBooks\nTest\nClassroom\nDark Mode\nBrowser\n← Classroom\n\nA2 · 2027-P1-A2-A\n\nA2 Basic\nPublish classwork\nCreate a unit\n",
+      "overflow": false
+    },
+    {
+      "url": "/books",
+      "status": 200,
+      "text": "Home\nAbout Us\nCourses\nGames\nBooks\nTest\nClassroom\nDark Mode\nBrowser\nDallas Center Library\nBooks & Resources\n\nHere are the resources assigned ",
+      "overflow": false
+    },
+    {
+      "url": "/dashboard/settings",
+      "status": 200,
+      "text": "Home\nAbout Us\nCourses\nGames\nBooks\nTest\nClassroom\nDark Mode\nBrowser\nAccount settings.\n\nYour personal details and password.\n\nProfile details\nF",
+      "overflow": false
+    },
+    {
+      "url": "/test",
+      "status": 200,
+      "text": "Home\nAbout Us\nCourses\nGames\nBooks\nTest\nClassroom\nDark Mode\nBrowser\nEnter your exam code\nExam access code\nFull name\nContinue to exams\nEdit ex",
+      "overflow": false
+    },
+    {
+      "url": "/test/dashboard",
+      "status": 200,
+      "text": "Home\nAbout Us\nCourses\nGames\nBooks\nTest\nClassroom\nDark Mode\nBrowser\nTesting dashboard\n\nMonitor tab switches, review answers, and manage stude",
+      "overflow": false
+    },
+    {
+      "url": "/admin-console",
+      "status": 200,
+      "text": "Home\nAbout Us\nCourses\nGames\nBooks\nTest\nClassroom\nDark Mode\nBrowser\nDeveloper Console.\n\nContent review and technical learning tools.\n\nAccount",
+      "overflow": false
+    },
+    {
+      "url": "/games/wordle",
+      "status": 200,
+      "text": "DEV LEVEL\nA2\nA2+\nB1\nB1+\nB2\nB2+\nBLOCK 1 · 15 SETS\nWORDLE\n?\nTopic: Clothes and descriptions\nHINT\n\nQ\nW\nE\nR\nT\nY\nU\nI\nO\nP\nA\nS\nD\nF\nG\nH\nJ\nK\nL\nENTER\n",
+      "overflow": false
+    },
+    {
+      "url": "/games/connections",
+      "status": 200,
+      "text": "DEV LEVEL\nA1\nA1+\nA2\nA2+\nB1\nB1+\nB2\nB2+\nConnections\n\nCreate four groups of four · 15 sets in this block.\n\nbrand new\nget information\nsession gu",
+      "overflow": false
+    },
+    {
+      "url": "/games/spelling-bee",
+      "status": 200,
+      "text": "DEV LEVEL\nA2\nA2+\nB1\nB1+\nB2\nB2+\nSpelling Bee\nTIME REMAINING\n04\nMINUTES\n58\nSECONDS\nB2\n0\nBLOCK 1 · 15 SETS\nType or click\nTYPE OR CLICK\n\nCentral",
+      "overflow": false
+    },
+    {
+      "url": "/games/strands",
+      "status": 200,
+      "text": "DEV LEVEL\nA1\nA1+\nA2\nA2+\nB1\nB1+\nB2\nB2+\nClothes and descriptions\n\n0 of 5 words found\n\nTheme word\nSpangram\nJ\nI\nI\nR\nA\nA\nS\nU\nA\nN\nA\nX\nC\nN\nA\nE\nP\nE\n",
+      "overflow": false
+    },
+    {
+      "url": "/games/deep-vocabulary",
+      "status": 200,
+      "text": "DEV LEVEL\nA1\nA1+\nA2\nA2+\nB1\nB1+\nB2\nB2+\nEXPEDITION // DEEP DIVE\nSCORE\n0\nXP\nHULL LIVES\n3/3\n0M // SURFACE\n50M\n500M // ABYSSAL ZONE\nQUESTION 01 /",
+      "overflow": false
+    },
+    {
+      "url": "/games/hidden-words",
+      "status": 200,
+      "text": "DEV LEVEL\nA1\nA1+\nA2\nA2+\nB1\nB1+\nB2\nB2+\nPOINTS\n0\nBLOCK 1 · DOLL 1 OF 4\ncasual\n\nMatch the word to the picture.\n\nAnya\nPETITE · 1/4",
+      "overflow": false
+    },
+    {
+      "url": "/games/the-grammar",
+      "status": 200,
+      "text": "DEV LEVEL\nA1\nA1+\nA2\nA2+\nB1\nB1+\nB2\nB2+\nPOINTS\n0\nBLOCK 1 · 24 SETS · TIME\n1:00\nSENTENCE 1 / 10\n\nShe is used to working late.\n\n×\nERROR\n✓\nVALID\n",
+      "overflow": false
+    },
+    {
+      "url": "/games/browser",
+      "status": 200,
+      "text": "DEV LEVEL\nA1+\nA2\nA2+\nB1\nB1+\nB2\nB2+\nPOINTS\n0\nBROWSER · B2 · BLOCK 1 · 0 / 4 PASSED\nDIGITAL-WELLBEING FEATURE · B1+ TEXT · 324 WORDS\nThe chatb",
+      "overflow": false
+    },
+    {
+      "url": "/games/processing-information",
+      "status": 200,
+      "text": "DEV LEVEL\nA1+\nA2\nA2+\nB1\nB1+\nB2\nB2+\nPOINTS\n0\nBLOCK 1 · 5 READINGS · CHECKPOINT 1 / 5\nWORDS PER MINUTE · B2\n\nThe Flexible Workday\n\n180\nWORDS P",
+      "overflow": false
+    },
+    {
+      "url": "/games/party-pop",
+      "status": 200,
+      "text": "DEV LEVEL\nB1\nB1+\nB2\nB2+\nGame library\nDIFFICULTY\nPre-intermediate · B1\nIntermediate · B2\nAdvanced · C1 (locked)\nHow to play\n\nTap two balloons",
+      "overflow": false
+    },
+    {
+      "url": "/games/word-association",
+      "status": 200,
+      "text": "Word Association.\n\nChoose a topic. Say the words that come to mind.\n\n1:00\nChoose a topic\nOne round · 1 minute\nHealth & Medicine\nFood & Cooki",
+      "overflow": false
+    },
+    {
+      "url": "/",
+      "mobile": true,
+      "overflow": false
+    },
+    {
+      "url": "/about",
+      "mobile": true,
+      "overflow": false
+    },
+    {
+      "url": "/courses",
+      "mobile": true,
+      "overflow": false
+    },
+    {
+      "url": "/games",
+      "mobile": true,
+      "overflow": false
+    }
+  ],
+  "errors": []
+}

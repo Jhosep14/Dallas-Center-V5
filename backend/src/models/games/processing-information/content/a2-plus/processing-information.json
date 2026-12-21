@@ -1,0 +1,1808 @@
+{
+  "schema_version": "3.0",
+  "game": "Words Per Minute",
+  "game_key": "processing-information",
+  "level": "A2+",
+  "source_level": "A2",
+  "source_book_id": "uploaded-wpm-a2",
+  "source_book_title": "User-provided A2 WPM reading database",
+  "source_file": "a2_20_readings_diverse.json",
+  "mapping_status": "A2 source language mapped to A2+ playable level",
+  "review_status": "approved_for_runtime",
+  "sets_per_block": 5,
+  "total_sets": 20,
+  "sections_per_set": 5,
+  "pace_policy": {
+    "starting_wpm": 150,
+    "correct_answer_increase_wpm": 30,
+    "incorrect_answer_increase_wpm": 0
+  },
+  "source_dataset": {
+    "reading_count": 20,
+    "sections_per_reading": 5,
+    "words_per_section": {
+      "min": 23,
+      "max": 30
+    },
+    "question_type": "3-option multiple choice",
+    "validation": {
+      "all_sections_within_word_range": true,
+      "maximum_sentence_length_words": 20,
+      "answer_position_counts": {
+        "C": 33,
+        "A": 34,
+        "B": 33
+      },
+      "duplicate_five_answer_patterns": 0,
+      "advanced_connector_counts": {
+        "although": 0,
+        "however": 0,
+        "therefore": 0,
+        "unless": 0
+      },
+      "total_sections": 100
+    }
+  },
+  "blocks": [
+    {
+      "block": 1,
+      "progression_units": [
+        1,
+        2,
+        3
+      ],
+      "sets": [
+        {
+          "set_id": "processing-information-a2plus-r01",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a2-reading-01"
+          ],
+          "source_reading_id": 1,
+          "source_level": "A2",
+          "title": "The Delayed Bus",
+          "domain": "Travel and transport",
+          "text_type": "short narrative",
+          "communicative_function": "understand a delay and change of plan",
+          "starting_wpm": 150,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Mia left work at five and walked to the bus stop. She wanted to meet her sister at a café before six. They had not met all week.",
+              "word_count": 28,
+              "reported_word_count": 28,
+              "question": "Why was Mia going to the café?",
+              "options": [
+                "To start work",
+                "To buy a bus ticket",
+                "To meet her sister"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s02",
+              "passage": "Her usual bus did not arrive on time. After fifteen minutes, Mia checked the bus app and saw a delay. Several people were waiting too.",
+              "word_count": 25,
+              "reported_word_count": 25,
+              "question": "What problem did Mia find?",
+              "options": [
+                "Her bus was delayed",
+                "Her phone was broken",
+                "The café was closed"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s03",
+              "passage": "Mia sent her sister a message and explained the problem. Her sister said she could wait and ordered a drink. She did not want her to worry.",
+              "word_count": 27,
+              "reported_word_count": 27,
+              "question": "What did Mia's sister decide to do?",
+              "options": [
+                "Go home immediately",
+                "Take another bus",
+                "Wait at the café"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s04",
+              "passage": "A different bus arrived five minutes later. It stopped near the café, so Mia decided to take that one instead. It was the easiest option.",
+              "word_count": 25,
+              "reported_word_count": 25,
+              "question": "Why did Mia take the different bus?",
+              "options": [
+                "It was cheaper",
+                "It stopped near the café",
+                "It was empty"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s05",
+              "passage": "Mia arrived twenty minutes late, but her sister was not upset. They had coffee together and talked until seven. The delay did not ruin their evening.",
+              "word_count": 26,
+              "reported_word_count": 26,
+              "question": "How did the meeting end?",
+              "options": [
+                "They still spent time together",
+                "They cancelled the meeting",
+                "Mia went back to work"
+              ],
+              "correct_index": 0
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-a2plus-r02",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a2-reading-02"
+          ],
+          "source_reading_id": 2,
+          "source_level": "A2",
+          "title": "A Better Pair of Shoes",
+          "domain": "Shopping and clothes",
+          "text_type": "dialogue-based narrative",
+          "communicative_function": "compare products and choose one",
+          "starting_wpm": 150,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Daniel needed new shoes for work, so he visited a shop on Saturday. He wanted something comfortable but not too expensive. He planned to wear them every day.",
+              "word_count": 28,
+              "reported_word_count": 28,
+              "question": "What kind of shoes did Daniel want?",
+              "options": [
+                "Comfortable and not too expensive",
+                "Very formal and expensive",
+                "Bright and unusual"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s02",
+              "passage": "He tried a black pair first. They looked good, but they felt tight around his toes when he walked. After a minute, his feet hurt.",
+              "word_count": 25,
+              "reported_word_count": 25,
+              "question": "What was wrong with the black shoes?",
+              "options": [
+                "They were too large",
+                "They felt too tight",
+                "They were the wrong color"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s03",
+              "passage": "The worker brought a brown pair in the same size. They were softer and a little cheaper than the black ones. Daniel liked the color as well.",
+              "word_count": 27,
+              "reported_word_count": 27,
+              "question": "How were the brown shoes different?",
+              "options": [
+                "They were softer and cheaper",
+                "They were smaller and heavier",
+                "They were brighter and more expensive"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s04",
+              "passage": "Daniel walked around the shop for a few minutes. The brown shoes felt better, so he chose them for work. He walked a little more to check.",
+              "word_count": 27,
+              "reported_word_count": 27,
+              "question": "Why did Daniel choose the brown shoes?",
+              "options": [
+                "They felt more comfortable",
+                "They looked newer",
+                "They had longer laces"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s05",
+              "passage": "At the desk, Daniel paid and kept the shoes on. He put his old shoes in the box and carried them home. He wanted to use the new pair immediately.",
+              "word_count": 30,
+              "reported_word_count": 30,
+              "question": "What did Daniel carry home in the box?",
+              "options": [
+                "The new brown shoes",
+                "His old shoes",
+                "A second pair"
+              ],
+              "correct_index": 1
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-a2plus-r03",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a2-reading-03"
+          ],
+          "source_reading_id": 3,
+          "source_level": "A2",
+          "title": "The New Study Group",
+          "domain": "School and learning",
+          "text_type": "short narrative",
+          "communicative_function": "understand a study plan and its benefit",
+          "starting_wpm": 150,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Four students in Rosa's class started a study group before their history test. They decided to meet in the library after school. Their teacher had suggested the idea.",
+              "word_count": 28,
+              "reported_word_count": 28,
+              "question": "Where did the students decide to meet?",
+              "options": [
+                "At Rosa's house",
+                "In the cafeteria",
+                "In the library"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s02",
+              "passage": "At the first meeting, each student brought notes from class. They compared their answers and found several parts they understood differently. This helped them notice missing information.",
+              "word_count": 27,
+              "reported_word_count": 27,
+              "question": "What did the students compare?",
+              "options": [
+                "Their class notes and answers",
+                "Their test scores",
+                "Their homework times"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s03",
+              "passage": "Rosa was confused about one date, but Leo showed her a simple list of dates. After that, the topic became clearer. Rosa copied the list.",
+              "word_count": 25,
+              "reported_word_count": 25,
+              "question": "How did Leo help Rosa?",
+              "options": [
+                "He gave her the test answers",
+                "He used a simple timeline",
+                "He changed the topic"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s04",
+              "passage": "The group also made five practice questions for each other. They answered them without books and then checked their mistakes together. This showed which topics needed more study.",
+              "word_count": 28,
+              "reported_word_count": 28,
+              "question": "Why did they make practice questions?",
+              "options": [
+                "To check what they knew",
+                "To finish class earlier",
+                "To avoid studying history"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s05",
+              "passage": "After the test, everyone agreed the group had helped. They planned to meet again before the next history test. The meeting had made studying easier.",
+              "word_count": 25,
+              "reported_word_count": 25,
+              "question": "What did the group plan to do?",
+              "options": [
+                "Study together again",
+                "Stop meeting",
+                "Change subjects"
+              ],
+              "correct_index": 0
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-a2plus-r04",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a2-reading-04"
+          ],
+          "source_reading_id": 4,
+          "source_level": "A2",
+          "title": "A Weekend Market",
+          "domain": "Shopping and community",
+          "text_type": "description and narrative",
+          "communicative_function": "compare prices and make a purchase",
+          "starting_wpm": 150,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Carla visited a weekend market near the river. She wanted fresh fruit and a small gift for her mother's birthday. The market was busy that morning.",
+              "word_count": 26,
+              "reported_word_count": 26,
+              "question": "What two things was Carla looking for?",
+              "options": [
+                "Shoes and books",
+                "Lunch and flowers",
+                "Fruit and a gift"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s02",
+              "passage": "At the first fruit stand, six apples cost five dollars. At another stand, the same number cost only four dollars. Carla compared both prices carefully.",
+              "word_count": 25,
+              "reported_word_count": 25,
+              "question": "Which fruit stand was cheaper?",
+              "options": [
+                "The first one",
+                "The second one",
+                "They cost the same"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s03",
+              "passage": "Carla bought the cheaper apples and continued walking. She then found a table with small bags in several colors. One blue bag caught her attention.",
+              "word_count": 25,
+              "reported_word_count": 25,
+              "question": "What did Carla find after buying apples?",
+              "options": [
+                "Handmade bags",
+                "More fruit",
+                "Birthday cakes"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s04",
+              "passage": "She liked a blue bag, but it cost more than she planned. The seller offered a smaller one for less money. It was also easier to carry.",
+              "word_count": 27,
+              "reported_word_count": 27,
+              "question": "Why did Carla consider the smaller bag?",
+              "options": [
+                "It was brighter",
+                "It cost less",
+                "Her mother asked for it"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s05",
+              "passage": "Carla bought the smaller bag and went home. She spent less than expected and still found a useful birthday gift. Her mother needed a small everyday bag.",
+              "word_count": 27,
+              "reported_word_count": 27,
+              "question": "Why was Carla satisfied?",
+              "options": [
+                "She saved money and found a gift",
+                "She bought everything for free",
+                "She found a larger bag"
+              ],
+              "correct_index": 0
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-a2plus-r05",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a2-reading-05"
+          ],
+          "source_reading_id": 5,
+          "source_level": "A2",
+          "title": "A New Work Schedule",
+          "domain": "Work and routines",
+          "text_type": "notice and narrative",
+          "communicative_function": "understand a schedule change",
+          "starting_wpm": 150,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "On Monday, Oliver's manager gave the team a new work schedule. Oliver's usual morning hours were changed to the afternoon. The change started that week.",
+              "word_count": 25,
+              "reported_word_count": 25,
+              "question": "What changed for Oliver?",
+              "options": [
+                "His work shift",
+                "His job title",
+                "His manager"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s02",
+              "passage": "Oliver usually started at eight, but now he began at one. This gave him more free time in the morning. He could sleep longer too.",
+              "word_count": 25,
+              "reported_word_count": 25,
+              "question": "What benefit did Oliver get from the new shift?",
+              "options": [
+                "A shorter workday",
+                "More free time in the morning",
+                "More weekends off"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s03",
+              "passage": "At first, Oliver worried about getting home later. He checked the last bus and saw it still ran after work. He did not want to miss it.",
+              "word_count": 27,
+              "reported_word_count": 27,
+              "question": "Why did Oliver check the bus time?",
+              "options": [
+                "He wanted to arrive earlier",
+                "He needed a ticket",
+                "He was worried about getting home"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s04",
+              "passage": "The new hours also let Oliver exercise before work. He started going to a gym near his apartment three mornings a week. He enjoyed exercising before starting work.",
+              "word_count": 28,
+              "reported_word_count": 28,
+              "question": "What new habit did Oliver start?",
+              "options": [
+                "Taking a morning class",
+                "Going to the gym",
+                "Walking to work"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s05",
+              "passage": "After two weeks, Oliver liked the new schedule more than he expected. He decided to keep the afternoon hours. The new routine worked well.",
+              "word_count": 24,
+              "reported_word_count": 24,
+              "question": "How did Oliver's opinion change?",
+              "options": [
+                "He began to like the new schedule",
+                "He disliked it more",
+                "He wanted night work"
+              ],
+              "correct_index": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": 2,
+      "progression_units": [
+        4,
+        5,
+        6
+      ],
+      "sets": [
+        {
+          "set_id": "processing-information-a2plus-r06",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a2-reading-06"
+          ],
+          "source_reading_id": 6,
+          "source_level": "A2",
+          "title": "The Wrong Pizza",
+          "domain": "Food and restaurants",
+          "text_type": "dialogue-based narrative",
+          "communicative_function": "identify and solve an order problem",
+          "starting_wpm": 150,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Nora ordered a vegetable pizza for dinner through an app. She asked for no onions because she does not like them. She had ordered from there before.",
+              "word_count": 27,
+              "reported_word_count": 27,
+              "question": "What did Nora ask the restaurant to leave off?",
+              "options": [
+                "Tomatoes",
+                "Onions",
+                "Cheese"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s02",
+              "passage": "When the pizza arrived, Nora opened the box and saw many onions on top. She checked her order on the app. She was surprised by the mistake.",
+              "word_count": 27,
+              "reported_word_count": 27,
+              "question": "What did Nora notice?",
+              "options": [
+                "The pizza was missing cheese",
+                "The pizza had onions",
+                "The order was cancelled"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s03",
+              "passage": "Her order clearly said no onions, so Nora called the restaurant. The worker apologized and offered to send another pizza. Nora explained the order clearly.",
+              "word_count": 25,
+              "reported_word_count": 25,
+              "question": "Why did the worker apologize?",
+              "options": [
+                "The restaurant made the order incorrectly",
+                "Nora called too late",
+                "The app stopped working"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s04",
+              "passage": "Nora agreed, but she kept the first pizza for her roommate, who likes onions. The new pizza arrived twenty minutes later. This meant the food was not wasted.",
+              "word_count": 28,
+              "reported_word_count": 28,
+              "question": "What did Nora do with the first pizza?",
+              "options": [
+                "She gave it to her roommate",
+                "She threw it away",
+                "She returned it"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s05",
+              "passage": "The second pizza was correct and still hot. Nora ate dinner later than planned, but she was pleased. The restaurant had fixed the problem quickly.",
+              "word_count": 25,
+              "reported_word_count": 25,
+              "question": "Why was Nora pleased in the end?",
+              "options": [
+                "She got dinner for free",
+                "Her roommate cooked",
+                "The restaurant fixed the problem"
+              ],
+              "correct_index": 2
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-a2plus-r07",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a2-reading-07"
+          ],
+          "source_reading_id": 7,
+          "source_level": "A2",
+          "title": "A Phone with Less Space",
+          "domain": "Technology",
+          "text_type": "problem-solution narrative",
+          "communicative_function": "understand a simple technology problem",
+          "starting_wpm": 150,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Ethan wanted to take photos at a family party, but his phone said there was not enough space. The party was starting that evening.",
+              "word_count": 24,
+              "reported_word_count": 24,
+              "question": "What problem did Ethan's phone have?",
+              "options": [
+                "The camera was broken",
+                "It had little free space",
+                "The battery was empty"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s02",
+              "passage": "He checked his phone and found many old videos from last year. Some were large and he no longer needed them. Ethan watched each one before deleting it.",
+              "word_count": 28,
+              "reported_word_count": 28,
+              "question": "What was using a lot of space?",
+              "options": [
+                "Old videos",
+                "Text messages",
+                "Phone numbers"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s03",
+              "passage": "Ethan deleted several videos and moved important photos to his computer. Then he checked the free space again. He wanted to keep those pictures safe.",
+              "word_count": 25,
+              "reported_word_count": 25,
+              "question": "What did Ethan do with important photos?",
+              "options": [
+                "He deleted all of them",
+                "He printed them",
+                "He moved them to his computer"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s04",
+              "passage": "Now the phone had much more space. Ethan tested the camera and took three photos of his dog before leaving. Everything worked normally after that.",
+              "word_count": 25,
+              "reported_word_count": 25,
+              "question": "How did Ethan check the phone was ready?",
+              "options": [
+                "He called a friend",
+                "He took some test photos",
+                "He restarted the app"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s05",
+              "passage": "At the party, Ethan took many family photos without another problem. He planned to clean his phone more often. He did not want the problem again.",
+              "word_count": 26,
+              "reported_word_count": 26,
+              "question": "What did Ethan decide to do in the future?",
+              "options": [
+                "Buy a new phone immediately",
+                "Stop taking photos",
+                "Clean his phone more often"
+              ],
+              "correct_index": 2
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-a2plus-r08",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a2-reading-08"
+          ],
+          "source_reading_id": 8,
+          "source_level": "A2",
+          "title": "A Visit to a New Dentist",
+          "domain": "Health and services",
+          "text_type": "dialogue-based narrative",
+          "communicative_function": "understand an appointment experience",
+          "starting_wpm": 150,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Lena needed a dentist closer to her new apartment. She found a clinic online and booked an appointment for Thursday. Her old clinic was across town.",
+              "word_count": 26,
+              "reported_word_count": 26,
+              "question": "Why did Lena choose a new dentist?",
+              "options": [
+                "Her old dentist retired",
+                "She wanted one closer to home",
+                "She needed cheaper medicine"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s02",
+              "passage": "The clinic was only ten minutes away by bus. Lena arrived early and completed a short form at the front desk. The waiting room was quiet and clean.",
+              "word_count": 28,
+              "reported_word_count": 28,
+              "question": "What did Lena do when she arrived?",
+              "options": [
+                "She saw the dentist immediately",
+                "She called her old clinic",
+                "She completed a form"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s03",
+              "passage": "The dentist checked her teeth and asked about any pain. Lena said one tooth sometimes hurt when she drank cold water. The pain only lasted a few seconds.",
+              "word_count": 28,
+              "reported_word_count": 28,
+              "question": "When did Lena's tooth sometimes hurt?",
+              "options": [
+                "When she ate bread",
+                "When she drank cold water",
+                "When she woke up"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s04",
+              "passage": "The dentist found no serious problem. He suggested using a different toothpaste and returning if the pain became worse. Lena agreed to try his advice.",
+              "word_count": 25,
+              "reported_word_count": 25,
+              "question": "What did the dentist suggest first?",
+              "options": [
+                "Having an operation",
+                "Stopping cold drinks forever",
+                "Trying a different toothpaste"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s05",
+              "passage": "Lena felt better after the visit because the problem was small. She also liked having a clinic near home. The visit was easier than expected.",
+              "word_count": 25,
+              "reported_word_count": 25,
+              "question": "Why was Lena relieved?",
+              "options": [
+                "The visit was free",
+                "She did not need another dentist",
+                "The problem was not serious"
+              ],
+              "correct_index": 2
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-a2plus-r09",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a2-reading-09"
+          ],
+          "source_reading_id": 9,
+          "source_level": "A2",
+          "title": "The Apartment Viewing",
+          "domain": "Home and housing",
+          "text_type": "description and comparison",
+          "communicative_function": "compare features of a place",
+          "starting_wpm": 150,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Marco was looking for a new apartment closer to work. On Saturday, he visited one about fifteen minutes from his office. He wanted a shorter trip each morning.",
+              "word_count": 28,
+              "reported_word_count": 28,
+              "question": "Why did Marco want a new apartment?",
+              "options": [
+                "To live closer to work",
+                "To have more roommates",
+                "To move farther from town"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s02",
+              "passage": "The apartment had one bedroom and a bright kitchen. The living room was smaller than Marco's current one. It still had enough space for him.",
+              "word_count": 25,
+              "reported_word_count": 25,
+              "question": "How was the living room different?",
+              "options": [
+                "It was brighter",
+                "It had two bedrooms",
+                "It was smaller"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s03",
+              "passage": "Marco liked the kitchen because it had a large window. He also noticed a supermarket across the street. That would make shopping very easy.",
+              "word_count": 24,
+              "reported_word_count": 24,
+              "question": "What was near the apartment?",
+              "options": [
+                "A train station",
+                "A supermarket",
+                "A hospital"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s04",
+              "passage": "The rent was a little higher than Marco wanted, but he would spend less money and time travelling to work. He thought this could save money each month.",
+              "word_count": 28,
+              "reported_word_count": 28,
+              "question": "Why might the higher rent still be okay for Marco?",
+              "options": [
+                "He would spend less on travel",
+                "Free furniture",
+                "A larger living room"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s05",
+              "passage": "Marco did not decide immediately. He asked for one day to think and planned to compare another apartment. He wanted to make a careful choice.",
+              "word_count": 25,
+              "reported_word_count": 25,
+              "question": "What did Marco decide to do next?",
+              "options": [
+                "Compare another apartment",
+                "Rent it immediately",
+                "Stay there overnight"
+              ],
+              "correct_index": 0
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-a2plus-r10",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a2-reading-10"
+          ],
+          "source_reading_id": 10,
+          "source_level": "A2",
+          "title": "A Change in the Weather",
+          "domain": "Weather and plans",
+          "text_type": "short narrative",
+          "communicative_function": "change a plan because of weather",
+          "starting_wpm": 150,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Sofia and her cousin planned to hike on Saturday morning. The weather forecast showed sun and warm temperatures. They had prepared their bags already.",
+              "word_count": 24,
+              "reported_word_count": 24,
+              "question": "What did Sofia and her cousin plan to do?",
+              "options": [
+                "Go swimming",
+                "Go hiking",
+                "Visit a museum"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s02",
+              "passage": "On Friday evening, the forecast changed and showed heavy rain. Sofia called her cousin to discuss another plan. Neither wanted to walk in heavy rain.",
+              "word_count": 25,
+              "reported_word_count": 25,
+              "question": "Why did Sofia call her cousin?",
+              "options": [
+                "She lost her shoes",
+                "The weather forecast changed",
+                "The hike was too short"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s03",
+              "passage": "They decided to visit a science museum instead. It was indoors, and neither of them had been there before. It sounded interesting to both of them.",
+              "word_count": 26,
+              "reported_word_count": 26,
+              "question": "Why was the museum a good choice?",
+              "options": [
+                "It was indoors",
+                "It was free",
+                "It was closer than home"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s04",
+              "passage": "On Saturday, the rain started early and continued all morning. Sofia was glad they had changed their plans. The museum was warm and dry inside.",
+              "word_count": 25,
+              "reported_word_count": 25,
+              "question": "How did Sofia feel about the new plan?",
+              "options": [
+                "Glad they changed it",
+                "Sorry they went out",
+                "Bored with the museum"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s05",
+              "passage": "They spent three hours at the museum and enjoyed it. They agreed to try the hike again the following weekend. They hoped the weather would improve.",
+              "word_count": 26,
+              "reported_word_count": 26,
+              "question": "What did they plan for the next weekend?",
+              "options": [
+                "Return to the museum",
+                "Try the hike again",
+                "Stay home"
+              ],
+              "correct_index": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": 3,
+      "progression_units": [
+        7,
+        8,
+        9
+      ],
+      "sets": [
+        {
+          "set_id": "processing-information-a2plus-r11",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a2-reading-11"
+          ],
+          "source_reading_id": 11,
+          "source_level": "A2",
+          "title": "The Missing Library Book",
+          "domain": "Learning and responsibility",
+          "text_type": "problem-solution narrative",
+          "communicative_function": "find a missing item and solve a problem",
+          "starting_wpm": 150,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Amira needed to return a library book on Tuesday, but she could not find it in her room that morning. The book was due that afternoon.",
+              "word_count": 26,
+              "reported_word_count": 26,
+              "question": "What was Amira trying to find?",
+              "options": [
+                "A library book",
+                "Her school notebook",
+                "A bus card"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s02",
+              "passage": "She checked her desk, bag, and bookshelf. The book was not there, so she asked her brother if he had seen it. He had borrowed it once before.",
+              "word_count": 28,
+              "reported_word_count": 28,
+              "question": "Who did Amira ask for help?",
+              "options": [
+                "Her teacher",
+                "Her brother",
+                "The librarian"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s03",
+              "passage": "Her brother remembered seeing the book in the living room. Amira looked there and found it under a magazine. She was happy to see it there.",
+              "word_count": 26,
+              "reported_word_count": 26,
+              "question": "Where did Amira find the book?",
+              "options": [
+                "In her bedroom",
+                "At school",
+                "In the living room"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s04",
+              "passage": "The cover was a little bent, but the pages were fine. Amira put the book carefully into her bag. She checked them before leaving home.",
+              "word_count": 25,
+              "reported_word_count": 25,
+              "question": "What was slightly damaged?",
+              "options": [
+                "The pages",
+                "The bag",
+                "The cover"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s05",
+              "passage": "She returned the book after school and explained what happened. The librarian said the small damage was not a problem. Amira promised to be more careful.",
+              "word_count": 26,
+              "reported_word_count": 26,
+              "question": "How did the librarian react?",
+              "options": [
+                "The librarian was not worried",
+                "The librarian asked for a new book",
+                "The librarian told Amira not to return"
+              ],
+              "correct_index": 0
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-a2plus-r12",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a2-reading-12"
+          ],
+          "source_reading_id": 12,
+          "source_level": "A2",
+          "title": "A Different Exercise Route",
+          "domain": "Fitness and neighborhood",
+          "text_type": "short narrative",
+          "communicative_function": "compare two routes",
+          "starting_wpm": 150,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Jon usually runs around a busy park near his home. Last Sunday, a friend suggested a quieter route by the river. Jon wanted to try something different.",
+              "word_count": 27,
+              "reported_word_count": 27,
+              "question": "What did Jon's friend suggest?",
+              "options": [
+                "A quieter running route",
+                "A new gym",
+                "A longer bus trip"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s02",
+              "passage": "The river route was longer than the park route, but there were fewer people and almost no traffic. The path also had more trees.",
+              "word_count": 24,
+              "reported_word_count": 24,
+              "question": "How was the river route different?",
+              "options": [
+                "It was shorter and busier",
+                "It had more traffic",
+                "It was longer and quieter"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s03",
+              "passage": "Jon started slowly because he did not know the route. His friend showed him where to turn near a bridge. He did not want to get lost.",
+              "word_count": 27,
+              "reported_word_count": 27,
+              "question": "Why did Jon start slowly?",
+              "options": [
+                "He was injured",
+                "He did not know the route",
+                "The weather was hot"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s04",
+              "passage": "After thirty minutes, Jon felt tired but enjoyed the quiet area. He liked seeing the river instead of cars. The area felt calm and pleasant.",
+              "word_count": 25,
+              "reported_word_count": 25,
+              "question": "What did Jon like about the new route?",
+              "options": [
+                "The busy traffic",
+                "The shorter distance",
+                "The quiet view by the river"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s05",
+              "passage": "Jon decided to use the river route once a week. He still preferred the shorter park route on busy days. This gave him two useful options.",
+              "word_count": 26,
+              "reported_word_count": 26,
+              "question": "When would Jon probably choose the park route?",
+              "options": [
+                "Every Sunday",
+                "On busy days",
+                "When he wants a longer run"
+              ],
+              "correct_index": 1
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-a2plus-r13",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a2-reading-13"
+          ],
+          "source_reading_id": 13,
+          "source_level": "A2",
+          "title": "A Family Video Call",
+          "domain": "Communication and family",
+          "text_type": "message and narrative",
+          "communicative_function": "arrange a time across different schedules",
+          "starting_wpm": 150,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Paula wanted a video call with her parents and brother. They all lived in different cities and had busy schedules. Finding one time was not easy.",
+              "word_count": 26,
+              "reported_word_count": 26,
+              "question": "Why was planning the call difficult?",
+              "options": [
+                "They had no phones",
+                "They lived in the same house",
+                "They had different schedules"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s02",
+              "passage": "Paula suggested Saturday morning, but her brother worked then. Her parents were free after lunch, so they needed another time. Paula was also busy that evening.",
+              "word_count": 26,
+              "reported_word_count": 26,
+              "question": "Why did Saturday morning not work?",
+              "options": [
+                "Her brother was working",
+                "Her parents were travelling",
+                "Paula had school"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s03",
+              "passage": "Her brother suggested Sunday at four. Everyone checked their plans and agreed that this time was possible. It worked for all four people.",
+              "word_count": 23,
+              "reported_word_count": 23,
+              "question": "What time did they finally choose?",
+              "options": [
+                "Saturday morning",
+                "Sunday at four",
+                "Sunday at noon"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s04",
+              "passage": "On Sunday, Paula called first and waited for the others. Her parents joined quickly, but her brother was five minutes late. He apologized when he finally joined.",
+              "word_count": 27,
+              "reported_word_count": 27,
+              "question": "Who joined the call late?",
+              "options": [
+                "Paula's parents",
+                "Paula",
+                "Paula's brother"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s05",
+              "passage": "They talked for almost an hour and shared family news. Before ending, they decided to plan another call next month. They wanted to stay in touch.",
+              "word_count": 26,
+              "reported_word_count": 26,
+              "question": "What did the family decide?",
+              "options": [
+                "Meet the next day",
+                "Have another call next month",
+                "Stop using video calls"
+              ],
+              "correct_index": 1
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-a2plus-r14",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a2-reading-14"
+          ],
+          "source_reading_id": 14,
+          "source_level": "A2",
+          "title": "The First Day at a New Job",
+          "domain": "Work",
+          "text_type": "short narrative",
+          "communicative_function": "understand basic workplace instructions",
+          "starting_wpm": 150,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Jade started a part-time job at a small bakery on Monday. She arrived fifteen minutes early for her first shift. She wanted time to learn the place.",
+              "word_count": 27,
+              "reported_word_count": 28,
+              "question": "Why did Jade arrive early?",
+              "options": [
+                "The bakery opened late",
+                "She needed breakfast",
+                "It was her first shift"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s02",
+              "passage": "Her manager showed her the kitchen, front desk, and back room. Then he showed where workers kept their bags and coats. Jade listened carefully.",
+              "word_count": 24,
+              "reported_word_count": 24,
+              "question": "What did the manager show Jade?",
+              "options": [
+                "Only the kitchen",
+                "A nearby café",
+                "The main work areas"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s03",
+              "passage": "Jade spent the first hour putting bread on shelves. Another worker showed her how to check the prices. She checked each label before placing it.",
+              "word_count": 25,
+              "reported_word_count": 25,
+              "question": "What did Jade do during the first hour?",
+              "options": [
+                "Bake cakes alone",
+                "Put bread on shelves",
+                "Serve every customer"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s04",
+              "passage": "Later, Jade helped at the front desk. She was nervous at first, but the other worker stayed nearby. He answered questions when she needed help.",
+              "word_count": 25,
+              "reported_word_count": 25,
+              "question": "Why did Jade feel less worried?",
+              "options": [
+                "The shop became empty",
+                "Her manager went home",
+                "Another worker stayed nearby"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s05",
+              "passage": "At the end of the shift, Jade felt tired but pleased. She said the job was easier than she expected. She was ready to return the next day.",
+              "word_count": 28,
+              "reported_word_count": 28,
+              "question": "How did Jade feel about the job?",
+              "options": [
+                "It was impossible",
+                "It was more boring than expected",
+                "It was easier than expected"
+              ],
+              "correct_index": 2
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-a2plus-r15",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a2-reading-15"
+          ],
+          "source_reading_id": 15,
+          "source_level": "A2",
+          "title": "Choosing a Film",
+          "domain": "Entertainment and friends",
+          "text_type": "schedule and discussion",
+          "communicative_function": "compare options and make a group decision",
+          "starting_wpm": 150,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Three friends wanted to see a film on Friday night. They checked the cinema website and found four different choices. They wanted something everyone could enjoy.",
+              "word_count": 26,
+              "reported_word_count": 26,
+              "question": "How many film choices did they find?",
+              "options": [
+                "Four",
+                "Three",
+                "Five"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s02",
+              "passage": "Luca wanted an action film, but Sara preferred comedy. Ben did not mind the type, but he wanted an early show. Sara also wanted something light and funny.",
+              "word_count": 28,
+              "reported_word_count": 28,
+              "question": "What was most important to Ben?",
+              "options": [
+                "An action film",
+                "A comedy",
+                "An early show"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s03",
+              "passage": "The comedy started at six thirty, while the action film began at nine. Ben had work early the next morning. He did not want to stay out late.",
+              "word_count": 28,
+              "reported_word_count": 28,
+              "question": "Which film time was better for Ben?",
+              "options": [
+                "Nine",
+                "Six thirty",
+                "Both were the same"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s04",
+              "passage": "They chose the comedy because everyone could attend that time. Sara bought the tickets online before the best seats disappeared. The earlier show solved the problem.",
+              "word_count": 26,
+              "reported_word_count": 26,
+              "question": "Why did they choose the comedy?",
+              "options": [
+                "The time worked for everyone",
+                "It was the cheapest film",
+                "It had fewer people"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s05",
+              "passage": "After the film, Luca said he enjoyed it more than expected. The friends agreed Sara could choose again next time. He was surprised by how funny it was.",
+              "word_count": 28,
+              "reported_word_count": 28,
+              "question": "What changed about Luca's opinion?",
+              "options": [
+                "He wanted to leave early",
+                "He liked the comedy more than expected",
+                "He preferred no film"
+              ],
+              "correct_index": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": 4,
+      "progression_units": [
+        10,
+        11,
+        12
+      ],
+      "sets": [
+        {
+          "set_id": "processing-information-a2plus-r16",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a2-reading-16"
+          ],
+          "source_reading_id": 16,
+          "source_level": "A2",
+          "title": "The New Cooking Class",
+          "domain": "Hobbies and learning",
+          "text_type": "short narrative",
+          "communicative_function": "understand a beginner learning experience",
+          "starting_wpm": 150,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Hana joined an evening cooking class because she wanted to make more meals at home. The first class was on Tuesday. She was tired of eating the same dishes.",
+              "word_count": 29,
+              "reported_word_count": 29,
+              "question": "Why did Hana join the class?",
+              "options": [
+                "To find a new job",
+                "To meet a doctor",
+                "To cook more at home"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s02",
+              "passage": "The teacher first showed everyone how to make a simple vegetable soup. Hana wrote the main steps in a notebook. She wanted to remember them at home.",
+              "word_count": 27,
+              "reported_word_count": 27,
+              "question": "What did Hana write down?",
+              "options": [
+                "The main cooking steps",
+                "The students' names",
+                "The price of vegetables"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s03",
+              "passage": "Hana cut the vegetables too slowly at first. The teacher showed her an easier way to hold the knife. Hana wanted to work more quickly.",
+              "word_count": 25,
+              "reported_word_count": 25,
+              "question": "What problem did Hana have?",
+              "options": [
+                "She used too much salt",
+                "She cut vegetables slowly",
+                "She forgot the vegetables"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s04",
+              "passage": "After the teacher helped, Hana worked faster and felt less nervous. Her soup was ready at the same time as the others. She was pleased.",
+              "word_count": 25,
+              "reported_word_count": 25,
+              "question": "What happened after Hana got help?",
+              "options": [
+                "She left the class",
+                "She changed the recipe",
+                "She worked faster"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s05",
+              "passage": "At home, Hana made the soup again for her sister. It tasted good, so she saved the recipe for later. Her sister asked for another bowl.",
+              "word_count": 26,
+              "reported_word_count": 26,
+              "question": "Why did Hana save the recipe?",
+              "options": [
+                "The class was cancelled",
+                "Her sister disliked it",
+                "The soup tasted good"
+              ],
+              "correct_index": 2
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-a2plus-r17",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a2-reading-17"
+          ],
+          "source_reading_id": 17,
+          "source_level": "A2",
+          "title": "A Day Without the Car",
+          "domain": "Transport and environment",
+          "text_type": "short narrative",
+          "communicative_function": "compare transport options",
+          "starting_wpm": 150,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Ben's car was at the repair shop for one day. He needed another way to travel to work on Wednesday. The repair would take all day.",
+              "word_count": 26,
+              "reported_word_count": 26,
+              "question": "Why could Ben not drive to work?",
+              "options": [
+                "He lost his license",
+                "His car was being repaired",
+                "He sold his car"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s02",
+              "passage": "He usually drove for twenty minutes, but the bus took about thirty-five. The bus stop was close to home, so it was easy to use.",
+              "word_count": 25,
+              "reported_word_count": 26,
+              "question": "How did the bus trip compare with driving?",
+              "options": [
+                "It took longer",
+                "It was much shorter",
+                "It took the same time"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s03",
+              "passage": "Ben took the bus in the morning and listened to music during the trip. He did not need to think about traffic. The trip felt calmer than driving.",
+              "word_count": 28,
+              "reported_word_count": 28,
+              "question": "What was one good thing about taking the bus?",
+              "options": [
+                "Ben could relax more",
+                "It was faster",
+                "It stopped at his office door"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s04",
+              "passage": "After work, the bus was crowded, so Ben had to stand. He still arrived home only fifteen minutes later than usual. The ride was less comfortable that evening.",
+              "word_count": 28,
+              "reported_word_count": 28,
+              "question": "What problem did Ben have after work?",
+              "options": [
+                "The bus was cancelled",
+                "Ben missed his stop",
+                "The bus was crowded"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s05",
+              "passage": "The next day, Ben got his car back. He decided he might still use the bus sometimes in the future. It could be useful on some days.",
+              "word_count": 27,
+              "reported_word_count": 27,
+              "question": "What did Ben decide?",
+              "options": [
+                "He will never take the bus",
+                "He will sell his car",
+                "He may use the bus again"
+              ],
+              "correct_index": 2
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-a2plus-r18",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a2-reading-18"
+          ],
+          "source_reading_id": 18,
+          "source_level": "A2",
+          "title": "A Small Birthday Dinner",
+          "domain": "Family and social life",
+          "text_type": "plan and narrative",
+          "communicative_function": "plan a simple celebration",
+          "starting_wpm": 150,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Nadia wanted a quiet birthday this year. Instead of a large party, she planned dinner with three close friends. She wanted time to talk with everyone.",
+              "word_count": 26,
+              "reported_word_count": 26,
+              "question": "What kind of birthday did Nadia want?",
+              "options": [
+                "A large party",
+                "A small, quiet celebration",
+                "A trip alone"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s02",
+              "passage": "She chose a restaurant near her home because everyone could reach it easily. She booked a table for seven o'clock. Nobody needed to travel very far.",
+              "word_count": 26,
+              "reported_word_count": 26,
+              "question": "Why did Nadia choose that restaurant?",
+              "options": [
+                "It was easy for everyone to reach",
+                "It was the most expensive",
+                "It had live music"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s03",
+              "passage": "One friend finished work late, so Nadia changed the booking to seven thirty. The restaurant accepted the new time. Nadia wanted everyone to arrive together.",
+              "word_count": 25,
+              "reported_word_count": 25,
+              "question": "Why did Nadia change the booking?",
+              "options": [
+                "The restaurant opened late",
+                "A friend finished work late",
+                "Nadia forgot the time"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s04",
+              "passage": "All three friends arrived before seven thirty. They gave Nadia a small gift and ordered dinner together. They sat down a few minutes later.",
+              "word_count": 24,
+              "reported_word_count": 24,
+              "question": "What happened before dinner?",
+              "options": [
+                "A friend went home",
+                "The booking was cancelled",
+                "Nadia received a gift"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s05",
+              "passage": "Nadia enjoyed the evening because it was relaxed and easy to organize. She said the small dinner was perfect. She preferred it to a large party.",
+              "word_count": 26,
+              "reported_word_count": 26,
+              "question": "Why did Nadia like the celebration?",
+              "options": [
+                "It was relaxed and simple",
+                "It lasted all night",
+                "Many people came"
+              ],
+              "correct_index": 0
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-a2plus-r19",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a2-reading-19"
+          ],
+          "source_reading_id": 19,
+          "source_level": "A2",
+          "title": "A Lost Bank Card",
+          "domain": "Everyday problem solving",
+          "text_type": "problem-solution narrative",
+          "communicative_function": "report and solve a lost-item problem",
+          "starting_wpm": 150,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Chris tried to pay for lunch but could not find his bank card. He checked his wallet twice at the café. He usually kept it in one place.",
+              "word_count": 28,
+              "reported_word_count": 28,
+              "question": "What was Chris unable to find?",
+              "options": [
+                "His phone",
+                "His lunch money",
+                "His bank card"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s02",
+              "passage": "He remembered using the card at a supermarket that morning. After lunch, he returned there and asked at the desk. He hoped someone had found it.",
+              "word_count": 26,
+              "reported_word_count": 26,
+              "question": "Where had Chris used the card earlier?",
+              "options": [
+                "At the café",
+                "At a supermarket",
+                "At a bank"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s03",
+              "passage": "A worker checked a box of lost items, but the card was not there. Chris then called his bank. He wanted to protect his money.",
+              "word_count": 25,
+              "reported_word_count": 25,
+              "question": "Why did Chris call his bank?",
+              "options": [
+                "The supermarket was closed",
+                "He needed more cash",
+                "The card was still missing"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s04",
+              "passage": "The bank worker stopped the card, so nobody could use it. Chris ordered a new one during the same call. The new card would arrive soon.",
+              "word_count": 26,
+              "reported_word_count": 26,
+              "question": "What did the bank do first?",
+              "options": [
+                "Stopped the missing card",
+                "Sent cash to Chris",
+                "Found the old card"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s05",
+              "passage": "That evening, Chris found the old card under his car seat. It was too late, because the card was already stopped. Chris could no longer change that.",
+              "word_count": 27,
+              "reported_word_count": 27,
+              "question": "Why could Chris not use the old card?",
+              "options": [
+                "The card was broken",
+                "The bank had already stopped it",
+                "The supermarket kept it"
+              ],
+              "correct_index": 1
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-a2plus-r20",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a2-reading-20"
+          ],
+          "source_reading_id": 20,
+          "source_level": "A2",
+          "title": "The Community Class",
+          "domain": "Community and learning",
+          "text_type": "notice and narrative",
+          "communicative_function": "join a local activity and understand its schedule",
+          "starting_wpm": 150,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Eva saw a notice for a free photography class at the community center. The class met every Thursday evening. Eva often took pictures on weekends.",
+              "word_count": 25,
+              "reported_word_count": 25,
+              "question": "Where was the photography class?",
+              "options": [
+                "At the community center",
+                "At a school",
+                "At a camera shop"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s02",
+              "passage": "Eva liked taking photos but had never taken a class. She signed up online and received a welcome email. She wanted to improve her skills.",
+              "word_count": 25,
+              "reported_word_count": 25,
+              "question": "Why did Eva join the class?",
+              "options": [
+                "She needed a new phone",
+                "She wanted to learn more about photography",
+                "She wanted a job"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s03",
+              "passage": "The email said students should bring a phone or camera. Eva decided to use her phone for the first lesson. It was easier than carrying a camera.",
+              "word_count": 27,
+              "reported_word_count": 27,
+              "question": "What did Eva decide to bring?",
+              "options": [
+                "Her phone",
+                "A laptop",
+                "A printed photo"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s04",
+              "passage": "During class, the teacher showed how light changes a picture. Students then took photos near different windows. They compared the pictures together afterward.",
+              "word_count": 23,
+              "reported_word_count": 23,
+              "question": "What did the teacher explain?",
+              "options": [
+                "How to print pictures",
+                "How to buy a camera",
+                "How light changes photos"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s05",
+              "passage": "Eva enjoyed the lesson and learned several useful ideas. She planned to return the next Thursday evening. She wanted to practice more at home.",
+              "word_count": 24,
+              "reported_word_count": 24,
+              "question": "What did Eva plan to do?",
+              "options": [
+                "Stop taking photos",
+                "Buy a new camera immediately",
+                "Return to the class"
+              ],
+              "correct_index": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+@reference "../../../styles/globals.css";
+
+.ocean {
+  @apply absolute inset-0 w-full h-full z-[1] pointer-events-none;
+}

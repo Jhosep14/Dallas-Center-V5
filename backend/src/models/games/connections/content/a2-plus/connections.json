@@ -1,0 +1,3795 @@
+{
+  "schema_version": "1.0",
+  "review_status": "pending_user_review_not_playable",
+  "game": "Connections",
+  "game_key": "connections",
+  "level": "A2+",
+  "source_book_id": "gateway-a2-proposed-a2plus",
+  "source_book_title": "Gateway to the World A2 Student's Book",
+  "printed_cefr": "A2",
+  "mapping_status": "proposed bridge mapping - requires user approval",
+  "sets_per_block": 8,
+  "blocks": [
+    {
+      "block": 1,
+      "progression_units": [
+        1,
+        2,
+        3
+      ],
+      "unmapped_progression_units": [],
+      "sets": [
+        {
+          "set_id": "connections-a2-plus-b1-s01",
+          "block": 1,
+          "progression_units": [
+            1
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-00"
+          ],
+          "groups": [
+            {
+              "category": "English-speaking countries and nationalities",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u01-ireland",
+                  "english": "Ireland"
+                },
+                {
+                  "term_id": "a2-plus-u01-irish",
+                  "english": "Irish"
+                },
+                {
+                  "term_id": "a2-plus-u01-the-us",
+                  "english": "the US"
+                },
+                {
+                  "term_id": "a2-plus-u01-australia",
+                  "english": "Australia"
+                }
+              ]
+            },
+            {
+              "category": "Classroom objects",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u01-pen",
+                  "english": "pen"
+                },
+                {
+                  "term_id": "a2-plus-u01-textbook",
+                  "english": "textbook"
+                },
+                {
+                  "term_id": "a2-plus-u01-rubber",
+                  "english": "rubber"
+                },
+                {
+                  "term_id": "a2-plus-u01-pencil",
+                  "english": "pencil"
+                }
+              ]
+            },
+            {
+              "category": "Family",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u01-grandfather",
+                  "english": "grandfather"
+                },
+                {
+                  "term_id": "a2-plus-u01-cousin",
+                  "english": "cousin"
+                },
+                {
+                  "term_id": "a2-plus-u01-grandson",
+                  "english": "grandson"
+                },
+                {
+                  "term_id": "a2-plus-u01-mother",
+                  "english": "mother"
+                }
+              ]
+            },
+            {
+              "category": "Descriptions",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u01-red-hair",
+                  "english": "red hair"
+                },
+                {
+                  "term_id": "a2-plus-u01-beard",
+                  "english": "beard"
+                },
+                {
+                  "term_id": "a2-plus-u01-wavy-hair",
+                  "english": "wavy hair"
+                },
+                {
+                  "term_id": "a2-plus-u01-glasses",
+                  "english": "glasses"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-plus-u01-australia",
+            "a2-plus-u01-textbook",
+            "a2-plus-u01-rubber",
+            "a2-plus-u01-mother",
+            "a2-plus-u01-the-us",
+            "a2-plus-u01-red-hair",
+            "a2-plus-u01-irish",
+            "a2-plus-u01-grandfather",
+            "a2-plus-u01-pencil",
+            "a2-plus-u01-cousin",
+            "a2-plus-u01-grandson",
+            "a2-plus-u01-glasses",
+            "a2-plus-u01-wavy-hair",
+            "a2-plus-u01-pen",
+            "a2-plus-u01-beard",
+            "a2-plus-u01-ireland"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-plus-b1-s02",
+          "block": 1,
+          "progression_units": [
+            1
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-00"
+          ],
+          "groups": [
+            {
+              "category": "Classroom objects",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u01-notebook",
+                  "english": "notebook"
+                },
+                {
+                  "term_id": "a2-plus-u01-pencil",
+                  "english": "pencil"
+                },
+                {
+                  "term_id": "a2-plus-u01-window",
+                  "english": "window"
+                },
+                {
+                  "term_id": "a2-plus-u01-door",
+                  "english": "door"
+                }
+              ]
+            },
+            {
+              "category": "Family",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u01-husband",
+                  "english": "husband"
+                },
+                {
+                  "term_id": "a2-plus-u01-aunt",
+                  "english": "aunt"
+                },
+                {
+                  "term_id": "a2-plus-u01-brother",
+                  "english": "brother"
+                },
+                {
+                  "term_id": "a2-plus-u01-cousin",
+                  "english": "cousin"
+                }
+              ]
+            },
+            {
+              "category": "Descriptions",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u01-moustache",
+                  "english": "moustache"
+                },
+                {
+                  "term_id": "a2-plus-u01-red-hair",
+                  "english": "red hair"
+                },
+                {
+                  "term_id": "a2-plus-u01-heavy",
+                  "english": "heavy"
+                },
+                {
+                  "term_id": "a2-plus-u01-straight-hair",
+                  "english": "straight hair"
+                }
+              ]
+            },
+            {
+              "category": "School subjects",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u01-computer-science",
+                  "english": "computer science"
+                },
+                {
+                  "term_id": "a2-plus-u01-media-studies",
+                  "english": "media studies"
+                },
+                {
+                  "term_id": "a2-plus-u01-english",
+                  "english": "English"
+                },
+                {
+                  "term_id": "a2-plus-u01-art",
+                  "english": "art"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-plus-u01-straight-hair",
+            "a2-plus-u01-media-studies",
+            "a2-plus-u01-moustache",
+            "a2-plus-u01-computer-science",
+            "a2-plus-u01-cousin",
+            "a2-plus-u01-pencil",
+            "a2-plus-u01-husband",
+            "a2-plus-u01-door",
+            "a2-plus-u01-english",
+            "a2-plus-u01-notebook",
+            "a2-plus-u01-window",
+            "a2-plus-u01-heavy",
+            "a2-plus-u01-art",
+            "a2-plus-u01-brother",
+            "a2-plus-u01-aunt",
+            "a2-plus-u01-red-hair"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-plus-b1-s03",
+          "block": 1,
+          "progression_units": [
+            1,
+            2
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-00",
+            "gateway-a2-proposed-a2plus-unit-01"
+          ],
+          "groups": [
+            {
+              "category": "Family",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u01-son",
+                  "english": "son"
+                },
+                {
+                  "term_id": "a2-plus-u01-brother",
+                  "english": "brother"
+                },
+                {
+                  "term_id": "a2-plus-u01-grandson",
+                  "english": "grandson"
+                },
+                {
+                  "term_id": "a2-plus-u01-nephew",
+                  "english": "nephew"
+                }
+              ]
+            },
+            {
+              "category": "Descriptions",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u01-moustache",
+                  "english": "moustache"
+                },
+                {
+                  "term_id": "a2-plus-u01-dark-hair",
+                  "english": "dark hair"
+                },
+                {
+                  "term_id": "a2-plus-u01-thin",
+                  "english": "thin"
+                },
+                {
+                  "term_id": "a2-plus-u01-beard",
+                  "english": "beard"
+                }
+              ]
+            },
+            {
+              "category": "School subjects",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u01-d-t-design-and-technology",
+                  "english": "D&T (design and technology)"
+                },
+                {
+                  "term_id": "a2-plus-u01-media-studies",
+                  "english": "media studies"
+                },
+                {
+                  "term_id": "a2-plus-u01-music",
+                  "english": "music"
+                },
+                {
+                  "term_id": "a2-plus-u01-maths",
+                  "english": "maths"
+                }
+              ]
+            },
+            {
+              "category": "Everyday activities",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u02-brush-your-teeth",
+                  "english": "brush your teeth"
+                },
+                {
+                  "term_id": "a2-plus-u02-get-dressed",
+                  "english": "get dressed"
+                },
+                {
+                  "term_id": "a2-plus-u02-go-to-school-on-foot",
+                  "english": "go to school on foot"
+                },
+                {
+                  "term_id": "a2-plus-u02-have-dinner",
+                  "english": "have dinner"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-plus-u01-d-t-design-and-technology",
+            "a2-plus-u02-get-dressed",
+            "a2-plus-u01-beard",
+            "a2-plus-u01-moustache",
+            "a2-plus-u01-brother",
+            "a2-plus-u01-grandson",
+            "a2-plus-u01-dark-hair",
+            "a2-plus-u02-have-dinner",
+            "a2-plus-u01-nephew",
+            "a2-plus-u01-son",
+            "a2-plus-u01-thin",
+            "a2-plus-u02-brush-your-teeth",
+            "a2-plus-u02-go-to-school-on-foot",
+            "a2-plus-u01-maths",
+            "a2-plus-u01-media-studies",
+            "a2-plus-u01-music"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-plus-b1-s04",
+          "block": 1,
+          "progression_units": [
+            1,
+            2
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-00",
+            "gateway-a2-proposed-a2plus-unit-01"
+          ],
+          "groups": [
+            {
+              "category": "Descriptions",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u01-blue-eyes",
+                  "english": "blue eyes"
+                },
+                {
+                  "term_id": "a2-plus-u01-thin",
+                  "english": "thin"
+                },
+                {
+                  "term_id": "a2-plus-u01-beard",
+                  "english": "beard"
+                },
+                {
+                  "term_id": "a2-plus-u01-blonde-hair",
+                  "english": "blonde hair"
+                }
+              ]
+            },
+            {
+              "category": "School subjects",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u01-spanish",
+                  "english": "Spanish"
+                },
+                {
+                  "term_id": "a2-plus-u01-art",
+                  "english": "art"
+                },
+                {
+                  "term_id": "a2-plus-u01-geography",
+                  "english": "geography"
+                },
+                {
+                  "term_id": "a2-plus-u01-history",
+                  "english": "history"
+                }
+              ]
+            },
+            {
+              "category": "Everyday activities",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u02-go-to-school-on-foot",
+                  "english": "go to school on foot"
+                },
+                {
+                  "term_id": "a2-plus-u02-go-on-social-media",
+                  "english": "go on social media"
+                },
+                {
+                  "term_id": "a2-plus-u02-start-school",
+                  "english": "start school"
+                },
+                {
+                  "term_id": "a2-plus-u02-have-a-shower",
+                  "english": "have a shower"
+                }
+              ]
+            },
+            {
+              "category": "Free-time activities",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u02-dance",
+                  "english": "dance"
+                },
+                {
+                  "term_id": "a2-plus-u02-play-an-instrument",
+                  "english": "play an instrument"
+                },
+                {
+                  "term_id": "a2-plus-u02-listen-to-music",
+                  "english": "listen to music"
+                },
+                {
+                  "term_id": "a2-plus-u02-take-photos",
+                  "english": "take photos"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-plus-u02-take-photos",
+            "a2-plus-u01-thin",
+            "a2-plus-u02-start-school",
+            "a2-plus-u01-geography",
+            "a2-plus-u02-listen-to-music",
+            "a2-plus-u01-history",
+            "a2-plus-u01-blue-eyes",
+            "a2-plus-u01-art",
+            "a2-plus-u02-have-a-shower",
+            "a2-plus-u02-go-on-social-media",
+            "a2-plus-u02-play-an-instrument",
+            "a2-plus-u02-dance",
+            "a2-plus-u01-beard",
+            "a2-plus-u02-go-to-school-on-foot",
+            "a2-plus-u01-blonde-hair",
+            "a2-plus-u01-spanish"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-plus-b1-s05",
+          "block": 1,
+          "progression_units": [
+            1,
+            2
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-00",
+            "gateway-a2-proposed-a2plus-unit-01"
+          ],
+          "groups": [
+            {
+              "category": "School subjects",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u01-biology",
+                  "english": "biology"
+                },
+                {
+                  "term_id": "a2-plus-u01-media-studies",
+                  "english": "media studies"
+                },
+                {
+                  "term_id": "a2-plus-u01-music",
+                  "english": "music"
+                },
+                {
+                  "term_id": "a2-plus-u01-d-t-design-and-technology",
+                  "english": "D&T (design and technology)"
+                }
+              ]
+            },
+            {
+              "category": "Everyday activities",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u02-leave-home",
+                  "english": "leave home"
+                },
+                {
+                  "term_id": "a2-plus-u02-go-to-school-on-foot",
+                  "english": "go to school on foot"
+                },
+                {
+                  "term_id": "a2-plus-u02-go-to-school-by-bike",
+                  "english": "go to school by bike"
+                },
+                {
+                  "term_id": "a2-plus-u02-have-a-shower",
+                  "english": "have a shower"
+                }
+              ]
+            },
+            {
+              "category": "Free-time activities",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u02-play-an-instrument",
+                  "english": "play an instrument"
+                },
+                {
+                  "term_id": "a2-plus-u02-watch-films",
+                  "english": "watch films"
+                },
+                {
+                  "term_id": "a2-plus-u02-play-board-games",
+                  "english": "play board games"
+                },
+                {
+                  "term_id": "a2-plus-u02-go-shopping",
+                  "english": "go shopping"
+                }
+              ]
+            },
+            {
+              "category": "Places to go in a town",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u02-theatre",
+                  "english": "theatre"
+                },
+                {
+                  "term_id": "a2-plus-u02-caf",
+                  "english": "café"
+                },
+                {
+                  "term_id": "a2-plus-u02-museum",
+                  "english": "museum"
+                },
+                {
+                  "term_id": "a2-plus-u02-sports-centre",
+                  "english": "sports centre"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-plus-u02-museum",
+            "a2-plus-u02-sports-centre",
+            "a2-plus-u02-have-a-shower",
+            "a2-plus-u02-go-shopping",
+            "a2-plus-u01-music",
+            "a2-plus-u02-go-to-school-on-foot",
+            "a2-plus-u02-go-to-school-by-bike",
+            "a2-plus-u02-play-an-instrument",
+            "a2-plus-u02-leave-home",
+            "a2-plus-u02-caf",
+            "a2-plus-u01-biology",
+            "a2-plus-u02-watch-films",
+            "a2-plus-u01-d-t-design-and-technology",
+            "a2-plus-u02-theatre",
+            "a2-plus-u01-media-studies",
+            "a2-plus-u02-play-board-games"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-plus-b1-s06",
+          "block": 1,
+          "progression_units": [
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-01",
+            "gateway-a2-proposed-a2plus-unit-02"
+          ],
+          "groups": [
+            {
+              "category": "Everyday activities",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u02-have-lunch",
+                  "english": "have lunch"
+                },
+                {
+                  "term_id": "a2-plus-u02-go-to-school-by-train",
+                  "english": "go to school by train"
+                },
+                {
+                  "term_id": "a2-plus-u02-go-to-school-by-bike",
+                  "english": "go to school by bike"
+                },
+                {
+                  "term_id": "a2-plus-u02-have-dinner",
+                  "english": "have dinner"
+                }
+              ]
+            },
+            {
+              "category": "Free-time activities",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u02-read",
+                  "english": "read"
+                },
+                {
+                  "term_id": "a2-plus-u02-play-computer-games",
+                  "english": "play computer games"
+                },
+                {
+                  "term_id": "a2-plus-u02-go-shopping",
+                  "english": "go shopping"
+                },
+                {
+                  "term_id": "a2-plus-u02-play-an-instrument",
+                  "english": "play an instrument"
+                }
+              ]
+            },
+            {
+              "category": "Places to go in a town",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u02-sports-centre",
+                  "english": "sports centre"
+                },
+                {
+                  "term_id": "a2-plus-u02-library",
+                  "english": "library"
+                },
+                {
+                  "term_id": "a2-plus-u02-swimming-pool",
+                  "english": "swimming pool"
+                },
+                {
+                  "term_id": "a2-plus-u02-art-gallery",
+                  "english": "art gallery"
+                }
+              ]
+            },
+            {
+              "category": "Rooms in the house",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u03-bedroom",
+                  "english": "bedroom"
+                },
+                {
+                  "term_id": "a2-plus-u03-hall",
+                  "english": "hall"
+                },
+                {
+                  "term_id": "a2-plus-u03-bathroom",
+                  "english": "bathroom"
+                },
+                {
+                  "term_id": "a2-plus-u03-basement",
+                  "english": "basement"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-plus-u02-play-computer-games",
+            "a2-plus-u03-bedroom",
+            "a2-plus-u02-art-gallery",
+            "a2-plus-u02-sports-centre",
+            "a2-plus-u03-hall",
+            "a2-plus-u03-basement",
+            "a2-plus-u02-library",
+            "a2-plus-u02-have-lunch",
+            "a2-plus-u02-go-to-school-by-bike",
+            "a2-plus-u03-bathroom",
+            "a2-plus-u02-go-to-school-by-train",
+            "a2-plus-u02-read",
+            "a2-plus-u02-play-an-instrument",
+            "a2-plus-u02-have-dinner",
+            "a2-plus-u02-swimming-pool",
+            "a2-plus-u02-go-shopping"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-plus-b1-s07",
+          "block": 1,
+          "progression_units": [
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-01",
+            "gateway-a2-proposed-a2plus-unit-02"
+          ],
+          "groups": [
+            {
+              "category": "Free-time activities",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u02-chat-online",
+                  "english": "chat online"
+                },
+                {
+                  "term_id": "a2-plus-u02-listen-to-music",
+                  "english": "listen to music"
+                },
+                {
+                  "term_id": "a2-plus-u02-watch-films",
+                  "english": "watch films"
+                },
+                {
+                  "term_id": "a2-plus-u02-do-exercise",
+                  "english": "do exercise"
+                }
+              ]
+            },
+            {
+              "category": "Places to go in a town",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u02-caf",
+                  "english": "café"
+                },
+                {
+                  "term_id": "a2-plus-u02-library",
+                  "english": "library"
+                },
+                {
+                  "term_id": "a2-plus-u02-theatre",
+                  "english": "theatre"
+                },
+                {
+                  "term_id": "a2-plus-u02-art-gallery",
+                  "english": "art gallery"
+                }
+              ]
+            },
+            {
+              "category": "Rooms in the house",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u03-basement",
+                  "english": "basement"
+                },
+                {
+                  "term_id": "a2-plus-u03-attic",
+                  "english": "attic"
+                },
+                {
+                  "term_id": "a2-plus-u03-dining-room",
+                  "english": "dining room"
+                },
+                {
+                  "term_id": "a2-plus-u03-garden",
+                  "english": "garden"
+                }
+              ]
+            },
+            {
+              "category": "Household objects and furniture",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u03-lamp",
+                  "english": "lamp"
+                },
+                {
+                  "term_id": "a2-plus-u03-rug",
+                  "english": "rug"
+                },
+                {
+                  "term_id": "a2-plus-u03-sofa",
+                  "english": "sofa"
+                },
+                {
+                  "term_id": "a2-plus-u03-tv",
+                  "english": "TV"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-plus-u03-attic",
+            "a2-plus-u02-do-exercise",
+            "a2-plus-u03-tv",
+            "a2-plus-u03-basement",
+            "a2-plus-u02-chat-online",
+            "a2-plus-u02-watch-films",
+            "a2-plus-u03-rug",
+            "a2-plus-u02-library",
+            "a2-plus-u03-sofa",
+            "a2-plus-u03-dining-room",
+            "a2-plus-u02-listen-to-music",
+            "a2-plus-u02-theatre",
+            "a2-plus-u02-caf",
+            "a2-plus-u03-garden",
+            "a2-plus-u02-art-gallery",
+            "a2-plus-u03-lamp"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-plus-b1-s08",
+          "block": 1,
+          "progression_units": [
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-01",
+            "gateway-a2-proposed-a2plus-unit-02"
+          ],
+          "groups": [
+            {
+              "category": "Places to go in a town",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u02-swimming-pool",
+                  "english": "swimming pool"
+                },
+                {
+                  "term_id": "a2-plus-u02-museum",
+                  "english": "museum"
+                },
+                {
+                  "term_id": "a2-plus-u02-library",
+                  "english": "library"
+                },
+                {
+                  "term_id": "a2-plus-u02-caf",
+                  "english": "café"
+                }
+              ]
+            },
+            {
+              "category": "Rooms in the house",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u03-basement",
+                  "english": "basement"
+                },
+                {
+                  "term_id": "a2-plus-u03-dining-room",
+                  "english": "dining room"
+                },
+                {
+                  "term_id": "a2-plus-u03-bathroom",
+                  "english": "bathroom"
+                },
+                {
+                  "term_id": "a2-plus-u03-hall",
+                  "english": "hall"
+                }
+              ]
+            },
+            {
+              "category": "Household objects and furniture",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u03-chest-of-drawers",
+                  "english": "chest of drawers"
+                },
+                {
+                  "term_id": "a2-plus-u03-fridge",
+                  "english": "fridge"
+                },
+                {
+                  "term_id": "a2-plus-u03-games-console",
+                  "english": "games console"
+                },
+                {
+                  "term_id": "a2-plus-u03-carpet",
+                  "english": "carpet"
+                }
+              ]
+            },
+            {
+              "category": "Housework",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u03-make-dinner",
+                  "english": "make dinner"
+                },
+                {
+                  "term_id": "a2-plus-u03-clean-the-windows",
+                  "english": "clean the windows"
+                },
+                {
+                  "term_id": "a2-plus-u03-tidy-up",
+                  "english": "tidy up"
+                },
+                {
+                  "term_id": "a2-plus-u03-do-the-washing-up",
+                  "english": "do the washing up"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-plus-u02-museum",
+            "a2-plus-u03-games-console",
+            "a2-plus-u02-library",
+            "a2-plus-u03-dining-room",
+            "a2-plus-u03-bathroom",
+            "a2-plus-u03-hall",
+            "a2-plus-u03-fridge",
+            "a2-plus-u03-carpet",
+            "a2-plus-u03-chest-of-drawers",
+            "a2-plus-u03-basement",
+            "a2-plus-u02-swimming-pool",
+            "a2-plus-u02-caf",
+            "a2-plus-u03-tidy-up",
+            "a2-plus-u03-clean-the-windows",
+            "a2-plus-u03-do-the-washing-up",
+            "a2-plus-u03-make-dinner"
+          ],
+          "shuffle_on_each_play": true
+        }
+      ]
+    },
+    {
+      "block": 2,
+      "progression_units": [
+        4,
+        5,
+        6
+      ],
+      "unmapped_progression_units": [],
+      "sets": [
+        {
+          "set_id": "connections-a2-plus-b2-s01",
+          "block": 2,
+          "progression_units": [
+            4,
+            5
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-03",
+            "gateway-a2-proposed-a2plus-unit-04"
+          ],
+          "groups": [
+            {
+              "category": "Parts of the body",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u04-face",
+                  "english": "face"
+                },
+                {
+                  "term_id": "a2-plus-u04-cheek",
+                  "english": "cheek"
+                },
+                {
+                  "term_id": "a2-plus-u04-chin",
+                  "english": "chin"
+                },
+                {
+                  "term_id": "a2-plus-u04-chest",
+                  "english": "chest"
+                }
+              ]
+            },
+            {
+              "category": "Physical activities",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u04-surf",
+                  "english": "surf"
+                },
+                {
+                  "term_id": "a2-plus-u04-jump",
+                  "english": "jump"
+                },
+                {
+                  "term_id": "a2-plus-u04-ride",
+                  "english": "ride"
+                },
+                {
+                  "term_id": "a2-plus-u04-hit",
+                  "english": "hit"
+                }
+              ]
+            },
+            {
+              "category": "Sports",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u04-basketball",
+                  "english": "basketball"
+                },
+                {
+                  "term_id": "a2-plus-u04-tennis",
+                  "english": "tennis"
+                },
+                {
+                  "term_id": "a2-plus-u04-diving",
+                  "english": "diving"
+                },
+                {
+                  "term_id": "a2-plus-u04-hockey",
+                  "english": "hockey"
+                }
+              ]
+            },
+            {
+              "category": "Countries and nationalities",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u05-japan",
+                  "english": "Japan"
+                },
+                {
+                  "term_id": "a2-plus-u05-mexican",
+                  "english": "Mexican"
+                },
+                {
+                  "term_id": "a2-plus-u05-china",
+                  "english": "China"
+                },
+                {
+                  "term_id": "a2-plus-u05-france",
+                  "english": "France"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-plus-u04-hit",
+            "a2-plus-u05-mexican",
+            "a2-plus-u04-diving",
+            "a2-plus-u04-hockey",
+            "a2-plus-u05-japan",
+            "a2-plus-u05-france",
+            "a2-plus-u04-basketball",
+            "a2-plus-u04-chest",
+            "a2-plus-u04-surf",
+            "a2-plus-u04-jump",
+            "a2-plus-u04-face",
+            "a2-plus-u04-cheek",
+            "a2-plus-u05-china",
+            "a2-plus-u04-tennis",
+            "a2-plus-u04-chin",
+            "a2-plus-u04-ride"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-plus-b2-s02",
+          "block": 2,
+          "progression_units": [
+            4,
+            5
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-03",
+            "gateway-a2-proposed-a2plus-unit-04"
+          ],
+          "groups": [
+            {
+              "category": "Physical activities",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u04-swim",
+                  "english": "swim"
+                },
+                {
+                  "term_id": "a2-plus-u04-dive",
+                  "english": "dive"
+                },
+                {
+                  "term_id": "a2-plus-u04-sail",
+                  "english": "sail"
+                },
+                {
+                  "term_id": "a2-plus-u04-dance",
+                  "english": "dance"
+                }
+              ]
+            },
+            {
+              "category": "Sports",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u04-swimming",
+                  "english": "swimming"
+                },
+                {
+                  "term_id": "a2-plus-u04-skiing",
+                  "english": "skiing"
+                },
+                {
+                  "term_id": "a2-plus-u04-judo",
+                  "english": "judo"
+                },
+                {
+                  "term_id": "a2-plus-u04-inline-skating",
+                  "english": "inline skating"
+                }
+              ]
+            },
+            {
+              "category": "Countries and nationalities",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u05-wales",
+                  "english": "Wales"
+                },
+                {
+                  "term_id": "a2-plus-u05-spain",
+                  "english": "Spain"
+                },
+                {
+                  "term_id": "a2-plus-u05-spanish",
+                  "english": "Spanish"
+                },
+                {
+                  "term_id": "a2-plus-u05-mexican",
+                  "english": "Mexican"
+                }
+              ]
+            },
+            {
+              "category": "Words connected with travel",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u05-package-holiday",
+                  "english": "package holiday"
+                },
+                {
+                  "term_id": "a2-plus-u05-tour-guide",
+                  "english": "tour guide"
+                },
+                {
+                  "term_id": "a2-plus-u05-go-on-a-trip",
+                  "english": "go on a trip"
+                },
+                {
+                  "term_id": "a2-plus-u05-go-sightseeing",
+                  "english": "go sightseeing"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-plus-u04-dance",
+            "a2-plus-u04-skiing",
+            "a2-plus-u04-sail",
+            "a2-plus-u05-mexican",
+            "a2-plus-u04-dive",
+            "a2-plus-u05-spain",
+            "a2-plus-u05-tour-guide",
+            "a2-plus-u05-package-holiday",
+            "a2-plus-u05-go-on-a-trip",
+            "a2-plus-u04-judo",
+            "a2-plus-u05-go-sightseeing",
+            "a2-plus-u05-wales",
+            "a2-plus-u04-swim",
+            "a2-plus-u05-spanish",
+            "a2-plus-u04-inline-skating",
+            "a2-plus-u04-swimming"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-plus-b2-s03",
+          "block": 2,
+          "progression_units": [
+            4,
+            5
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-03",
+            "gateway-a2-proposed-a2plus-unit-04"
+          ],
+          "groups": [
+            {
+              "category": "Sports",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u04-diving",
+                  "english": "diving"
+                },
+                {
+                  "term_id": "a2-plus-u04-golf",
+                  "english": "golf"
+                },
+                {
+                  "term_id": "a2-plus-u04-judo",
+                  "english": "judo"
+                },
+                {
+                  "term_id": "a2-plus-u04-table-tennis",
+                  "english": "table tennis"
+                }
+              ]
+            },
+            {
+              "category": "Countries and nationalities",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u05-hungary",
+                  "english": "Hungary"
+                },
+                {
+                  "term_id": "a2-plus-u05-spain",
+                  "english": "Spain"
+                },
+                {
+                  "term_id": "a2-plus-u05-italy",
+                  "english": "Italy"
+                },
+                {
+                  "term_id": "a2-plus-u05-ecuadorian",
+                  "english": "Ecuadorian"
+                }
+              ]
+            },
+            {
+              "category": "Words connected with travel",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u05-souvenir",
+                  "english": "souvenir"
+                },
+                {
+                  "term_id": "a2-plus-u05-tour-guide",
+                  "english": "tour guide"
+                },
+                {
+                  "term_id": "a2-plus-u05-flight",
+                  "english": "flight"
+                },
+                {
+                  "term_id": "a2-plus-u05-package-holiday",
+                  "english": "package holiday"
+                }
+              ]
+            },
+            {
+              "category": "Transport",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u05-coach",
+                  "english": "coach"
+                },
+                {
+                  "term_id": "a2-plus-u05-motorbike",
+                  "english": "motorbike"
+                },
+                {
+                  "term_id": "a2-plus-u05-underground",
+                  "english": "underground"
+                },
+                {
+                  "term_id": "a2-plus-u05-lorry",
+                  "english": "lorry"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-plus-u04-diving",
+            "a2-plus-u05-underground",
+            "a2-plus-u05-package-holiday",
+            "a2-plus-u05-souvenir",
+            "a2-plus-u04-golf",
+            "a2-plus-u04-judo",
+            "a2-plus-u05-flight",
+            "a2-plus-u05-hungary",
+            "a2-plus-u05-tour-guide",
+            "a2-plus-u05-spain",
+            "a2-plus-u05-ecuadorian",
+            "a2-plus-u05-motorbike",
+            "a2-plus-u05-lorry",
+            "a2-plus-u05-italy",
+            "a2-plus-u05-coach",
+            "a2-plus-u04-table-tennis"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-plus-b2-s04",
+          "block": 2,
+          "progression_units": [
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-04",
+            "gateway-a2-proposed-a2plus-unit-05"
+          ],
+          "groups": [
+            {
+              "category": "Countries and nationalities",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u05-colombian",
+                  "english": "Colombian"
+                },
+                {
+                  "term_id": "a2-plus-u05-switzerland",
+                  "english": "Switzerland"
+                },
+                {
+                  "term_id": "a2-plus-u05-poland",
+                  "english": "Poland"
+                },
+                {
+                  "term_id": "a2-plus-u05-ecuadorian",
+                  "english": "Ecuadorian"
+                }
+              ]
+            },
+            {
+              "category": "Words connected with travel",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u05-go-on-a-trip",
+                  "english": "go on a trip"
+                },
+                {
+                  "term_id": "a2-plus-u05-flight",
+                  "english": "flight"
+                },
+                {
+                  "term_id": "a2-plus-u05-travel-agency",
+                  "english": "travel agency"
+                },
+                {
+                  "term_id": "a2-plus-u05-passenger",
+                  "english": "passenger"
+                }
+              ]
+            },
+            {
+              "category": "Transport",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u05-plane",
+                  "english": "plane"
+                },
+                {
+                  "term_id": "a2-plus-u05-tram",
+                  "english": "tram"
+                },
+                {
+                  "term_id": "a2-plus-u05-boat",
+                  "english": "boat"
+                },
+                {
+                  "term_id": "a2-plus-u05-bike",
+                  "english": "bike"
+                }
+              ]
+            },
+            {
+              "category": "Jobs",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u06-lawyer",
+                  "english": "lawyer"
+                },
+                {
+                  "term_id": "a2-plus-u06-hairdresser",
+                  "english": "hairdresser"
+                },
+                {
+                  "term_id": "a2-plus-u06-waiter-waitress",
+                  "english": "waiter/waitress"
+                },
+                {
+                  "term_id": "a2-plus-u06-shop-assistant",
+                  "english": "shop assistant"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-plus-u05-switzerland",
+            "a2-plus-u05-poland",
+            "a2-plus-u05-plane",
+            "a2-plus-u05-ecuadorian",
+            "a2-plus-u06-hairdresser",
+            "a2-plus-u05-flight",
+            "a2-plus-u05-colombian",
+            "a2-plus-u05-go-on-a-trip",
+            "a2-plus-u06-lawyer",
+            "a2-plus-u05-travel-agency",
+            "a2-plus-u05-tram",
+            "a2-plus-u06-shop-assistant",
+            "a2-plus-u05-boat",
+            "a2-plus-u05-bike",
+            "a2-plus-u06-waiter-waitress",
+            "a2-plus-u05-passenger"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-plus-b2-s05",
+          "block": 2,
+          "progression_units": [
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-04",
+            "gateway-a2-proposed-a2plus-unit-05"
+          ],
+          "groups": [
+            {
+              "category": "Words connected with travel",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u05-ticket",
+                  "english": "ticket"
+                },
+                {
+                  "term_id": "a2-plus-u05-luggage",
+                  "english": "luggage"
+                },
+                {
+                  "term_id": "a2-plus-u05-souvenir",
+                  "english": "souvenir"
+                },
+                {
+                  "term_id": "a2-plus-u05-travel-agency",
+                  "english": "travel agency"
+                }
+              ]
+            },
+            {
+              "category": "Transport",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u05-motorbike",
+                  "english": "motorbike"
+                },
+                {
+                  "term_id": "a2-plus-u05-tram",
+                  "english": "tram"
+                },
+                {
+                  "term_id": "a2-plus-u05-train",
+                  "english": "train"
+                },
+                {
+                  "term_id": "a2-plus-u05-spaceship",
+                  "english": "spaceship"
+                }
+              ]
+            },
+            {
+              "category": "Jobs",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u06-doctor",
+                  "english": "doctor"
+                },
+                {
+                  "term_id": "a2-plus-u06-journalist",
+                  "english": "journalist"
+                },
+                {
+                  "term_id": "a2-plus-u06-novelist",
+                  "english": "novelist"
+                },
+                {
+                  "term_id": "a2-plus-u06-scientist",
+                  "english": "scientist"
+                }
+              ]
+            },
+            {
+              "category": "Places of work",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u06-restaurant",
+                  "english": "restaurant"
+                },
+                {
+                  "term_id": "a2-plus-u06-garage",
+                  "english": "garage"
+                },
+                {
+                  "term_id": "a2-plus-u06-hospital",
+                  "english": "hospital"
+                },
+                {
+                  "term_id": "a2-plus-u06-recording-studio",
+                  "english": "recording studio"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-plus-u05-train",
+            "a2-plus-u05-ticket",
+            "a2-plus-u05-souvenir",
+            "a2-plus-u06-scientist",
+            "a2-plus-u06-recording-studio",
+            "a2-plus-u06-restaurant",
+            "a2-plus-u05-motorbike",
+            "a2-plus-u05-tram",
+            "a2-plus-u06-garage",
+            "a2-plus-u05-spaceship",
+            "a2-plus-u06-hospital",
+            "a2-plus-u05-luggage",
+            "a2-plus-u06-journalist",
+            "a2-plus-u05-travel-agency",
+            "a2-plus-u06-novelist",
+            "a2-plus-u06-doctor"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-plus-b2-s06",
+          "block": 2,
+          "progression_units": [
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-04",
+            "gateway-a2-proposed-a2plus-unit-05"
+          ],
+          "groups": [
+            {
+              "category": "Transport",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u05-motorbike",
+                  "english": "motorbike"
+                },
+                {
+                  "term_id": "a2-plus-u05-plane",
+                  "english": "plane"
+                },
+                {
+                  "term_id": "a2-plus-u05-bus",
+                  "english": "bus"
+                },
+                {
+                  "term_id": "a2-plus-u05-tram",
+                  "english": "tram"
+                }
+              ]
+            },
+            {
+              "category": "Jobs",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u06-athlete",
+                  "english": "athlete"
+                },
+                {
+                  "term_id": "a2-plus-u06-designer",
+                  "english": "designer"
+                },
+                {
+                  "term_id": "a2-plus-u06-engineer",
+                  "english": "engineer"
+                },
+                {
+                  "term_id": "a2-plus-u06-police-officer",
+                  "english": "police officer"
+                }
+              ]
+            },
+            {
+              "category": "Places of work",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u06-laboratory",
+                  "english": "laboratory"
+                },
+                {
+                  "term_id": "a2-plus-u06-recording-studio",
+                  "english": "recording studio"
+                },
+                {
+                  "term_id": "a2-plus-u06-clinic",
+                  "english": "clinic"
+                },
+                {
+                  "term_id": "a2-plus-u06-restaurant",
+                  "english": "restaurant"
+                }
+              ]
+            },
+            {
+              "category": "Jobs in the arts",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u06-conductor",
+                  "english": "conductor"
+                },
+                {
+                  "term_id": "a2-plus-u06-composer",
+                  "english": "composer"
+                },
+                {
+                  "term_id": "a2-plus-u06-songwriter",
+                  "english": "songwriter"
+                },
+                {
+                  "term_id": "a2-plus-u06-director",
+                  "english": "director"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-plus-u06-engineer",
+            "a2-plus-u06-restaurant",
+            "a2-plus-u05-tram",
+            "a2-plus-u06-athlete",
+            "a2-plus-u06-laboratory",
+            "a2-plus-u05-bus",
+            "a2-plus-u06-conductor",
+            "a2-plus-u06-designer",
+            "a2-plus-u05-plane",
+            "a2-plus-u06-composer",
+            "a2-plus-u05-motorbike",
+            "a2-plus-u06-songwriter",
+            "a2-plus-u06-police-officer",
+            "a2-plus-u06-director",
+            "a2-plus-u06-recording-studio",
+            "a2-plus-u06-clinic"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-plus-b2-s07",
+          "block": 2,
+          "progression_units": [
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-05"
+          ],
+          "groups": [
+            {
+              "category": "Jobs",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u06-chef",
+                  "english": "chef"
+                },
+                {
+                  "term_id": "a2-plus-u06-nurse",
+                  "english": "nurse"
+                },
+                {
+                  "term_id": "a2-plus-u06-author-writer",
+                  "english": "author/writer"
+                },
+                {
+                  "term_id": "a2-plus-u06-hairdresser",
+                  "english": "hairdresser"
+                }
+              ]
+            },
+            {
+              "category": "Places of work",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u06-garage",
+                  "english": "garage"
+                },
+                {
+                  "term_id": "a2-plus-u06-recording-studio",
+                  "english": "recording studio"
+                },
+                {
+                  "term_id": "a2-plus-u06-restaurant",
+                  "english": "restaurant"
+                },
+                {
+                  "term_id": "a2-plus-u06-laboratory",
+                  "english": "laboratory"
+                }
+              ]
+            },
+            {
+              "category": "Jobs in the arts",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u06-painter",
+                  "english": "painter"
+                },
+                {
+                  "term_id": "a2-plus-u06-photographer",
+                  "english": "photographer"
+                },
+                {
+                  "term_id": "a2-plus-u06-playwright",
+                  "english": "playwright"
+                },
+                {
+                  "term_id": "a2-plus-u06-singer",
+                  "english": "singer"
+                }
+              ]
+            },
+            {
+              "category": "The arts",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u06-theatre",
+                  "english": "theatre"
+                },
+                {
+                  "term_id": "a2-plus-u06-poetry",
+                  "english": "poetry"
+                },
+                {
+                  "term_id": "a2-plus-u06-art",
+                  "english": "art"
+                },
+                {
+                  "term_id": "a2-plus-u06-concert",
+                  "english": "concert"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-plus-u06-laboratory",
+            "a2-plus-u06-hairdresser",
+            "a2-plus-u06-playwright",
+            "a2-plus-u06-poetry",
+            "a2-plus-u06-author-writer",
+            "a2-plus-u06-painter",
+            "a2-plus-u06-concert",
+            "a2-plus-u06-recording-studio",
+            "a2-plus-u06-photographer",
+            "a2-plus-u06-nurse",
+            "a2-plus-u06-garage",
+            "a2-plus-u06-chef",
+            "a2-plus-u06-art",
+            "a2-plus-u06-theatre",
+            "a2-plus-u06-restaurant",
+            "a2-plus-u06-singer"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-plus-b2-s08",
+          "block": 2,
+          "progression_units": [
+            4,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-03",
+            "gateway-a2-proposed-a2plus-unit-05"
+          ],
+          "groups": [
+            {
+              "category": "Places of work",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u06-laboratory",
+                  "english": "laboratory"
+                },
+                {
+                  "term_id": "a2-plus-u06-office",
+                  "english": "office"
+                },
+                {
+                  "term_id": "a2-plus-u06-hospital",
+                  "english": "hospital"
+                },
+                {
+                  "term_id": "a2-plus-u06-shop",
+                  "english": "shop"
+                }
+              ]
+            },
+            {
+              "category": "Jobs in the arts",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u06-singer",
+                  "english": "singer"
+                },
+                {
+                  "term_id": "a2-plus-u06-actor",
+                  "english": "actor"
+                },
+                {
+                  "term_id": "a2-plus-u06-director",
+                  "english": "director"
+                },
+                {
+                  "term_id": "a2-plus-u06-music-producer",
+                  "english": "music producer"
+                }
+              ]
+            },
+            {
+              "category": "The arts",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u06-theatre",
+                  "english": "theatre"
+                },
+                {
+                  "term_id": "a2-plus-u06-art",
+                  "english": "art"
+                },
+                {
+                  "term_id": "a2-plus-u06-concert",
+                  "english": "concert"
+                },
+                {
+                  "term_id": "a2-plus-u06-musical",
+                  "english": "musical"
+                }
+              ]
+            },
+            {
+              "category": "Parts of the body",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u04-forehead",
+                  "english": "forehead"
+                },
+                {
+                  "term_id": "a2-plus-u04-body",
+                  "english": "body"
+                },
+                {
+                  "term_id": "a2-plus-u04-tooth-teeth",
+                  "english": "tooth/teeth"
+                },
+                {
+                  "term_id": "a2-plus-u04-mouth",
+                  "english": "mouth"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-plus-u04-forehead",
+            "a2-plus-u06-shop",
+            "a2-plus-u04-mouth",
+            "a2-plus-u06-director",
+            "a2-plus-u06-actor",
+            "a2-plus-u04-tooth-teeth",
+            "a2-plus-u06-music-producer",
+            "a2-plus-u06-singer",
+            "a2-plus-u04-body",
+            "a2-plus-u06-theatre",
+            "a2-plus-u06-laboratory",
+            "a2-plus-u06-hospital",
+            "a2-plus-u06-art",
+            "a2-plus-u06-musical",
+            "a2-plus-u06-concert",
+            "a2-plus-u06-office"
+          ],
+          "shuffle_on_each_play": true
+        }
+      ]
+    },
+    {
+      "block": 3,
+      "progression_units": [
+        7,
+        8,
+        9
+      ],
+      "unmapped_progression_units": [],
+      "sets": [
+        {
+          "set_id": "connections-a2-plus-b3-s01",
+          "block": 3,
+          "progression_units": [
+            7,
+            8
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-06",
+            "gateway-a2-proposed-a2plus-unit-07"
+          ],
+          "groups": [
+            {
+              "category": "Food and drink",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u07-garlic",
+                  "english": "garlic"
+                },
+                {
+                  "term_id": "a2-plus-u07-chicken",
+                  "english": "chicken"
+                },
+                {
+                  "term_id": "a2-plus-u07-salad",
+                  "english": "salad"
+                },
+                {
+                  "term_id": "a2-plus-u07-cucumber",
+                  "english": "cucumber"
+                }
+              ]
+            },
+            {
+              "category": "Containers",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u07-bag",
+                  "english": "bag"
+                },
+                {
+                  "term_id": "a2-plus-u07-cup",
+                  "english": "cup"
+                },
+                {
+                  "term_id": "a2-plus-u07-packet",
+                  "english": "packet"
+                },
+                {
+                  "term_id": "a2-plus-u07-jar",
+                  "english": "jar"
+                }
+              ]
+            },
+            {
+              "category": "Wild animals",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u08-leopard",
+                  "english": "leopard"
+                },
+                {
+                  "term_id": "a2-plus-u08-wolf",
+                  "english": "wolf"
+                },
+                {
+                  "term_id": "a2-plus-u08-fox",
+                  "english": "fox"
+                },
+                {
+                  "term_id": "a2-plus-u08-penguin",
+                  "english": "penguin"
+                }
+              ]
+            },
+            {
+              "category": "The natural world",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u08-plants",
+                  "english": "plants"
+                },
+                {
+                  "term_id": "a2-plus-u08-field",
+                  "english": "field"
+                },
+                {
+                  "term_id": "a2-plus-u08-lake",
+                  "english": "lake"
+                },
+                {
+                  "term_id": "a2-plus-u08-beach",
+                  "english": "beach"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-plus-u07-packet",
+            "a2-plus-u08-fox",
+            "a2-plus-u07-chicken",
+            "a2-plus-u08-wolf",
+            "a2-plus-u08-beach",
+            "a2-plus-u07-garlic",
+            "a2-plus-u07-jar",
+            "a2-plus-u08-leopard",
+            "a2-plus-u08-field",
+            "a2-plus-u07-cucumber",
+            "a2-plus-u08-plants",
+            "a2-plus-u08-lake",
+            "a2-plus-u07-bag",
+            "a2-plus-u07-salad",
+            "a2-plus-u07-cup",
+            "a2-plus-u08-penguin"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-plus-b3-s02",
+          "block": 3,
+          "progression_units": [
+            7,
+            8
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-06",
+            "gateway-a2-proposed-a2plus-unit-07"
+          ],
+          "groups": [
+            {
+              "category": "Containers",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u07-bottle",
+                  "english": "bottle"
+                },
+                {
+                  "term_id": "a2-plus-u07-can",
+                  "english": "can"
+                },
+                {
+                  "term_id": "a2-plus-u07-glass",
+                  "english": "glass"
+                },
+                {
+                  "term_id": "a2-plus-u07-tin",
+                  "english": "tin"
+                }
+              ]
+            },
+            {
+              "category": "Wild animals",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u08-hippo",
+                  "english": "hippo"
+                },
+                {
+                  "term_id": "a2-plus-u08-lizard",
+                  "english": "lizard"
+                },
+                {
+                  "term_id": "a2-plus-u08-penguin",
+                  "english": "penguin"
+                },
+                {
+                  "term_id": "a2-plus-u08-wolf",
+                  "english": "wolf"
+                }
+              ]
+            },
+            {
+              "category": "The natural world",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u08-valley",
+                  "english": "valley"
+                },
+                {
+                  "term_id": "a2-plus-u08-field",
+                  "english": "field"
+                },
+                {
+                  "term_id": "a2-plus-u08-beach",
+                  "english": "beach"
+                },
+                {
+                  "term_id": "a2-plus-u08-plants",
+                  "english": "plants"
+                }
+              ]
+            },
+            {
+              "category": "The weather",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u08-warm",
+                  "english": "warm"
+                },
+                {
+                  "term_id": "a2-plus-u08-sunny",
+                  "english": "sunny"
+                },
+                {
+                  "term_id": "a2-plus-u08-fog",
+                  "english": "fog"
+                },
+                {
+                  "term_id": "a2-plus-u08-sun",
+                  "english": "sun"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-plus-u08-penguin",
+            "a2-plus-u07-tin",
+            "a2-plus-u07-bottle",
+            "a2-plus-u08-lizard",
+            "a2-plus-u08-warm",
+            "a2-plus-u08-sun",
+            "a2-plus-u08-wolf",
+            "a2-plus-u08-hippo",
+            "a2-plus-u08-field",
+            "a2-plus-u08-beach",
+            "a2-plus-u07-can",
+            "a2-plus-u08-fog",
+            "a2-plus-u07-glass",
+            "a2-plus-u08-valley",
+            "a2-plus-u08-sunny",
+            "a2-plus-u08-plants"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-plus-b3-s03",
+          "block": 3,
+          "progression_units": [
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-07",
+            "gateway-a2-proposed-a2plus-unit-08"
+          ],
+          "groups": [
+            {
+              "category": "Wild animals",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u08-leopard",
+                  "english": "leopard"
+                },
+                {
+                  "term_id": "a2-plus-u08-rhino",
+                  "english": "rhino"
+                },
+                {
+                  "term_id": "a2-plus-u08-rat",
+                  "english": "rat"
+                },
+                {
+                  "term_id": "a2-plus-u08-wolf",
+                  "english": "wolf"
+                }
+              ]
+            },
+            {
+              "category": "The natural world",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u08-lake",
+                  "english": "lake"
+                },
+                {
+                  "term_id": "a2-plus-u08-island",
+                  "english": "island"
+                },
+                {
+                  "term_id": "a2-plus-u08-sky",
+                  "english": "sky"
+                },
+                {
+                  "term_id": "a2-plus-u08-valley",
+                  "english": "valley"
+                }
+              ]
+            },
+            {
+              "category": "The weather",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u08-snow",
+                  "english": "snow"
+                },
+                {
+                  "term_id": "a2-plus-u08-rain",
+                  "english": "rain"
+                },
+                {
+                  "term_id": "a2-plus-u08-icy",
+                  "english": "icy"
+                },
+                {
+                  "term_id": "a2-plus-u08-wind",
+                  "english": "wind"
+                }
+              ]
+            },
+            {
+              "category": "Personality adjectives",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u09-lazy",
+                  "english": "lazy"
+                },
+                {
+                  "term_id": "a2-plus-u09-serious",
+                  "english": "serious"
+                },
+                {
+                  "term_id": "a2-plus-u09-confident",
+                  "english": "confident"
+                },
+                {
+                  "term_id": "a2-plus-u09-irresponsible",
+                  "english": "irresponsible"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-plus-u08-lake",
+            "a2-plus-u09-irresponsible",
+            "a2-plus-u09-lazy",
+            "a2-plus-u09-serious",
+            "a2-plus-u08-leopard",
+            "a2-plus-u09-confident",
+            "a2-plus-u08-valley",
+            "a2-plus-u08-rain",
+            "a2-plus-u08-rhino",
+            "a2-plus-u08-rat",
+            "a2-plus-u08-wind",
+            "a2-plus-u08-sky",
+            "a2-plus-u08-wolf",
+            "a2-plus-u08-snow",
+            "a2-plus-u08-icy",
+            "a2-plus-u08-island"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-plus-b3-s04",
+          "block": 3,
+          "progression_units": [
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-07",
+            "gateway-a2-proposed-a2plus-unit-08"
+          ],
+          "groups": [
+            {
+              "category": "The natural world",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u08-mountain",
+                  "english": "mountain"
+                },
+                {
+                  "term_id": "a2-plus-u08-sky",
+                  "english": "sky"
+                },
+                {
+                  "term_id": "a2-plus-u08-forest",
+                  "english": "forest"
+                },
+                {
+                  "term_id": "a2-plus-u08-waterfall",
+                  "english": "waterfall"
+                }
+              ]
+            },
+            {
+              "category": "The weather",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u08-windy",
+                  "english": "windy"
+                },
+                {
+                  "term_id": "a2-plus-u08-dry",
+                  "english": "dry"
+                },
+                {
+                  "term_id": "a2-plus-u08-wind",
+                  "english": "wind"
+                },
+                {
+                  "term_id": "a2-plus-u08-ice",
+                  "english": "ice"
+                }
+              ]
+            },
+            {
+              "category": "Personality adjectives",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u09-generous",
+                  "english": "generous"
+                },
+                {
+                  "term_id": "a2-plus-u09-cheerful",
+                  "english": "cheerful"
+                },
+                {
+                  "term_id": "a2-plus-u09-unkind",
+                  "english": "unkind"
+                },
+                {
+                  "term_id": "a2-plus-u09-responsible",
+                  "english": "responsible"
+                }
+              ]
+            },
+            {
+              "category": "Feelings",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u09-frightened",
+                  "english": "frightened"
+                },
+                {
+                  "term_id": "a2-plus-u09-stressed",
+                  "english": "stressed"
+                },
+                {
+                  "term_id": "a2-plus-u09-worried",
+                  "english": "worried"
+                },
+                {
+                  "term_id": "a2-plus-u09-embarrassed",
+                  "english": "embarrassed"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-plus-u08-windy",
+            "a2-plus-u09-frightened",
+            "a2-plus-u08-wind",
+            "a2-plus-u09-stressed",
+            "a2-plus-u09-worried",
+            "a2-plus-u08-forest",
+            "a2-plus-u09-unkind",
+            "a2-plus-u09-responsible",
+            "a2-plus-u08-dry",
+            "a2-plus-u09-embarrassed",
+            "a2-plus-u08-ice",
+            "a2-plus-u08-waterfall",
+            "a2-plus-u08-sky",
+            "a2-plus-u09-cheerful",
+            "a2-plus-u08-mountain",
+            "a2-plus-u09-generous"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-plus-b3-s05",
+          "block": 3,
+          "progression_units": [
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-07",
+            "gateway-a2-proposed-a2plus-unit-08"
+          ],
+          "groups": [
+            {
+              "category": "The weather",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u08-ice",
+                  "english": "ice"
+                },
+                {
+                  "term_id": "a2-plus-u08-cold",
+                  "english": "cold"
+                },
+                {
+                  "term_id": "a2-plus-u08-snow",
+                  "english": "snow"
+                },
+                {
+                  "term_id": "a2-plus-u08-fog",
+                  "english": "fog"
+                }
+              ]
+            },
+            {
+              "category": "Personality adjectives",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u09-intelligent",
+                  "english": "intelligent"
+                },
+                {
+                  "term_id": "a2-plus-u09-serious",
+                  "english": "serious"
+                },
+                {
+                  "term_id": "a2-plus-u09-lazy",
+                  "english": "lazy"
+                },
+                {
+                  "term_id": "a2-plus-u09-cheerful",
+                  "english": "cheerful"
+                }
+              ]
+            },
+            {
+              "category": "Feelings",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u09-frightened",
+                  "english": "frightened"
+                },
+                {
+                  "term_id": "a2-plus-u09-bored",
+                  "english": "bored"
+                },
+                {
+                  "term_id": "a2-plus-u09-tired",
+                  "english": "tired"
+                },
+                {
+                  "term_id": "a2-plus-u09-interested",
+                  "english": "interested"
+                }
+              ]
+            },
+            {
+              "category": "Social problems",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u09-violence",
+                  "english": "violence"
+                },
+                {
+                  "term_id": "a2-plus-u09-homelessness",
+                  "english": "homelessness"
+                },
+                {
+                  "term_id": "a2-plus-u09-unemployment",
+                  "english": "unemployment"
+                },
+                {
+                  "term_id": "a2-plus-u09-crime",
+                  "english": "crime"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-plus-u09-tired",
+            "a2-plus-u08-cold",
+            "a2-plus-u09-cheerful",
+            "a2-plus-u09-violence",
+            "a2-plus-u09-intelligent",
+            "a2-plus-u09-frightened",
+            "a2-plus-u09-homelessness",
+            "a2-plus-u09-interested",
+            "a2-plus-u09-serious",
+            "a2-plus-u08-snow",
+            "a2-plus-u08-fog",
+            "a2-plus-u09-unemployment",
+            "a2-plus-u08-ice",
+            "a2-plus-u09-bored",
+            "a2-plus-u09-crime",
+            "a2-plus-u09-lazy"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-plus-b3-s06",
+          "block": 3,
+          "progression_units": [
+            7,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-06",
+            "gateway-a2-proposed-a2plus-unit-08"
+          ],
+          "groups": [
+            {
+              "category": "Personality adjectives",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u09-lazy",
+                  "english": "lazy"
+                },
+                {
+                  "term_id": "a2-plus-u09-confident",
+                  "english": "confident"
+                },
+                {
+                  "term_id": "a2-plus-u09-generous",
+                  "english": "generous"
+                },
+                {
+                  "term_id": "a2-plus-u09-tight",
+                  "english": "tight"
+                }
+              ]
+            },
+            {
+              "category": "Feelings",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u09-interested",
+                  "english": "interested"
+                },
+                {
+                  "term_id": "a2-plus-u09-disappointed",
+                  "english": "disappointed"
+                },
+                {
+                  "term_id": "a2-plus-u09-sad",
+                  "english": "sad"
+                },
+                {
+                  "term_id": "a2-plus-u09-jealous",
+                  "english": "jealous"
+                }
+              ]
+            },
+            {
+              "category": "Social problems",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u09-crime",
+                  "english": "crime"
+                },
+                {
+                  "term_id": "a2-plus-u09-unemployment",
+                  "english": "unemployment"
+                },
+                {
+                  "term_id": "a2-plus-u09-corruption",
+                  "english": "corruption"
+                },
+                {
+                  "term_id": "a2-plus-u09-hunger",
+                  "english": "hunger"
+                }
+              ]
+            },
+            {
+              "category": "Food and drink",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u07-curry",
+                  "english": "curry"
+                },
+                {
+                  "term_id": "a2-plus-u07-jam",
+                  "english": "jam"
+                },
+                {
+                  "term_id": "a2-plus-u07-nut",
+                  "english": "nut"
+                },
+                {
+                  "term_id": "a2-plus-u07-lettuce",
+                  "english": "lettuce"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-plus-u09-lazy",
+            "a2-plus-u07-lettuce",
+            "a2-plus-u09-sad",
+            "a2-plus-u09-generous",
+            "a2-plus-u09-hunger",
+            "a2-plus-u09-unemployment",
+            "a2-plus-u09-corruption",
+            "a2-plus-u07-nut",
+            "a2-plus-u07-curry",
+            "a2-plus-u09-tight",
+            "a2-plus-u07-jam",
+            "a2-plus-u09-confident",
+            "a2-plus-u09-disappointed",
+            "a2-plus-u09-interested",
+            "a2-plus-u09-crime",
+            "a2-plus-u09-jealous"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-plus-b3-s07",
+          "block": 3,
+          "progression_units": [
+            7,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-06",
+            "gateway-a2-proposed-a2plus-unit-08"
+          ],
+          "groups": [
+            {
+              "category": "Feelings",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u09-upset",
+                  "english": "upset"
+                },
+                {
+                  "term_id": "a2-plus-u09-jealous",
+                  "english": "jealous"
+                },
+                {
+                  "term_id": "a2-plus-u09-surprised",
+                  "english": "surprised"
+                },
+                {
+                  "term_id": "a2-plus-u09-confused",
+                  "english": "confused"
+                }
+              ]
+            },
+            {
+              "category": "Social problems",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u09-homelessness",
+                  "english": "homelessness"
+                },
+                {
+                  "term_id": "a2-plus-u09-unemployment",
+                  "english": "unemployment"
+                },
+                {
+                  "term_id": "a2-plus-u09-corruption",
+                  "english": "corruption"
+                },
+                {
+                  "term_id": "a2-plus-u09-cyberattack",
+                  "english": "cyberattack"
+                }
+              ]
+            },
+            {
+              "category": "Food and drink",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u07-milkshake",
+                  "english": "milkshake"
+                },
+                {
+                  "term_id": "a2-plus-u07-burger",
+                  "english": "burger"
+                },
+                {
+                  "term_id": "a2-plus-u07-butter",
+                  "english": "butter"
+                },
+                {
+                  "term_id": "a2-plus-u07-pepper",
+                  "english": "pepper"
+                }
+              ]
+            },
+            {
+              "category": "Containers",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u07-bag",
+                  "english": "bag"
+                },
+                {
+                  "term_id": "a2-plus-u07-tin",
+                  "english": "tin"
+                },
+                {
+                  "term_id": "a2-plus-u07-box",
+                  "english": "box"
+                },
+                {
+                  "term_id": "a2-plus-u07-carton",
+                  "english": "carton"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-plus-u09-cyberattack",
+            "a2-plus-u07-burger",
+            "a2-plus-u09-surprised",
+            "a2-plus-u07-carton",
+            "a2-plus-u09-upset",
+            "a2-plus-u07-pepper",
+            "a2-plus-u09-unemployment",
+            "a2-plus-u07-butter",
+            "a2-plus-u09-confused",
+            "a2-plus-u09-homelessness",
+            "a2-plus-u07-tin",
+            "a2-plus-u09-jealous",
+            "a2-plus-u07-bag",
+            "a2-plus-u07-milkshake",
+            "a2-plus-u09-corruption",
+            "a2-plus-u07-box"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-plus-b3-s08",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-06",
+            "gateway-a2-proposed-a2plus-unit-07",
+            "gateway-a2-proposed-a2plus-unit-08"
+          ],
+          "groups": [
+            {
+              "category": "Social problems",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u09-homelessness",
+                  "english": "homelessness"
+                },
+                {
+                  "term_id": "a2-plus-u09-violence",
+                  "english": "violence"
+                },
+                {
+                  "term_id": "a2-plus-u09-unemployment",
+                  "english": "unemployment"
+                },
+                {
+                  "term_id": "a2-plus-u09-cyberattack",
+                  "english": "cyberattack"
+                }
+              ]
+            },
+            {
+              "category": "Food and drink",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u07-lemonade",
+                  "english": "lemonade"
+                },
+                {
+                  "term_id": "a2-plus-u07-salt",
+                  "english": "salt"
+                },
+                {
+                  "term_id": "a2-plus-u07-broccoli",
+                  "english": "broccoli"
+                },
+                {
+                  "term_id": "a2-plus-u07-bean",
+                  "english": "bean"
+                }
+              ]
+            },
+            {
+              "category": "Containers",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u07-bottle",
+                  "english": "bottle"
+                },
+                {
+                  "term_id": "a2-plus-u07-carton",
+                  "english": "carton"
+                },
+                {
+                  "term_id": "a2-plus-u07-can",
+                  "english": "can"
+                },
+                {
+                  "term_id": "a2-plus-u07-glass",
+                  "english": "glass"
+                }
+              ]
+            },
+            {
+              "category": "Wild animals",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u08-bee",
+                  "english": "bee"
+                },
+                {
+                  "term_id": "a2-plus-u08-rat",
+                  "english": "rat"
+                },
+                {
+                  "term_id": "a2-plus-u08-scorpion",
+                  "english": "scorpion"
+                },
+                {
+                  "term_id": "a2-plus-u08-tiger",
+                  "english": "tiger"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-plus-u07-salt",
+            "a2-plus-u07-bottle",
+            "a2-plus-u09-unemployment",
+            "a2-plus-u08-rat",
+            "a2-plus-u08-tiger",
+            "a2-plus-u09-cyberattack",
+            "a2-plus-u07-can",
+            "a2-plus-u07-bean",
+            "a2-plus-u07-glass",
+            "a2-plus-u08-scorpion",
+            "a2-plus-u09-violence",
+            "a2-plus-u07-carton",
+            "a2-plus-u07-broccoli",
+            "a2-plus-u09-homelessness",
+            "a2-plus-u08-bee",
+            "a2-plus-u07-lemonade"
+          ],
+          "shuffle_on_each_play": true
+        }
+      ]
+    },
+    {
+      "block": 4,
+      "progression_units": [
+        10,
+        11
+      ],
+      "unmapped_progression_units": [
+        12
+      ],
+      "sets": [
+        {
+          "set_id": "connections-a2-plus-b4-s01",
+          "block": 4,
+          "progression_units": [
+            10,
+            11
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-09",
+            "gateway-a2-proposed-a2plus-unit-10"
+          ],
+          "groups": [
+            {
+              "category": "Clothes",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u10-tie",
+                  "english": "tie"
+                },
+                {
+                  "term_id": "a2-plus-u10-tracksuit",
+                  "english": "tracksuit"
+                },
+                {
+                  "term_id": "a2-plus-u10-hoodie",
+                  "english": "hoodie"
+                },
+                {
+                  "term_id": "a2-plus-u10-blouse",
+                  "english": "blouse"
+                }
+              ]
+            },
+            {
+              "category": "Accessories and jewellery",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u10-necklace",
+                  "english": "necklace"
+                },
+                {
+                  "term_id": "a2-plus-u10-ring",
+                  "english": "ring"
+                },
+                {
+                  "term_id": "a2-plus-u10-sunglasses-shades",
+                  "english": "sunglasses/shades"
+                },
+                {
+                  "term_id": "a2-plus-u10-bandana",
+                  "english": "bandana"
+                }
+              ]
+            },
+            {
+              "category": "Shops",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u10-supermarket",
+                  "english": "supermarket"
+                },
+                {
+                  "term_id": "a2-plus-u10-jeweller-s",
+                  "english": "jeweller's"
+                },
+                {
+                  "term_id": "a2-plus-u10-electrical-goods-shop",
+                  "english": "electrical goods shop"
+                },
+                {
+                  "term_id": "a2-plus-u10-chemist-s",
+                  "english": "chemist's"
+                }
+              ]
+            },
+            {
+              "category": "Creating and inventing - verbs",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u11-create",
+                  "english": "create"
+                },
+                {
+                  "term_id": "a2-plus-u11-invent",
+                  "english": "invent"
+                },
+                {
+                  "term_id": "a2-plus-u11-build",
+                  "english": "build"
+                },
+                {
+                  "term_id": "a2-plus-u11-test",
+                  "english": "test"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-plus-u10-electrical-goods-shop",
+            "a2-plus-u11-build",
+            "a2-plus-u10-necklace",
+            "a2-plus-u10-bandana",
+            "a2-plus-u10-sunglasses-shades",
+            "a2-plus-u10-supermarket",
+            "a2-plus-u10-jeweller-s",
+            "a2-plus-u11-test",
+            "a2-plus-u10-blouse",
+            "a2-plus-u10-ring",
+            "a2-plus-u11-invent",
+            "a2-plus-u10-chemist-s",
+            "a2-plus-u10-hoodie",
+            "a2-plus-u11-create",
+            "a2-plus-u10-tie",
+            "a2-plus-u10-tracksuit"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-plus-b4-s02",
+          "block": 4,
+          "progression_units": [
+            10,
+            11
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-09",
+            "gateway-a2-proposed-a2plus-unit-10"
+          ],
+          "groups": [
+            {
+              "category": "Accessories and jewellery",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u10-handbag",
+                  "english": "handbag"
+                },
+                {
+                  "term_id": "a2-plus-u10-earrings",
+                  "english": "earrings"
+                },
+                {
+                  "term_id": "a2-plus-u10-watch",
+                  "english": "watch"
+                },
+                {
+                  "term_id": "a2-plus-u10-ring",
+                  "english": "ring"
+                }
+              ]
+            },
+            {
+              "category": "Shops",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u10-stationery-shop",
+                  "english": "stationery shop"
+                },
+                {
+                  "term_id": "a2-plus-u10-greengrocer-s",
+                  "english": "greengrocer's"
+                },
+                {
+                  "term_id": "a2-plus-u10-shoe-shop",
+                  "english": "shoe shop"
+                },
+                {
+                  "term_id": "a2-plus-u10-chemist-s",
+                  "english": "chemist's"
+                }
+              ]
+            },
+            {
+              "category": "Creating and inventing - verbs",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u11-plan",
+                  "english": "plan"
+                },
+                {
+                  "term_id": "a2-plus-u11-invent",
+                  "english": "invent"
+                },
+                {
+                  "term_id": "a2-plus-u11-discover",
+                  "english": "discover"
+                },
+                {
+                  "term_id": "a2-plus-u11-produce",
+                  "english": "produce"
+                }
+              ]
+            },
+            {
+              "category": "Creating and inventing - people",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u11-inventor",
+                  "english": "inventor"
+                },
+                {
+                  "term_id": "a2-plus-u11-creator",
+                  "english": "creator"
+                },
+                {
+                  "term_id": "a2-plus-u11-discoverer",
+                  "english": "discoverer"
+                },
+                {
+                  "term_id": "a2-plus-u11-builder",
+                  "english": "builder"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-plus-u11-produce",
+            "a2-plus-u10-greengrocer-s",
+            "a2-plus-u11-discover",
+            "a2-plus-u10-watch",
+            "a2-plus-u10-ring",
+            "a2-plus-u10-earrings",
+            "a2-plus-u10-chemist-s",
+            "a2-plus-u11-invent",
+            "a2-plus-u11-creator",
+            "a2-plus-u11-plan",
+            "a2-plus-u11-discoverer",
+            "a2-plus-u10-shoe-shop",
+            "a2-plus-u11-builder",
+            "a2-plus-u10-stationery-shop",
+            "a2-plus-u10-handbag",
+            "a2-plus-u11-inventor"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-plus-b4-s03",
+          "block": 4,
+          "progression_units": [
+            10,
+            11
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-09",
+            "gateway-a2-proposed-a2plus-unit-10"
+          ],
+          "groups": [
+            {
+              "category": "Shops",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u10-department-store",
+                  "english": "department store"
+                },
+                {
+                  "term_id": "a2-plus-u10-shoe-shop",
+                  "english": "shoe shop"
+                },
+                {
+                  "term_id": "a2-plus-u10-stationery-shop",
+                  "english": "stationery shop"
+                },
+                {
+                  "term_id": "a2-plus-u10-chemist-s",
+                  "english": "chemist's"
+                }
+              ]
+            },
+            {
+              "category": "Creating and inventing - verbs",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u11-plan",
+                  "english": "plan"
+                },
+                {
+                  "term_id": "a2-plus-u11-design",
+                  "english": "design"
+                },
+                {
+                  "term_id": "a2-plus-u11-discover",
+                  "english": "discover"
+                },
+                {
+                  "term_id": "a2-plus-u11-compose",
+                  "english": "compose"
+                }
+              ]
+            },
+            {
+              "category": "Creating and inventing - people",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u11-composer",
+                  "english": "composer"
+                },
+                {
+                  "term_id": "a2-plus-u11-planner",
+                  "english": "planner"
+                },
+                {
+                  "term_id": "a2-plus-u11-producer",
+                  "english": "producer"
+                },
+                {
+                  "term_id": "a2-plus-u11-builder",
+                  "english": "builder"
+                }
+              ]
+            },
+            {
+              "category": "Creating and inventing - objects/things",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u11-composition",
+                  "english": "composition"
+                },
+                {
+                  "term_id": "a2-plus-u11-product",
+                  "english": "product"
+                },
+                {
+                  "term_id": "a2-plus-u11-discovery",
+                  "english": "discovery"
+                },
+                {
+                  "term_id": "a2-plus-u11-test-2",
+                  "english": "test"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-plus-u11-product",
+            "a2-plus-u11-design",
+            "a2-plus-u11-test-2",
+            "a2-plus-u11-composer",
+            "a2-plus-u11-composition",
+            "a2-plus-u11-plan",
+            "a2-plus-u11-discovery",
+            "a2-plus-u10-department-store",
+            "a2-plus-u11-discover",
+            "a2-plus-u10-chemist-s",
+            "a2-plus-u11-compose",
+            "a2-plus-u10-shoe-shop",
+            "a2-plus-u11-builder",
+            "a2-plus-u10-stationery-shop",
+            "a2-plus-u11-planner",
+            "a2-plus-u11-producer"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-plus-b4-s04",
+          "block": 4,
+          "progression_units": [
+            11
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-10"
+          ],
+          "groups": [
+            {
+              "category": "Creating and inventing - verbs",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u11-test",
+                  "english": "test"
+                },
+                {
+                  "term_id": "a2-plus-u11-produce",
+                  "english": "produce"
+                },
+                {
+                  "term_id": "a2-plus-u11-compose",
+                  "english": "compose"
+                },
+                {
+                  "term_id": "a2-plus-u11-invent",
+                  "english": "invent"
+                }
+              ]
+            },
+            {
+              "category": "Creating and inventing - people",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u11-producer",
+                  "english": "producer"
+                },
+                {
+                  "term_id": "a2-plus-u11-builder",
+                  "english": "builder"
+                },
+                {
+                  "term_id": "a2-plus-u11-designer",
+                  "english": "designer"
+                },
+                {
+                  "term_id": "a2-plus-u11-creator",
+                  "english": "creator"
+                }
+              ]
+            },
+            {
+              "category": "Creating and inventing - objects/things",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u11-design-2",
+                  "english": "design"
+                },
+                {
+                  "term_id": "a2-plus-u11-building",
+                  "english": "building"
+                },
+                {
+                  "term_id": "a2-plus-u11-product",
+                  "english": "product"
+                },
+                {
+                  "term_id": "a2-plus-u11-invention",
+                  "english": "invention"
+                }
+              ]
+            },
+            {
+              "category": "Inventions",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u11-satnav",
+                  "english": "satnav"
+                },
+                {
+                  "term_id": "a2-plus-u11-drone",
+                  "english": "drone"
+                },
+                {
+                  "term_id": "a2-plus-u11-printer",
+                  "english": "printer"
+                },
+                {
+                  "term_id": "a2-plus-u11-electric-car",
+                  "english": "electric car"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-plus-u11-creator",
+            "a2-plus-u11-builder",
+            "a2-plus-u11-printer",
+            "a2-plus-u11-test",
+            "a2-plus-u11-design-2",
+            "a2-plus-u11-electric-car",
+            "a2-plus-u11-designer",
+            "a2-plus-u11-satnav",
+            "a2-plus-u11-product",
+            "a2-plus-u11-invent",
+            "a2-plus-u11-building",
+            "a2-plus-u11-producer",
+            "a2-plus-u11-compose",
+            "a2-plus-u11-produce",
+            "a2-plus-u11-invention",
+            "a2-plus-u11-drone"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-plus-b4-s05",
+          "block": 4,
+          "progression_units": [
+            11
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-10"
+          ],
+          "groups": [
+            {
+              "category": "Creating and inventing - people",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u11-tester",
+                  "english": "tester"
+                },
+                {
+                  "term_id": "a2-plus-u11-composer",
+                  "english": "composer"
+                },
+                {
+                  "term_id": "a2-plus-u11-planner",
+                  "english": "planner"
+                },
+                {
+                  "term_id": "a2-plus-u11-builder",
+                  "english": "builder"
+                }
+              ]
+            },
+            {
+              "category": "Creating and inventing - objects/things",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u11-building",
+                  "english": "building"
+                },
+                {
+                  "term_id": "a2-plus-u11-creation",
+                  "english": "creation"
+                },
+                {
+                  "term_id": "a2-plus-u11-invention",
+                  "english": "invention"
+                },
+                {
+                  "term_id": "a2-plus-u11-design-2",
+                  "english": "design"
+                }
+              ]
+            },
+            {
+              "category": "Inventions",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u11-tablet",
+                  "english": "tablet"
+                },
+                {
+                  "term_id": "a2-plus-u11-printer",
+                  "english": "printer"
+                },
+                {
+                  "term_id": "a2-plus-u11-satnav",
+                  "english": "satnav"
+                },
+                {
+                  "term_id": "a2-plus-u11-drone",
+                  "english": "drone"
+                }
+              ]
+            },
+            {
+              "category": "Nouns with -ion",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u11-description",
+                  "english": "description"
+                },
+                {
+                  "term_id": "a2-plus-u11-organisation",
+                  "english": "organisation"
+                },
+                {
+                  "term_id": "a2-plus-u11-action",
+                  "english": "action"
+                },
+                {
+                  "term_id": "a2-plus-u11-investigation",
+                  "english": "investigation"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-plus-u11-creation",
+            "a2-plus-u11-invention",
+            "a2-plus-u11-tablet",
+            "a2-plus-u11-building",
+            "a2-plus-u11-investigation",
+            "a2-plus-u11-composer",
+            "a2-plus-u11-printer",
+            "a2-plus-u11-description",
+            "a2-plus-u11-tester",
+            "a2-plus-u11-drone",
+            "a2-plus-u11-planner",
+            "a2-plus-u11-action",
+            "a2-plus-u11-organisation",
+            "a2-plus-u11-satnav",
+            "a2-plus-u11-design-2",
+            "a2-plus-u11-builder"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-plus-b4-s06",
+          "block": 4,
+          "progression_units": [
+            10,
+            11
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-09",
+            "gateway-a2-proposed-a2plus-unit-10"
+          ],
+          "groups": [
+            {
+              "category": "Creating and inventing - objects/things",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u11-test-2",
+                  "english": "test"
+                },
+                {
+                  "term_id": "a2-plus-u11-product",
+                  "english": "product"
+                },
+                {
+                  "term_id": "a2-plus-u11-invention",
+                  "english": "invention"
+                },
+                {
+                  "term_id": "a2-plus-u11-design-2",
+                  "english": "design"
+                }
+              ]
+            },
+            {
+              "category": "Inventions",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u11-tablet",
+                  "english": "tablet"
+                },
+                {
+                  "term_id": "a2-plus-u11-satnav",
+                  "english": "satnav"
+                },
+                {
+                  "term_id": "a2-plus-u11-drone",
+                  "english": "drone"
+                },
+                {
+                  "term_id": "a2-plus-u11-laptop",
+                  "english": "laptop"
+                }
+              ]
+            },
+            {
+              "category": "Nouns with -ion",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u11-explanation",
+                  "english": "explanation"
+                },
+                {
+                  "term_id": "a2-plus-u11-inspiration",
+                  "english": "inspiration"
+                },
+                {
+                  "term_id": "a2-plus-u11-demonstration",
+                  "english": "demonstration"
+                },
+                {
+                  "term_id": "a2-plus-u11-information",
+                  "english": "information"
+                }
+              ]
+            },
+            {
+              "category": "Clothes",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u10-cardigan",
+                  "english": "cardigan"
+                },
+                {
+                  "term_id": "a2-plus-u10-shoes",
+                  "english": "shoes"
+                },
+                {
+                  "term_id": "a2-plus-u10-swimsuit",
+                  "english": "swimsuit"
+                },
+                {
+                  "term_id": "a2-plus-u10-dress",
+                  "english": "dress"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-plus-u10-shoes",
+            "a2-plus-u11-invention",
+            "a2-plus-u11-demonstration",
+            "a2-plus-u11-tablet",
+            "a2-plus-u11-test-2",
+            "a2-plus-u11-laptop",
+            "a2-plus-u11-inspiration",
+            "a2-plus-u11-satnav",
+            "a2-plus-u11-explanation",
+            "a2-plus-u10-cardigan",
+            "a2-plus-u10-swimsuit",
+            "a2-plus-u10-dress",
+            "a2-plus-u11-drone",
+            "a2-plus-u11-product",
+            "a2-plus-u11-design-2",
+            "a2-plus-u11-information"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-plus-b4-s07",
+          "block": 4,
+          "progression_units": [
+            10,
+            11
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-09",
+            "gateway-a2-proposed-a2plus-unit-10"
+          ],
+          "groups": [
+            {
+              "category": "Inventions",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u11-digital-camera",
+                  "english": "digital camera"
+                },
+                {
+                  "term_id": "a2-plus-u11-light-bulb",
+                  "english": "light bulb"
+                },
+                {
+                  "term_id": "a2-plus-u11-printer",
+                  "english": "printer"
+                },
+                {
+                  "term_id": "a2-plus-u11-electric-car",
+                  "english": "electric car"
+                }
+              ]
+            },
+            {
+              "category": "Nouns with -ion",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u11-decision",
+                  "english": "decision"
+                },
+                {
+                  "term_id": "a2-plus-u11-investigation",
+                  "english": "investigation"
+                },
+                {
+                  "term_id": "a2-plus-u11-conclusion",
+                  "english": "conclusion"
+                },
+                {
+                  "term_id": "a2-plus-u11-introduction",
+                  "english": "introduction"
+                }
+              ]
+            },
+            {
+              "category": "Clothes",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u10-dress",
+                  "english": "dress"
+                },
+                {
+                  "term_id": "a2-plus-u10-hoodie",
+                  "english": "hoodie"
+                },
+                {
+                  "term_id": "a2-plus-u10-suit",
+                  "english": "suit"
+                },
+                {
+                  "term_id": "a2-plus-u10-sweatshirt",
+                  "english": "sweatshirt"
+                }
+              ]
+            },
+            {
+              "category": "Accessories and jewellery",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u10-sunglasses-shades",
+                  "english": "sunglasses/shades"
+                },
+                {
+                  "term_id": "a2-plus-u10-earrings",
+                  "english": "earrings"
+                },
+                {
+                  "term_id": "a2-plus-u10-gloves",
+                  "english": "gloves"
+                },
+                {
+                  "term_id": "a2-plus-u10-ring",
+                  "english": "ring"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-plus-u10-hoodie",
+            "a2-plus-u11-light-bulb",
+            "a2-plus-u10-ring",
+            "a2-plus-u11-printer",
+            "a2-plus-u11-investigation",
+            "a2-plus-u11-conclusion",
+            "a2-plus-u11-decision",
+            "a2-plus-u10-sweatshirt",
+            "a2-plus-u10-sunglasses-shades",
+            "a2-plus-u11-digital-camera",
+            "a2-plus-u10-earrings",
+            "a2-plus-u10-gloves",
+            "a2-plus-u11-electric-car",
+            "a2-plus-u11-introduction",
+            "a2-plus-u10-suit",
+            "a2-plus-u10-dress"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-plus-b4-s08",
+          "block": 4,
+          "progression_units": [
+            10,
+            11
+          ],
+          "source_unit_ids": [
+            "gateway-a2-proposed-a2plus-unit-09",
+            "gateway-a2-proposed-a2plus-unit-10"
+          ],
+          "groups": [
+            {
+              "category": "Nouns with -ion",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u11-creation-2",
+                  "english": "creation"
+                },
+                {
+                  "term_id": "a2-plus-u11-information",
+                  "english": "information"
+                },
+                {
+                  "term_id": "a2-plus-u11-expression",
+                  "english": "expression"
+                },
+                {
+                  "term_id": "a2-plus-u11-demonstration",
+                  "english": "demonstration"
+                }
+              ]
+            },
+            {
+              "category": "Clothes",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u10-trainers",
+                  "english": "trainers"
+                },
+                {
+                  "term_id": "a2-plus-u10-suit",
+                  "english": "suit"
+                },
+                {
+                  "term_id": "a2-plus-u10-t-shirt",
+                  "english": "T-shirt"
+                },
+                {
+                  "term_id": "a2-plus-u10-swim-shorts",
+                  "english": "swim shorts"
+                }
+              ]
+            },
+            {
+              "category": "Accessories and jewellery",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u10-watch",
+                  "english": "watch"
+                },
+                {
+                  "term_id": "a2-plus-u10-ring",
+                  "english": "ring"
+                },
+                {
+                  "term_id": "a2-plus-u10-handbag",
+                  "english": "handbag"
+                },
+                {
+                  "term_id": "a2-plus-u10-gloves",
+                  "english": "gloves"
+                }
+              ]
+            },
+            {
+              "category": "Shops",
+              "terms": [
+                {
+                  "term_id": "a2-plus-u10-jeweller-s",
+                  "english": "jeweller's"
+                },
+                {
+                  "term_id": "a2-plus-u10-supermarket",
+                  "english": "supermarket"
+                },
+                {
+                  "term_id": "a2-plus-u10-chemist-s",
+                  "english": "chemist's"
+                },
+                {
+                  "term_id": "a2-plus-u10-clothes-shop",
+                  "english": "clothes shop"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-plus-u10-chemist-s",
+            "a2-plus-u10-gloves",
+            "a2-plus-u10-trainers",
+            "a2-plus-u11-demonstration",
+            "a2-plus-u10-watch",
+            "a2-plus-u11-creation-2",
+            "a2-plus-u10-supermarket",
+            "a2-plus-u10-suit",
+            "a2-plus-u10-clothes-shop",
+            "a2-plus-u10-swim-shorts",
+            "a2-plus-u10-t-shirt",
+            "a2-plus-u11-expression",
+            "a2-plus-u11-information",
+            "a2-plus-u10-ring",
+            "a2-plus-u10-jeweller-s",
+            "a2-plus-u10-handbag"
+          ],
+          "shuffle_on_each_play": true
+        }
+      ]
+    }
+  ]
+}

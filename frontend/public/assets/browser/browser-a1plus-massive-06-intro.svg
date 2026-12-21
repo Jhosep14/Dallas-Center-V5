@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">The red kite — Preview the context</title><desc id="desc">An original nature illustration for the Browser reading The red kite.</desc>
+  <rect width="1200" height="720" fill="#16233d"/><rect x="28" y="28" width="1144" height="664" rx="42" fill="none" stroke="#4f83cc" stroke-width="3" opacity=".45"/>
+  <circle cx="950" cy="150" r="170" fill="#ffd166" opacity=".18"/><path d="M0 610 Q270 500 520 610 T1040 590 T1200 610 V720 H0Z" fill="#f7f2e8" opacity=".12"/><path d="M110 590 310 210 485 590Zm240 0 220-450 250 450Z" fill="#4f83cc" opacity=".78"/><circle cx="885" cy="238" r="94" fill="#ffd166"/><path d="M690 610q85-260 170 0m-78-225h156" stroke="#f7f2e8" stroke-width="28" fill="none" stroke-linecap="round"/>
+  <g font-family="system-ui, -apple-system, sans-serif"><text x="72" y="90" fill="#f7f2e8" font-size="22" font-weight="700" letter-spacing="3">BROWSER · A1</text><text x="72" y="650" fill="#f7f2e8" font-size="34" font-weight="800">The red kite</text><text x="1128" y="650" fill="#f7f2e8" font-size="18" text-anchor="end" opacity=".78">Preview the context</text></g>
+</svg>

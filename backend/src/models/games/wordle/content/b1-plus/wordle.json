@@ -1,0 +1,1614 @@
+{
+  "schema_version": "2.0",
+  "review_status": "assistant_reviewed_pending_user_approval",
+  "game": "Wordle",
+  "game_key": "wordle",
+  "level": "B1+",
+  "source_book_id": "gateway-b1plus",
+  "source_book_title": "Gateway to the World B1+ Student's Book",
+  "printed_cefr": "B1+",
+  "mapping_status": "direct; source has 10 units, so progression units 11-12 remain unmapped",
+  "sets_per_block": 15,
+  "blocks": [
+    {
+      "block": 1,
+      "progression_units": [
+        1,
+        2,
+        3
+      ],
+      "sets": [
+        {
+          "set_id": "wordle-b1-plus-b1-s01",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-02"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-02-delay-r514",
+            "english": "delay"
+          },
+          "hints": [
+            "Topic: Travel",
+            "First letter: D",
+            "Vowel pattern: _V_V_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b1-s02",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-02"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-02-motel-r535",
+            "english": "motel"
+          },
+          "hints": [
+            "Topic: Accommodation",
+            "First letter: M",
+            "Vowel pattern: _V_V_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b1-s03",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-03"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-03-clean-r580",
+            "english": "clean"
+          },
+          "hints": [
+            "Topic: Adjectives describing cities",
+            "First letter: C",
+            "Vowel pattern: __VV_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b1-s04",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-03"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-03-dirty-r582",
+            "english": "dirty"
+          },
+          "hints": [
+            "Topic: Adjectives describing cities",
+            "First letter: D",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b1-s05",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-03"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-03-noisy-r587",
+            "english": "noisy"
+          },
+          "hints": [
+            "Topic: Adjectives describing cities",
+            "First letter: N",
+            "Vowel pattern: _VV__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b1-s06",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-03"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-03-quiet-r590",
+            "english": "quiet"
+          },
+          "hints": [
+            "Topic: Adjectives describing cities",
+            "First letter: Q",
+            "Vowel pattern: _VVV_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b1-s07",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-01"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-01-short-r411",
+            "english": "short"
+          },
+          "hints": [
+            "Topic: Physical appearance - build and height",
+            "First letter: S",
+            "Vowel pattern: __V__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b1-s08",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-01"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-01-curly-r415",
+            "english": "curly"
+          },
+          "hints": [
+            "Topic: Physical appearance - hair and general description",
+            "First letter: C",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b1-s09",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-01"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-01-spiky-r421",
+            "english": "spiky"
+          },
+          "hints": [
+            "Topic: Physical appearance - hair and general description",
+            "First letter: S",
+            "Vowel pattern: __V__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b1-s10",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-01"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-01-beard-r424",
+            "english": "beard"
+          },
+          "hints": [
+            "Topic: Physical appearance - hair and general description",
+            "First letter: B",
+            "Vowel pattern: _VV__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b1-s11",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-01"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-01-plain-r430",
+            "english": "plain"
+          },
+          "hints": [
+            "Topic: Physical appearance - hair and general description",
+            "First letter: P",
+            "Vowel pattern: __VV_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b1-s12",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-01"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-01-bossy-r435",
+            "english": "bossy"
+          },
+          "hints": [
+            "Topic: Personality",
+            "First letter: B",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b1-s13",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-01"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-01-loyal-r447",
+            "english": "loyal"
+          },
+          "hints": [
+            "Topic: Personality",
+            "First letter: L",
+            "Vowel pattern: _V_V_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b1-s14",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-01"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-01-happy-r477",
+            "english": "happy"
+          },
+          "hints": [
+            "Topic: Synonyms and partial synonyms",
+            "First letter: H",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b1-s15",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-02"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-02-coach-r491",
+            "english": "coach"
+          },
+          "hints": [
+            "Topic: Types of transport",
+            "First letter: C",
+            "Vowel pattern: _VV__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        }
+      ]
+    },
+    {
+      "block": 2,
+      "progression_units": [
+        4,
+        5,
+        6
+      ],
+      "sets": [
+        {
+          "set_id": "wordle-b1-plus-b2-s01",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-04"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-04-chips-r624",
+            "english": "chips"
+          },
+          "hints": [
+            "Topic: Food - bakery, vegetables and other",
+            "First letter: C",
+            "Vowel pattern: __V__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b2-s02",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-04"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-04-olive-r627",
+            "english": "olive"
+          },
+          "hints": [
+            "Topic: Food - bakery, vegetables and other",
+            "First letter: O",
+            "Vowel pattern: V_V_V"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b2-s03",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-04"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-04-snack-r640",
+            "english": "snack"
+          },
+          "hints": [
+            "Topic: Meals",
+            "First letter: S",
+            "Vowel pattern: __V__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b2-s04",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-04"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-04-baked-r643",
+            "english": "baked"
+          },
+          "hints": [
+            "Topic: Describing food",
+            "First letter: B",
+            "Vowel pattern: _V_V_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b2-s05",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-04"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-04-fresh-r646",
+            "english": "fresh"
+          },
+          "hints": [
+            "Topic: Describing food",
+            "First letter: F",
+            "Vowel pattern: __V__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b2-s06",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-04"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-04-fried-r647",
+            "english": "fried"
+          },
+          "hints": [
+            "Topic: Describing food",
+            "First letter: F",
+            "Vowel pattern: __VV_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b2-s07",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-04"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-04-juicy-r650",
+            "english": "juicy"
+          },
+          "hints": [
+            "Topic: Describing food",
+            "First letter: J",
+            "Vowel pattern: _VV__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b2-s08",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-04"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-04-roast-r653",
+            "english": "roast"
+          },
+          "hints": [
+            "Topic: Describing food",
+            "First letter: R",
+            "Vowel pattern: _VV__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b2-s09",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-04"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-04-salty-r655",
+            "english": "salty"
+          },
+          "hints": [
+            "Topic: Describing food",
+            "First letter: S",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b2-s10",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-04"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-04-spicy-r656",
+            "english": "spicy"
+          },
+          "hints": [
+            "Topic: Describing food",
+            "First letter: S",
+            "Vowel pattern: __V__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b2-s11",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-04"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-04-stale-r657",
+            "english": "stale"
+          },
+          "hints": [
+            "Topic: Describing food",
+            "First letter: S",
+            "Vowel pattern: __V_V"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b2-s12",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-04"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-04-tasty-r658",
+            "english": "tasty"
+          },
+          "hints": [
+            "Topic: Describing food",
+            "First letter: T",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b2-s13",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-05"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-05-drama-r685",
+            "english": "drama"
+          },
+          "hints": [
+            "Topic: Study subjects",
+            "First letter: D",
+            "Vowel pattern: __V_V"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b2-s14",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-05"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-05-maths-r693",
+            "english": "maths"
+          },
+          "hints": [
+            "Topic: Study subjects",
+            "First letter: M",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b2-s15",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-05"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-05-music-r696",
+            "english": "music"
+          },
+          "hints": [
+            "Topic: Study subjects",
+            "First letter: M",
+            "Vowel pattern: _V_V_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        }
+      ]
+    },
+    {
+      "block": 3,
+      "progression_units": [
+        7,
+        8,
+        9
+      ],
+      "sets": [
+        {
+          "set_id": "wordle-b1-plus-b3-s01",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-07-catch-r860",
+            "english": "catch"
+          },
+          "hints": [
+            "Topic: Playing and scoring",
+            "First letter: C",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b3-s02",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-07-throw-r865",
+            "english": "throw"
+          },
+          "hints": [
+            "Topic: Playing and scoring",
+            "First letter: T",
+            "Vowel pattern: ___V_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b3-s03",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-07-match-r872",
+            "english": "match"
+          },
+          "hints": [
+            "Topic: Playing and scoring",
+            "First letter: M",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b3-s04",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-07-point-r874",
+            "english": "point"
+          },
+          "hints": [
+            "Topic: Playing and scoring",
+            "First letter: P",
+            "Vowel pattern: _VV__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b3-s05",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-07-score-r875",
+            "english": "score"
+          },
+          "hints": [
+            "Topic: Playing and scoring",
+            "First letter: S",
+            "Vowel pattern: __V_V"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b3-s06",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-07-shoot-r876",
+            "english": "shoot"
+          },
+          "hints": [
+            "Topic: Playing and scoring",
+            "First letter: S",
+            "Vowel pattern: __VV_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b3-s07",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-07-court-r879",
+            "english": "court"
+          },
+          "hints": [
+            "Topic: Sports venues",
+            "First letter: C",
+            "Vowel pattern: _VV__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b3-s08",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-07-pitch-r881",
+            "english": "pitch"
+          },
+          "hints": [
+            "Topic: Sports venues",
+            "First letter: P",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b3-s09",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-07-slope-r884",
+            "english": "slope"
+          },
+          "hints": [
+            "Topic: Sports venues",
+            "First letter: S",
+            "Vowel pattern: __V_V"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b3-s10",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-07-track-r886",
+            "english": "track"
+          },
+          "hints": [
+            "Topic: Sports venues",
+            "First letter: T",
+            "Vowel pattern: __V__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b3-s11",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-08"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-08-actor-r896",
+            "english": "actor"
+          },
+          "hints": [
+            "Topic: Artists",
+            "First letter: A",
+            "Vowel pattern: V__V_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b3-s12",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-08"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-08-scene-r937",
+            "english": "scene"
+          },
+          "hints": [
+            "Topic: The performing arts",
+            "First letter: S",
+            "Vowel pattern: __V_V"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b3-s13",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-08"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-08-stage-r938",
+            "english": "stage"
+          },
+          "hints": [
+            "Topic: The performing arts",
+            "First letter: S",
+            "Vowel pattern: __V_V"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b3-s14",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-08"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-08-bored-r943-v1",
+            "english": "bored"
+          },
+          "hints": [
+            "Topic: Adjectives ending in -ing and -ed",
+            "First letter: B",
+            "Vowel pattern: _V_V_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b3-s15",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-08"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-08-moved-r958-v1",
+            "english": "moved"
+          },
+          "hints": [
+            "Topic: Adjectives ending in -ing and -ed",
+            "First letter: M",
+            "Vowel pattern: _V_V_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        }
+      ]
+    },
+    {
+      "block": 4,
+      "progression_units": [
+        10,
+        11,
+        12
+      ],
+      "sets": [
+        {
+          "set_id": "wordle-b1-plus-b4-s01",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-07-slope-r884",
+            "english": "slope"
+          },
+          "hints": [
+            "Topic: Sports venues",
+            "First letter: S",
+            "Vowel pattern: __V_V"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b4-s02",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-08"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-08-actor-r896",
+            "english": "actor"
+          },
+          "hints": [
+            "Topic: Artists",
+            "First letter: A",
+            "Vowel pattern: V__V_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b4-s03",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-08"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-08-scene-r937",
+            "english": "scene"
+          },
+          "hints": [
+            "Topic: The performing arts",
+            "First letter: S",
+            "Vowel pattern: __V_V"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b4-s04",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-08"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-08-stage-r938",
+            "english": "stage"
+          },
+          "hints": [
+            "Topic: The performing arts",
+            "First letter: S",
+            "Vowel pattern: __V_V"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b4-s05",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-08"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-08-bored-r943-v1",
+            "english": "bored"
+          },
+          "hints": [
+            "Topic: Adjectives ending in -ing and -ed",
+            "First letter: B",
+            "Vowel pattern: _V_V_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b4-s06",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-08"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-08-moved-r958-v1",
+            "english": "moved"
+          },
+          "hints": [
+            "Topic: Adjectives ending in -ing and -ed",
+            "First letter: M",
+            "Vowel pattern: _V_V_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b4-s07",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-08"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-08-tired-r962-v1",
+            "english": "tired"
+          },
+          "hints": [
+            "Topic: Adjectives ending in -ing and -ed",
+            "First letter: T",
+            "Vowel pattern: _V_V_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b4-s08",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-09"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-09-queen-r975",
+            "english": "queen"
+          },
+          "hints": [
+            "Topic: Countries and nations",
+            "First letter: Q",
+            "Vowel pattern: _VVV_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b4-s09",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-09"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-09-lucky-r1010",
+            "english": "lucky"
+          },
+          "hints": [
+            "Topic: Adjective suffixes",
+            "First letter: L",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b4-s10",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-10"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-10-queue-r1055",
+            "english": "queue"
+          },
+          "hints": [
+            "Topic: Shopping in store and online",
+            "First letter: Q",
+            "Vowel pattern: _VVVV"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b4-s11",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-10"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-10-track-r1064",
+            "english": "track"
+          },
+          "hints": [
+            "Topic: Shopping in store and online",
+            "First letter: T",
+            "Vowel pattern: __V__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b4-s12",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-01"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-01-short-r411",
+            "english": "short"
+          },
+          "hints": [
+            "Topic: Physical appearance - build and height",
+            "First letter: S",
+            "Vowel pattern: __V__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b4-s13",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-01"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-01-curly-r415",
+            "english": "curly"
+          },
+          "hints": [
+            "Topic: Physical appearance - hair and general description",
+            "First letter: C",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b4-s14",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-01"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-01-spiky-r421",
+            "english": "spiky"
+          },
+          "hints": [
+            "Topic: Physical appearance - hair and general description",
+            "First letter: S",
+            "Vowel pattern: __V__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b1-plus-b4-s15",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "gateway-b1plus-unit-01"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b1plus-unit-01-beard-r424",
+            "english": "beard"
+          },
+          "hints": [
+            "Topic: Physical appearance - hair and general description",
+            "First letter: B",
+            "Vowel pattern: _VV__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        }
+      ]
+    }
+  ]
+}

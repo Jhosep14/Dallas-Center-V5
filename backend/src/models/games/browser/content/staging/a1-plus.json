@@ -1,0 +1,3822 @@
+{
+  "schema_version": "browser-reading-staging-v1",
+  "review_status": "pending_user_approval_not_playable",
+  "manual_approval_required": true,
+  "game": "Browser",
+  "game_key": "browser",
+  "previous_game_name": "Recall",
+  "level": "A1+",
+  "target_reading_level": "A1",
+  "source_book_id": "browser-source-led-reading-catalog",
+  "source_book_title": "Original source-led Browser reading catalog",
+  "mapping_status": "prepared_from_recall_massive_candidates_not_registered_at_runtime",
+  "sets_per_block": 5,
+  "total_sets": 20,
+  "questions_per_set": 6,
+  "blocks": [
+    {
+      "block": 1,
+      "progression_units": [
+        1,
+        2,
+        3
+      ],
+      "sets": [
+        {
+          "set_id": "browser-level-pilot-a1plus-s01",
+          "source_set_id": "recall-level-pilot-a1plus-s01",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "lingua-reading-my-wonderful-family"
+          ],
+          "title": "Meet Rosa",
+          "format": "profile",
+          "target_reading_level": "A1",
+          "reading": "My name is Rosa. I am twelve years old. I am from Peru. This is my family. My mother is Ana, and my father is Luis. They are teachers. My brother Tom is nine. His favourite colour is blue. Our home is near my school. My grandparents are in the next house. Their garden is small. These photos are from our Sunday lunch.",
+          "reading_word_count": 63,
+          "source_reported_word_count": 63,
+          "reading_paragraphs": [
+            "My name is Rosa. I am twelve years old. I am from Peru. This is my family. My mother is Ana, and my father is Luis. They are teachers. My brother Tom is nine. His favourite colour is blue. Our home is near my school. My grandparents are in the next house. Their garden is small. These photos are from our Sunday lunch."
+          ],
+          "questions": [
+            {
+              "question_id": "q01",
+              "source_question_id": "q01",
+              "operation": "person",
+              "type": "multiple_choice",
+              "question": "Who is telling us about her family in “Meet Rosa”?",
+              "options": [
+                "Rosa",
+                "Ana",
+                "Tom"
+              ],
+              "correct_index": 0,
+              "evidence_quote": "My name is Rosa.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete; the evidence is limited to one sentence.",
+              "distractor_rationale": "Wrong person, place, time, object, or action from the same familiar situation."
+            },
+            {
+              "question_id": "q02",
+              "source_question_id": "q02",
+              "operation": "explicit detail",
+              "type": "multiple_choice",
+              "question": "How old is Rosa in “Meet Rosa”?",
+              "options": [
+                "Nine",
+                "Ten",
+                "Twelve"
+              ],
+              "correct_index": 2,
+              "evidence_quote": "I am twelve years old.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete; the evidence is limited to one sentence.",
+              "distractor_rationale": "Wrong person, place, time, object, or action from the same familiar situation."
+            },
+            {
+              "question_id": "q03",
+              "source_question_id": "q03",
+              "operation": "simple action",
+              "type": "multiple_choice",
+              "question": "What do Rosa's parents do in “Meet Rosa”?",
+              "options": [
+                "They drive.",
+                "They teach.",
+                "They cook."
+              ],
+              "correct_index": 1,
+              "evidence_quote": "They are teachers.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete; the evidence is limited to one sentence.",
+              "distractor_rationale": "Wrong person, place, time, object, or action from the same familiar situation."
+            },
+            {
+              "question_id": "q04",
+              "source_question_id": "q04",
+              "operation": "time",
+              "type": "multiple_choice",
+              "question": "When are the family photos from in “Meet Rosa”?",
+              "options": [
+                "Sunday lunch",
+                "Friday morning",
+                "Saturday dinner"
+              ],
+              "correct_index": 0,
+              "evidence_quote": "These photos are from our Sunday lunch.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete; the evidence is limited to one sentence.",
+              "distractor_rationale": "Wrong person, place, time, object, or action from the same familiar situation."
+            },
+            {
+              "question_id": "q05",
+              "source_question_id": "q05",
+              "operation": "place",
+              "type": "multiple_choice",
+              "question": "Where is Rosa's home in “Meet Rosa”?",
+              "options": [
+                "Near the park",
+                "Near the station",
+                "Near her school"
+              ],
+              "correct_index": 2,
+              "evidence_quote": "Our home is near my school.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete; the evidence is limited to one sentence.",
+              "distractor_rationale": "Wrong person, place, time, object, or action from the same familiar situation."
+            },
+            {
+              "question_id": "q06",
+              "source_question_id": "q06",
+              "operation": "simple main message",
+              "type": "multiple_choice",
+              "question": "What is the profile mainly about in “Meet Rosa”?",
+              "options": [
+                "A family holiday",
+                "Rosa and her family",
+                "Rosa's school day"
+              ],
+              "correct_index": 1,
+              "evidence_quote": "This is my family.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete; the evidence is limited to one sentence.",
+              "distractor_rationale": "Wrong person, place, time, object, or action from the same familiar situation."
+            }
+          ],
+          "source_reference": {
+            "record_id": "lingua-reading-my-wonderful-family",
+            "source": "Lingua.com",
+            "source_level": "A1",
+            "source_title": "My Wonderful Family",
+            "source_format": "short reading",
+            "observed_question_model": "4–5 direct multiple-choice comprehension questions",
+            "alignment_note": "A short personal profile about a child and her family."
+          },
+          "modern_context_source": null,
+          "journalism_sources": [],
+          "lexical_focus": [],
+          "sentence_metrics": {
+            "count": 12,
+            "average_words": 5.3,
+            "longest_words": 9
+          },
+          "language_control": {
+            "grammar_features": [
+              "present simple be: singular",
+              "present simple be: plural",
+              "this, that, these and those",
+              "possessive adjectives"
+            ],
+            "cumulative_allowed_grammar": [
+              "present simple be: singular",
+              "yes/no questions with be: singular",
+              "present simple be: plural",
+              "questions with be: plural",
+              "question words with be",
+              "this, that, these and those",
+              "possessive adjectives",
+              "possessive 's"
+            ],
+            "vocabulary_evidence": [
+              "family",
+              "mother",
+              "father",
+              "brother",
+              "school",
+              "house",
+              "garden",
+              "blue"
+            ],
+            "vocabulary_evidence_minimum": 5,
+            "controlled_topic_terms": [],
+            "level_limits": {
+              "words": [
+                55,
+                100
+              ],
+              "averageSentence": 11,
+              "longestSentence": 15
+            },
+            "game_level_word_range": [
+              55,
+              100
+            ]
+          },
+          "quality_audit": {
+            "exact_target_mapping": true,
+            "word_count_in_range": true,
+            "game_level_word_count_in_range": true,
+            "average_sentence_in_range": true,
+            "longest_sentence_in_range": true,
+            "grammar_features_allowed_by_block": true,
+            "vocabulary_evidence_present": true,
+            "controlled_topic_term_budget": true,
+            "six_questions": true,
+            "operation_balance": true,
+            "correct_option_count": true,
+            "unique_options": true,
+            "exact_evidence_present": true,
+            "answer_index_valid": true,
+            "source_theme_explained": true,
+            "original_text_confirmed": true
+          },
+          "catalog_origin": "approved pilot",
+          "review_status": "pending_user_approval_not_playable"
+        },
+        {
+          "set_id": "browser-a1plus-massive-06",
+          "source_set_id": "recall-a1plus-massive-06",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "test-english-a1-10"
+          ],
+          "title": "The red kite",
+          "format": "short story",
+          "target_reading_level": "A1",
+          "reading": "Nora and her brother Leo go to Green Park on Sunday morning. Leo has a large red kite, but one side is broken. Nora has paper and glue in her blue bag.\n\nThey sit near the lake and fix the kite together. At eleven o'clock, the wind becomes stronger. Leo runs across the grass, and the kite goes high above the trees. Both children laugh.",
+          "reading_word_count": 65,
+          "source_reported_word_count": 65,
+          "reading_paragraphs": [
+            "Nora and her brother Leo go to Green Park on Sunday morning. Leo has a large red kite, but one side is broken. Nora has paper and glue in her blue bag.",
+            "They sit near the lake and fix the kite together. At eleven o'clock, the wind becomes stronger. Leo runs across the grass, and the kite goes high above the trees. Both children laugh."
+          ],
+          "questions": [
+            {
+              "question_id": "browser-a1plus-06-q1",
+              "source_question_id": "recall-a1plus-06-q1",
+              "operation": "explicit detail",
+              "type": "multiple_choice",
+              "question": "Which reported detail about personal experience is accurate in “The red kite”?",
+              "options": [
+                "The kite is red and broken on one side.",
+                "She chooses a book about a young elephant.",
+                "They sing in English and Spanish."
+              ],
+              "correct_index": 0,
+              "evidence_quote": "Leo has a large red kite, but one side is broken.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-06-q2",
+              "source_question_id": "recall-a1plus-06-q2",
+              "operation": "person",
+              "type": "multiple_choice",
+              "question": "Which person is named in “The red kite”?",
+              "options": [
+                "Tomás and Elena",
+                "Ms Chen's class",
+                "Nora and Leo"
+              ],
+              "correct_index": 2,
+              "evidence_quote": "Nora and her brother Leo go to Green Park on Sunday morning.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-06-q3",
+              "source_question_id": "recall-a1plus-06-q3",
+              "operation": "place",
+              "type": "multiple_choice",
+              "question": "Where is the action in “The red kite” set?",
+              "options": [
+                "Behind Class 4 at Oak School",
+                "Green Park",
+                "Pine Street"
+              ],
+              "correct_index": 1,
+              "evidence_quote": "Nora and her brother Leo go to Green Park on Sunday morning.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-06-q4",
+              "source_question_id": "recall-a1plus-06-q4",
+              "operation": "time",
+              "type": "multiple_choice",
+              "question": "When does the event in “The red kite” happen?",
+              "options": [
+                "On Sunday morning",
+                "This morning",
+                "At seven thirty every weekday"
+              ],
+              "correct_index": 0,
+              "evidence_quote": "Nora and her brother Leo go to Green Park on Sunday morning.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-06-q5",
+              "source_question_id": "recall-a1plus-06-q5",
+              "operation": "simple action",
+              "type": "multiple_choice",
+              "question": "Which action happens in “The red kite”?",
+              "options": [
+                "He travels to school by ferry.",
+                "Students make animals from reused materials.",
+                "They repair and fly a kite."
+              ],
+              "correct_index": 2,
+              "evidence_quote": "They sit near the lake and fix the kite together.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-06-q6",
+              "source_question_id": "recall-a1plus-06-q6",
+              "operation": "simple main message",
+              "type": "multiple_choice",
+              "question": "What is the central message of “The red kite”?",
+              "options": [
+                "A school art show turns old objects into animals.",
+                "Two children repair a kite and enjoy flying it.",
+                "A student works early in a family bakery."
+              ],
+              "correct_index": 1,
+              "evidence_quote": "Both children laugh.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            }
+          ],
+          "source_reference": {
+            "requested_seed_record_id": "test-english-a1-10",
+            "record_id": "test-english-a1-10",
+            "source": "Test-English",
+            "source_level": "A1",
+            "source_title": "Memories of my first day at school",
+            "source_format": "CEFR reading test",
+            "observed_question_model": "Multiple matching: 8 questions linking people to details.",
+            "alignment_note": "Original Dallas reading shares the bank's level/format approach; it does not reproduce source wording. Candidate theme: personal experience."
+          },
+          "modern_context_source": null,
+          "journalism_sources": [],
+          "sentence_metrics": {
+            "count": 7,
+            "average_words": 9.3,
+            "longest_words": 13
+          },
+          "language_control": {
+            "grammar_features": [
+              "present simple",
+              "past simple in familiar events",
+              "there is / there are",
+              "basic time and place phrases"
+            ],
+            "vocabulary_evidence": [],
+            "vocabulary_evidence_minimum": 0,
+            "controlled_topic_terms": [],
+            "level_limits": {
+              "words": [
+                55,
+                100
+              ],
+              "averageSentence": null,
+              "longestSentence": null
+            },
+            "game_level_word_range": [
+              55,
+              100
+            ]
+          },
+          "quality_audit": {
+            "word_count_in_range": true,
+            "exactly_six_questions": true,
+            "option_count_matches_level": true,
+            "evidence_is_verbatim": true,
+            "all_claim_types_present": true,
+            "source_bank_record_resolved": true,
+            "journalism_sources_present_for_upper_level": true,
+            "original_candidate_not_ingested": true
+          },
+          "catalog_origin": "massive candidate addition",
+          "review_status": "pending_user_approval_not_playable"
+        },
+        {
+          "set_id": "browser-a1plus-massive-09",
+          "source_set_id": "recall-a1plus-massive-09",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "test-english-a1-29"
+          ],
+          "title": "The garden behind Class 4",
+          "format": "school newsletter",
+          "target_reading_level": "A1",
+          "reading": "There is a small garden behind Class 4 at Oak School. The students grow tomatoes, beans and yellow flowers. Each group gives the plants water on a different day.\n\nOn Friday, Ms Chen's class works in the garden after lunch. They pick six tomatoes for the school kitchen. One tomato is still green, so they leave it on the plant. The class wants to make a salad next week.",
+          "reading_word_count": 69,
+          "source_reported_word_count": 69,
+          "reading_paragraphs": [
+            "There is a small garden behind Class 4 at Oak School. The students grow tomatoes, beans and yellow flowers. Each group gives the plants water on a different day.",
+            "On Friday, Ms Chen's class works in the garden after lunch. They pick six tomatoes for the school kitchen. One tomato is still green, so they leave it on the plant. The class wants to make a salad next week."
+          ],
+          "questions": [
+            {
+              "question_id": "browser-a1plus-09-q1",
+              "source_question_id": "recall-a1plus-09-q1",
+              "operation": "explicit detail",
+              "type": "multiple_choice",
+              "question": "Which reported detail about environment is accurate in “The garden behind Class 4”?",
+              "options": [
+                "The students pick six tomatoes.",
+                "Pico is a small brown dog.",
+                "The ferry trip takes twenty minutes."
+              ],
+              "correct_index": 0,
+              "evidence_quote": "They pick six tomatoes for the school kitchen.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-09-q2",
+              "source_question_id": "recall-a1plus-09-q2",
+              "operation": "person",
+              "type": "multiple_choice",
+              "question": "Which person is named in “The garden behind Class 4”?",
+              "options": [
+                "Kai",
+                "Sara and Jun",
+                "Ms Chen's class"
+              ],
+              "correct_index": 2,
+              "evidence_quote": "On Friday, Ms Chen's class works in the garden after lunch.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-09-q3",
+              "source_question_id": "recall-a1plus-09-q3",
+              "operation": "place",
+              "type": "multiple_choice",
+              "question": "Where is the action in “The garden behind Class 4” set?",
+              "options": [
+                "The sports hall at Hill School",
+                "Behind Class 4 at Oak School",
+                "A bakery near the station"
+              ],
+              "correct_index": 1,
+              "evidence_quote": "There is a small garden behind Class 4 at Oak School.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-09-q4",
+              "source_question_id": "recall-a1plus-09-q4",
+              "operation": "time",
+              "type": "multiple_choice",
+              "question": "When does the event in “The garden behind Class 4” happen?",
+              "options": [
+                "On Friday after lunch",
+                "At five o'clock in the morning",
+                "On Wednesday evenings"
+              ],
+              "correct_index": 0,
+              "evidence_quote": "On Friday, Ms Chen's class works in the garden after lunch.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-09-q5",
+              "source_question_id": "recall-a1plus-09-q5",
+              "operation": "simple action",
+              "type": "multiple_choice",
+              "question": "Which action happens in “The garden behind Class 4”?",
+              "options": [
+                "The club shares used football boots.",
+                "They record information from a weather station.",
+                "They grow vegetables and care for the plants."
+              ],
+              "correct_index": 2,
+              "evidence_quote": "The students grow tomatoes, beans and yellow flowers.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-09-q6",
+              "source_question_id": "recall-a1plus-09-q6",
+              "operation": "simple main message",
+              "type": "multiple_choice",
+              "question": "What is the central message of “The garden behind Class 4”?",
+              "options": [
+                "Weather information helps a school care for its garden.",
+                "A school class grows food in a small garden.",
+                "Technology helps a family feel close across two countries."
+              ],
+              "correct_index": 1,
+              "evidence_quote": "The class wants to make a salad next week.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            }
+          ],
+          "source_reference": {
+            "requested_seed_record_id": "test-english-a1-29",
+            "record_id": "test-english-a1-29",
+            "source": "Test-English",
+            "source_level": "A1",
+            "source_title": "What do you do with your free time?",
+            "source_format": "CEFR reading test",
+            "observed_question_model": "Multiple matching: 8 questions linking people to details.",
+            "alignment_note": "Original Dallas reading shares the bank's level/format approach; it does not reproduce source wording. Candidate theme: environment."
+          },
+          "modern_context_source": null,
+          "journalism_sources": [],
+          "sentence_metrics": {
+            "count": 7,
+            "average_words": 9.9,
+            "longest_words": 12
+          },
+          "language_control": {
+            "grammar_features": [
+              "present simple",
+              "past simple in familiar events",
+              "there is / there are",
+              "basic time and place phrases"
+            ],
+            "vocabulary_evidence": [],
+            "vocabulary_evidence_minimum": 0,
+            "controlled_topic_terms": [],
+            "level_limits": {
+              "words": [
+                55,
+                100
+              ],
+              "averageSentence": null,
+              "longestSentence": null
+            },
+            "game_level_word_range": [
+              55,
+              100
+            ]
+          },
+          "quality_audit": {
+            "word_count_in_range": true,
+            "exactly_six_questions": true,
+            "option_count_matches_level": true,
+            "evidence_is_verbatim": true,
+            "all_claim_types_present": true,
+            "source_bank_record_resolved": true,
+            "journalism_sources_present_for_upper_level": true,
+            "original_candidate_not_ingested": true
+          },
+          "catalog_origin": "massive candidate addition",
+          "review_status": "pending_user_approval_not_playable"
+        },
+        {
+          "set_id": "browser-a1plus-massive-13",
+          "source_set_id": "recall-a1plus-massive-13",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "test-english-a1-23"
+          ],
+          "title": "Bread before sunrise",
+          "format": "job profile",
+          "target_reading_level": "A1",
+          "reading": "Lena works with her aunt at a small bakery near the station. They start at five o'clock in the morning. Lena mixes flour and water while her aunt prepares the ovens.\n\nThe first bread is ready at six thirty. Bus drivers and hospital workers are their first customers. Lena finishes at ten and goes to college. She is tired, but she likes meeting people at the start of their day.",
+          "reading_word_count": 70,
+          "source_reported_word_count": 70,
+          "reading_paragraphs": [
+            "Lena works with her aunt at a small bakery near the station. They start at five o'clock in the morning. Lena mixes flour and water while her aunt prepares the ovens.",
+            "The first bread is ready at six thirty. Bus drivers and hospital workers are their first customers. Lena finishes at ten and goes to college. She is tired, but she likes meeting people at the start of their day."
+          ],
+          "questions": [
+            {
+              "question_id": "browser-a1plus-13-q1",
+              "source_question_id": "recall-a1plus-13-q1",
+              "operation": "explicit detail",
+              "type": "multiple_choice",
+              "question": "What does “Bread before sunrise” state about community?",
+              "options": [
+                "Twelve children found boots last week.",
+                "The first bread is ready at six thirty.",
+                "Thursday is the wettest day."
+              ],
+              "correct_index": 1,
+              "evidence_quote": "The first bread is ready at six thirty.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-13-q2",
+              "source_question_id": "recall-a1plus-13-q2",
+              "operation": "person",
+              "type": "multiple_choice",
+              "question": "Who takes part in the events of “Bread before sunrise”?",
+              "options": [
+                "Lena",
+                "Ava and Sol",
+                "The writer's family and grandmother"
+              ],
+              "correct_index": 0,
+              "evidence_quote": "Lena works with her aunt at a small bakery near the station.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-13-q3",
+              "source_question_id": "recall-a1plus-13-q3",
+              "operation": "place",
+              "type": "multiple_choice",
+              "question": "Where do the events in “Bread before sunrise” happen?",
+              "options": [
+                "At the family's dining table",
+                "Sun Beach",
+                "A bakery near the station"
+              ],
+              "correct_index": 2,
+              "evidence_quote": "Lena works with her aunt at a small bakery near the station.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-13-q4",
+              "source_question_id": "recall-a1plus-13-q4",
+              "operation": "time",
+              "type": "multiple_choice",
+              "question": "Which time is given in “Bread before sunrise”?",
+              "options": [
+                "Every morning before work",
+                "At five o'clock in the morning",
+                "Every Sunday afternoon"
+              ],
+              "correct_index": 1,
+              "evidence_quote": "They start at five o'clock in the morning.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-13-q5",
+              "source_question_id": "recall-a1plus-13-q5",
+              "operation": "simple action",
+              "type": "multiple_choice",
+              "question": "What takes place in “Bread before sunrise”?",
+              "options": [
+                "She helps make bread before college.",
+                "They care for a free book-exchange box.",
+                "Families carry lanterns from the museum to the bridge."
+              ],
+              "correct_index": 0,
+              "evidence_quote": "Lena mixes flour and water while her aunt prepares the ovens.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-13-q6",
+              "source_question_id": "recall-a1plus-13-q6",
+              "operation": "simple main message",
+              "type": "multiple_choice",
+              "question": "What is “Bread before sunrise” mainly about?",
+              "options": [
+                "A riverside festival combines music, food and reusable decorations.",
+                "A phone-free game table helps strangers speak together.",
+                "A student works early in a family bakery."
+              ],
+              "correct_index": 2,
+              "evidence_quote": "Lena finishes at ten and goes to college.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            }
+          ],
+          "source_reference": {
+            "requested_seed_record_id": "test-english-a1-23",
+            "record_id": "test-english-a1-23",
+            "source": "Test-English",
+            "source_level": "A1",
+            "source_title": "My neighborhood",
+            "source_format": "CEFR reading test",
+            "observed_question_model": "Multiple matching: 8 questions linking people to details.",
+            "alignment_note": "Original Dallas reading shares the bank's level/format approach; it does not reproduce source wording. Candidate theme: community."
+          },
+          "modern_context_source": null,
+          "journalism_sources": [],
+          "sentence_metrics": {
+            "count": 7,
+            "average_words": 10,
+            "longest_words": 14
+          },
+          "language_control": {
+            "grammar_features": [
+              "present simple",
+              "past simple in familiar events",
+              "there is / there are",
+              "basic time and place phrases"
+            ],
+            "vocabulary_evidence": [],
+            "vocabulary_evidence_minimum": 0,
+            "controlled_topic_terms": [],
+            "level_limits": {
+              "words": [
+                55,
+                100
+              ],
+              "averageSentence": null,
+              "longestSentence": null
+            },
+            "game_level_word_range": [
+              55,
+              100
+            ]
+          },
+          "quality_audit": {
+            "word_count_in_range": true,
+            "exactly_six_questions": true,
+            "option_count_matches_level": true,
+            "evidence_is_verbatim": true,
+            "all_claim_types_present": true,
+            "source_bank_record_resolved": true,
+            "journalism_sources_present_for_upper_level": true,
+            "original_candidate_not_ingested": true
+          },
+          "catalog_origin": "massive candidate addition",
+          "review_status": "pending_user_approval_not_playable"
+        },
+        {
+          "set_id": "browser-a1plus-massive-17",
+          "source_set_id": "recall-a1plus-massive-17",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "test-english-a1-20"
+          ],
+          "title": "Twenty minutes for the beach",
+          "format": "community report",
+          "target_reading_level": "A1",
+          "reading": "Every morning, Luis walks on Sun Beach before work. He carries one small bag and picks up plastic for twenty minutes. He does not try to clean the whole beach alone.\n\nOn Monday, three neighbours join him. They find bottles, food boxes and an old shoe. A café gives the group cold water. Luis takes the full bags to the recycling point near the car park.",
+          "reading_word_count": 66,
+          "source_reported_word_count": 66,
+          "reading_paragraphs": [
+            "Every morning, Luis walks on Sun Beach before work. He carries one small bag and picks up plastic for twenty minutes. He does not try to clean the whole beach alone.",
+            "On Monday, three neighbours join him. They find bottles, food boxes and an old shoe. A café gives the group cold water. Luis takes the full bags to the recycling point near the car park."
+          ],
+          "questions": [
+            {
+              "question_id": "browser-a1plus-17-q1",
+              "source_question_id": "recall-a1plus-17-q1",
+              "operation": "explicit detail",
+              "type": "multiple_choice",
+              "question": "Which fact is supported in “Twenty minutes for the beach”?",
+              "options": [
+                "The most popular book is a story about space.",
+                "The lanterns are green and gold.",
+                "They clean for twenty minutes."
+              ],
+              "correct_index": 2,
+              "evidence_quote": "He carries one small bag and picks up plastic for twenty minutes.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-17-q2",
+              "source_question_id": "recall-a1plus-17-q2",
+              "operation": "person",
+              "type": "multiple_choice",
+              "question": "Who is central to “Twenty minutes for the beach”?",
+              "options": [
+                "Local families and volunteers",
+                "Luis and three neighbours",
+                "Maya"
+              ],
+              "correct_index": 1,
+              "evidence_quote": "On Monday, three neighbours join him.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-17-q3",
+              "source_question_id": "recall-a1plus-17-q3",
+              "operation": "place",
+              "type": "multiple_choice",
+              "question": "Which place is connected with “Twenty minutes for the beach”?",
+              "options": [
+                "Sun Beach",
+                "Café Luna near the front window",
+                "Green Park"
+              ],
+              "correct_index": 0,
+              "evidence_quote": "Every morning, Luis walks on Sun Beach before work.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-17-q4",
+              "source_question_id": "recall-a1plus-17-q4",
+              "operation": "time",
+              "type": "multiple_choice",
+              "question": "When does the reading say the action occurs in “Twenty minutes for the beach”?",
+              "options": [
+                "On Tuesday afternoon",
+                "Every Saturday morning",
+                "Every morning before work"
+              ],
+              "correct_index": 2,
+              "evidence_quote": "Every morning, Luis walks on Sun Beach before work.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-17-q5",
+              "source_question_id": "recall-a1plus-17-q5",
+              "operation": "simple action",
+              "type": "multiple_choice",
+              "question": "What do the people in “Twenty minutes for the beach” do?",
+              "options": [
+                "She gets a library card and borrows a book.",
+                "They collect plastic and other rubbish.",
+                "They play music for people at the market."
+              ],
+              "correct_index": 1,
+              "evidence_quote": "They find bottles, food boxes and an old shoe.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-17-q6",
+              "source_question_id": "recall-a1plus-17-q6",
+              "operation": "simple main message",
+              "type": "multiple_choice",
+              "question": "Which statement best summarises “Twenty minutes for the beach”?",
+              "options": [
+                "A short daily action encourages neighbours to care for a beach.",
+                "Two young musicians make the market feel welcoming.",
+                "A school class grows food in a small garden."
+              ],
+              "correct_index": 0,
+              "evidence_quote": "He does not try to clean the whole beach alone.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            }
+          ],
+          "source_reference": {
+            "requested_seed_record_id": "test-english-a1-20",
+            "record_id": "test-english-a1-20",
+            "source": "Test-English",
+            "source_level": "A1",
+            "source_title": "My next summer holiday plan",
+            "source_format": "CEFR reading test",
+            "observed_question_model": "Multiple matching: 8 questions linking people to details.",
+            "alignment_note": "Original Dallas reading shares the bank's level/format approach; it does not reproduce source wording. Candidate theme: environment."
+          },
+          "modern_context_source": null,
+          "journalism_sources": [],
+          "sentence_metrics": {
+            "count": 7,
+            "average_words": 9.4,
+            "longest_words": 13
+          },
+          "language_control": {
+            "grammar_features": [
+              "present simple",
+              "past simple in familiar events",
+              "there is / there are",
+              "basic time and place phrases"
+            ],
+            "vocabulary_evidence": [],
+            "vocabulary_evidence_minimum": 0,
+            "controlled_topic_terms": [],
+            "level_limits": {
+              "words": [
+                55,
+                100
+              ],
+              "averageSentence": null,
+              "longestSentence": null
+            },
+            "game_level_word_range": [
+              55,
+              100
+            ]
+          },
+          "quality_audit": {
+            "word_count_in_range": true,
+            "exactly_six_questions": true,
+            "option_count_matches_level": true,
+            "evidence_is_verbatim": true,
+            "all_claim_types_present": true,
+            "source_bank_record_resolved": true,
+            "journalism_sources_present_for_upper_level": true,
+            "original_candidate_not_ingested": true
+          },
+          "catalog_origin": "massive candidate addition",
+          "review_status": "pending_user_approval_not_playable"
+        }
+      ]
+    },
+    {
+      "block": 2,
+      "progression_units": [
+        4,
+        5,
+        6
+      ],
+      "sets": [
+        {
+          "set_id": "browser-level-pilot-a1plus-s02",
+          "source_set_id": "recall-level-pilot-a1plus-s02",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "lingua-reading-my-day"
+          ],
+          "title": "Sam's school morning",
+          "format": "routine",
+          "target_reading_level": "A1",
+          "reading": "Sam gets up at seven every school day. He has bread and fruit for breakfast. At half past seven, he walks to the bus stop. The school bus comes at eight. Sam sits with his friend Leo. Classes start at nine. Sam has lunch at school. He usually plays football after class, but on Friday he goes to music club. He gets home at five.",
+          "reading_word_count": 65,
+          "source_reported_word_count": 65,
+          "reading_paragraphs": [
+            "Sam gets up at seven every school day. He has bread and fruit for breakfast. At half past seven, he walks to the bus stop. The school bus comes at eight. Sam sits with his friend Leo. Classes start at nine. Sam has lunch at school. He usually plays football after class, but on Friday he goes to music club. He gets home at five."
+          ],
+          "questions": [
+            {
+              "question_id": "q01",
+              "source_question_id": "q01",
+              "operation": "time",
+              "type": "multiple_choice",
+              "question": "When does Sam get up in “Sam's school morning”?",
+              "options": [
+                "At seven",
+                "At eight",
+                "At nine"
+              ],
+              "correct_index": 0,
+              "evidence_quote": "Sam gets up at seven every school day.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete; the evidence is limited to one sentence.",
+              "distractor_rationale": "Wrong person, place, time, object, or action from the same familiar situation."
+            },
+            {
+              "question_id": "q02",
+              "source_question_id": "q02",
+              "operation": "explicit detail",
+              "type": "multiple_choice",
+              "question": "What does Sam eat for breakfast in “Sam's school morning”?",
+              "options": [
+                "Eggs and rice",
+                "Milk and cake",
+                "Bread and fruit"
+              ],
+              "correct_index": 2,
+              "evidence_quote": "He has bread and fruit for breakfast.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete; the evidence is limited to one sentence.",
+              "distractor_rationale": "Wrong person, place, time, object, or action from the same familiar situation."
+            },
+            {
+              "question_id": "q03",
+              "source_question_id": "q03",
+              "operation": "place",
+              "type": "multiple_choice",
+              "question": "Where does Sam go at half past seven in “Sam's school morning”?",
+              "options": [
+                "The football field",
+                "The bus stop",
+                "The music club"
+              ],
+              "correct_index": 1,
+              "evidence_quote": "At half past seven, he walks to the bus stop.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete; the evidence is limited to one sentence.",
+              "distractor_rationale": "Wrong person, place, time, object, or action from the same familiar situation."
+            },
+            {
+              "question_id": "q04",
+              "source_question_id": "q04",
+              "operation": "person",
+              "type": "multiple_choice",
+              "question": "Who sits with Sam on the bus in “Sam's school morning”?",
+              "options": [
+                "His friend Leo",
+                "His brother",
+                "His teacher"
+              ],
+              "correct_index": 0,
+              "evidence_quote": "Sam sits with his friend Leo.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete; the evidence is limited to one sentence.",
+              "distractor_rationale": "Wrong person, place, time, object, or action from the same familiar situation."
+            },
+            {
+              "question_id": "q05",
+              "source_question_id": "q05",
+              "operation": "simple action",
+              "type": "multiple_choice",
+              "question": "What does Sam do on Friday after class in “Sam's school morning”?",
+              "options": [
+                "He goes straight home.",
+                "He plays basketball.",
+                "He goes to music club."
+              ],
+              "correct_index": 2,
+              "evidence_quote": "He usually plays football after class, but on Friday he goes to music club.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete; the evidence is limited to one sentence.",
+              "distractor_rationale": "Wrong person, place, time, object, or action from the same familiar situation."
+            },
+            {
+              "question_id": "q06",
+              "source_question_id": "q06",
+              "operation": "simple main message",
+              "type": "multiple_choice",
+              "question": "What is the reading mainly about in “Sam's school morning”?",
+              "options": [
+                "Sam's family",
+                "Sam's school day",
+                "Sam's weekend"
+              ],
+              "correct_index": 1,
+              "evidence_quote": "Sam gets up at seven every school day.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete; the evidence is limited to one sentence.",
+              "distractor_rationale": "Wrong person, place, time, object, or action from the same familiar situation."
+            }
+          ],
+          "source_reference": {
+            "record_id": "lingua-reading-my-day",
+            "source": "Lingua.com",
+            "source_level": "A1",
+            "source_title": "My day",
+            "source_format": "short reading",
+            "observed_question_model": "4–5 direct multiple-choice comprehension questions",
+            "alignment_note": "A familiar daily routine using times and present-simple actions."
+          },
+          "modern_context_source": null,
+          "journalism_sources": [],
+          "lexical_focus": [],
+          "sentence_metrics": {
+            "count": 9,
+            "average_words": 7.2,
+            "longest_words": 14
+          },
+          "language_control": {
+            "grammar_features": [
+              "present simple",
+              "present simple questions",
+              "adverbs of frequency",
+              "prepositions of time"
+            ],
+            "cumulative_allowed_grammar": [
+              "present simple be: singular",
+              "yes/no questions with be: singular",
+              "present simple be: plural",
+              "questions with be: plural",
+              "question words with be",
+              "this, that, these and those",
+              "possessive adjectives",
+              "possessive 's",
+              "present simple",
+              "present simple questions",
+              "adverbs of frequency",
+              "like, love and don't like + -ing",
+              "prepositions of time",
+              "countable and uncountable nouns",
+              "how much and how many"
+            ],
+            "vocabulary_evidence": [
+              "breakfast",
+              "school",
+              "bus",
+              "lunch",
+              "home",
+              "seven",
+              "music"
+            ],
+            "vocabulary_evidence_minimum": 5,
+            "controlled_topic_terms": [],
+            "level_limits": {
+              "words": [
+                55,
+                100
+              ],
+              "averageSentence": 11,
+              "longestSentence": 15
+            },
+            "game_level_word_range": [
+              55,
+              100
+            ]
+          },
+          "quality_audit": {
+            "exact_target_mapping": true,
+            "word_count_in_range": true,
+            "game_level_word_count_in_range": true,
+            "average_sentence_in_range": true,
+            "longest_sentence_in_range": true,
+            "grammar_features_allowed_by_block": true,
+            "vocabulary_evidence_present": true,
+            "controlled_topic_term_budget": true,
+            "six_questions": true,
+            "operation_balance": true,
+            "correct_option_count": true,
+            "unique_options": true,
+            "exact_evidence_present": true,
+            "answer_index_valid": true,
+            "source_theme_explained": true,
+            "original_text_confirmed": true
+          },
+          "catalog_origin": "approved pilot",
+          "review_status": "pending_user_approval_not_playable"
+        },
+        {
+          "set_id": "browser-a1plus-massive-07",
+          "source_set_id": "recall-a1plus-massive-07",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "lingua-reading-my-day"
+          ],
+          "title": "Mina's first library card",
+          "format": "profile",
+          "target_reading_level": "A1",
+          "reading": "Mina is eleven and loves stories about animals. On Tuesday afternoon, she visits River Library with her father. The librarian gives Mina her first library card and shows her the children's room.\n\nMina chooses a book about a young elephant. She can keep it for two weeks. Before they leave, her father writes the return date on the kitchen calendar. Mina reads the first page on the bus home.",
+          "reading_word_count": 69,
+          "source_reported_word_count": 69,
+          "reading_paragraphs": [
+            "Mina is eleven and loves stories about animals. On Tuesday afternoon, she visits River Library with her father. The librarian gives Mina her first library card and shows her the children's room.",
+            "Mina chooses a book about a young elephant. She can keep it for two weeks. Before they leave, her father writes the return date on the kitchen calendar. Mina reads the first page on the bus home."
+          ],
+          "questions": [
+            {
+              "question_id": "browser-a1plus-07-q1",
+              "source_question_id": "recall-a1plus-07-q1",
+              "operation": "explicit detail",
+              "type": "multiple_choice",
+              "question": "What does “Mina's first library card” state about education?",
+              "options": [
+                "They sing in English and Spanish.",
+                "She chooses a book about a young elephant.",
+                "The students pick six tomatoes."
+              ],
+              "correct_index": 1,
+              "evidence_quote": "Mina chooses a book about a young elephant.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-07-q2",
+              "source_question_id": "recall-a1plus-07-q2",
+              "operation": "person",
+              "type": "multiple_choice",
+              "question": "Who takes part in the events of “Mina's first library card”?",
+              "options": [
+                "Mina",
+                "Ms Chen's class",
+                "The writer and the writer's mother"
+              ],
+              "correct_index": 0,
+              "evidence_quote": "Mina is eleven and loves stories about animals.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-07-q3",
+              "source_question_id": "recall-a1plus-07-q3",
+              "operation": "place",
+              "type": "multiple_choice",
+              "question": "Where do the events in “Mina's first library card” happen?",
+              "options": [
+                "Pine Street",
+                "Blue Bay",
+                "River Library"
+              ],
+              "correct_index": 2,
+              "evidence_quote": "On Tuesday afternoon, she visits River Library with her father.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-07-q4",
+              "source_question_id": "recall-a1plus-07-q4",
+              "operation": "time",
+              "type": "multiple_choice",
+              "question": "Which time is given in “Mina's first library card”?",
+              "options": [
+                "At seven thirty every weekday",
+                "On Tuesday afternoon",
+                "Today at three o'clock"
+              ],
+              "correct_index": 1,
+              "evidence_quote": "On Tuesday afternoon, she visits River Library with her father.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-07-q5",
+              "source_question_id": "recall-a1plus-07-q5",
+              "operation": "simple action",
+              "type": "multiple_choice",
+              "question": "What takes place in “Mina's first library card”?",
+              "options": [
+                "She gets a library card and borrows a book.",
+                "Students make animals from reused materials.",
+                "She helps make bread before college."
+              ],
+              "correct_index": 0,
+              "evidence_quote": "The librarian gives Mina her first library card and shows her the children's room.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-07-q6",
+              "source_question_id": "recall-a1plus-07-q6",
+              "operation": "simple main message",
+              "type": "multiple_choice",
+              "question": "What is “Mina's first library card” mainly about?",
+              "options": [
+                "A student works early in a family bakery.",
+                "A sports club helps children get equipment for free.",
+                "A girl visits a library and borrows her first book."
+              ],
+              "correct_index": 2,
+              "evidence_quote": "Mina reads the first page on the bus home.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            }
+          ],
+          "source_reference": {
+            "requested_seed_record_id": "lingua-reading-my-day",
+            "record_id": "lingua-reading-my-day",
+            "source": "Lingua.com",
+            "source_level": "A1",
+            "source_title": "My day",
+            "source_format": "short reading",
+            "observed_question_model": "4–5 direct multiple-choice comprehension questions",
+            "alignment_note": "Original Dallas reading shares the bank's level/format approach; it does not reproduce source wording. Candidate theme: education."
+          },
+          "modern_context_source": null,
+          "journalism_sources": [],
+          "sentence_metrics": {
+            "count": 7,
+            "average_words": 9.9,
+            "longest_words": 14
+          },
+          "language_control": {
+            "grammar_features": [
+              "present simple",
+              "past simple in familiar events",
+              "there is / there are",
+              "basic time and place phrases"
+            ],
+            "vocabulary_evidence": [],
+            "vocabulary_evidence_minimum": 0,
+            "controlled_topic_terms": [],
+            "level_limits": {
+              "words": [
+                55,
+                100
+              ],
+              "averageSentence": null,
+              "longestSentence": null
+            },
+            "game_level_word_range": [
+              55,
+              100
+            ]
+          },
+          "quality_audit": {
+            "word_count_in_range": true,
+            "exactly_six_questions": true,
+            "option_count_matches_level": true,
+            "evidence_is_verbatim": true,
+            "all_claim_types_present": true,
+            "source_bank_record_resolved": true,
+            "journalism_sources_present_for_upper_level": true,
+            "original_candidate_not_ingested": true
+          },
+          "catalog_origin": "massive candidate addition",
+          "review_status": "pending_user_approval_not_playable"
+        },
+        {
+          "set_id": "browser-a1plus-massive-10",
+          "source_set_id": "recall-a1plus-massive-10",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "test-english-a1-23"
+          ],
+          "title": "Pico comes home",
+          "format": "message",
+          "target_reading_level": "A1",
+          "reading": "Our small brown dog, Pico, was not in the garden this morning. My mother and I walked around Pine Street and called his name. We also put a photo in the bakery window.\n\nAt four o'clock, Mr Aziz from the post office phoned us. Pico was under a bench outside his shop. He was wet and hungry, but he was safe. We took him home in a yellow blanket.",
+          "reading_word_count": 69,
+          "source_reported_word_count": 69,
+          "reading_paragraphs": [
+            "Our small brown dog, Pico, was not in the garden this morning. My mother and I walked around Pine Street and called his name. We also put a photo in the bakery window.",
+            "At four o'clock, Mr Aziz from the post office phoned us. Pico was under a bench outside his shop. He was wet and hungry, but he was safe. We took him home in a yellow blanket."
+          ],
+          "questions": [
+            {
+              "question_id": "browser-a1plus-10-q1",
+              "source_question_id": "recall-a1plus-10-q1",
+              "operation": "explicit detail",
+              "type": "multiple_choice",
+              "question": "What does “Pico comes home” state about community?",
+              "options": [
+                "The ferry trip takes twenty minutes.",
+                "Pico is a small brown dog.",
+                "The winning animal is a blue whale."
+              ],
+              "correct_index": 1,
+              "evidence_quote": "Our small brown dog, Pico, was not in the garden this morning.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-10-q2",
+              "source_question_id": "recall-a1plus-10-q2",
+              "operation": "person",
+              "type": "multiple_choice",
+              "question": "Who takes part in the events of “Pico comes home”?",
+              "options": [
+                "The writer and the writer's mother",
+                "Sara and Jun",
+                "Lena"
+              ],
+              "correct_index": 0,
+              "evidence_quote": "My mother and I walked around Pine Street and called his name.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-10-q3",
+              "source_question_id": "recall-a1plus-10-q3",
+              "operation": "place",
+              "type": "multiple_choice",
+              "question": "Where do the events in “Pico comes home” happen?",
+              "options": [
+                "A bakery near the station",
+                "Beside the changing room",
+                "Pine Street"
+              ],
+              "correct_index": 2,
+              "evidence_quote": "My mother and I walked around Pine Street and called his name.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-10-q4",
+              "source_question_id": "recall-a1plus-10-q4",
+              "operation": "time",
+              "type": "multiple_choice",
+              "question": "Which time is given in “Pico comes home”?",
+              "options": [
+                "On Wednesday evenings",
+                "This morning",
+                "Before class each morning"
+              ],
+              "correct_index": 1,
+              "evidence_quote": "Our small brown dog, Pico, was not in the garden this morning.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-10-q5",
+              "source_question_id": "recall-a1plus-10-q5",
+              "operation": "simple action",
+              "type": "multiple_choice",
+              "question": "What takes place in “Pico comes home”?",
+              "options": [
+                "They search for their missing dog.",
+                "They record information from a weather station.",
+                "The family shares dinner on a video call."
+              ],
+              "correct_index": 0,
+              "evidence_quote": "My mother and I walked around Pine Street and called his name.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-10-q6",
+              "source_question_id": "recall-a1plus-10-q6",
+              "operation": "simple main message",
+              "type": "multiple_choice",
+              "question": "What is “Pico comes home” mainly about?",
+              "options": [
+                "Technology helps a family feel close across two countries.",
+                "A short daily action encourages neighbours to care for a beach.",
+                "A family finds its missing dog with a neighbour's help."
+              ],
+              "correct_index": 2,
+              "evidence_quote": "Pico was under a bench outside his shop.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            }
+          ],
+          "source_reference": {
+            "requested_seed_record_id": "test-english-a1-23",
+            "record_id": "test-english-a1-23",
+            "source": "Test-English",
+            "source_level": "A1",
+            "source_title": "My neighborhood",
+            "source_format": "CEFR reading test",
+            "observed_question_model": "Multiple matching: 8 questions linking people to details.",
+            "alignment_note": "Original Dallas reading shares the bank's level/format approach; it does not reproduce source wording. Candidate theme: community."
+          },
+          "modern_context_source": null,
+          "journalism_sources": [],
+          "sentence_metrics": {
+            "count": 7,
+            "average_words": 9.9,
+            "longest_words": 12
+          },
+          "language_control": {
+            "grammar_features": [
+              "present simple",
+              "past simple in familiar events",
+              "there is / there are",
+              "basic time and place phrases"
+            ],
+            "vocabulary_evidence": [],
+            "vocabulary_evidence_minimum": 0,
+            "controlled_topic_terms": [],
+            "level_limits": {
+              "words": [
+                55,
+                100
+              ],
+              "averageSentence": null,
+              "longestSentence": null
+            },
+            "game_level_word_range": [
+              55,
+              100
+            ]
+          },
+          "quality_audit": {
+            "word_count_in_range": true,
+            "exactly_six_questions": true,
+            "option_count_matches_level": true,
+            "evidence_is_verbatim": true,
+            "all_claim_types_present": true,
+            "source_bank_record_resolved": true,
+            "journalism_sources_present_for_upper_level": true,
+            "original_candidate_not_ingested": true
+          },
+          "catalog_origin": "massive candidate addition",
+          "review_status": "pending_user_approval_not_playable"
+        },
+        {
+          "set_id": "browser-a1plus-massive-14",
+          "source_set_id": "recall-a1plus-massive-14",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "test-english-a1-17"
+          ],
+          "title": "Boots for every player",
+          "format": "club notice",
+          "target_reading_level": "A1",
+          "reading": "West Football Club has a new box for used football boots. Players can leave clean boots that are too small for them. Other children can take a pair for free.\n\nThe box is beside the changing room and opens on Wednesday evenings. Coach Eva checks every pair before it goes inside. Last week, twelve children found boots. The club also needs small bags and clean sports shirts.",
+          "reading_word_count": 67,
+          "source_reported_word_count": 67,
+          "reading_paragraphs": [
+            "West Football Club has a new box for used football boots. Players can leave clean boots that are too small for them. Other children can take a pair for free.",
+            "The box is beside the changing room and opens on Wednesday evenings. Coach Eva checks every pair before it goes inside. Last week, twelve children found boots. The club also needs small bags and clean sports shirts."
+          ],
+          "questions": [
+            {
+              "question_id": "browser-a1plus-14-q1",
+              "source_question_id": "recall-a1plus-14-q1",
+              "operation": "explicit detail",
+              "type": "multiple_choice",
+              "question": "Which fact is supported in “Boots for every player”?",
+              "options": [
+                "Thursday is the wettest day.",
+                "Both homes cooked the same soup.",
+                "Twelve children found boots last week."
+              ],
+              "correct_index": 2,
+              "evidence_quote": "Last week, twelve children found boots.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-14-q2",
+              "source_question_id": "recall-a1plus-14-q2",
+              "operation": "person",
+              "type": "multiple_choice",
+              "question": "Who is central to “Boots for every player”?",
+              "options": [
+                "The writer's family and grandmother",
+                "Coach Eva and the club players",
+                "Luis and three neighbours"
+              ],
+              "correct_index": 1,
+              "evidence_quote": "Coach Eva checks every pair before it goes inside.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-14-q3",
+              "source_question_id": "recall-a1plus-14-q3",
+              "operation": "place",
+              "type": "multiple_choice",
+              "question": "Which place is connected with “Boots for every player”?",
+              "options": [
+                "Beside the changing room",
+                "Sun Beach",
+                "The number 8 bus stop on Lake Road"
+              ],
+              "correct_index": 0,
+              "evidence_quote": "The box is beside the changing room and opens on Wednesday evenings.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-14-q4",
+              "source_question_id": "recall-a1plus-14-q4",
+              "operation": "time",
+              "type": "multiple_choice",
+              "question": "When does the reading say the action occurs in “Boots for every player”?",
+              "options": [
+                "Every Sunday afternoon",
+                "At six on Saturday evening",
+                "On Wednesday evenings"
+              ],
+              "correct_index": 2,
+              "evidence_quote": "The box is beside the changing room and opens on Wednesday evenings.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-14-q5",
+              "source_question_id": "recall-a1plus-14-q5",
+              "operation": "simple action",
+              "type": "multiple_choice",
+              "question": "What do the people in “Boots for every player” do?",
+              "options": [
+                "Families carry lanterns from the museum to the bridge.",
+                "The club shares used football boots.",
+                "She teaches visitors a card game."
+              ],
+              "correct_index": 1,
+              "evidence_quote": "Players can leave clean boots that are too small for them.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-14-q6",
+              "source_question_id": "recall-a1plus-14-q6",
+              "operation": "simple main message",
+              "type": "multiple_choice",
+              "question": "Which statement best summarises “Boots for every player”?",
+              "options": [
+                "A sports club helps children get equipment for free.",
+                "A phone-free game table helps strangers speak together.",
+                "Two children repair a kite and enjoy flying it."
+              ],
+              "correct_index": 0,
+              "evidence_quote": "Other children can take a pair for free.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            }
+          ],
+          "source_reference": {
+            "requested_seed_record_id": "test-english-a1-17",
+            "record_id": "test-english-a1-17",
+            "source": "Test-English",
+            "source_level": "A1",
+            "source_title": "Online shopping",
+            "source_format": "CEFR reading test",
+            "observed_question_model": "Multiple matching: 8 questions linking people to details.",
+            "alignment_note": "Original Dallas reading shares the bank's level/format approach; it does not reproduce source wording. Candidate theme: community."
+          },
+          "modern_context_source": null,
+          "journalism_sources": [],
+          "sentence_metrics": {
+            "count": 7,
+            "average_words": 9.6,
+            "longest_words": 12
+          },
+          "language_control": {
+            "grammar_features": [
+              "present simple",
+              "past simple in familiar events",
+              "there is / there are",
+              "basic time and place phrases"
+            ],
+            "vocabulary_evidence": [],
+            "vocabulary_evidence_minimum": 0,
+            "controlled_topic_terms": [],
+            "level_limits": {
+              "words": [
+                55,
+                100
+              ],
+              "averageSentence": null,
+              "longestSentence": null
+            },
+            "game_level_word_range": [
+              55,
+              100
+            ]
+          },
+          "quality_audit": {
+            "word_count_in_range": true,
+            "exactly_six_questions": true,
+            "option_count_matches_level": true,
+            "evidence_is_verbatim": true,
+            "all_claim_types_present": true,
+            "source_bank_record_resolved": true,
+            "journalism_sources_present_for_upper_level": true,
+            "original_candidate_not_ingested": true
+          },
+          "catalog_origin": "massive candidate addition",
+          "review_status": "pending_user_approval_not_playable"
+        },
+        {
+          "set_id": "browser-a1plus-massive-18",
+          "source_set_id": "recall-a1plus-massive-18",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "test-english-a1-23"
+          ],
+          "title": "Books at the bus stop",
+          "format": "local news item",
+          "target_reading_level": "A1",
+          "reading": "There is a new book box at the number 8 bus stop on Lake Road. People can take one book and leave another. The box has a roof, so the books stay dry.\n\nAmir and Jo check it every Sunday afternoon. They remove damaged books and put children's books on the lower shelf. The most popular book this month is a story about space. No library card is needed.",
+          "reading_word_count": 69,
+          "source_reported_word_count": 69,
+          "reading_paragraphs": [
+            "There is a new book box at the number 8 bus stop on Lake Road. People can take one book and leave another. The box has a roof, so the books stay dry.",
+            "Amir and Jo check it every Sunday afternoon. They remove damaged books and put children's books on the lower shelf. The most popular book this month is a story about space. No library card is needed."
+          ],
+          "questions": [
+            {
+              "question_id": "browser-a1plus-18-q1",
+              "source_question_id": "recall-a1plus-18-q1",
+              "operation": "explicit detail",
+              "type": "multiple_choice",
+              "question": "Which reported detail about education is accurate in “Books at the bus stop”?",
+              "options": [
+                "The most popular book is a story about space.",
+                "The lanterns are green and gold.",
+                "Phones go into a small wooden box."
+              ],
+              "correct_index": 0,
+              "evidence_quote": "The most popular book this month is a story about space.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-18-q2",
+              "source_question_id": "recall-a1plus-18-q2",
+              "operation": "person",
+              "type": "multiple_choice",
+              "question": "Which person is named in “Books at the bus stop”?",
+              "options": [
+                "Maya",
+                "Nora and Leo",
+                "Amir and Jo"
+              ],
+              "correct_index": 2,
+              "evidence_quote": "Amir and Jo check it every Sunday afternoon.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-18-q3",
+              "source_question_id": "recall-a1plus-18-q3",
+              "operation": "place",
+              "type": "multiple_choice",
+              "question": "Where is the action in “Books at the bus stop” set?",
+              "options": [
+                "Green Park",
+                "The number 8 bus stop on Lake Road",
+                "River Library"
+              ],
+              "correct_index": 1,
+              "evidence_quote": "There is a new book box at the number 8 bus stop on Lake Road.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-18-q4",
+              "source_question_id": "recall-a1plus-18-q4",
+              "operation": "time",
+              "type": "multiple_choice",
+              "question": "When does the event in “Books at the bus stop” happen?",
+              "options": [
+                "Every Sunday afternoon",
+                "Every Saturday morning",
+                "On Friday after lunch"
+              ],
+              "correct_index": 0,
+              "evidence_quote": "Amir and Jo check it every Sunday afternoon.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-18-q5",
+              "source_question_id": "recall-a1plus-18-q5",
+              "operation": "simple action",
+              "type": "multiple_choice",
+              "question": "Which action happens in “Books at the bus stop”?",
+              "options": [
+                "They play music for people at the market.",
+                "They grow vegetables and care for the plants.",
+                "They care for a free book-exchange box."
+              ],
+              "correct_index": 2,
+              "evidence_quote": "They remove damaged books and put children's books on the lower shelf.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-18-q6",
+              "source_question_id": "recall-a1plus-18-q6",
+              "operation": "simple main message",
+              "type": "multiple_choice",
+              "question": "What is the central message of “Books at the bus stop”?",
+              "options": [
+                "A school class grows food in a small garden.",
+                "A bus stop gives neighbours an easy way to share books.",
+                "A family finds its missing dog with a neighbour's help."
+              ],
+              "correct_index": 1,
+              "evidence_quote": "People can take one book and leave another.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            }
+          ],
+          "source_reference": {
+            "requested_seed_record_id": "test-english-a1-23",
+            "record_id": "test-english-a1-23",
+            "source": "Test-English",
+            "source_level": "A1",
+            "source_title": "My neighborhood",
+            "source_format": "CEFR reading test",
+            "observed_question_model": "Multiple matching: 8 questions linking people to details.",
+            "alignment_note": "Original Dallas reading shares the bank's level/format approach; it does not reproduce source wording. Candidate theme: education."
+          },
+          "modern_context_source": null,
+          "journalism_sources": [],
+          "sentence_metrics": {
+            "count": 7,
+            "average_words": 9.9,
+            "longest_words": 15
+          },
+          "language_control": {
+            "grammar_features": [
+              "present simple",
+              "past simple in familiar events",
+              "there is / there are",
+              "basic time and place phrases"
+            ],
+            "vocabulary_evidence": [],
+            "vocabulary_evidence_minimum": 0,
+            "controlled_topic_terms": [],
+            "level_limits": {
+              "words": [
+                55,
+                100
+              ],
+              "averageSentence": null,
+              "longestSentence": null
+            },
+            "game_level_word_range": [
+              55,
+              100
+            ]
+          },
+          "quality_audit": {
+            "word_count_in_range": true,
+            "exactly_six_questions": true,
+            "option_count_matches_level": true,
+            "evidence_is_verbatim": true,
+            "all_claim_types_present": true,
+            "source_bank_record_resolved": true,
+            "journalism_sources_present_for_upper_level": true,
+            "original_candidate_not_ingested": true
+          },
+          "catalog_origin": "massive candidate addition",
+          "review_status": "pending_user_approval_not_playable"
+        }
+      ]
+    },
+    {
+      "block": 3,
+      "progression_units": [
+        7,
+        8,
+        9
+      ],
+      "sets": [
+        {
+          "set_id": "browser-level-pilot-a1plus-s03",
+          "source_set_id": "recall-level-pilot-a1plus-s03",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "test-english-a1-29"
+          ],
+          "title": "The animal room",
+          "format": "description",
+          "target_reading_level": "A1",
+          "reading": "There is a small animal room at Hill School. There are two white rabbits, six fish and one green bird. The rabbits can jump, but they cannot leave their box. The bird can sing. It is very loud in the morning. The fish are quiet. Students can give them food and clean water. The room is open at lunch time.",
+          "reading_word_count": 60,
+          "source_reported_word_count": 60,
+          "reading_paragraphs": [
+            "There is a small animal room at Hill School. There are two white rabbits, six fish and one green bird. The rabbits can jump, but they cannot leave their box. The bird can sing. It is very loud in the morning. The fish are quiet. Students can give them food and clean water. The room is open at lunch time."
+          ],
+          "questions": [
+            {
+              "question_id": "q01",
+              "source_question_id": "q01",
+              "operation": "place",
+              "type": "multiple_choice",
+              "question": "Where is the animal room in “The animal room”?",
+              "options": [
+                "At Hill School",
+                "At the city park",
+                "At a pet shop"
+              ],
+              "correct_index": 0,
+              "evidence_quote": "There is a small animal room at Hill School.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete; the evidence is limited to one sentence.",
+              "distractor_rationale": "Wrong person, place, time, object, or action from the same familiar situation."
+            },
+            {
+              "question_id": "q02",
+              "source_question_id": "q02",
+              "operation": "explicit detail",
+              "type": "multiple_choice",
+              "question": "How many rabbits are there in “The animal room”?",
+              "options": [
+                "One",
+                "Six",
+                "Two"
+              ],
+              "correct_index": 2,
+              "evidence_quote": "There are two white rabbits, six fish and one green bird.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete; the evidence is limited to one sentence.",
+              "distractor_rationale": "Wrong person, place, time, object, or action from the same familiar situation."
+            },
+            {
+              "question_id": "q03",
+              "source_question_id": "q03",
+              "operation": "simple action",
+              "type": "multiple_choice",
+              "question": "What can the bird do in “The animal room”?",
+              "options": [
+                "It can swim.",
+                "It can sing.",
+                "It can jump."
+              ],
+              "correct_index": 1,
+              "evidence_quote": "The bird can sing.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete; the evidence is limited to one sentence.",
+              "distractor_rationale": "Wrong person, place, time, object, or action from the same familiar situation."
+            },
+            {
+              "question_id": "q04",
+              "source_question_id": "q04",
+              "operation": "time",
+              "type": "multiple_choice",
+              "question": "When is the bird loud in “The animal room”?",
+              "options": [
+                "In the morning",
+                "At lunch time",
+                "At night"
+              ],
+              "correct_index": 0,
+              "evidence_quote": "It is very loud in the morning.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete; the evidence is limited to one sentence.",
+              "distractor_rationale": "Wrong person, place, time, object, or action from the same familiar situation."
+            },
+            {
+              "question_id": "q05",
+              "source_question_id": "q05",
+              "operation": "person",
+              "type": "multiple_choice",
+              "question": "Who can give the animals food in “The animal room”?",
+              "options": [
+                "Parents",
+                "Drivers",
+                "Students"
+              ],
+              "correct_index": 2,
+              "evidence_quote": "Students can give them food and clean water.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete; the evidence is limited to one sentence.",
+              "distractor_rationale": "Wrong person, place, time, object, or action from the same familiar situation."
+            },
+            {
+              "question_id": "q06",
+              "source_question_id": "q06",
+              "operation": "simple main message",
+              "type": "multiple_choice",
+              "question": "What does the reading describe in “The animal room”?",
+              "options": [
+                "A lesson about plants",
+                "A room with school animals",
+                "A trip to a farm"
+              ],
+              "correct_index": 1,
+              "evidence_quote": "There is a small animal room at Hill School.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete; the evidence is limited to one sentence.",
+              "distractor_rationale": "Wrong person, place, time, object, or action from the same familiar situation."
+            }
+          ],
+          "source_reference": {
+            "record_id": "test-english-a1-29",
+            "source": "Test-English",
+            "source_level": "A1",
+            "source_title": "What do you do with your free time?",
+            "source_format": "CEFR reading test",
+            "observed_question_model": "Multiple matching: 8 questions linking people to details.",
+            "alignment_note": "A simple description of a school room where children care for animals."
+          },
+          "modern_context_source": null,
+          "journalism_sources": [],
+          "lexical_focus": [],
+          "sentence_metrics": {
+            "count": 8,
+            "average_words": 7.5,
+            "longest_words": 11
+          },
+          "language_control": {
+            "grammar_features": [
+              "there is and there are",
+              "can and can't for ability",
+              "adjectives",
+              "adjective position"
+            ],
+            "cumulative_allowed_grammar": [
+              "present simple be: singular",
+              "yes/no questions with be: singular",
+              "present simple be: plural",
+              "questions with be: plural",
+              "question words with be",
+              "this, that, these and those",
+              "possessive adjectives",
+              "possessive 's",
+              "present simple",
+              "present simple questions",
+              "adverbs of frequency",
+              "like, love and don't like + -ing",
+              "prepositions of time",
+              "countable and uncountable nouns",
+              "how much and how many",
+              "yes/no and open questions",
+              "adjectives",
+              "can and can't for ability",
+              "adjective position",
+              "there is and there are",
+              "object pronouns"
+            ],
+            "vocabulary_evidence": [
+              "animal",
+              "rabbit",
+              "fish",
+              "bird",
+              "room",
+              "small",
+              "white",
+              "water"
+            ],
+            "vocabulary_evidence_minimum": 5,
+            "controlled_topic_terms": [
+              "rabbit"
+            ],
+            "level_limits": {
+              "words": [
+                55,
+                100
+              ],
+              "averageSentence": 11,
+              "longestSentence": 15
+            },
+            "game_level_word_range": [
+              55,
+              100
+            ]
+          },
+          "quality_audit": {
+            "exact_target_mapping": true,
+            "word_count_in_range": true,
+            "game_level_word_count_in_range": true,
+            "average_sentence_in_range": true,
+            "longest_sentence_in_range": true,
+            "grammar_features_allowed_by_block": true,
+            "vocabulary_evidence_present": true,
+            "controlled_topic_term_budget": true,
+            "six_questions": true,
+            "operation_balance": true,
+            "correct_option_count": true,
+            "unique_options": true,
+            "exact_evidence_present": true,
+            "answer_index_valid": true,
+            "source_theme_explained": true,
+            "original_text_confirmed": true
+          },
+          "catalog_origin": "approved pilot",
+          "review_status": "pending_user_approval_not_playable"
+        },
+        {
+          "set_id": "browser-a1plus-massive-08",
+          "source_set_id": "recall-a1plus-massive-08",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "test-english-a1-12"
+          ],
+          "title": "Music at the morning market",
+          "format": "community notice",
+          "target_reading_level": "A1",
+          "reading": "Every Saturday, Tomás plays his guitar at Central Market. He stands beside the fruit shop from nine until ten. His sister Elena sings with him. They know songs in English and Spanish.\n\nPeople stop for a few minutes and some children dance. The musicians do not ask for money. They play because the market is busy and they want the morning to feel friendly.",
+          "reading_word_count": 64,
+          "source_reported_word_count": 64,
+          "reading_paragraphs": [
+            "Every Saturday, Tomás plays his guitar at Central Market. He stands beside the fruit shop from nine until ten. His sister Elena sings with him. They know songs in English and Spanish.",
+            "People stop for a few minutes and some children dance. The musicians do not ask for money. They play because the market is busy and they want the morning to feel friendly."
+          ],
+          "questions": [
+            {
+              "question_id": "browser-a1plus-08-q1",
+              "source_question_id": "recall-a1plus-08-q1",
+              "operation": "explicit detail",
+              "type": "multiple_choice",
+              "question": "Which fact is supported in “Music at the morning market”?",
+              "options": [
+                "The students pick six tomatoes.",
+                "Pico is a small brown dog.",
+                "They sing in English and Spanish."
+              ],
+              "correct_index": 2,
+              "evidence_quote": "They know songs in English and Spanish.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-08-q2",
+              "source_question_id": "recall-a1plus-08-q2",
+              "operation": "person",
+              "type": "multiple_choice",
+              "question": "Who is central to “Music at the morning market”?",
+              "options": [
+                "The writer and the writer's mother",
+                "Tomás and Elena",
+                "Kai"
+              ],
+              "correct_index": 1,
+              "evidence_quote": "His sister Elena sings with him.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-08-q3",
+              "source_question_id": "recall-a1plus-08-q3",
+              "operation": "place",
+              "type": "multiple_choice",
+              "question": "Which place is connected with “Music at the morning market”?",
+              "options": [
+                "Central Market",
+                "Blue Bay",
+                "The sports hall at Hill School"
+              ],
+              "correct_index": 0,
+              "evidence_quote": "Every Saturday, Tomás plays his guitar at Central Market.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-08-q4",
+              "source_question_id": "recall-a1plus-08-q4",
+              "operation": "time",
+              "type": "multiple_choice",
+              "question": "When does the reading say the action occurs in “Music at the morning market”?",
+              "options": [
+                "Today at three o'clock",
+                "At five o'clock in the morning",
+                "Every Saturday morning"
+              ],
+              "correct_index": 2,
+              "evidence_quote": "Every Saturday, Tomás plays his guitar at Central Market.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-08-q5",
+              "source_question_id": "recall-a1plus-08-q5",
+              "operation": "simple action",
+              "type": "multiple_choice",
+              "question": "What do the people in “Music at the morning market” do?",
+              "options": [
+                "She helps make bread before college.",
+                "They play music for people at the market.",
+                "The club shares used football boots."
+              ],
+              "correct_index": 1,
+              "evidence_quote": "Every Saturday, Tomás plays his guitar at Central Market.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-08-q6",
+              "source_question_id": "recall-a1plus-08-q6",
+              "operation": "simple main message",
+              "type": "multiple_choice",
+              "question": "Which statement best summarises “Music at the morning market”?",
+              "options": [
+                "Two young musicians make the market feel welcoming.",
+                "A sports club helps children get equipment for free.",
+                "Weather information helps a school care for its garden."
+              ],
+              "correct_index": 0,
+              "evidence_quote": "They play because the market is busy and they want the morning to feel friendly.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            }
+          ],
+          "source_reference": {
+            "requested_seed_record_id": "test-english-a1-12",
+            "record_id": "test-english-a1-12",
+            "source": "Test-English",
+            "source_level": "A1",
+            "source_title": "Traditions around the world",
+            "source_format": "CEFR reading test",
+            "observed_question_model": "Multiple matching: 8 questions linking people to details.",
+            "alignment_note": "Original Dallas reading shares the bank's level/format approach; it does not reproduce source wording. Candidate theme: culture."
+          },
+          "modern_context_source": null,
+          "journalism_sources": [],
+          "sentence_metrics": {
+            "count": 7,
+            "average_words": 9.1,
+            "longest_words": 15
+          },
+          "language_control": {
+            "grammar_features": [
+              "present simple",
+              "past simple in familiar events",
+              "there is / there are",
+              "basic time and place phrases"
+            ],
+            "vocabulary_evidence": [],
+            "vocabulary_evidence_minimum": 0,
+            "controlled_topic_terms": [],
+            "level_limits": {
+              "words": [
+                55,
+                100
+              ],
+              "averageSentence": null,
+              "longestSentence": null
+            },
+            "game_level_word_range": [
+              55,
+              100
+            ]
+          },
+          "quality_audit": {
+            "word_count_in_range": true,
+            "exactly_six_questions": true,
+            "option_count_matches_level": true,
+            "evidence_is_verbatim": true,
+            "all_claim_types_present": true,
+            "source_bank_record_resolved": true,
+            "journalism_sources_present_for_upper_level": true,
+            "original_candidate_not_ingested": true
+          },
+          "catalog_origin": "massive candidate addition",
+          "review_status": "pending_user_approval_not_playable"
+        },
+        {
+          "set_id": "browser-a1plus-massive-11",
+          "source_set_id": "recall-a1plus-massive-11",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "test-english-a1-27"
+          ],
+          "title": "School by ferry",
+          "format": "daily routine",
+          "target_reading_level": "A1",
+          "reading": "Kai lives on a small island with his family. There is no secondary school there, so he takes a ferry to Blue Bay every weekday. The boat leaves at seven thirty.\n\nKai usually sits inside and reads. On sunny days, he stands outside with his friend Bea. The trip takes twenty minutes. Their school is five minutes from the harbour, and lessons begin at half past eight.",
+          "reading_word_count": 67,
+          "source_reported_word_count": 67,
+          "reading_paragraphs": [
+            "Kai lives on a small island with his family. There is no secondary school there, so he takes a ferry to Blue Bay every weekday. The boat leaves at seven thirty.",
+            "Kai usually sits inside and reads. On sunny days, he stands outside with his friend Bea. The trip takes twenty minutes. Their school is five minutes from the harbour, and lessons begin at half past eight."
+          ],
+          "questions": [
+            {
+              "question_id": "browser-a1plus-11-q1",
+              "source_question_id": "recall-a1plus-11-q1",
+              "operation": "explicit detail",
+              "type": "multiple_choice",
+              "question": "Which fact is supported in “School by ferry”?",
+              "options": [
+                "The winning animal is a blue whale.",
+                "The first bread is ready at six thirty.",
+                "The ferry trip takes twenty minutes."
+              ],
+              "correct_index": 2,
+              "evidence_quote": "The trip takes twenty minutes.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-11-q2",
+              "source_question_id": "recall-a1plus-11-q2",
+              "operation": "person",
+              "type": "multiple_choice",
+              "question": "Who is central to “School by ferry”?",
+              "options": [
+                "Lena",
+                "Kai",
+                "Coach Eva and the club players"
+              ],
+              "correct_index": 1,
+              "evidence_quote": "Kai lives on a small island with his family.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-11-q3",
+              "source_question_id": "recall-a1plus-11-q3",
+              "operation": "place",
+              "type": "multiple_choice",
+              "question": "Which place is connected with “School by ferry”?",
+              "options": [
+                "Blue Bay",
+                "Beside the changing room",
+                "On the roof of King School"
+              ],
+              "correct_index": 0,
+              "evidence_quote": "There is no secondary school there, so he takes a ferry to Blue Bay every weekday.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-11-q4",
+              "source_question_id": "recall-a1plus-11-q4",
+              "operation": "time",
+              "type": "multiple_choice",
+              "question": "When does the reading say the action occurs in “School by ferry”?",
+              "options": [
+                "Before class each morning",
+                "Every Friday night at eight",
+                "At seven thirty every weekday"
+              ],
+              "correct_index": 2,
+              "evidence_quote": "The boat leaves at seven thirty.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-11-q5",
+              "source_question_id": "recall-a1plus-11-q5",
+              "operation": "simple action",
+              "type": "multiple_choice",
+              "question": "What do the people in “School by ferry” do?",
+              "options": [
+                "The family shares dinner on a video call.",
+                "He travels to school by ferry.",
+                "They collect plastic and other rubbish."
+              ],
+              "correct_index": 1,
+              "evidence_quote": "There is no secondary school there, so he takes a ferry to Blue Bay every weekday.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-11-q6",
+              "source_question_id": "recall-a1plus-11-q6",
+              "operation": "simple main message",
+              "type": "multiple_choice",
+              "question": "Which statement best summarises “School by ferry”?",
+              "options": [
+                "A student has an unusual journey to school.",
+                "A short daily action encourages neighbours to care for a beach.",
+                "A bus stop gives neighbours an easy way to share books."
+              ],
+              "correct_index": 0,
+              "evidence_quote": "There is no secondary school there, so he takes a ferry to Blue Bay every weekday.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            }
+          ],
+          "source_reference": {
+            "requested_seed_record_id": "test-english-a1-27",
+            "record_id": "test-english-a1-27",
+            "source": "Test-English",
+            "source_level": "A1",
+            "source_title": "A day in the life of an airline pilot",
+            "source_format": "CEFR reading test",
+            "observed_question_model": "Multiple matching: 8 questions linking people to details.",
+            "alignment_note": "Original Dallas reading shares the bank's level/format approach; it does not reproduce source wording. Candidate theme: personal experience."
+          },
+          "modern_context_source": null,
+          "journalism_sources": [],
+          "sentence_metrics": {
+            "count": 7,
+            "average_words": 9.6,
+            "longest_words": 16
+          },
+          "language_control": {
+            "grammar_features": [
+              "present simple",
+              "past simple in familiar events",
+              "there is / there are",
+              "basic time and place phrases"
+            ],
+            "vocabulary_evidence": [],
+            "vocabulary_evidence_minimum": 0,
+            "controlled_topic_terms": [],
+            "level_limits": {
+              "words": [
+                55,
+                100
+              ],
+              "averageSentence": null,
+              "longestSentence": null
+            },
+            "game_level_word_range": [
+              55,
+              100
+            ]
+          },
+          "quality_audit": {
+            "word_count_in_range": true,
+            "exactly_six_questions": true,
+            "option_count_matches_level": true,
+            "evidence_is_verbatim": true,
+            "all_claim_types_present": true,
+            "source_bank_record_resolved": true,
+            "journalism_sources_present_for_upper_level": true,
+            "original_candidate_not_ingested": true
+          },
+          "catalog_origin": "massive candidate addition",
+          "review_status": "pending_user_approval_not_playable"
+        },
+        {
+          "set_id": "browser-a1plus-massive-15",
+          "source_set_id": "recall-a1plus-massive-15",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "test-english-a1-26"
+          ],
+          "title": "Rain on the school roof",
+          "format": "science report",
+          "target_reading_level": "A1",
+          "reading": "A small weather station is now on the roof of King School. It measures rain, wind and temperature. Two students check the numbers before class each morning.\n\nThis week, Ava and Sol record rain on three days. Thursday is the wettest day. They put the results on a screen near the school office. The gardening club uses the information and does not water the plants after heavy rain.",
+          "reading_word_count": 68,
+          "source_reported_word_count": 68,
+          "reading_paragraphs": [
+            "A small weather station is now on the roof of King School. It measures rain, wind and temperature. Two students check the numbers before class each morning.",
+            "This week, Ava and Sol record rain on three days. Thursday is the wettest day. They put the results on a screen near the school office. The gardening club uses the information and does not water the plants after heavy rain."
+          ],
+          "questions": [
+            {
+              "question_id": "browser-a1plus-15-q1",
+              "source_question_id": "recall-a1plus-15-q1",
+              "operation": "explicit detail",
+              "type": "multiple_choice",
+              "question": "Which reported detail about environment is accurate in “Rain on the school roof”?",
+              "options": [
+                "Thursday is the wettest day.",
+                "Both homes cooked the same soup.",
+                "They clean for twenty minutes."
+              ],
+              "correct_index": 0,
+              "evidence_quote": "Thursday is the wettest day.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-15-q2",
+              "source_question_id": "recall-a1plus-15-q2",
+              "operation": "person",
+              "type": "multiple_choice",
+              "question": "Which person is named in “Rain on the school roof”?",
+              "options": [
+                "Luis and three neighbours",
+                "Amir and Jo",
+                "Ava and Sol"
+              ],
+              "correct_index": 2,
+              "evidence_quote": "This week, Ava and Sol record rain on three days.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-15-q3",
+              "source_question_id": "recall-a1plus-15-q3",
+              "operation": "place",
+              "type": "multiple_choice",
+              "question": "Where is the action in “Rain on the school roof” set?",
+              "options": [
+                "The number 8 bus stop on Lake Road",
+                "On the roof of King School",
+                "Beside the river and the old museum"
+              ],
+              "correct_index": 1,
+              "evidence_quote": "A small weather station is now on the roof of King School.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-15-q4",
+              "source_question_id": "recall-a1plus-15-q4",
+              "operation": "time",
+              "type": "multiple_choice",
+              "question": "When does the event in “Rain on the school roof” happen?",
+              "options": [
+                "Before class each morning",
+                "At six on Saturday evening",
+                "On Sunday morning"
+              ],
+              "correct_index": 0,
+              "evidence_quote": "Two students check the numbers before class each morning.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-15-q5",
+              "source_question_id": "recall-a1plus-15-q5",
+              "operation": "simple action",
+              "type": "multiple_choice",
+              "question": "Which action happens in “Rain on the school roof”?",
+              "options": [
+                "She teaches visitors a card game.",
+                "They repair and fly a kite.",
+                "They record information from a weather station."
+              ],
+              "correct_index": 2,
+              "evidence_quote": "Two students check the numbers before class each morning.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-15-q6",
+              "source_question_id": "recall-a1plus-15-q6",
+              "operation": "simple main message",
+              "type": "multiple_choice",
+              "question": "What is the central message of “Rain on the school roof”?",
+              "options": [
+                "Two children repair a kite and enjoy flying it.",
+                "Weather information helps a school care for its garden.",
+                "A girl visits a library and borrows her first book."
+              ],
+              "correct_index": 1,
+              "evidence_quote": "The gardening club uses the information and does not water the plants after heavy rain.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            }
+          ],
+          "source_reference": {
+            "requested_seed_record_id": "test-english-a1-26",
+            "record_id": "test-english-a1-26",
+            "source": "Test-English",
+            "source_level": "A1",
+            "source_title": "Top things that I do",
+            "source_format": "CEFR reading test",
+            "observed_question_model": "Multiple matching: 8 questions linking people to details.",
+            "alignment_note": "Original Dallas reading shares the bank's level/format approach; it does not reproduce source wording. Candidate theme: environment."
+          },
+          "modern_context_source": null,
+          "journalism_sources": [],
+          "sentence_metrics": {
+            "count": 7,
+            "average_words": 9.7,
+            "longest_words": 15
+          },
+          "language_control": {
+            "grammar_features": [
+              "present simple",
+              "past simple in familiar events",
+              "there is / there are",
+              "basic time and place phrases"
+            ],
+            "vocabulary_evidence": [],
+            "vocabulary_evidence_minimum": 0,
+            "controlled_topic_terms": [],
+            "level_limits": {
+              "words": [
+                55,
+                100
+              ],
+              "averageSentence": null,
+              "longestSentence": null
+            },
+            "game_level_word_range": [
+              55,
+              100
+            ]
+          },
+          "quality_audit": {
+            "word_count_in_range": true,
+            "exactly_six_questions": true,
+            "option_count_matches_level": true,
+            "evidence_is_verbatim": true,
+            "all_claim_types_present": true,
+            "source_bank_record_resolved": true,
+            "journalism_sources_present_for_upper_level": true,
+            "original_candidate_not_ingested": true
+          },
+          "catalog_origin": "massive candidate addition",
+          "review_status": "pending_user_approval_not_playable"
+        },
+        {
+          "set_id": "browser-a1plus-massive-19",
+          "source_set_id": "recall-a1plus-massive-19",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "test-english-a1-22"
+          ],
+          "title": "Lanterns by the river",
+          "format": "festival notice",
+          "target_reading_level": "A1",
+          "reading": "The River Light Festival begins at six on Saturday evening. Families meet outside the old museum and carry paper lanterns to the bridge. This year's lanterns are green and gold.\n\nAt seven, a children's band plays beside the river. Food stalls sell soup, bread and fruit. Visitors must not put lanterns in the water. At nine o'clock, volunteers collect the paper for recycling.",
+          "reading_word_count": 63,
+          "source_reported_word_count": 63,
+          "reading_paragraphs": [
+            "The River Light Festival begins at six on Saturday evening. Families meet outside the old museum and carry paper lanterns to the bridge. This year's lanterns are green and gold.",
+            "At seven, a children's band plays beside the river. Food stalls sell soup, bread and fruit. Visitors must not put lanterns in the water. At nine o'clock, volunteers collect the paper for recycling."
+          ],
+          "questions": [
+            {
+              "question_id": "browser-a1plus-19-q1",
+              "source_question_id": "recall-a1plus-19-q1",
+              "operation": "explicit detail",
+              "type": "multiple_choice",
+              "question": "What does “Lanterns by the river” state about culture?",
+              "options": [
+                "Phones go into a small wooden box.",
+                "The lanterns are green and gold.",
+                "The kite is red and broken on one side."
+              ],
+              "correct_index": 1,
+              "evidence_quote": "This year's lanterns are green and gold.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-19-q2",
+              "source_question_id": "recall-a1plus-19-q2",
+              "operation": "person",
+              "type": "multiple_choice",
+              "question": "Who takes part in the events of “Lanterns by the river”?",
+              "options": [
+                "Local families and volunteers",
+                "Nora and Leo",
+                "Mina"
+              ],
+              "correct_index": 0,
+              "evidence_quote": "Families meet outside the old museum and carry paper lanterns to the bridge.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-19-q3",
+              "source_question_id": "recall-a1plus-19-q3",
+              "operation": "place",
+              "type": "multiple_choice",
+              "question": "Where do the events in “Lanterns by the river” happen?",
+              "options": [
+                "River Library",
+                "Central Market",
+                "Beside the river and the old museum"
+              ],
+              "correct_index": 2,
+              "evidence_quote": "Families meet outside the old museum and carry paper lanterns to the bridge.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-19-q4",
+              "source_question_id": "recall-a1plus-19-q4",
+              "operation": "time",
+              "type": "multiple_choice",
+              "question": "Which time is given in “Lanterns by the river”?",
+              "options": [
+                "On Friday after lunch",
+                "At six on Saturday evening",
+                "This morning"
+              ],
+              "correct_index": 1,
+              "evidence_quote": "The River Light Festival begins at six on Saturday evening.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-19-q5",
+              "source_question_id": "recall-a1plus-19-q5",
+              "operation": "simple action",
+              "type": "multiple_choice",
+              "question": "What takes place in “Lanterns by the river”?",
+              "options": [
+                "Families carry lanterns from the museum to the bridge.",
+                "They grow vegetables and care for the plants.",
+                "They search for their missing dog."
+              ],
+              "correct_index": 0,
+              "evidence_quote": "Families meet outside the old museum and carry paper lanterns to the bridge.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-19-q6",
+              "source_question_id": "recall-a1plus-19-q6",
+              "operation": "simple main message",
+              "type": "multiple_choice",
+              "question": "What is “Lanterns by the river” mainly about?",
+              "options": [
+                "A family finds its missing dog with a neighbour's help.",
+                "A student has an unusual journey to school.",
+                "A riverside festival combines music, food and reusable decorations."
+              ],
+              "correct_index": 2,
+              "evidence_quote": "At nine o'clock, volunteers collect the paper for recycling.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            }
+          ],
+          "source_reference": {
+            "requested_seed_record_id": "test-english-a1-22",
+            "record_id": "test-english-a1-22",
+            "source": "Test-English",
+            "source_level": "A1",
+            "source_title": "About my family (Describing people)",
+            "source_format": "CEFR reading test",
+            "observed_question_model": "Multiple matching: 8 questions linking people to details.",
+            "alignment_note": "Original Dallas reading shares the bank's level/format approach; it does not reproduce source wording. Candidate theme: culture."
+          },
+          "modern_context_source": null,
+          "journalism_sources": [],
+          "sentence_metrics": {
+            "count": 7,
+            "average_words": 9,
+            "longest_words": 13
+          },
+          "language_control": {
+            "grammar_features": [
+              "present simple",
+              "past simple in familiar events",
+              "there is / there are",
+              "basic time and place phrases"
+            ],
+            "vocabulary_evidence": [],
+            "vocabulary_evidence_minimum": 0,
+            "controlled_topic_terms": [],
+            "level_limits": {
+              "words": [
+                55,
+                100
+              ],
+              "averageSentence": null,
+              "longestSentence": null
+            },
+            "game_level_word_range": [
+              55,
+              100
+            ]
+          },
+          "quality_audit": {
+            "word_count_in_range": true,
+            "exactly_six_questions": true,
+            "option_count_matches_level": true,
+            "evidence_is_verbatim": true,
+            "all_claim_types_present": true,
+            "source_bank_record_resolved": true,
+            "journalism_sources_present_for_upper_level": true,
+            "original_candidate_not_ingested": true
+          },
+          "catalog_origin": "massive candidate addition",
+          "review_status": "pending_user_approval_not_playable"
+        }
+      ]
+    },
+    {
+      "block": 4,
+      "progression_units": [
+        10,
+        11,
+        12
+      ],
+      "sets": [
+        {
+          "set_id": "browser-level-pilot-a1plus-s04",
+          "source_set_id": "recall-level-pilot-a1plus-s04",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "test-english-a1-10"
+          ],
+          "title": "Our first school show",
+          "format": "short story",
+          "target_reading_level": "A1",
+          "reading": "Last Friday was our school show. The hall was full. Mia played the guitar, and Ben played a small drum. Four students danced. Their teacher watched from the first row. At the end, everyone clapped. Mia smiled at Ben. They were tired, but they were happy. After the show, the class walked back to its room and talked about the music.",
+          "reading_word_count": 61,
+          "source_reported_word_count": 61,
+          "reading_paragraphs": [
+            "Last Friday was our school show. The hall was full. Mia played the guitar, and Ben played a small drum. Four students danced. Their teacher watched from the first row. At the end, everyone clapped. Mia smiled at Ben. They were tired, but they were happy. After the show, the class walked back to its room and talked about the music."
+          ],
+          "questions": [
+            {
+              "question_id": "q01",
+              "source_question_id": "q01",
+              "operation": "time",
+              "type": "multiple_choice",
+              "question": "When was the school show in “Our first school show”?",
+              "options": [
+                "Last Friday",
+                "Last Monday",
+                "On Saturday"
+              ],
+              "correct_index": 0,
+              "evidence_quote": "Last Friday was our school show.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete; the evidence is limited to one sentence.",
+              "distractor_rationale": "Wrong person, place, time, object, or action from the same familiar situation."
+            },
+            {
+              "question_id": "q02",
+              "source_question_id": "q02",
+              "operation": "person",
+              "type": "multiple_choice",
+              "question": "Who played the guitar in “Our first school show”?",
+              "options": [
+                "Ben",
+                "The teacher",
+                "Mia"
+              ],
+              "correct_index": 2,
+              "evidence_quote": "Mia played the guitar, and Ben played a small drum.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete; the evidence is limited to one sentence.",
+              "distractor_rationale": "Wrong person, place, time, object, or action from the same familiar situation."
+            },
+            {
+              "question_id": "q03",
+              "source_question_id": "q03",
+              "operation": "explicit detail",
+              "type": "multiple_choice",
+              "question": "How many students danced in “Our first school show”?",
+              "options": [
+                "Six",
+                "Four",
+                "Two"
+              ],
+              "correct_index": 1,
+              "evidence_quote": "Four students danced.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete; the evidence is limited to one sentence.",
+              "distractor_rationale": "Wrong person, place, time, object, or action from the same familiar situation."
+            },
+            {
+              "question_id": "q04",
+              "source_question_id": "q04",
+              "operation": "place",
+              "type": "multiple_choice",
+              "question": "Where was the teacher in “Our first school show”?",
+              "options": [
+                "In the first row",
+                "In the classroom",
+                "By the door"
+              ],
+              "correct_index": 0,
+              "evidence_quote": "Their teacher watched from the first row.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete; the evidence is limited to one sentence.",
+              "distractor_rationale": "Wrong person, place, time, object, or action from the same familiar situation."
+            },
+            {
+              "question_id": "q05",
+              "source_question_id": "q05",
+              "operation": "simple action",
+              "type": "multiple_choice",
+              "question": "What did the class do after the show in “Our first school show”?",
+              "options": [
+                "It went to the park.",
+                "It played another song.",
+                "It walked back to its room."
+              ],
+              "correct_index": 2,
+              "evidence_quote": "After the show, the class walked back to its room and talked about the music.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete; the evidence is limited to one sentence.",
+              "distractor_rationale": "Wrong person, place, time, object, or action from the same familiar situation."
+            },
+            {
+              "question_id": "q06",
+              "source_question_id": "q06",
+              "operation": "simple main message",
+              "type": "multiple_choice",
+              "question": "What is the story about in “Our first school show”?",
+              "options": [
+                "A family party",
+                "A school music show",
+                "A sports lesson"
+              ],
+              "correct_index": 1,
+              "evidence_quote": "Last Friday was our school show.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete; the evidence is limited to one sentence.",
+              "distractor_rationale": "Wrong person, place, time, object, or action from the same familiar situation."
+            }
+          ],
+          "source_reference": {
+            "record_id": "test-english-a1-10",
+            "source": "Test-English",
+            "source_level": "A1",
+            "source_title": "Memories of my first day at school",
+            "source_format": "CEFR reading test",
+            "observed_question_model": "Multiple matching: 8 questions linking people to details.",
+            "alignment_note": "A short school memory with regular past verbs and past forms of be."
+          },
+          "modern_context_source": null,
+          "journalism_sources": [],
+          "lexical_focus": [],
+          "sentence_metrics": {
+            "count": 9,
+            "average_words": 6.8,
+            "longest_words": 15
+          },
+          "language_control": {
+            "grammar_features": [
+              "past simple be",
+              "past simple: regular verbs",
+              "past simple: yes/no and open questions"
+            ],
+            "cumulative_allowed_grammar": [
+              "present simple be: singular",
+              "yes/no questions with be: singular",
+              "present simple be: plural",
+              "questions with be: plural",
+              "question words with be",
+              "this, that, these and those",
+              "possessive adjectives",
+              "possessive 's",
+              "present simple",
+              "present simple questions",
+              "adverbs of frequency",
+              "like, love and don't like + -ing",
+              "prepositions of time",
+              "countable and uncountable nouns",
+              "how much and how many",
+              "yes/no and open questions",
+              "adjectives",
+              "can and can't for ability",
+              "adjective position",
+              "there is and there are",
+              "object pronouns",
+              "present continuous",
+              "present continuous and present simple",
+              "past simple be",
+              "questions with was and were",
+              "past simple: regular verbs",
+              "past simple: yes/no and open questions"
+            ],
+            "vocabulary_evidence": [
+              "school",
+              "show",
+              "music",
+              "teacher",
+              "happy",
+              "Friday"
+            ],
+            "vocabulary_evidence_minimum": 5,
+            "controlled_topic_terms": [],
+            "level_limits": {
+              "words": [
+                55,
+                100
+              ],
+              "averageSentence": 11,
+              "longestSentence": 15
+            },
+            "game_level_word_range": [
+              55,
+              100
+            ]
+          },
+          "quality_audit": {
+            "exact_target_mapping": true,
+            "word_count_in_range": true,
+            "game_level_word_count_in_range": true,
+            "average_sentence_in_range": true,
+            "longest_sentence_in_range": true,
+            "grammar_features_allowed_by_block": true,
+            "vocabulary_evidence_present": true,
+            "controlled_topic_term_budget": true,
+            "six_questions": true,
+            "operation_balance": true,
+            "correct_option_count": true,
+            "unique_options": true,
+            "exact_evidence_present": true,
+            "answer_index_valid": true,
+            "source_theme_explained": true,
+            "original_text_confirmed": true
+          },
+          "catalog_origin": "approved pilot",
+          "review_status": "pending_user_approval_not_playable"
+        },
+        {
+          "set_id": "browser-level-pilot-a1plus-s05",
+          "source_set_id": "recall-level-pilot-a1plus-s05",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "test-english-a1-25"
+          ],
+          "title": "Saturday at the market",
+          "format": "message",
+          "target_reading_level": "A1",
+          "reading": "Hi Eva,\n\nWe are at the Saturday market. Mum is buying tomatoes and rice. My sister is looking at red bags. I am waiting near the fruit shop. A man is playing music. Two children are dancing. We come here every month. The market closes at four. We are taking the bus home at half past three.\n\nSee you soon,\nLina",
+          "reading_word_count": 61,
+          "source_reported_word_count": 61,
+          "reading_paragraphs": [
+            "Hi Eva,",
+            "We are at the Saturday market. Mum is buying tomatoes and rice. My sister is looking at red bags. I am waiting near the fruit shop. A man is playing music. Two children are dancing. We come here every month. The market closes at four. We are taking the bus home at half past three.",
+            "See you soon,\nLina"
+          ],
+          "questions": [
+            {
+              "question_id": "q01",
+              "source_question_id": "q01",
+              "operation": "person",
+              "type": "multiple_choice",
+              "question": "Who wrote the message in “Saturday at the market”?",
+              "options": [
+                "Lina",
+                "Eva",
+                "Lina's sister"
+              ],
+              "correct_index": 0,
+              "evidence_quote": "See you soon,\nLina",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete; the evidence is limited to one sentence.",
+              "distractor_rationale": "Wrong person, place, time, object, or action from the same familiar situation."
+            },
+            {
+              "question_id": "q02",
+              "source_question_id": "q02",
+              "operation": "place",
+              "type": "multiple_choice",
+              "question": "Where is Lina waiting in “Saturday at the market”?",
+              "options": [
+                "At the bus stop",
+                "Near the music shop",
+                "Near the fruit shop"
+              ],
+              "correct_index": 2,
+              "evidence_quote": "I am waiting near the fruit shop.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete; the evidence is limited to one sentence.",
+              "distractor_rationale": "Wrong person, place, time, object, or action from the same familiar situation."
+            },
+            {
+              "question_id": "q03",
+              "source_question_id": "q03",
+              "operation": "explicit detail",
+              "type": "multiple_choice",
+              "question": "What is Lina's mother buying in “Saturday at the market”?",
+              "options": [
+                "Shoes and bags",
+                "Tomatoes and rice",
+                "Fruit and bread"
+              ],
+              "correct_index": 1,
+              "evidence_quote": "Mum is buying tomatoes and rice.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete; the evidence is limited to one sentence.",
+              "distractor_rationale": "Wrong person, place, time, object, or action from the same familiar situation."
+            },
+            {
+              "question_id": "q04",
+              "source_question_id": "q04",
+              "operation": "simple action",
+              "type": "multiple_choice",
+              "question": "What are the children doing in “Saturday at the market”?",
+              "options": [
+                "They are dancing.",
+                "They are singing.",
+                "They are shopping."
+              ],
+              "correct_index": 0,
+              "evidence_quote": "Two children are dancing.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete; the evidence is limited to one sentence.",
+              "distractor_rationale": "Wrong person, place, time, object, or action from the same familiar situation."
+            },
+            {
+              "question_id": "q05",
+              "source_question_id": "q05",
+              "operation": "time",
+              "type": "multiple_choice",
+              "question": "When does the market close in “Saturday at the market”?",
+              "options": [
+                "At three",
+                "At half past four",
+                "At four"
+              ],
+              "correct_index": 2,
+              "evidence_quote": "The market closes at four.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete; the evidence is limited to one sentence.",
+              "distractor_rationale": "Wrong person, place, time, object, or action from the same familiar situation."
+            },
+            {
+              "question_id": "q06",
+              "source_question_id": "q06",
+              "operation": "simple main message",
+              "type": "multiple_choice",
+              "question": "Why did Lina write this message in “Saturday at the market”?",
+              "options": [
+                "To ask Eva for a bag",
+                "To say what her family is doing",
+                "To invite Eva to school"
+              ],
+              "correct_index": 1,
+              "evidence_quote": "We are at the Saturday market.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete; the evidence is limited to one sentence.",
+              "distractor_rationale": "Wrong person, place, time, object, or action from the same familiar situation."
+            }
+          ],
+          "source_reference": {
+            "record_id": "test-english-a1-25",
+            "source": "Test-English",
+            "source_level": "A1",
+            "source_title": "Going to the mall",
+            "source_format": "CEFR reading test",
+            "observed_question_model": "Multiple matching: 8 questions linking people to details.",
+            "alignment_note": "A present-time message about a family shopping trip."
+          },
+          "modern_context_source": null,
+          "journalism_sources": [],
+          "lexical_focus": [],
+          "sentence_metrics": {
+            "count": 10,
+            "average_words": 6.1,
+            "longest_words": 10
+          },
+          "language_control": {
+            "grammar_features": [
+              "present continuous",
+              "present continuous and present simple",
+              "object pronouns"
+            ],
+            "cumulative_allowed_grammar": [
+              "present simple be: singular",
+              "yes/no questions with be: singular",
+              "present simple be: plural",
+              "questions with be: plural",
+              "question words with be",
+              "this, that, these and those",
+              "possessive adjectives",
+              "possessive 's",
+              "present simple",
+              "present simple questions",
+              "adverbs of frequency",
+              "like, love and don't like + -ing",
+              "prepositions of time",
+              "countable and uncountable nouns",
+              "how much and how many",
+              "yes/no and open questions",
+              "adjectives",
+              "can and can't for ability",
+              "adjective position",
+              "there is and there are",
+              "object pronouns",
+              "present continuous",
+              "present continuous and present simple",
+              "past simple be",
+              "questions with was and were",
+              "past simple: regular verbs",
+              "past simple: yes/no and open questions"
+            ],
+            "vocabulary_evidence": [
+              "market",
+              "Saturday",
+              "sister",
+              "bus",
+              "home"
+            ],
+            "vocabulary_evidence_minimum": 5,
+            "controlled_topic_terms": [],
+            "level_limits": {
+              "words": [
+                55,
+                100
+              ],
+              "averageSentence": 11,
+              "longestSentence": 15
+            },
+            "game_level_word_range": [
+              55,
+              100
+            ]
+          },
+          "quality_audit": {
+            "exact_target_mapping": true,
+            "word_count_in_range": true,
+            "game_level_word_count_in_range": true,
+            "average_sentence_in_range": true,
+            "longest_sentence_in_range": true,
+            "grammar_features_allowed_by_block": true,
+            "vocabulary_evidence_present": true,
+            "controlled_topic_term_budget": true,
+            "six_questions": true,
+            "operation_balance": true,
+            "correct_option_count": true,
+            "unique_options": true,
+            "exact_evidence_present": true,
+            "answer_index_valid": true,
+            "source_theme_explained": true,
+            "original_text_confirmed": true
+          },
+          "catalog_origin": "approved pilot",
+          "review_status": "pending_user_approval_not_playable"
+        },
+        {
+          "set_id": "browser-a1plus-massive-12",
+          "source_set_id": "recall-a1plus-massive-12",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "test-english-a1-10"
+          ],
+          "title": "Animals made from boxes",
+          "format": "event report",
+          "target_reading_level": "A1",
+          "reading": "Hill School has an art show in the sports hall today. The students make animals from old boxes, paper and bottle tops. Class 3 makes a very tall giraffe.\n\nParents visit the show at three o'clock. They can vote for one animal. The winner is a blue whale made by Sara and Jun. After the show, the school keeps the whale near the main door.",
+          "reading_word_count": 65,
+          "source_reported_word_count": 65,
+          "reading_paragraphs": [
+            "Hill School has an art show in the sports hall today. The students make animals from old boxes, paper and bottle tops. Class 3 makes a very tall giraffe.",
+            "Parents visit the show at three o'clock. They can vote for one animal. The winner is a blue whale made by Sara and Jun. After the show, the school keeps the whale near the main door."
+          ],
+          "questions": [
+            {
+              "question_id": "browser-a1plus-12-q1",
+              "source_question_id": "recall-a1plus-12-q1",
+              "operation": "explicit detail",
+              "type": "multiple_choice",
+              "question": "Which reported detail about culture is accurate in “Animals made from boxes”?",
+              "options": [
+                "The winning animal is a blue whale.",
+                "The first bread is ready at six thirty.",
+                "Twelve children found boots last week."
+              ],
+              "correct_index": 0,
+              "evidence_quote": "The winner is a blue whale made by Sara and Jun.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-12-q2",
+              "source_question_id": "recall-a1plus-12-q2",
+              "operation": "person",
+              "type": "multiple_choice",
+              "question": "Which person is named in “Animals made from boxes”?",
+              "options": [
+                "Coach Eva and the club players",
+                "Ava and Sol",
+                "Sara and Jun"
+              ],
+              "correct_index": 2,
+              "evidence_quote": "The winner is a blue whale made by Sara and Jun.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-12-q3",
+              "source_question_id": "recall-a1plus-12-q3",
+              "operation": "place",
+              "type": "multiple_choice",
+              "question": "Where is the action in “Animals made from boxes” set?",
+              "options": [
+                "On the roof of King School",
+                "The sports hall at Hill School",
+                "At the family's dining table"
+              ],
+              "correct_index": 1,
+              "evidence_quote": "Hill School has an art show in the sports hall today.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-12-q4",
+              "source_question_id": "recall-a1plus-12-q4",
+              "operation": "time",
+              "type": "multiple_choice",
+              "question": "When does the event in “Animals made from boxes” happen?",
+              "options": [
+                "Today at three o'clock",
+                "Every Friday night at eight",
+                "Every morning before work"
+              ],
+              "correct_index": 0,
+              "evidence_quote": "Parents visit the show at three o'clock.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-12-q5",
+              "source_question_id": "recall-a1plus-12-q5",
+              "operation": "simple action",
+              "type": "multiple_choice",
+              "question": "Which action happens in “Animals made from boxes”?",
+              "options": [
+                "They collect plastic and other rubbish.",
+                "They care for a free book-exchange box.",
+                "Students make animals from reused materials."
+              ],
+              "correct_index": 2,
+              "evidence_quote": "The students make animals from old boxes, paper and bottle tops.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-12-q6",
+              "source_question_id": "recall-a1plus-12-q6",
+              "operation": "simple main message",
+              "type": "multiple_choice",
+              "question": "What is the central message of “Animals made from boxes”?",
+              "options": [
+                "A bus stop gives neighbours an easy way to share books.",
+                "A school art show turns old objects into animals.",
+                "A riverside festival combines music, food and reusable decorations."
+              ],
+              "correct_index": 1,
+              "evidence_quote": "The students make animals from old boxes, paper and bottle tops.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            }
+          ],
+          "source_reference": {
+            "requested_seed_record_id": "test-english-a1-10",
+            "record_id": "test-english-a1-10",
+            "source": "Test-English",
+            "source_level": "A1",
+            "source_title": "Memories of my first day at school",
+            "source_format": "CEFR reading test",
+            "observed_question_model": "Multiple matching: 8 questions linking people to details.",
+            "alignment_note": "Original Dallas reading shares the bank's level/format approach; it does not reproduce source wording. Candidate theme: culture."
+          },
+          "modern_context_source": null,
+          "journalism_sources": [],
+          "sentence_metrics": {
+            "count": 7,
+            "average_words": 9.3,
+            "longest_words": 12
+          },
+          "language_control": {
+            "grammar_features": [
+              "present simple",
+              "past simple in familiar events",
+              "there is / there are",
+              "basic time and place phrases"
+            ],
+            "vocabulary_evidence": [],
+            "vocabulary_evidence_minimum": 0,
+            "controlled_topic_terms": [],
+            "level_limits": {
+              "words": [
+                55,
+                100
+              ],
+              "averageSentence": null,
+              "longestSentence": null
+            },
+            "game_level_word_range": [
+              55,
+              100
+            ]
+          },
+          "quality_audit": {
+            "word_count_in_range": true,
+            "exactly_six_questions": true,
+            "option_count_matches_level": true,
+            "evidence_is_verbatim": true,
+            "all_claim_types_present": true,
+            "source_bank_record_resolved": true,
+            "journalism_sources_present_for_upper_level": true,
+            "original_candidate_not_ingested": true
+          },
+          "catalog_origin": "massive candidate addition",
+          "review_status": "pending_user_approval_not_playable"
+        },
+        {
+          "set_id": "browser-a1plus-massive-16",
+          "source_set_id": "recall-a1plus-massive-16",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "test-english-a1-11"
+          ],
+          "title": "Grandma on the big screen",
+          "format": "family email",
+          "target_reading_level": "A1",
+          "reading": "My grandmother lives in another country, but our family talks to her every Friday night. We put a laptop on the dining table and call her at eight o'clock.\n\nGrandma shows us her garden, and my little brother shows her his drawings. Last Friday, we cooked the same soup in both homes. We ate together on the video call. It was not a real visit, but it felt special.",
+          "reading_word_count": 69,
+          "source_reported_word_count": 69,
+          "reading_paragraphs": [
+            "My grandmother lives in another country, but our family talks to her every Friday night. We put a laptop on the dining table and call her at eight o'clock.",
+            "Grandma shows us her garden, and my little brother shows her his drawings. Last Friday, we cooked the same soup in both homes. We ate together on the video call. It was not a real visit, but it felt special."
+          ],
+          "questions": [
+            {
+              "question_id": "browser-a1plus-16-q1",
+              "source_question_id": "recall-a1plus-16-q1",
+              "operation": "explicit detail",
+              "type": "multiple_choice",
+              "question": "What does “Grandma on the big screen” state about technology?",
+              "options": [
+                "They clean for twenty minutes.",
+                "Both homes cooked the same soup.",
+                "The most popular book is a story about space."
+              ],
+              "correct_index": 1,
+              "evidence_quote": "Last Friday, we cooked the same soup in both homes.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-16-q2",
+              "source_question_id": "recall-a1plus-16-q2",
+              "operation": "person",
+              "type": "multiple_choice",
+              "question": "Who takes part in the events of “Grandma on the big screen”?",
+              "options": [
+                "The writer's family and grandmother",
+                "Amir and Jo",
+                "Local families and volunteers"
+              ],
+              "correct_index": 0,
+              "evidence_quote": "My grandmother lives in another country, but our family talks to her every Friday night.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-16-q3",
+              "source_question_id": "recall-a1plus-16-q3",
+              "operation": "place",
+              "type": "multiple_choice",
+              "question": "Where do the events in “Grandma on the big screen” happen?",
+              "options": [
+                "Beside the river and the old museum",
+                "Café Luna near the front window",
+                "At the family's dining table"
+              ],
+              "correct_index": 2,
+              "evidence_quote": "We put a laptop on the dining table and call her at eight o'clock.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-16-q4",
+              "source_question_id": "recall-a1plus-16-q4",
+              "operation": "time",
+              "type": "multiple_choice",
+              "question": "Which time is given in “Grandma on the big screen”?",
+              "options": [
+                "On Sunday morning",
+                "Every Friday night at eight",
+                "On Tuesday afternoon"
+              ],
+              "correct_index": 1,
+              "evidence_quote": "We put a laptop on the dining table and call her at eight o'clock.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-16-q5",
+              "source_question_id": "recall-a1plus-16-q5",
+              "operation": "simple action",
+              "type": "multiple_choice",
+              "question": "What takes place in “Grandma on the big screen”?",
+              "options": [
+                "The family shares dinner on a video call.",
+                "They repair and fly a kite.",
+                "She gets a library card and borrows a book."
+              ],
+              "correct_index": 0,
+              "evidence_quote": "We ate together on the video call.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-16-q6",
+              "source_question_id": "recall-a1plus-16-q6",
+              "operation": "simple main message",
+              "type": "multiple_choice",
+              "question": "What is “Grandma on the big screen” mainly about?",
+              "options": [
+                "A girl visits a library and borrows her first book.",
+                "Two young musicians make the market feel welcoming.",
+                "Technology helps a family feel close across two countries."
+              ],
+              "correct_index": 2,
+              "evidence_quote": "It was not a real visit, but it felt special.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            }
+          ],
+          "source_reference": {
+            "requested_seed_record_id": "test-english-a1-11",
+            "record_id": "test-english-a1-11",
+            "source": "Test-English",
+            "source_level": "A1",
+            "source_title": "Email to a friend: I'm confined at home",
+            "source_format": "CEFR reading test",
+            "observed_question_model": "Multiple matching: 8 questions linking people to details.",
+            "alignment_note": "Original Dallas reading shares the bank's level/format approach; it does not reproduce source wording. Candidate theme: technology."
+          },
+          "modern_context_source": null,
+          "journalism_sources": [],
+          "sentence_metrics": {
+            "count": 6,
+            "average_words": 11.5,
+            "longest_words": 15
+          },
+          "language_control": {
+            "grammar_features": [
+              "present simple",
+              "past simple in familiar events",
+              "there is / there are",
+              "basic time and place phrases"
+            ],
+            "vocabulary_evidence": [],
+            "vocabulary_evidence_minimum": 0,
+            "controlled_topic_terms": [],
+            "level_limits": {
+              "words": [
+                55,
+                100
+              ],
+              "averageSentence": null,
+              "longestSentence": null
+            },
+            "game_level_word_range": [
+              55,
+              100
+            ]
+          },
+          "quality_audit": {
+            "word_count_in_range": true,
+            "exactly_six_questions": true,
+            "option_count_matches_level": true,
+            "evidence_is_verbatim": true,
+            "all_claim_types_present": true,
+            "source_bank_record_resolved": true,
+            "journalism_sources_present_for_upper_level": true,
+            "original_candidate_not_ingested": true
+          },
+          "catalog_origin": "massive candidate addition",
+          "review_status": "pending_user_approval_not_playable"
+        },
+        {
+          "set_id": "browser-a1plus-massive-20",
+          "source_set_id": "recall-a1plus-massive-20",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "test-english-a1-25"
+          ],
+          "title": "A quiet table for games",
+          "format": "café profile",
+          "target_reading_level": "A1",
+          "reading": "Café Luna has one table with no phones. Customers leave their phones in a small wooden box and choose a simple game. The table is near the front window.\n\nMaya starts the idea on Wednesday evenings. She teaches visitors a card game from her country. Some people stay for only one drink, but others play for an hour. Maya says the table helps strangers talk to each other.",
+          "reading_word_count": 68,
+          "source_reported_word_count": 68,
+          "reading_paragraphs": [
+            "Café Luna has one table with no phones. Customers leave their phones in a small wooden box and choose a simple game. The table is near the front window.",
+            "Maya starts the idea on Wednesday evenings. She teaches visitors a card game from her country. Some people stay for only one drink, but others play for an hour. Maya says the table helps strangers talk to each other."
+          ],
+          "questions": [
+            {
+              "question_id": "browser-a1plus-20-q1",
+              "source_question_id": "recall-a1plus-20-q1",
+              "operation": "explicit detail",
+              "type": "multiple_choice",
+              "question": "Which fact is supported in “A quiet table for games”?",
+              "options": [
+                "The kite is red and broken on one side.",
+                "She chooses a book about a young elephant.",
+                "Phones go into a small wooden box."
+              ],
+              "correct_index": 2,
+              "evidence_quote": "Customers leave their phones in a small wooden box and choose a simple game.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-20-q2",
+              "source_question_id": "recall-a1plus-20-q2",
+              "operation": "person",
+              "type": "multiple_choice",
+              "question": "Who is central to “A quiet table for games”?",
+              "options": [
+                "Mina",
+                "Maya",
+                "Tomás and Elena"
+              ],
+              "correct_index": 1,
+              "evidence_quote": "Maya starts the idea on Wednesday evenings.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-20-q3",
+              "source_question_id": "recall-a1plus-20-q3",
+              "operation": "place",
+              "type": "multiple_choice",
+              "question": "Which place is connected with “A quiet table for games”?",
+              "options": [
+                "Café Luna near the front window",
+                "Central Market",
+                "Behind Class 4 at Oak School"
+              ],
+              "correct_index": 0,
+              "evidence_quote": "The table is near the front window.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-20-q4",
+              "source_question_id": "recall-a1plus-20-q4",
+              "operation": "time",
+              "type": "multiple_choice",
+              "question": "When does the reading say the action occurs in “A quiet table for games”?",
+              "options": [
+                "This morning",
+                "At seven thirty every weekday",
+                "On Wednesday evenings"
+              ],
+              "correct_index": 2,
+              "evidence_quote": "Maya starts the idea on Wednesday evenings.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-20-q5",
+              "source_question_id": "recall-a1plus-20-q5",
+              "operation": "simple action",
+              "type": "multiple_choice",
+              "question": "What do the people in “A quiet table for games” do?",
+              "options": [
+                "They search for their missing dog.",
+                "She teaches visitors a card game.",
+                "He travels to school by ferry."
+              ],
+              "correct_index": 1,
+              "evidence_quote": "She teaches visitors a card game from her country.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            },
+            {
+              "question_id": "browser-a1plus-20-q6",
+              "source_question_id": "recall-a1plus-20-q6",
+              "operation": "simple main message",
+              "type": "multiple_choice",
+              "question": "Which statement best summarises “A quiet table for games”?",
+              "options": [
+                "A phone-free game table helps strangers speak together.",
+                "A student has an unusual journey to school.",
+                "A school art show turns old objects into animals."
+              ],
+              "correct_index": 0,
+              "evidence_quote": "Maya says the table helps strangers talk to each other.",
+              "evidence_sentence_count": 1,
+              "level_rationale": "The answer is explicit and concrete, with one short evidence span.",
+              "distractor_rationale": "Alternatives are false transformations of nearby claims in the same reading. They preserve the topic and level while requiring the learner to distinguish the stated evidence."
+            }
+          ],
+          "source_reference": {
+            "requested_seed_record_id": "test-english-a1-25",
+            "record_id": "test-english-a1-25",
+            "source": "Test-English",
+            "source_level": "A1",
+            "source_title": "My life abroad",
+            "source_format": "CEFR reading test",
+            "observed_question_model": "Multiple matching: 8 questions linking people to details.",
+            "alignment_note": "Original Dallas reading shares the bank's level/format approach; it does not reproduce source wording. Candidate theme: technology."
+          },
+          "modern_context_source": null,
+          "journalism_sources": [],
+          "sentence_metrics": {
+            "count": 7,
+            "average_words": 9.7,
+            "longest_words": 14
+          },
+          "language_control": {
+            "grammar_features": [
+              "present simple",
+              "past simple in familiar events",
+              "there is / there are",
+              "basic time and place phrases"
+            ],
+            "vocabulary_evidence": [],
+            "vocabulary_evidence_minimum": 0,
+            "controlled_topic_terms": [],
+            "level_limits": {
+              "words": [
+                55,
+                100
+              ],
+              "averageSentence": null,
+              "longestSentence": null
+            },
+            "game_level_word_range": [
+              55,
+              100
+            ]
+          },
+          "quality_audit": {
+            "word_count_in_range": true,
+            "exactly_six_questions": true,
+            "option_count_matches_level": true,
+            "evidence_is_verbatim": true,
+            "all_claim_types_present": true,
+            "source_bank_record_resolved": true,
+            "journalism_sources_present_for_upper_level": true,
+            "original_candidate_not_ingested": true
+          },
+          "catalog_origin": "massive candidate addition",
+          "review_status": "pending_user_approval_not_playable"
+        }
+      ]
+    }
+  ]
+}

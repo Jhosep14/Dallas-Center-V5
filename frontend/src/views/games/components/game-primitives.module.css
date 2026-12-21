@@ -1,0 +1,48 @@
+@reference "../../../styles/globals.css";
+
+@layer utilities {
+  .lives {
+    @apply flex shrink-0 items-center gap-2 rounded-full border border-white/26 bg-[rgba(28,24,23,.84)] px-2.5 py-1.5 shadow-[inset_0_1px_rgba(255,255,255,.1),0_7px_18px_rgba(0,0,0,.11)] max-[760px]:gap-[7px] max-[760px]:px-[7px] max-[760px]:py-[5px];
+  }
+
+  .lifeIcon[data-active="true"] {
+    @apply fill-[#ef4444] stroke-[#ffd0cc] drop-shadow-[0_0_8px_rgba(239,68,68,.72)];
+  }
+
+  .lifeIcon {
+    @apply fill-[rgba(255,255,255,.16)] stroke-[rgba(255,255,255,.42)];
+    @apply h-[21px] w-[23px] transition-[opacity,transform,fill] duration-200 max-[760px]:h-[18px] max-[760px]:w-[19px];
+  }
+
+  .timer {
+    @apply inline-flex min-h-[38px] items-baseline gap-2 rounded-full border border-white/22 bg-[rgba(30,27,24,.84)] px-3 py-2 text-xs uppercase tracking-[.1em] text-white shadow-[0_8px_20px_rgba(43,28,15,.18)] [text-shadow:0_1px_2px_rgba(0,0,0,.38)] max-[760px]:min-h-[35px] max-[760px]:px-2.5 max-[760px]:py-[7px] max-[760px]:text-[10px];
+  }
+
+  .keycap {
+    @apply inline-grid h-6 min-w-6 place-items-center rounded border border-current px-1.5 text-[11px] leading-none;
+  }
+
+  .actionButton {
+    @apply inline-flex min-h-[46px] items-center justify-center border border-transparent bg-[#e9ca58] px-5 text-[11px] leading-none tracking-[.12em] text-[#17191b] max-[520px]:w-full;
+  }
+
+  .backdrop {
+    @apply absolute inset-0 z-[110] grid place-items-center bg-[rgba(7,10,14,.66)] p-6 text-[#f5f1e9] backdrop-blur-[8px] max-[520px]:p-4;
+  }
+
+  .dialog {
+    @apply w-[min(430px,100%)] border border-white/20 bg-[rgba(23,25,30,.97)] p-[30px] text-center text-[#f5f1e9] shadow-[0_24px_72px_rgba(0,0,0,.48),inset_0_1px_rgba(255,255,255,.05)] max-[520px]:px-5 max-[520px]:py-[25px];
+  }
+
+  .dialogTitle {
+    @apply mt-3.5 mb-2.5 text-[clamp(30px,4vw,42px)] font-bold leading-[.96] tracking-[-.055em] text-white;
+  }
+
+  .backDark {
+    @apply absolute left-5 top-5 z-[120] grid size-[46px] place-items-center rounded-[14px] border border-white/24 bg-[rgba(13,16,23,.58)] p-0 text-[#f7f4ed] shadow-[0_12px_32px_rgba(0,0,0,.22),inset_0_1px_rgba(255,255,255,.12)] backdrop-blur-[14px] transition-[color,background-color,border-color,box-shadow,transform] duration-200 ease-[cubic-bezier(.2,.8,.2,1)] hover:-translate-y-0.5 hover:border-[rgba(223,240,196,.92)] hover:bg-[#dff0c4] hover:text-[#10171d] focus-visible:-translate-y-0.5 focus-visible:border-[rgba(223,240,196,.92)] focus-visible:bg-[#dff0c4] focus-visible:text-[#10171d] focus-visible:outline-none max-[760px]:left-[14px] max-[760px]:top-[14px] max-[760px]:size-[42px];
+  }
+
+  .backLight {
+    @apply absolute left-5 top-5 z-[120] grid size-[46px] place-items-center rounded-[14px] border border-[rgba(27,31,35,.2)] bg-[rgba(255,255,255,.82)] p-0 text-[rgba(20,21,24,.58)] shadow-[0_12px_30px_rgba(35,36,38,.13),inset_0_1px_rgba(255,255,255,.85)] backdrop-blur-[14px] transition-[color,background-color,border-color,box-shadow,transform] duration-200 ease-[cubic-bezier(.2,.8,.2,1)] hover:-translate-y-0.5 hover:border-[#8ac5d6] hover:bg-[#ccecf4] hover:text-[#10202b] focus-visible:-translate-y-0.5 focus-visible:border-[#8ac5d6] focus-visible:bg-[#ccecf4] focus-visible:text-[#10202b] focus-visible:outline-none max-[760px]:left-[14px] max-[760px]:top-[14px] max-[760px]:size-[42px];
+  }
+}

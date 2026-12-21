@@ -1,0 +1,39 @@
+{
+  "schema_version": "browser-runtime-manifest-v1",
+  "status": "approved_and_playable",
+  "game_key": "browser",
+  "previous_game_key": "recall",
+  "active_files": [
+    "content/games/a1-plus/browser.json",
+    "content/games/a2/browser.json",
+    "content/games/a2-plus/browser.json",
+    "content/games/b1/browser.json",
+    "content/games/b1-plus/browser.json",
+    "content/games/b2/browser.json",
+    "content/games/b2-plus/browser.json"
+  ],
+  "totals": {
+    "levels": 7,
+    "sets": 140,
+    "questions": 840,
+    "images": 280
+  },
+  "distribution": {
+    "sets_per_level": 20,
+    "sets_per_block": 5,
+    "questions_per_set": 6,
+    "images_per_set": 2
+  },
+  "progression": {
+    "reading_pass_threshold": 0.8,
+    "required_correct_answers": 5,
+    "total_questions": 6,
+    "readings_required_per_block": 4,
+    "readings_per_block": 5
+  },
+  "logos": [
+    "/games/browser-lm.webp",
+    "/games/browser-dm.webp"
+  ],
+  "runtime_registration": true
+}

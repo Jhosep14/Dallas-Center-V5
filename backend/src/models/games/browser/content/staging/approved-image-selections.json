@@ -1,0 +1,2672 @@
+{
+  "schema_version": "browser-approved-image-selections-v1",
+  "status": "applied_to_runtime_content",
+  "applied_at": "2026-08-29T19:36:42Z",
+  "totals": {
+    "readings": 140,
+    "levels": 7,
+    "providers": {
+      "pexels": 138,
+      "unsplash": 1,
+      "user": 1
+    }
+  },
+  "selections": [
+    {
+      "set_id": "browser-level-pilot-a1plus-s01",
+      "level": "A1+",
+      "search_query": "user-supplied family portrait",
+      "approved_at": "2026-08-29T19:36:42Z",
+      "image": {
+        "asset_id": "browser-user-meet-rosa-family",
+        "src": "/assets/browser/meet-rosa-family.webp",
+        "alt": "A smiling family of four sitting closely together at home.",
+        "caption": "Family portrait supplied for “Meet Rosa”.",
+        "creator": "User supplied",
+        "provider": "user",
+        "license": "User-provided project asset"
+      }
+    },
+    {
+      "set_id": "browser-a1plus-massive-06",
+      "level": "A1+",
+      "search_query": "children flying red kite park",
+      "approved_at": "2026-08-29T14:43:16.079Z",
+      "image": {
+        "asset_id": "browser-pexels-8945209",
+        "src": "https://images.pexels.com/photos/8945209/pexels-photo-8945209.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A family enjoys a sunny day flying a kite in a green park, surrounded by trees.",
+        "caption": "Photo by Anastasia  Shuraeva on Pexels.",
+        "creator": "Anastasia  Shuraeva",
+        "creator_url": "https://www.pexels.com/@anastasia-shuraeva",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/man-flying-a-kite-with-his-children-8945209/",
+        "provider_asset_id": "8945209"
+      }
+    },
+    {
+      "set_id": "browser-a1plus-massive-09",
+      "level": "A1+",
+      "search_query": "school garden children growing vegetables plants",
+      "approved_at": "2026-08-29T14:43:39.645Z",
+      "image": {
+        "asset_id": "browser-pexels-16850733",
+        "src": "https://images.pexels.com/photos/16850733/pexels-photo-16850733.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Three children enjoying gardening in a lush green garden with watering cans.",
+        "caption": "Photo by Nasirun Khan on Pexels.",
+        "creator": "Nasirun Khan",
+        "creator_url": "https://www.pexels.com/@nasirun-khan-102497153",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/children-holding-watering-cans-and-watering-the-plants-in-the-garden-16850733/",
+        "provider_asset_id": "16850733"
+      }
+    },
+    {
+      "set_id": "browser-a1plus-massive-13",
+      "level": "A1+",
+      "search_query": "baker baking fresh bread early morning bakery",
+      "approved_at": "2026-08-29T14:43:45.926Z",
+      "image": {
+        "asset_id": "browser-pexels-30918892",
+        "src": "https://images.pexels.com/photos/30918892/pexels-photo-30918892.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A baker in Berlin shaping artisanal bread loaves on a baking tray at an artisan bakery.",
+        "caption": "Photo by Travel with  Lenses on Pexels.",
+        "creator": "Travel with  Lenses",
+        "creator_url": "https://www.pexels.com/@travel-with-lenses-734723610",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/artisan-bakery-bread-preparation-in-berlin-30918892/",
+        "provider_asset_id": "30918892"
+      }
+    },
+    {
+      "set_id": "browser-a1plus-massive-17",
+      "level": "A1+",
+      "search_query": "volunteers cleaning plastic on beach ocean",
+      "approved_at": "2026-08-29T14:44:00.513Z",
+      "image": {
+        "asset_id": "browser-pexels-9034687",
+        "src": "https://images.pexels.com/photos/9034687/pexels-photo-9034687.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Boys engaged in a beach cleanup, collecting plastic trash in a team effort.",
+        "caption": "Photo by Ron Lach on Pexels.",
+        "creator": "Ron Lach",
+        "creator_url": "https://www.pexels.com/@ron-lach",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/boys-collecting-plastic-trash-on-a-beach-9034687/",
+        "provider_asset_id": "9034687"
+      }
+    },
+    {
+      "set_id": "browser-level-pilot-a1plus-s02",
+      "level": "A1+",
+      "search_query": "boy walking to school morning backpack",
+      "approved_at": "2026-08-29T14:44:09.542Z",
+      "image": {
+        "asset_id": "browser-pexels-12960435",
+        "src": "https://images.pexels.com/photos/12960435/pexels-photo-12960435.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Back view of a child with a colorful dinosaur backpack walking on a sidewalk in a suburban area.",
+        "caption": "Photo by Atlantic Ambience on Pexels.",
+        "creator": "Atlantic Ambience",
+        "creator_url": "https://www.pexels.com/@freestockpro",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/boy-with-backpack-walking-12960435/",
+        "provider_asset_id": "12960435"
+      }
+    },
+    {
+      "set_id": "browser-a1plus-massive-07",
+      "level": "A1+",
+      "search_query": "young girl reading book library bookshelves",
+      "approved_at": "2026-08-29T15:03:11.755Z",
+      "image": {
+        "asset_id": "browser-pexels-256455",
+        "src": "https://images.pexels.com/photos/256455/pexels-photo-256455.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A young woman stands reading a book in a well-stocked library.",
+        "caption": "Photo by Pixabay on Pexels.",
+        "creator": "Pixabay",
+        "creator_url": "https://www.pexels.com/@pixabay",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/woman-reading-book-256455/",
+        "provider_asset_id": "256455"
+      }
+    },
+    {
+      "set_id": "browser-a1plus-massive-10",
+      "level": "A1+",
+      "search_query": "small brown dog happy in green garden",
+      "approved_at": "2026-08-29T15:03:15.678Z",
+      "image": {
+        "asset_id": "browser-pexels-32979257",
+        "src": "https://images.pexels.com/photos/32979257/pexels-photo-32979257.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Adorable brown poodle puppy joyfully running on green grass in a sunny backyard.",
+        "caption": "Photo by Septimiu Lupea on Pexels.",
+        "creator": "Septimiu Lupea",
+        "creator_url": "https://www.pexels.com/@septimiu-lupea-271955805",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/playful-poodle-puppy-frolicking-in-the-grass-32979257/",
+        "provider_asset_id": "32979257"
+      }
+    },
+    {
+      "set_id": "browser-a1plus-massive-14",
+      "level": "A1+",
+      "search_query": "football soccer boots cleats gear",
+      "approved_at": "2026-08-29T15:03:19.774Z",
+      "image": {
+        "asset_id": "browser-pexels-10923070",
+        "src": "https://images.pexels.com/photos/10923070/pexels-photo-10923070.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Close-up of a soccer player wearing Adidas cleats, holding a branded soccer ball on grass.",
+        "caption": "Photo by Gonzalo Acuña on Pexels.",
+        "creator": "Gonzalo Acuña",
+        "creator_url": "https://www.pexels.com/@gonzalo-acuna-166058093",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/a-player-stepping-on-a-soccer-ball-10923070/",
+        "provider_asset_id": "10923070"
+      }
+    },
+    {
+      "set_id": "browser-a1plus-massive-18",
+      "level": "A1+",
+      "search_query": "little free library street book exchange box",
+      "approved_at": "2026-08-29T15:04:12.446Z",
+      "image": {
+        "asset_id": "browser-pexels-17131237",
+        "src": "https://images.pexels.com/photos/17131237/pexels-photo-17131237.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Small red box filled with books, part of a Little Free Library on a city street.",
+        "caption": "Photo by Dalia Al-Refai on Pexels.",
+        "creator": "Dalia Al-Refai",
+        "creator_url": "https://www.pexels.com/@dalia-al-refai-235376732",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/a-wooden-box-with-free-books-in-front-of-a-building-in-city-17131237/",
+        "provider_asset_id": "17131237"
+      }
+    },
+    {
+      "set_id": "browser-level-pilot-a1plus-s03",
+      "level": "A1+",
+      "search_query": "white rabbit cute pet classroom",
+      "approved_at": "2026-08-29T15:04:20.530Z",
+      "image": {
+        "asset_id": "browser-pexels-6845650",
+        "src": "https://images.pexels.com/photos/6845650/pexels-photo-6845650.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A child petting rabbits indoors on a patterned blanket, creating a warm, cozy atmosphere.",
+        "caption": "Photo by Tima Miroshnichenko on Pexels.",
+        "creator": "Tima Miroshnichenko",
+        "creator_url": "https://www.pexels.com/@tima-miroshnichenko",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/person-petting-rabbits-6845650/",
+        "provider_asset_id": "6845650"
+      }
+    },
+    {
+      "set_id": "browser-a1plus-massive-08",
+      "level": "A1+",
+      "search_query": "street musician acoustic guitar outdoor market",
+      "approved_at": "2026-08-29T15:04:24.148Z",
+      "image": {
+        "asset_id": "browser-pexels-19302225",
+        "src": "https://images.pexels.com/photos/19302225/pexels-photo-19302225.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Two street musicians performing with guitar and percussion outside a quaint local restaurant.",
+        "caption": "Photo by Mehmet Turgut  Kirkgoz on Pexels.",
+        "creator": "Mehmet Turgut  Kirkgoz",
+        "creator_url": "https://www.pexels.com/@tkirkgoz",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/photo-of-men-playing-music-by-a-restaurant-19302225/",
+        "provider_asset_id": "19302225"
+      }
+    },
+    {
+      "set_id": "browser-a1plus-massive-11",
+      "level": "A1+",
+      "search_query": "passenger ferry boat sea island commuting",
+      "approved_at": "2026-08-29T15:04:27.157Z",
+      "image": {
+        "asset_id": "browser-pexels-14213763",
+        "src": "https://images.pexels.com/photos/14213763/pexels-photo-14213763.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Passengers relax on an İstanbul ferry with stunning sea views through large windows at sunset.",
+        "caption": "Photo by Sami  Abdullah on Pexels.",
+        "creator": "Sami  Abdullah",
+        "creator_url": "https://www.pexels.com/@onbab",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/a-group-of-people-sitting-on-a-red-and-blue-ferry-seat-14213763/",
+        "provider_asset_id": "14213763"
+      }
+    },
+    {
+      "set_id": "browser-a1plus-massive-15",
+      "level": "A1+",
+      "search_query": "weather station rain gauge meteorological roof",
+      "approved_at": "2026-08-29T15:04:33.047Z",
+      "image": {
+        "asset_id": "browser-pexels-12558693",
+        "src": "https://images.pexels.com/photos/12558693/pexels-photo-12558693.png?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A white anemometer measuring wind speed against a clear blue sky, surrounded by greenery.",
+        "caption": "Photo by Lucy Meadows on Pexels.",
+        "creator": "Lucy Meadows",
+        "creator_url": "https://www.pexels.com/@lucy-meadows-84328051",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/close-up-photo-of-an-anemometer-12558693/",
+        "provider_asset_id": "12558693"
+      }
+    },
+    {
+      "set_id": "browser-a1plus-massive-19",
+      "level": "A1+",
+      "search_query": "floating paper lanterns river night festival",
+      "approved_at": "2026-08-29T15:04:48.034Z",
+      "image": {
+        "asset_id": "browser-pexels-18335391",
+        "src": "https://images.pexels.com/photos/18335391/pexels-photo-18335391.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Illuminated lanterns floating on water during the Detroit Water Lantern Festival at night.",
+        "caption": "Photo by Destiny Photography on Pexels.",
+        "creator": "Destiny Photography",
+        "creator_url": "https://www.pexels.com/@kdestinyphotos",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/water-lantern-festival-michigan-2023-18335391/",
+        "provider_asset_id": "18335391"
+      }
+    },
+    {
+      "set_id": "browser-level-pilot-a1plus-s04",
+      "level": "A1+",
+      "search_query": "children playing instruments school concert stage",
+      "approved_at": "2026-08-29T15:05:10.654Z",
+      "image": {
+        "asset_id": "browser-pexels-37951436",
+        "src": "https://images.pexels.com/photos/37951436/pexels-photo-37951436.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Two children playing guitar on stage in Taiwan, enjoying a musical performance under bright lights.",
+        "caption": "Photo by Khan ishaan on Pexels.",
+        "creator": "Khan ishaan",
+        "creator_url": "https://www.pexels.com/@khanishaan",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/children-performing-acoustic-guitar-duet-indoors-37951436/",
+        "provider_asset_id": "37951436"
+      }
+    },
+    {
+      "set_id": "browser-level-pilot-a1plus-s05",
+      "level": "A1+",
+      "search_query": "fresh fruits vegetables market stall farmers",
+      "approved_at": "2026-08-29T15:05:15.641Z",
+      "image": {
+        "asset_id": "browser-pexels-868110",
+        "src": "https://images.pexels.com/photos/868110/pexels-photo-868110.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Colorful assortment of fresh fruits and vegetables in a bustling outdoor market scene.",
+        "caption": "Photo by AS Photography on Pexels.",
+        "creator": "AS Photography",
+        "creator_url": "https://www.pexels.com/@asphotography",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/vegetables-stall-868110/",
+        "provider_asset_id": "868110"
+      }
+    },
+    {
+      "set_id": "browser-a1plus-massive-12",
+      "level": "A1+",
+      "search_query": "cardboard box art craft sculpture recycled",
+      "approved_at": "2026-08-29T15:05:23.778Z",
+      "image": {
+        "asset_id": "browser-pexels-7963153",
+        "src": "https://images.pexels.com/photos/7963153/pexels-photo-7963153.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Woman wearing a handmade cardboard helmet in an art class setting, showcasing creativity.",
+        "caption": "Photo by Roxanne Minnish on Pexels.",
+        "creator": "Roxanne Minnish",
+        "creator_url": "https://www.pexels.com/@roxanne-minnish-2936023",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/girl-wearing-a-cap-made-from-cardboard-in-an-art-class-7963153/",
+        "provider_asset_id": "7963153"
+      }
+    },
+    {
+      "set_id": "browser-a1plus-massive-16",
+      "level": "A1+",
+      "search_query": "family video call laptop screen grandmother",
+      "approved_at": "2026-08-29T15:05:29.184Z",
+      "image": {
+        "asset_id": "browser-pexels-39191058",
+        "src": "https://images.pexels.com/photos/39191058/pexels-photo-39191058.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Senior couple having a video chat with family on a laptop indoors.",
+        "caption": "Photo by Vitaly Gariev on Pexels.",
+        "creator": "Vitaly Gariev",
+        "creator_url": "https://www.pexels.com/@silverkblack",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/grandparents-video-call-with-family-on-laptop-39191058/",
+        "provider_asset_id": "39191058"
+      }
+    },
+    {
+      "set_id": "browser-a1plus-massive-20",
+      "level": "A1+",
+      "search_query": "friends playing board games cafe table",
+      "approved_at": "2026-08-29T15:05:35.323Z",
+      "image": {
+        "asset_id": "browser-pexels-8111328",
+        "src": "https://images.pexels.com/photos/8111328/pexels-photo-8111328.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "People enjoying a strategic board game on a wooden table with drinks, showcasing social interaction.",
+        "caption": "Photo by Pavel Danilyuk on Pexels.",
+        "creator": "Pavel Danilyuk",
+        "creator_url": "https://www.pexels.com/@pavel-danilyuk",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/hands-playing-board-games-8111328/",
+        "provider_asset_id": "8111328"
+      }
+    },
+    {
+      "set_id": "browser-level-pilot-a2-s03",
+      "level": "A2",
+      "search_query": "middle eastern male teenage student smiling classroom",
+      "approved_at": "2026-08-29T15:06:10.696Z",
+      "image": {
+        "asset_id": "browser-pexels-5211459",
+        "src": "https://images.pexels.com/photos/5211459/pexels-photo-5211459.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A teenage boy in a hoodie stands in a bright classroom holding a backpack.",
+        "caption": "Photo by Max Fischer on Pexels.",
+        "creator": "Max Fischer",
+        "creator_url": "https://www.pexels.com/@max-fischer",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/cute-boy-in-red-and-green-hoodie-holding-his-bag-5211459/",
+        "provider_asset_id": "5211459"
+      }
+    },
+    {
+      "set_id": "browser-a2-massive-06",
+      "level": "A2",
+      "search_query": "rooftop cinema outdoor movie night city",
+      "approved_at": "2026-08-29T15:06:19.828Z",
+      "image": {
+        "asset_id": "browser-pexels-4881670",
+        "src": "https://images.pexels.com/photos/4881670/pexels-photo-4881670.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A group of friends enjoying a cozy open-air movie night on a rooftop, surrounded by string lights.",
+        "caption": "Photo by cottonbro studio on Pexels.",
+        "creator": "cottonbro studio",
+        "creator_url": "https://www.pexels.com/@cottonbro",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/people-sitting-on-brown-wooden-bench-near-white-concrete-building-4881670/",
+        "provider_asset_id": "4881670"
+      }
+    },
+    {
+      "set_id": "browser-a2-massive-09",
+      "level": "A2",
+      "search_query": "beds in the train",
+      "approved_at": "2026-08-29T15:07:55.293Z",
+      "image": {
+        "asset_id": "browser-unsplash-zsBEekyptsA",
+        "src": "https://images.unsplash.com/photo-1743947830163-27abdc527c1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM5NTA0fDB8MXxzZWFyY2h8MXx8YmVkcyUyMGluJTIwdGhlJTIwdHJhaW58ZW58MHwwfHx8MTc4ODAxNjA2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+        "alt": "Two beds inside a train cabin",
+        "caption": "Photo by Aryaman Agarwal on Unsplash.",
+        "creator": "Aryaman Agarwal",
+        "creator_url": "https://unsplash.com/@captainthanda?utm_source=dallas_center_games&utm_medium=referral",
+        "provider": "unsplash",
+        "license": "Unsplash License",
+        "license_url": "https://unsplash.com/license",
+        "source_url": "https://unsplash.com/photos/two-beds-inside-a-train-cabin-zsBEekyptsA?utm_source=dallas_center_games&utm_medium=referral",
+        "provider_asset_id": "zsBEekyptsA"
+      }
+    },
+    {
+      "set_id": "browser-a2-massive-13",
+      "level": "A2",
+      "search_query": "repair cafe fixing broken electronics lamps tools",
+      "approved_at": "2026-08-29T15:08:03.037Z",
+      "image": {
+        "asset_id": "browser-pexels-6755056",
+        "src": "https://images.pexels.com/photos/6755056/pexels-photo-6755056.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Professional technician repairing mobile devices using a microscope in a lab.",
+        "caption": "Photo by Tima Miroshnichenko on Pexels.",
+        "creator": "Tima Miroshnichenko",
+        "creator_url": "https://www.pexels.com/@tima-miroshnichenko",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/man-person-smartphone-broken-6755056/",
+        "provider_asset_id": "6755056"
+      }
+    },
+    {
+      "set_id": "browser-a2-massive-17",
+      "level": "A2",
+      "search_query": "planting flower seeds community garden soil",
+      "approved_at": "2026-08-29T15:08:06.158Z",
+      "image": {
+        "asset_id": "browser-pexels-4750391",
+        "src": "https://images.pexels.com/photos/4750391/pexels-photo-4750391.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Close-up of a gloved hand planting seeds in several small pots surrounded by soil.",
+        "caption": "Photo by https://kaboompics.com/ on Pexels.",
+        "creator": "https://kaboompics.com/",
+        "creator_url": "https://www.pexels.com/@karola-g",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/person-wearing-gardening-glove-holding-a-white-seed-4750391/",
+        "provider_asset_id": "4750391"
+      }
+    },
+    {
+      "set_id": "browser-level-pilot-a2-s02",
+      "level": "A2",
+      "search_query": "student sharing exchanging books school",
+      "approved_at": "2026-08-29T15:08:14.699Z",
+      "image": {
+        "asset_id": "browser-pexels-37865927",
+        "src": "https://images.pexels.com/photos/37865927/pexels-photo-37865927.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Two college students engaged in conversation on a grand architectural staircase.",
+        "caption": "Photo by Kari Alfonso on Pexels.",
+        "creator": "Kari Alfonso",
+        "creator_url": "https://www.pexels.com/@kari-alfonso-2151442665",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/students-discussing-notes-on-university-staircase-37865927/",
+        "provider_asset_id": "37865927"
+      }
+    },
+    {
+      "set_id": "browser-level-pilot-a2-s05",
+      "level": "A2",
+      "search_query": "airplane pilot cockpit sunrise airport",
+      "approved_at": "2026-08-29T15:08:21.685Z",
+      "image": {
+        "asset_id": "browser-pexels-12463498",
+        "src": "https://images.pexels.com/photos/12463498/pexels-photo-12463498.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Close-up of an aircraft cockpit dashboard illuminated at night with bokeh runway lights.",
+        "caption": "Photo by Fatih Turan on Pexels.",
+        "creator": "Fatih Turan",
+        "creator_url": "https://www.pexels.com/@fatih-turan-63325184",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/illuminated-top-of-a-plane-dashboard-12463498/",
+        "provider_asset_id": "12463498"
+      }
+    },
+    {
+      "set_id": "browser-a2-massive-10",
+      "level": "A2",
+      "search_query": "secondhand clothing swap vintage jacket rack",
+      "approved_at": "2026-08-29T15:08:23.889Z",
+      "image": {
+        "asset_id": "browser-pexels-16729453",
+        "src": "https://images.pexels.com/photos/16729453/pexels-photo-16729453.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A rack of vintage jeans and shirts at an outdoor flea market in Los Angeles, CA.",
+        "caption": "Photo by Anastasiya Badun on Pexels.",
+        "creator": "Anastasiya Badun",
+        "creator_url": "https://www.pexels.com/@badun",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/close-up-of-clothes-with-price-tags-hanging-on-a-clothing-rack-at-a-flea-market-16729453/",
+        "provider_asset_id": "16729453"
+      }
+    },
+    {
+      "set_id": "browser-a2-massive-14",
+      "level": "A2",
+      "search_query": "hidden secret door old vintage library bookshelf",
+      "approved_at": "2026-08-29T15:08:36.572Z",
+      "image": {
+        "asset_id": "browser-pexels-8391470",
+        "src": "https://images.pexels.com/photos/8391470/pexels-photo-8391470.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A close-up shot of a vintage bookshelf filled with leather-bound books.",
+        "caption": "Photo by Mikhail Nilov on Pexels.",
+        "creator": "Mikhail Nilov",
+        "creator_url": "https://www.pexels.com/@mikhail-nilov",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/covers-of-books-on-a-shelf-8391470/",
+        "provider_asset_id": "8391470"
+      }
+    },
+    {
+      "set_id": "browser-a2-massive-18",
+      "level": "A2",
+      "search_query": "cooking large pot pumpkin soup kitchen family",
+      "approved_at": "2026-08-29T15:08:41.549Z",
+      "image": {
+        "asset_id": "browser-pexels-12931100",
+        "src": "https://images.pexels.com/photos/12931100/pexels-photo-12931100.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A warm and hearty rustic pumpkin soup in an ornate pot, perfect for fall dinners.",
+        "caption": "Photo by Angela Khebou on Pexels.",
+        "creator": "Angela Khebou",
+        "creator_url": "https://www.pexels.com/@angela-khebou-259135285",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/bowl-with-pumpkin-soup-on-a-table-12931100/",
+        "provider_asset_id": "12931100"
+      }
+    },
+    {
+      "set_id": "browser-level-pilot-a2-s04",
+      "level": "A2",
+      "search_query": "young woman working in pastry bakery shop",
+      "approved_at": "2026-08-29T15:08:46.845Z",
+      "image": {
+        "asset_id": "browser-pexels-8426690",
+        "src": "https://images.pexels.com/photos/8426690/pexels-photo-8426690.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Young barista in a coffee shop holding a plate with a freshly served cake, ready to delight customers.",
+        "caption": "Photo by Ron Lach on Pexels.",
+        "creator": "Ron Lach",
+        "creator_url": "https://www.pexels.com/@ron-lach",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/woman-serving-a-cake-8426690/",
+        "provider_asset_id": "8426690"
+      }
+    },
+    {
+      "set_id": "browser-a2-massive-07",
+      "level": "A2",
+      "search_query": "city bike sharing public bicycles library",
+      "approved_at": "2026-08-29T15:08:49.465Z",
+      "image": {
+        "asset_id": "browser-pexels-19395094",
+        "src": "https://images.pexels.com/photos/19395094/pexels-photo-19395094.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A line of red rental bicycles parked on a cobblestone street, ready for urban transportation.",
+        "caption": "Photo by Jan van der Wolf on Pexels.",
+        "creator": "Jan van der Wolf",
+        "creator_url": "https://www.pexels.com/@jan-van-der-wolf-11680885",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/red-bicycles-in-a-row-on-a-cobblestone-pavement-19395094/",
+        "provider_asset_id": "19395094"
+      }
+    },
+    {
+      "set_id": "browser-a2-massive-11",
+      "level": "A2",
+      "search_query": "rooftop skyscraper restaurant high view skyline",
+      "approved_at": "2026-08-29T15:09:03.137Z",
+      "image": {
+        "asset_id": "browser-pexels-32749883",
+        "src": "https://images.pexels.com/photos/32749883/pexels-photo-32749883.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Stunning modern rooftop terrace in Osaka with scenic city views and contemporary architecture.",
+        "caption": "Photo by Luca Arfini on Pexels.",
+        "creator": "Luca Arfini",
+        "creator_url": "https://www.pexels.com/@luca-arfini-2152997023",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/modern-rooftop-terrace-with-city-views-in-osaka-32749883/",
+        "provider_asset_id": "32749883"
+      }
+    },
+    {
+      "set_id": "browser-a2-massive-15",
+      "level": "A2",
+      "search_query": "old vintage basic keypad flip mobile phone",
+      "approved_at": "2026-08-29T15:09:07.706Z",
+      "image": {
+        "asset_id": "browser-pexels-28266695",
+        "src": "https://images.pexels.com/photos/28266695/pexels-photo-28266695.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Vintage mobile phone with keypad and antenna on a dark background, emphasizing retro technology.",
+        "caption": "Photo by Nic Wood on Pexels.",
+        "creator": "Nic Wood",
+        "creator_url": "https://www.pexels.com/@nic-scrollstoppingphotos",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/vintage-cell-phone-28266695/",
+        "provider_asset_id": "28266695"
+      }
+    },
+    {
+      "set_id": "browser-a2-massive-19",
+      "level": "A2",
+      "search_query": "students practicing musical instruments music room",
+      "approved_at": "2026-08-29T15:09:12.209Z",
+      "image": {
+        "asset_id": "browser-pexels-8520416",
+        "src": "https://images.pexels.com/photos/8520416/pexels-photo-8520416.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A woman instructing a boy at the piano in a cozy home setting.",
+        "caption": "Photo by Yan Krukau on Pexels.",
+        "creator": "Yan Krukau",
+        "creator_url": "https://www.pexels.com/@yankrukov",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/woman-and-boy-sitting-in-front-of-a-piano-8520416/",
+        "provider_asset_id": "8520416"
+      }
+    },
+    {
+      "set_id": "browser-level-pilot-a2-s01",
+      "level": "A2",
+      "search_query": "peaceful lake green forest wooden pier summer",
+      "approved_at": "2026-08-29T15:09:17.300Z",
+      "image": {
+        "asset_id": "browser-pexels-13615338",
+        "src": "https://images.pexels.com/photos/13615338/pexels-photo-13615338.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Tranquil lake with a wooden dock, surrounded by lush green forest under a blue sky.",
+        "caption": "Photo by Paul G on Pexels.",
+        "creator": "Paul G",
+        "creator_url": "https://www.pexels.com/@polodo",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/a-wooden-dock-on-the-lake-with-green-trees-13615338/",
+        "provider_asset_id": "13615338"
+      }
+    },
+    {
+      "set_id": "browser-a2-massive-08",
+      "level": "A2",
+      "search_query": "quiet cozy cafe reading studying coffee window",
+      "approved_at": "2026-08-29T15:09:22.148Z",
+      "image": {
+        "asset_id": "browser-pexels-27658223",
+        "src": "https://images.pexels.com/photos/27658223/pexels-photo-27658223.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Young woman reading a book at a cozy café, enjoying a coffee and relaxed ambiance.",
+        "caption": "Photo by Orhan Pergel on Pexels.",
+        "creator": "Orhan Pergel",
+        "creator_url": "https://www.pexels.com/@skylake",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/a-woman-reading-a-book-at-a-table-with-a-cup-of-coffee-27658223/",
+        "provider_asset_id": "27658223"
+      }
+    },
+    {
+      "set_id": "browser-a2-massive-12",
+      "level": "A2",
+      "search_query": "students using digital tablets classroom digital learning",
+      "approved_at": "2026-08-29T15:09:24.404Z",
+      "image": {
+        "asset_id": "browser-pexels-33846282",
+        "src": "https://images.pexels.com/photos/33846282/pexels-photo-33846282.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Students in a Japanese classroom using tablets for learning. Modern educational technology in Tokyo.",
+        "caption": "Photo by Gu Ko on Pexels.",
+        "creator": "Gu Ko",
+        "creator_url": "https://www.pexels.com/@gu-ko-2150570603",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/japanese-classroom-with-students-using-technology-33846282/",
+        "provider_asset_id": "33846282"
+      }
+    },
+    {
+      "set_id": "browser-a2-massive-16",
+      "level": "A2",
+      "search_query": "silent disco outdoor concert headphones crowd dancing",
+      "approved_at": "2026-08-29T15:09:26.422Z",
+      "image": {
+        "asset_id": "browser-pexels-2240763",
+        "src": "https://images.pexels.com/photos/2240763/pexels-photo-2240763.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Young adults enjoying a silent disco party, capturing selfies amidst colorful lights.",
+        "caption": "Photo by Martin Lopez on Pexels.",
+        "creator": "Martin Lopez",
+        "creator_url": "https://www.pexels.com/@mediocrememories",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/women-taking-photo-2240763/",
+        "provider_asset_id": "2240763"
+      }
+    },
+    {
+      "set_id": "browser-a2-massive-20",
+      "level": "A2",
+      "search_query": "antique vintage parchment rolled map discovered",
+      "approved_at": "2026-08-29T15:09:29.682Z",
+      "image": {
+        "asset_id": "browser-pexels-7412069",
+        "src": "https://images.pexels.com/photos/7412069/pexels-photo-7412069.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Top view of round black magnifying glass placed on paper maps with continents on beige background in light modern room",
+        "caption": "Photo by Monstera Production on Pexels.",
+        "creator": "Monstera Production",
+        "creator_url": "https://www.pexels.com/@gabby-k",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/magnifying-glass-placed-on-maps-7412069/",
+        "provider_asset_id": "7412069"
+      }
+    },
+    {
+      "set_id": "browser-a2plus-massive-06",
+      "level": "A2+",
+      "search_query": "tool library lending workshop equipment tools",
+      "approved_at": "2026-08-29T15:09:32.531Z",
+      "image": {
+        "asset_id": "browser-pexels-30335395",
+        "src": "https://images.pexels.com/photos/30335395/pexels-photo-30335395.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A rustic industrial workshop filled with vintage machinery and tools.",
+        "caption": "Photo by Sami TÜRK on Pexels.",
+        "creator": "Sami TÜRK",
+        "creator_url": "https://www.pexels.com/@trksami",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/industrial-workshop-with-vintage-machinery-30335395/",
+        "provider_asset_id": "30335395"
+      }
+    },
+    {
+      "set_id": "browser-a2plus-massive-08",
+      "level": "A2+",
+      "search_query": "sound recording city urban acoustic microphone",
+      "approved_at": "2026-08-29T15:09:37.590Z",
+      "image": {
+        "asset_id": "browser-pexels-7450049",
+        "src": "https://images.pexels.com/photos/7450049/pexels-photo-7450049.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Three condenser microphones arranged for optimal sound capture in a recording studio.",
+        "caption": "Photo by Andreu Marquès on Pexels.",
+        "creator": "Andreu Marquès",
+        "creator_url": "https://www.pexels.com/@andreumarques",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/low-angle-shot-of-condenser-microphones-7450049/",
+        "provider_asset_id": "7450049"
+      }
+    },
+    {
+      "set_id": "browser-a2plus-massive-10",
+      "level": "A2+",
+      "search_query": "agricultural farming robot greenhouse vegetables",
+      "approved_at": "2026-08-29T15:09:40.473Z",
+      "image": {
+        "asset_id": "browser-pexels-19851406",
+        "src": "https://images.pexels.com/photos/19851406/pexels-photo-19851406.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Aerial photograph showing greenhouses and farmland in Yalova, Turkey, highlighting agricultural diversity.",
+        "caption": "Photo by Ahmet Kurt on Pexels.",
+        "creator": "Ahmet Kurt",
+        "creator_url": "https://www.pexels.com/@ahmetkurt",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/drone-shot-of-a-plant-farm-19851406/",
+        "provider_asset_id": "19851406"
+      }
+    },
+    {
+      "set_id": "browser-a2plus-massive-13",
+      "level": "A2+",
+      "search_query": "urban bridge converted into green garden elevated park",
+      "approved_at": "2026-08-29T15:09:42.995Z",
+      "image": {
+        "asset_id": "browser-pexels-37390775",
+        "src": "https://images.pexels.com/photos/37390775/pexels-photo-37390775.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A modern cityscape featuring an elevated highway, canal, and commercial building under a clear sky.",
+        "caption": "Photo by Anderson Wei on Pexels.",
+        "creator": "Anderson Wei",
+        "creator_url": "https://www.pexels.com/@anderson-wei-2151965849",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/modern-urban-landscape-with-bridge-and-building-37390775/",
+        "provider_asset_id": "37390775"
+      }
+    },
+    {
+      "set_id": "browser-a2plus-massive-17",
+      "level": "A2+",
+      "search_query": "time bank community volunteers helping each other",
+      "approved_at": "2026-08-29T15:10:30.138Z",
+      "image": {
+        "asset_id": "browser-pexels-6995212",
+        "src": "https://images.pexels.com/photos/6995212/pexels-photo-6995212.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Two masked volunteers sorting and preparing food donations indoors.",
+        "caption": "Photo by Julia M Cameron on Pexels.",
+        "creator": "Julia M Cameron",
+        "creator_url": "https://www.pexels.com/@julia-m-cameron",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/volunteers-preparing-donations-6995212/",
+        "provider_asset_id": "6995212"
+      }
+    },
+    {
+      "set_id": "browser-a2plus-massive-07",
+      "level": "A2+",
+      "search_query": "flooded coastal football soccer pitch high tide ocean",
+      "approved_at": "2026-08-29T15:10:32.194Z",
+      "image": {
+        "asset_id": "browser-pexels-11340242",
+        "src": "https://images.pexels.com/photos/11340242/pexels-photo-11340242.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A stunning aerial view of a coastal area with a soccer field, lush vegetation, and the ocean.",
+        "caption": "Photo by Asad Photo Maldives on Pexels.",
+        "creator": "Asad Photo Maldives",
+        "creator_url": "https://www.pexels.com/@asadphoto",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/aerial-view-of-green-trees-near-the-ocean-11340242/",
+        "provider_asset_id": "11340242"
+      }
+    },
+    {
+      "set_id": "browser-a2plus-massive-09",
+      "level": "A2+",
+      "search_query": "chef cooking fresh daily market ingredients kitchen",
+      "approved_at": "2026-08-29T15:10:34.797Z",
+      "image": {
+        "asset_id": "browser-pexels-2537606",
+        "src": "https://images.pexels.com/photos/2537606/pexels-photo-2537606.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A chef prepares fresh seafood for sale at an indoor market, surrounded by ingredients and displays.",
+        "caption": "Photo by Adrien Olichon on Pexels.",
+        "creator": "Adrien Olichon",
+        "creator_url": "https://www.pexels.com/@adrien-olichon-1257089",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/man-preparing-seafood-2537606/",
+        "provider_asset_id": "2537606"
+      }
+    },
+    {
+      "set_id": "browser-a2plus-massive-11",
+      "level": "A2+",
+      "search_query": "village rooftop solar panels community renewable energy",
+      "approved_at": "2026-08-29T15:10:37.067Z",
+      "image": {
+        "asset_id": "browser-pexels-38795159",
+        "src": "https://images.pexels.com/photos/38795159/pexels-photo-38795159.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Aerial view showing a residential neighborhood with solar panels on rooftops surrounded by trees.",
+        "caption": "Photo by Haibo  Ni on Pexels.",
+        "creator": "Haibo  Ni",
+        "creator_url": "https://www.pexels.com/@haibo-ni-2162142615",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/aerial-view-of-solar-powered-residential-neighborhood-38795159/",
+        "provider_asset_id": "38795159"
+      }
+    },
+    {
+      "set_id": "browser-a2plus-massive-14",
+      "level": "A2+",
+      "search_query": "forest school outdoor education children nature woods",
+      "approved_at": "2026-08-29T15:10:40.126Z",
+      "image": {
+        "asset_id": "browser-pexels-9303756",
+        "src": "https://images.pexels.com/photos/9303756/pexels-photo-9303756.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Kids in scout uniforms enjoying a camping experience with a guitar and scout field book outdoors.",
+        "caption": "Photo by cottonbro studio on Pexels.",
+        "creator": "cottonbro studio",
+        "creator_url": "https://www.pexels.com/@cottonbro",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/girl-with-guitar-talking-to-boy-with-book-9303756/",
+        "provider_asset_id": "9303756"
+      }
+    },
+    {
+      "set_id": "browser-a2plus-massive-18",
+      "level": "A2+",
+      "search_query": "film director camera crew shooting on city street",
+      "approved_at": "2026-08-29T15:10:42.650Z",
+      "image": {
+        "asset_id": "browser-pexels-19224452",
+        "src": "https://images.pexels.com/photos/19224452/pexels-photo-19224452.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Film crew working outdoors, capturing scenes with camera and boom mic.",
+        "caption": "Photo by Erik Uruci on Pexels.",
+        "creator": "Erik Uruci",
+        "creator_url": "https://www.pexels.com/@erik-uruci-375490411",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/crew-working-on-filmset-19224452/",
+        "provider_asset_id": "19224452"
+      }
+    },
+    {
+      "set_id": "browser-level-pilot-a2plus-s01",
+      "level": "A2+",
+      "search_query": "comparison charming small town village vs modern city",
+      "approved_at": "2026-08-29T15:10:44.908Z",
+      "image": {
+        "asset_id": "browser-pexels-32543697",
+        "src": "https://images.pexels.com/photos/32543697/pexels-photo-32543697.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Explore a quaint village in Hercegovac, Croatia, showcasing traditional architecture from above.",
+        "caption": "Photo by Vladimir Srajber on Pexels.",
+        "creator": "Vladimir Srajber",
+        "creator_url": "https://www.pexels.com/@vladimirsrajber",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/aerial-view-of-hercegovac-croatia-village-in-summer-32543697/",
+        "provider_asset_id": "32543697"
+      }
+    },
+    {
+      "set_id": "browser-level-pilot-a2plus-s03",
+      "level": "A2+",
+      "search_query": "illuminated riverside city festival light reflections water",
+      "approved_at": "2026-08-29T15:10:47.384Z",
+      "image": {
+        "asset_id": "browser-pexels-14103378",
+        "src": "https://images.pexels.com/photos/14103378/pexels-photo-14103378.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Vibrant city skyline at night with illuminated buildings reflecting on the river.",
+        "caption": "Photo by Lisá  Yakurím on Pexels.",
+        "creator": "Lisá  Yakurím",
+        "creator_url": "https://www.pexels.com/@lisa-yakurim-40702902",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/city-skyline-during-night-time-14103378/",
+        "provider_asset_id": "14103378"
+      }
+    },
+    {
+      "set_id": "browser-level-pilot-a2plus-s05",
+      "level": "A2+",
+      "search_query": "historical antique vintage mechanical kitchen gadgets",
+      "approved_at": "2026-08-29T15:10:50.737Z",
+      "image": {
+        "asset_id": "browser-pexels-6716836",
+        "src": "https://images.pexels.com/photos/6716836/pexels-photo-6716836.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A close-up view of a vintage rusty metal device with precision components, creating a nostalgic retro feel.",
+        "caption": "Photo by Denniz Futalan on Pexels.",
+        "creator": "Denniz Futalan",
+        "creator_url": "https://www.pexels.com/@denniz-futalan-339724",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/inside-of-vintage-rusty-compass-6716836/",
+        "provider_asset_id": "6716836"
+      }
+    },
+    {
+      "set_id": "browser-a2plus-massive-15",
+      "level": "A2+",
+      "search_query": "vibrant night market street food stalls bustling evening",
+      "approved_at": "2026-08-29T15:10:54.333Z",
+      "image": {
+        "asset_id": "browser-pexels-15125021",
+        "src": "https://images.pexels.com/photos/15125021/pexels-photo-15125021.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Lively night market scene with food stalls and people in a bustling urban setting.",
+        "caption": "Photo by Jimmy Liao on Pexels.",
+        "creator": "Jimmy Liao",
+        "creator_url": "https://www.pexels.com/@jimmy-liao-3615017",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/people-eating-at-night-market-15125021/",
+        "provider_asset_id": "15125021"
+      }
+    },
+    {
+      "set_id": "browser-a2plus-massive-19",
+      "level": "A2+",
+      "search_query": "repair cafe sewing machine mending garments tailoring",
+      "approved_at": "2026-08-29T15:11:01.637Z",
+      "image": {
+        "asset_id": "browser-pexels-37232396",
+        "src": "https://images.pexels.com/photos/37232396/pexels-photo-37232396.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Detailed close-up of hands using a sewing machine, focusing on the needle and fabric.",
+        "caption": "Photo by rakhmat suwandi on Pexels.",
+        "creator": "rakhmat suwandi",
+        "creator_url": "https://www.pexels.com/@rakhmatsuwandi",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/close-up-of-sewing-machine-in-use-37232396/",
+        "provider_asset_id": "37232396"
+      }
+    },
+    {
+      "set_id": "browser-level-pilot-a2plus-s02",
+      "level": "A2+",
+      "search_query": "family household chore schedule whiteboard refrigerator",
+      "approved_at": "2026-08-29T15:11:08.138Z",
+      "image": {
+        "asset_id": "browser-pexels-3867001",
+        "src": "https://images.pexels.com/photos/3867001/pexels-photo-3867001.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Young male employee in casual outfit drinking coffee and taking notes on paper attached on fridge in morning",
+        "caption": "Photo by Helena Lopes on Pexels.",
+        "creator": "Helena Lopes",
+        "creator_url": "https://www.pexels.com/@helenalopes",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/young-man-writing-reminder-on-fridge-and-drinking-coffee-at-home-3867001/",
+        "provider_asset_id": "3867001"
+      }
+    },
+    {
+      "set_id": "browser-level-pilot-a2plus-s04",
+      "level": "A2+",
+      "search_query": "vintage concert bus train tickets scrapbooking collection",
+      "approved_at": "2026-08-29T15:11:11.972Z",
+      "image": {
+        "asset_id": "browser-pexels-28464584",
+        "src": "https://images.pexels.com/photos/28464584/pexels-photo-28464584.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Weathered wooden ticket sign pointing towards railway tracks outdoors, vintage look.",
+        "caption": "Photo by AP Vibes on Pexels.",
+        "creator": "AP Vibes",
+        "creator_url": "https://www.pexels.com/@apvibes",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/rustic-ticket-sign-by-train-tracks-outdoors-28464584/",
+        "provider_asset_id": "28464584"
+      }
+    },
+    {
+      "set_id": "browser-a2plus-massive-12",
+      "level": "A2+",
+      "search_query": "indigenous ceremonial wooden drum museum artifact repatriation",
+      "approved_at": "2026-08-29T15:11:19.037Z",
+      "image": {
+        "asset_id": "browser-pexels-35571413",
+        "src": "https://images.pexels.com/photos/35571413/pexels-photo-35571413.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Group of men playing traditional drums in a scenic hilly landscape during the day.",
+        "caption": "Photo by Tuấn Nguyễn Văn on Pexels.",
+        "creator": "Tuấn Nguyễn Văn",
+        "creator_url": "https://www.pexels.com/@tu-n-nguy-n-van-2158117329",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/traditional-music-performance-in-mountain-scenery-35571413/",
+        "provider_asset_id": "35571413"
+      }
+    },
+    {
+      "set_id": "browser-a2plus-massive-16",
+      "level": "A2+",
+      "search_query": "teenage student meteorology weather station sensors",
+      "approved_at": "2026-08-29T15:11:33.821Z",
+      "image": {
+        "asset_id": "browser-pexels-5265274",
+        "src": "https://images.pexels.com/photos/5265274/pexels-photo-5265274.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Young student interacts with jetstream apparatus in an engineering lab.",
+        "caption": "Photo by Jeswin  Thomas on Pexels.",
+        "creator": "Jeswin  Thomas",
+        "creator_url": "https://www.pexels.com/@jeswin",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/man-in-white-crew-neck-t-shirt-holding-white-smartphone-5265274/",
+        "provider_asset_id": "5265274"
+      }
+    },
+    {
+      "set_id": "browser-a2plus-massive-20",
+      "level": "A2+",
+      "search_query": "water quality testing river water sampling science",
+      "approved_at": "2026-08-29T15:11:36.293Z",
+      "image": {
+        "asset_id": "browser-pexels-29226621",
+        "src": "https://images.pexels.com/photos/29226621/pexels-photo-29226621.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Scientist in protective gear extracting liquid sample from a bottle in a lab setting.",
+        "caption": "Photo by Sergei Starostin on Pexels.",
+        "creator": "Sergei Starostin",
+        "creator_url": "https://www.pexels.com/@sejio402",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/scientist-extracting-sample-from-bottle-in-laboratory-29226621/",
+        "provider_asset_id": "29226621"
+      }
+    },
+    {
+      "set_id": "browser-b1-massive-06",
+      "level": "B1",
+      "search_query": "dark sky night stars milky way over town",
+      "approved_at": "2026-08-29T15:11:39.944Z",
+      "image": {
+        "asset_id": "browser-pexels-28842660",
+        "src": "https://images.pexels.com/photos/28842660/pexels-photo-28842660.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "via lactea panoramica",
+        "caption": "Photo by Rafael Minguet Delgado on Pexels.",
+        "creator": "Rafael Minguet Delgado",
+        "creator_url": "https://www.pexels.com/@thales13",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/28842660/",
+        "provider_asset_id": "28842660"
+      }
+    },
+    {
+      "set_id": "browser-b1-massive-07",
+      "level": "B1",
+      "search_query": "office building converted into modern residential apartments",
+      "approved_at": "2026-08-29T15:11:42.070Z",
+      "image": {
+        "asset_id": "browser-pexels-22880365",
+        "src": "https://images.pexels.com/photos/22880365/pexels-photo-22880365.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Elegant modern apartment building with orange balconies and glass facade against a clear blue sky.",
+        "caption": "Photo by Михаил Крамор on Pexels.",
+        "creator": "Михаил Крамор",
+        "creator_url": "https://www.pexels.com/@vantik93",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/modern-white-apartment-building-with-orange-balconies-22880365/",
+        "provider_asset_id": "22880365"
+      }
+    },
+    {
+      "set_id": "browser-b1-massive-10",
+      "level": "B1",
+      "search_query": "commuter water taxi river ferry city transport",
+      "approved_at": "2026-08-29T15:11:44.391Z",
+      "image": {
+        "asset_id": "browser-pexels-31859515",
+        "src": "https://images.pexels.com/photos/31859515/pexels-photo-31859515.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A lively scene with people boarding a ferry on the Saigon River under a clear sky.",
+        "caption": "Photo by Nguyen Duc Toan on Pexels.",
+        "creator": "Nguyen Duc Toan",
+        "creator_url": "https://www.pexels.com/@tonderue",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/saigon-river-ferry-at-bustling-dock-31859515/",
+        "provider_asset_id": "31859515"
+      }
+    },
+    {
+      "set_id": "browser-b1-massive-13",
+      "level": "B1",
+      "search_query": "smartphone audio voice note recording indigenous language",
+      "approved_at": "2026-08-29T15:11:49.226Z",
+      "image": {
+        "asset_id": "browser-pexels-8412283",
+        "src": "https://images.pexels.com/photos/8412283/pexels-photo-8412283.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "African American musician uses smartphone while recording in studio.",
+        "caption": "Photo by AI25.Studio  AI GENERATIVE on Pexels.",
+        "creator": "AI25.Studio  AI GENERATIVE",
+        "creator_url": "https://www.pexels.com/@ai25studio",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/a-man-wearing-headphones-holding-his-smartphone-8412283/",
+        "provider_asset_id": "8412283"
+      }
+    },
+    {
+      "set_id": "browser-b1-massive-17",
+      "level": "B1",
+      "search_query": "crowded mountain hiking trail hikers tourists nature path",
+      "approved_at": "2026-08-29T15:11:52.012Z",
+      "image": {
+        "asset_id": "browser-pexels-33664723",
+        "src": "https://images.pexels.com/photos/33664723/pexels-photo-33664723.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A scenic view of hikers exploring the Rocky Mountains with lush green terrain under a clear sky.",
+        "caption": "Photo by RAMISH ANAN KAFI on Pexels.",
+        "creator": "RAMISH ANAN KAFI",
+        "creator_url": "https://www.pexels.com/@ramish-anan-kafi-2154523264",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/tourists-hiking-in-the-rocky-mountains-33664723/",
+        "provider_asset_id": "33664723"
+      }
+    },
+    {
+      "set_id": "browser-level-pilot-b1-s01",
+      "level": "B1",
+      "search_query": "open water wild swimming historic stone bridge river",
+      "approved_at": "2026-08-29T15:11:57.207Z",
+      "image": {
+        "asset_id": "browser-pexels-33183602",
+        "src": "https://images.pexels.com/photos/33183602/pexels-photo-33183602.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A picturesque day at the iconic Ponte dei Salti bridge in Switzerland's lush landscape.",
+        "caption": "Photo by Linh Bo on Pexels.",
+        "creator": "Linh Bo",
+        "creator_url": "https://www.pexels.com/@pulnb",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/scenic-view-of-ponte-dei-salti-in-switzerland-33183602/",
+        "provider_asset_id": "33183602"
+      }
+    },
+    {
+      "set_id": "browser-b1-massive-08",
+      "level": "B1",
+      "search_query": "recording podcast microphone audio gear fishing boat sea",
+      "approved_at": "2026-08-29T15:12:00.578Z",
+      "image": {
+        "asset_id": "browser-pexels-5083610",
+        "src": "https://images.pexels.com/photos/5083610/pexels-photo-5083610.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Microphone and laptop setup for audio recording in a studio environment.",
+        "caption": "Photo by Jeremy Enns on Pexels.",
+        "creator": "Jeremy Enns",
+        "creator_url": "https://www.pexels.com/@jeremy-enns-2102949",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/electronic-devices-in-close-up-5083610/",
+        "provider_asset_id": "5083610"
+      }
+    },
+    {
+      "set_id": "browser-b1-massive-11",
+      "level": "B1",
+      "search_query": "grassroots amateur soccer match self-refereed fair play",
+      "approved_at": "2026-08-29T15:12:03.294Z",
+      "image": {
+        "asset_id": "browser-pexels-13907433",
+        "src": "https://images.pexels.com/photos/13907433/pexels-photo-13907433.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Players and referee exchanging handshakes after a soccer match under stadium lights.",
+        "caption": "Photo by Quyn Phạm on Pexels.",
+        "creator": "Quyn Phạm",
+        "creator_url": "https://www.pexels.com/@quyn-ph-m-255082234",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/soccer-players-greeting-referees-on-the-football-pitch-13907433/",
+        "provider_asset_id": "13907433"
+      }
+    },
+    {
+      "set_id": "browser-b1-massive-14",
+      "level": "B1",
+      "search_query": "biomedical engineering technician repairing hospital equipment",
+      "approved_at": "2026-08-29T15:12:05.904Z",
+      "image": {
+        "asset_id": "browser-pexels-35157345",
+        "src": "https://images.pexels.com/photos/35157345/pexels-photo-35157345.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A technician skillfully repairs a PCB using a microscope in a modern electronics lab.",
+        "caption": "Photo by Multitech Institute on Pexels.",
+        "creator": "Multitech Institute",
+        "creator_url": "https://www.pexels.com/@multitech-institute-2155038539",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/technician-repairing-pcb-with-microscope-35157345/",
+        "provider_asset_id": "35157345"
+      }
+    },
+    {
+      "set_id": "browser-b1-massive-18",
+      "level": "B1",
+      "search_query": "youth student journalism newspaper newsroom editing",
+      "approved_at": "2026-08-29T15:12:19.232Z",
+      "image": {
+        "asset_id": "browser-pexels-17608520",
+        "src": "https://images.pexels.com/photos/17608520/pexels-photo-17608520.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Close-up of hands holding a newspaper by a laptop and smartphone on a table.",
+        "caption": "Photo by Beyzanur K. on Pexels.",
+        "creator": "Beyzanur K.",
+        "creator_url": "https://www.pexels.com/@thefullonmonet",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/hands-holding-new-york-times-newspaper-17608520/",
+        "provider_asset_id": "17608520"
+      }
+    },
+    {
+      "set_id": "browser-level-pilot-b1-s03",
+      "level": "B1",
+      "search_query": "harbor food stalls seafood dining outdoor market",
+      "approved_at": "2026-08-29T15:12:22.760Z",
+      "image": {
+        "asset_id": "browser-pexels-31863512",
+        "src": "https://images.pexels.com/photos/31863512/pexels-photo-31863512.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Vibrant seafood stall with prawns and fish on display in an outdoor night market setting.",
+        "caption": "Photo by King  Ho on Pexels.",
+        "creator": "King  Ho",
+        "creator_url": "https://www.pexels.com/@king",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/colorful-seafood-display-at-night-market-31863512/",
+        "provider_asset_id": "31863512"
+      }
+    },
+    {
+      "set_id": "browser-b1-massive-09",
+      "level": "B1",
+      "search_query": "farm to school organic agriculture fresh farm produce lunch",
+      "approved_at": "2026-08-29T15:12:26.132Z",
+      "image": {
+        "asset_id": "browser-pexels-37321079",
+        "src": "https://images.pexels.com/photos/37321079/pexels-photo-37321079.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Colorful assortment of fresh vegetables in a local market setting.",
+        "caption": "Photo by Muhamad Guruh Budi Hartono on Pexels.",
+        "creator": "Muhamad Guruh Budi Hartono",
+        "creator_url": "https://www.pexels.com/@muhamad-guruh-budi-hartono-430167744",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/vibrant-display-of-fresh-market-vegetables-37321079/",
+        "provider_asset_id": "37321079"
+      }
+    },
+    {
+      "set_id": "browser-b1-massive-12",
+      "level": "B1",
+      "search_query": "quiet tranquil independent bookstore readers books",
+      "approved_at": "2026-08-29T15:12:28.785Z",
+      "image": {
+        "asset_id": "browser-pexels-4861300",
+        "src": "https://images.pexels.com/photos/4861300/pexels-photo-4861300.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Two adults browsing books in a cozy bookstore, enjoying leisure time and self-education.",
+        "caption": "Photo by cottonbro studio on Pexels.",
+        "creator": "cottonbro studio",
+        "creator_url": "https://www.pexels.com/@cottonbro",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/woman-in-brown-coat-standing-in-front-of-books-4861300/",
+        "provider_asset_id": "4861300"
+      }
+    },
+    {
+      "set_id": "browser-b1-massive-15",
+      "level": "B1",
+      "search_query": "bicycle mounted environmental sensors cycling forest trail",
+      "approved_at": "2026-08-29T15:12:35.484Z",
+      "image": {
+        "asset_id": "browser-pexels-8552414",
+        "src": "https://images.pexels.com/photos/8552414/pexels-photo-8552414.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A scenic view of two cyclists enjoying a ride through a lush green forest trail during the day.",
+        "caption": "Photo by Masood Aslami on Pexels.",
+        "creator": "Masood Aslami",
+        "creator_url": "https://www.pexels.com/@masoodaslami",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/people-cycling-in-a-forest-8552414/",
+        "provider_asset_id": "8552414"
+      }
+    },
+    {
+      "set_id": "browser-b1-massive-19",
+      "level": "B1",
+      "search_query": "recycled materials orchestra instruments recycled trash cello violin",
+      "approved_at": "2026-08-29T15:12:39.206Z",
+      "image": {
+        "asset_id": "browser-pexels-7097470",
+        "src": "https://images.pexels.com/photos/7097470/pexels-photo-7097470.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A female violinist plays passionately in a classical orchestra setting.",
+        "caption": "Photo by cottonbro studio on Pexels.",
+        "creator": "cottonbro studio",
+        "creator_url": "https://www.pexels.com/@cottonbro",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/group-of-women-playing-musical-instruments-7097470/",
+        "provider_asset_id": "7097470"
+      }
+    },
+    {
+      "set_id": "browser-level-pilot-b1-s02",
+      "level": "B1",
+      "search_query": "multipurpose community hub library cafe coworking space",
+      "approved_at": "2026-08-29T15:12:42.295Z",
+      "image": {
+        "asset_id": "browser-pexels-6281162",
+        "src": "https://images.pexels.com/photos/6281162/pexels-photo-6281162.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Back view of diverse students working together in a library environment.",
+        "caption": "Photo by Yaroslav Shuraev on Pexels.",
+        "creator": "Yaroslav Shuraev",
+        "creator_url": "https://www.pexels.com/@yaroslav-shuraev",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/man-and-woman-sitting-at-the-table-6281162/",
+        "provider_asset_id": "6281162"
+      }
+    },
+    {
+      "set_id": "browser-level-pilot-b1-s04",
+      "level": "B1",
+      "search_query": "sea turtle hatchlings crawling on beach moonlight ocean conservation",
+      "approved_at": "2026-08-29T15:12:45.391Z",
+      "image": {
+        "asset_id": "browser-pexels-9930619",
+        "src": "https://images.pexels.com/photos/9930619/pexels-photo-9930619.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Cute baby sea turtles crawl on a sandy beach, starting their ocean journey.",
+        "caption": "Photo by Claudio Mota on Pexels.",
+        "creator": "Claudio Mota",
+        "creator_url": "https://www.pexels.com/@claudio-mota-105200226",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/baby-turtles-on-sand-9930619/",
+        "provider_asset_id": "9930619"
+      }
+    },
+    {
+      "set_id": "browser-level-pilot-b1-s05",
+      "level": "B1",
+      "search_query": "high speed passenger train travelling through scenic landscape",
+      "approved_at": "2026-08-29T15:12:48.896Z",
+      "image": {
+        "asset_id": "browser-pexels-30582965",
+        "src": "https://images.pexels.com/photos/30582965/pexels-photo-30582965.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A high-speed train travels through lush greenery, captured from an aerial perspective.",
+        "caption": "Photo by Aleksandr Sochnev on Pexels.",
+        "creator": "Aleksandr Sochnev",
+        "creator_url": "https://www.pexels.com/@aleksandr-sochnev-2149104692",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/high-speed-train-traveling-through-a-forest-30582965/",
+        "provider_asset_id": "30582965"
+      }
+    },
+    {
+      "set_id": "browser-b1-massive-16",
+      "level": "B1",
+      "search_query": "interactive theatre stage performance actors audience voting",
+      "approved_at": "2026-08-29T15:12:53.278Z",
+      "image": {
+        "asset_id": "browser-pexels-6896331",
+        "src": "https://images.pexels.com/photos/6896331/pexels-photo-6896331.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Actors in rehearsal on stage, capturing the art and emotion of theater.",
+        "caption": "Photo by cottonbro studio on Pexels.",
+        "creator": "cottonbro studio",
+        "creator_url": "https://www.pexels.com/@cottonbro",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/two-men-having-a-discussion-6896331/",
+        "provider_asset_id": "6896331"
+      }
+    },
+    {
+      "set_id": "browser-b1-massive-20",
+      "level": "B1",
+      "search_query": "train travel to seaside coastal beach walking holiday",
+      "approved_at": "2026-08-29T15:12:55.663Z",
+      "image": {
+        "asset_id": "browser-pexels-35215458",
+        "src": "https://images.pexels.com/photos/35215458/pexels-photo-35215458.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Aerial view of Saltburn-by-the-Sea's pier and beach with visitors enjoying a sunny day.",
+        "caption": "Photo by Mike Norris on Pexels.",
+        "creator": "Mike Norris",
+        "creator_url": "https://www.pexels.com/@miken",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/saltburn-pier-and-beachscape-on-a-sunny-day-35215458/",
+        "provider_asset_id": "35215458"
+      }
+    },
+    {
+      "set_id": "browser-level-pilot-b1plus-s01",
+      "level": "B1+",
+      "search_query": "sports athlete analyzing performance video on digital tablet",
+      "approved_at": "2026-08-29T15:13:02.599Z",
+      "image": {
+        "asset_id": "browser-pexels-39219659",
+        "src": "https://images.pexels.com/photos/39219659/pexels-photo-39219659.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Man and woman in gym wear reviewing training plan on tablet indoors.",
+        "caption": "Photo by Vitaly Gariev on Pexels.",
+        "creator": "Vitaly Gariev",
+        "creator_url": "https://www.pexels.com/@silverkblack",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/man-and-woman-discussing-workout-plan-at-gym-39219659/",
+        "provider_asset_id": "39219659"
+      }
+    },
+    {
+      "set_id": "browser-b1plus-massive-06",
+      "level": "B1+",
+      "search_query": "athlete wearable sports biometric tracker sensors data",
+      "approved_at": "2026-08-29T15:13:18.283Z",
+      "image": {
+        "asset_id": "browser-pexels-7672094",
+        "src": "https://images.pexels.com/photos/7672094/pexels-photo-7672094.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A close-up of an athlete resting after exercise, wearing a digital fitness watch.",
+        "caption": "Photo by cottonbro studio on Pexels.",
+        "creator": "cottonbro studio",
+        "creator_url": "https://www.pexels.com/@cottonbro",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/person-wearing-a-black-armband-and-a-digital-watch-7672094/",
+        "provider_asset_id": "7672094"
+      }
+    },
+    {
+      "set_id": "browser-b1plus-massive-09",
+      "level": "B1+",
+      "search_query": "hyperscale modern data center building rural landscape",
+      "approved_at": "2026-08-29T15:13:20.153Z",
+      "image": {
+        "asset_id": "browser-pexels-25649119",
+        "src": "https://images.pexels.com/photos/25649119/pexels-photo-25649119.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Scenic view of Zagreb's public media headquarters under a cloudy sky.",
+        "caption": "Photo by Vladimir Srajber on Pexels.",
+        "creator": "Vladimir Srajber",
+        "creator_url": "https://www.pexels.com/@vladimirsrajber",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/headquarters-of-croatian-radio-and-television-in-zagreb-25649119/",
+        "provider_asset_id": "25649119"
+      }
+    },
+    {
+      "set_id": "browser-b1plus-massive-13",
+      "level": "B1+",
+      "search_query": "satellite imaging ancient archaeology heritage monitoring",
+      "approved_at": "2026-08-29T15:13:22.889Z",
+      "image": {
+        "asset_id": "browser-pexels-38911913",
+        "src": "https://images.pexels.com/photos/38911913/pexels-photo-38911913.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Explore the intricate architecture of ancient Arab baths in Jaén, Andalucía, Spain.",
+        "caption": "Photo by Explora Andalucia on Pexels.",
+        "creator": "Explora Andalucia",
+        "creator_url": "https://www.pexels.com/@explora-andalucia-2162577091",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/ancient-arab-baths-in-jaen-s-historical-site-38911913/",
+        "provider_asset_id": "38911913"
+      }
+    },
+    {
+      "set_id": "browser-b1plus-massive-17",
+      "level": "B1+",
+      "search_query": "urban cooling center heatwave shelter community room",
+      "approved_at": "2026-08-29T15:13:24.950Z",
+      "image": {
+        "asset_id": "browser-pexels-30625282",
+        "src": "https://images.pexels.com/photos/30625282/pexels-photo-30625282.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Large indoor storage space with boxes and clothing by a window in Alfafar, Spain.",
+        "caption": "Photo by Masi on Pexels.",
+        "creator": "Masi",
+        "creator_url": "https://www.pexels.com/@masi-461420600",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/spacious-indoor-storage-room-in-alfafar-spain-30625282/",
+        "provider_asset_id": "30625282"
+      }
+    },
+    {
+      "set_id": "browser-level-pilot-b1plus-s02",
+      "level": "B1+",
+      "search_query": "data annotation data labeling worker computer image tagging",
+      "approved_at": "2026-08-29T15:13:27.541Z",
+      "image": {
+        "asset_id": "browser-pexels-31321047",
+        "src": "https://images.pexels.com/photos/31321047/pexels-photo-31321047.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Two female workers at a textile factory operating computers in an industrial setting.",
+        "caption": "Photo by EqualStock IN on Pexels.",
+        "creator": "EqualStock IN",
+        "creator_url": "https://www.pexels.com/@equalstock",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/women-working-at-a-textile-factory-computer-station-31321047/",
+        "provider_asset_id": "31321047"
+      }
+    },
+    {
+      "set_id": "browser-level-pilot-b1plus-s03",
+      "level": "B1+",
+      "search_query": "green living roof rooftop garden passive school cooling architecture",
+      "approved_at": "2026-08-29T15:13:31.177Z",
+      "image": {
+        "asset_id": "browser-pexels-17554858",
+        "src": "https://images.pexels.com/photos/17554858/pexels-photo-17554858.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Aerial shot of a green rooftop in Philadelphia, showcasing sustainable urban design.",
+        "caption": "Photo by K on Pexels.",
+        "creator": "K",
+        "creator_url": "https://www.pexels.com/@kelly",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/lawn-on-a-rooftop-17554858/",
+        "provider_asset_id": "17554858"
+      }
+    },
+    {
+      "set_id": "browser-b1plus-massive-10",
+      "level": "B1+",
+      "search_query": "deepfake voice audio wave artificial intelligence phone call",
+      "approved_at": "2026-08-29T15:13:33.480Z",
+      "image": {
+        "asset_id": "browser-pexels-30535632",
+        "src": "https://images.pexels.com/photos/30535632/pexels-photo-30535632.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Side profile of an adult speaking on a smartphone indoors.",
+        "caption": "Photo by Vitaly Gariev on Pexels.",
+        "creator": "Vitaly Gariev",
+        "creator_url": "https://www.pexels.com/@silverkblack",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/close-up-of-person-talking-on-smartphone-30535632/",
+        "provider_asset_id": "30535632"
+      }
+    },
+    {
+      "set_id": "browser-b1plus-massive-14",
+      "level": "B1+",
+      "search_query": "human reviewer fact-checking AI output verification workstation",
+      "approved_at": "2026-08-29T15:13:36.923Z",
+      "image": {
+        "asset_id": "browser-pexels-36598855",
+        "src": "https://images.pexels.com/photos/36598855/pexels-photo-36598855.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Software developer analyzing code on a tablet in a modern office workspace.",
+        "caption": "Photo by Jakub Zerdzicki on Pexels.",
+        "creator": "Jakub Zerdzicki",
+        "creator_url": "https://www.pexels.com/@jakubzerdzicki",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/developer-reviewing-code-on-tablet-in-office-36598855/",
+        "provider_asset_id": "36598855"
+      }
+    },
+    {
+      "set_id": "browser-b1plus-massive-18",
+      "level": "B1+",
+      "search_query": "teenager interacting with conversational AI chatbot phone app",
+      "approved_at": "2026-08-29T15:13:39.588Z",
+      "image": {
+        "asset_id": "browser-pexels-30608379",
+        "src": "https://images.pexels.com/photos/30608379/pexels-photo-30608379.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Close-up of a smartphone showing AI chat interface with digital assistant DeepSeek.",
+        "caption": "Photo by UMA media on Pexels.",
+        "creator": "UMA media",
+        "creator_url": "https://www.pexels.com/@uma-media-2149408028",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/smartphone-ai-chat-interface-display-image-30608379/",
+        "provider_asset_id": "30608379"
+      }
+    },
+    {
+      "set_id": "browser-level-pilot-b1plus-s04",
+      "level": "B1+",
+      "search_query": "fact-checking digital news misinformation critical thinking mobile",
+      "approved_at": "2026-08-29T15:13:44.454Z",
+      "image": {
+        "asset_id": "browser-pexels-4048091",
+        "src": "https://images.pexels.com/photos/4048091/pexels-photo-4048091.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A person browsing news on a smartphone while relaxing on a sofa indoors.",
+        "caption": "Photo by Erik Mclean on Pexels.",
+        "creator": "Erik Mclean",
+        "creator_url": "https://www.pexels.com/@introspectivedsgn",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/photo-of-person-holding-smartphone-4048091/",
+        "provider_asset_id": "4048091"
+      }
+    },
+    {
+      "set_id": "browser-b1plus-massive-07",
+      "level": "B1+",
+      "search_query": "humanitarian aid workers monitoring road information crisis area",
+      "approved_at": "2026-08-29T15:13:48.854Z",
+      "image": {
+        "asset_id": "browser-pexels-36072012",
+        "src": "https://images.pexels.com/photos/36072012/pexels-photo-36072012.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Rescue workers in orange gear helping people during a flood, showcasing bravery and teamwork.",
+        "caption": "Photo by Juan Moccagatta on Pexels.",
+        "creator": "Juan Moccagatta",
+        "creator_url": "https://www.pexels.com/@juan-moccagatta-2159466094",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/rescue-team-assisting-flood-victims-in-action-36072012/",
+        "provider_asset_id": "36072012"
+      }
+    },
+    {
+      "set_id": "browser-b1plus-massive-11",
+      "level": "B1+",
+      "search_query": "content moderator reviewing digital safety office workstation",
+      "approved_at": "2026-08-29T15:13:50.873Z",
+      "image": {
+        "asset_id": "browser-pexels-8100067",
+        "src": "https://images.pexels.com/photos/8100067/pexels-photo-8100067.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A video editor using dual monitors for editing footage in a dimly lit studio.",
+        "caption": "Photo by Ron Lach on Pexels.",
+        "creator": "Ron Lach",
+        "creator_url": "https://www.pexels.com/@ron-lach",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/person-using-a-computer-8100067/",
+        "provider_asset_id": "8100067"
+      }
+    },
+    {
+      "set_id": "browser-b1plus-massive-15",
+      "level": "B1+",
+      "search_query": "hot sunny schoolyard students resting under shade trees heatwave",
+      "approved_at": "2026-08-29T15:13:54.656Z",
+      "image": {
+        "asset_id": "browser-pexels-10043511",
+        "src": "https://images.pexels.com/photos/10043511/pexels-photo-10043511.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Group of children holding hands in a circle on a sunny schoolyard lawn.",
+        "caption": "Photo by Weadd on Pexels.",
+        "creator": "Weadd",
+        "creator_url": "https://www.pexels.com/@weadd-127254644",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/students-holding-hands-on-the-grass-10043511/",
+        "provider_asset_id": "10043511"
+      }
+    },
+    {
+      "set_id": "browser-b1plus-massive-19",
+      "level": "B1+",
+      "search_query": "infinite scroll social media feed user engagement algorithms interface",
+      "approved_at": "2026-08-29T15:13:56.497Z",
+      "image": {
+        "asset_id": "browser-pexels-1092671",
+        "src": "https://images.pexels.com/photos/1092671/pexels-photo-1092671.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A person uses a smartphone to browse social media in front of a laptop, emphasizing modern technology and lifestyle.",
+        "caption": "Photo by Lisa Fotios on Pexels.",
+        "creator": "Lisa Fotios",
+        "creator_url": "https://www.pexels.com/@fotios-photos",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/person-holding-midnight-black-samsung-galaxy-s8-turn-on-near-macbook-pro-1092671/",
+        "provider_asset_id": "1092671"
+      }
+    },
+    {
+      "set_id": "browser-level-pilot-b1plus-s05",
+      "level": "B1+",
+      "search_query": "public library air conditioned cooling refuge heatwave urban",
+      "approved_at": "2026-08-29T15:13:58.022Z",
+      "image": {
+        "asset_id": "browser-pexels-21621357",
+        "src": "https://images.pexels.com/photos/21621357/pexels-photo-21621357.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Facade of a building with multiple air conditioning units and stairs leading up.",
+        "caption": "Photo by Felipe Hueb on Pexels.",
+        "creator": "Felipe Hueb",
+        "creator_url": "https://www.pexels.com/@fhstudio",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/stairs-leading-to-abandoned-building-21621357/",
+        "provider_asset_id": "21621357"
+      }
+    },
+    {
+      "set_id": "browser-b1plus-massive-08",
+      "level": "B1+",
+      "search_query": "flooded classroom school damaged by extreme weather climate",
+      "approved_at": "2026-08-29T15:14:00.664Z",
+      "image": {
+        "asset_id": "browser-pexels-14823613",
+        "src": "https://images.pexels.com/photos/14823613/pexels-photo-14823613.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Drone shot capturing extensive flooding in Kijal, Malaysia village.",
+        "caption": "Photo by Pok Rie on Pexels.",
+        "creator": "Pok Rie",
+        "creator_url": "https://www.pexels.com/@pok-rie-33563",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/flood-in-village-14823613/",
+        "provider_asset_id": "14823613"
+      }
+    },
+    {
+      "set_id": "browser-b1plus-massive-12",
+      "level": "B1+",
+      "search_query": "lithium mining brine pools battery materials extraction",
+      "approved_at": "2026-08-29T15:14:03.887Z",
+      "image": {
+        "asset_id": "browser-pexels-23022542",
+        "src": "https://images.pexels.com/photos/23022542/pexels-photo-23022542.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Stunning aerial shot of potash evaporation ponds in Moab, Utah, showcasing vibrant blue and brown hues.",
+        "caption": "Photo by Matt Arellano on Pexels.",
+        "creator": "Matt Arellano",
+        "creator_url": "https://www.pexels.com/@matt-arellano-1239978561",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/drone-shot-of-potash-ponds-in-moab-desert-23022542/",
+        "provider_asset_id": "23022542"
+      }
+    },
+    {
+      "set_id": "browser-b1plus-massive-16",
+      "level": "B1+",
+      "search_query": "video editing screen verification digital journalism investigation",
+      "approved_at": "2026-08-29T15:14:07.476Z",
+      "image": {
+        "asset_id": "browser-pexels-11063291",
+        "src": "https://images.pexels.com/photos/11063291/pexels-photo-11063291.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Black and white photo of a person in a hoodie working on computer editing multiple screens.",
+        "caption": "Photo by Amar  Preciado on Pexels.",
+        "creator": "Amar  Preciado",
+        "creator_url": "https://www.pexels.com/@amar",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/grayscale-photo-of-person-sitting-on-chair-in-front-of-computer-11063291/",
+        "provider_asset_id": "11063291"
+      }
+    },
+    {
+      "set_id": "browser-b1plus-massive-20",
+      "level": "B1+",
+      "search_query": "data center servers power electricity cables energy consumption",
+      "approved_at": "2026-08-29T15:14:09.028Z",
+      "image": {
+        "asset_id": "browser-pexels-4864249",
+        "src": "https://images.pexels.com/photos/4864249/pexels-photo-4864249.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "From below of fiber optic switch with sockets and connected rubber cables on blurred background",
+        "caption": "Photo by Brett Sayles on Pexels.",
+        "creator": "Brett Sayles",
+        "creator_url": "https://www.pexels.com/@brett-sayles",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/optical-switch-connector-with-similar-cables-in-building-4864249/",
+        "provider_asset_id": "4864249"
+      }
+    },
+    {
+      "set_id": "browser-level-pilot-b2-s01",
+      "level": "B2",
+      "search_query": "ai companion mobile app emotional interaction screen teenager",
+      "approved_at": "2026-08-29T15:14:11.478Z",
+      "image": {
+        "asset_id": "browser-pexels-26922999",
+        "src": "https://images.pexels.com/photos/26922999/pexels-photo-26922999.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A teenager plays a mobile game while sitting inside a car, showcasing modern technology engagement.",
+        "caption": "Photo by MESSALA CIULLA on Pexels.",
+        "creator": "MESSALA CIULLA",
+        "creator_url": "https://www.pexels.com/@messalaciulla",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/a-person-using-a-smartphone-26922999/",
+        "provider_asset_id": "26922999"
+      }
+    },
+    {
+      "set_id": "browser-b2-massive-06",
+      "level": "B2",
+      "search_query": "sports biomechanics motion capture sensors athlete testing",
+      "approved_at": "2026-08-29T15:14:14.548Z",
+      "image": {
+        "asset_id": "browser-pexels-12496941",
+        "src": "https://images.pexels.com/photos/12496941/pexels-photo-12496941.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Energetic male athlete sprinting through water on a sunny day track, capturing the essence of competition.",
+        "caption": "Photo by RUN 4 FFWPU on Pexels.",
+        "creator": "RUN 4 FFWPU",
+        "creator_url": "https://www.pexels.com/@runffwpu",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/athlete-running-on-stadium-12496941/",
+        "provider_asset_id": "12496941"
+      }
+    },
+    {
+      "set_id": "browser-b2-massive-09",
+      "level": "B2",
+      "search_query": "audio waveform speech synthesis voice cloning studio mic",
+      "approved_at": "2026-08-29T15:14:16.226Z",
+      "image": {
+        "asset_id": "browser-pexels-5083607",
+        "src": "https://images.pexels.com/photos/5083607/pexels-photo-5083607.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A podcast recording setup with a laptop, microphone, and audio equipment indoors.",
+        "caption": "Photo by Jeremy Enns on Pexels.",
+        "creator": "Jeremy Enns",
+        "creator_url": "https://www.pexels.com/@jeremy-enns-2102949",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/black-microphone-beside-a-macbook-pro-5083607/",
+        "provider_asset_id": "5083607"
+      }
+    },
+    {
+      "set_id": "browser-b2-massive-13",
+      "level": "B2",
+      "search_query": "digital image forensics verification journalism analysis screen",
+      "approved_at": "2026-08-29T15:14:23.371Z",
+      "image": {
+        "asset_id": "browser-pexels-8382045",
+        "src": "https://images.pexels.com/photos/8382045/pexels-photo-8382045.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A detective in a suit reviews evidence photographs at a table, highlighting a crime investigation scenario.",
+        "caption": "Photo by cottonbro studio on Pexels.",
+        "creator": "cottonbro studio",
+        "creator_url": "https://www.pexels.com/@cottonbro",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/detective-holding-up-a-photo-8382045/",
+        "provider_asset_id": "8382045"
+      }
+    },
+    {
+      "set_id": "browser-b2-massive-17",
+      "level": "B2",
+      "search_query": "generative ai chatbot conversational interface commercial design",
+      "approved_at": "2026-08-29T15:14:25.244Z",
+      "image": {
+        "asset_id": "browser-pexels-30530414",
+        "src": "https://images.pexels.com/photos/30530414/pexels-photo-30530414.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Close-up of a digital assistant interface on a dark screen, showcasing AI technology communication.",
+        "caption": "Photo by Matheus Bertelli on Pexels.",
+        "creator": "Matheus Bertelli",
+        "creator_url": "https://www.pexels.com/@bertellifotografia",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/ai-interface-on-dark-screen-display-30530414/",
+        "provider_asset_id": "30530414"
+      }
+    },
+    {
+      "set_id": "browser-level-pilot-b2-s02",
+      "level": "B2",
+      "search_query": "smartphone infinite scrolling app user attention interface design",
+      "approved_at": "2026-08-29T15:14:27.576Z",
+      "image": {
+        "asset_id": "browser-pexels-12376016",
+        "src": "https://images.pexels.com/photos/12376016/pexels-photo-12376016.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Close-up of a hand holding a smartphone locked with a fingerprint sensor.",
+        "caption": "Photo by I'm Zion on Pexels.",
+        "creator": "I'm Zion",
+        "creator_url": "https://www.pexels.com/@zion",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/a-person-holding-a-mobile-phone-12376016/",
+        "provider_asset_id": "12376016"
+      }
+    },
+    {
+      "set_id": "browser-b2-massive-07",
+      "level": "B2",
+      "search_query": "rebuilt school classroom after climate disaster education recovery",
+      "approved_at": "2026-08-29T15:14:29.262Z",
+      "image": {
+        "asset_id": "browser-pexels-14000703",
+        "src": "https://images.pexels.com/photos/14000703/pexels-photo-14000703.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Partially destroyed building in Mocoa, Colombia, illustrating damage and abandonment.",
+        "caption": "Photo by Franklin Peña Gutierrez on Pexels.",
+        "creator": "Franklin Peña Gutierrez",
+        "creator_url": "https://www.pexels.com/@franklin-pena-gutierrez-337911674",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/abandoned-building-in-village-14000703/",
+        "provider_asset_id": "14000703"
+      }
+    },
+    {
+      "set_id": "browser-b2-massive-10",
+      "level": "B2",
+      "search_query": "online safety content moderation worker computer screen",
+      "approved_at": "2026-08-29T15:14:36.206Z",
+      "image": {
+        "asset_id": "browser-pexels-574089",
+        "src": "https://images.pexels.com/photos/574089/pexels-photo-574089.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Close-up of a hand using a laptop with a blank screen, ideal for adding custom content.",
+        "caption": "Photo by Lukas Blazek on Pexels.",
+        "creator": "Lukas Blazek",
+        "creator_url": "https://www.pexels.com/@goumbik",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/person-using-laptop-574089/",
+        "provider_asset_id": "574089"
+      }
+    },
+    {
+      "set_id": "browser-b2-massive-14",
+      "level": "B2",
+      "search_query": "crowdwork data labelers workers computer lab digital annotators",
+      "approved_at": "2026-08-29T15:14:38.343Z",
+      "image": {
+        "asset_id": "browser-pexels-9574410",
+        "src": "https://images.pexels.com/photos/9574410/pexels-photo-9574410.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Scientist in a modern laboratory analyzing data on advanced equipment and monitors.",
+        "caption": "Photo by Tima Miroshnichenko on Pexels.",
+        "creator": "Tima Miroshnichenko",
+        "creator_url": "https://www.pexels.com/@tima-miroshnichenko",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/a-person-standing-inside-the-laboratory-while-looking-at-the-screen-9574410/",
+        "provider_asset_id": "9574410"
+      }
+    },
+    {
+      "set_id": "browser-b2-massive-18",
+      "level": "B2",
+      "search_query": "digital platform persuasive design UX notification triggers dopamine",
+      "approved_at": "2026-08-29T15:14:43.196Z",
+      "image": {
+        "asset_id": "browser-pexels-5678243",
+        "src": "https://images.pexels.com/photos/5678243/pexels-photo-5678243.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Close-up of smartphone displaying popular social media apps in dim lighting.",
+        "caption": "Photo by Geri Tech on Pexels.",
+        "creator": "Geri Tech",
+        "creator_url": "https://www.pexels.com/@geri-tech-3769679",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/close-up-shot-of-app-icons-5678243/",
+        "provider_asset_id": "5678243"
+      }
+    },
+    {
+      "set_id": "browser-level-pilot-b2-s03",
+      "level": "B2",
+      "search_query": "cloud data center cooling infrastructure electricity transmission",
+      "approved_at": "2026-08-29T15:14:46.559Z",
+      "image": {
+        "asset_id": "browser-pexels-34532812",
+        "src": "https://images.pexels.com/photos/34532812/pexels-photo-34532812.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Electricity pylon with high voltage lines set against a vibrant blue sky with clouds.",
+        "caption": "Photo by hartono subagio on Pexels.",
+        "creator": "hartono subagio",
+        "creator_url": "https://www.pexels.com/@hartonosbg",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/high-voltage-power-lines-against-blue-sky-34532812/",
+        "provider_asset_id": "34532812"
+      }
+    },
+    {
+      "set_id": "browser-level-pilot-b2-s05",
+      "level": "B2",
+      "search_query": "empty school hallway extreme heat climate closure",
+      "approved_at": "2026-08-29T15:14:47.987Z",
+      "image": {
+        "asset_id": "browser-pexels-35758721",
+        "src": "https://images.pexels.com/photos/35758721/pexels-photo-35758721.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Bright, empty school hallway with fluorescent lighting, reflecting a clean, shiny floor.",
+        "caption": "Photo by Caleb Oquendo on Pexels.",
+        "creator": "Caleb Oquendo",
+        "creator_url": "https://www.pexels.com/@caleboquendo",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/empty-school-corridor-with-shiny-floor-35758721/",
+        "provider_asset_id": "35758721"
+      }
+    },
+    {
+      "set_id": "browser-b2-massive-11",
+      "level": "B2",
+      "search_query": "open pit lithium cobalt mineral mine electric vehicles transition",
+      "approved_at": "2026-08-29T15:14:50.200Z",
+      "image": {
+        "asset_id": "browser-pexels-38500487",
+        "src": "https://images.pexels.com/photos/38500487/pexels-photo-38500487.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Dramatic aerial shot of winding roads in a massive open-pit mine, showcasing earth textures.",
+        "caption": "Photo by Mark Thomas on Pexels.",
+        "creator": "Mark Thomas",
+        "creator_url": "https://www.pexels.com/@tomo",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/aerial-view-of-curving-roads-in-an-open-pit-mine-38500487/",
+        "provider_asset_id": "38500487"
+      }
+    },
+    {
+      "set_id": "browser-b2-massive-15",
+      "level": "B2",
+      "search_query": "sustainable school architecture thermal insulation ventilation solar shading",
+      "approved_at": "2026-08-29T15:14:53.658Z",
+      "image": {
+        "asset_id": "browser-pexels-33470382",
+        "src": "https://images.pexels.com/photos/33470382/pexels-photo-33470382.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "School building with solar panels, blue bicycle racks, and greenery. Sunny day.",
+        "caption": "Photo by Sergej  ***** on Pexels.",
+        "creator": "Sergej  *****",
+        "creator_url": "https://www.pexels.com/@strannik-sk",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/modern-brick-school-building-with-solar-panels-33470382/",
+        "provider_asset_id": "33470382"
+      }
+    },
+    {
+      "set_id": "browser-b2-massive-19",
+      "level": "B2",
+      "search_query": "massive computing cluster server racks glowing power cables",
+      "approved_at": "2026-08-29T15:14:56.749Z",
+      "image": {
+        "asset_id": "browser-pexels-4508751",
+        "src": "https://images.pexels.com/photos/4508751/pexels-photo-4508751.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Steel framework cabinets housing servers networking devices and cables in contemporary equipped data center",
+        "caption": "Photo by Brett Sayles on Pexels.",
+        "creator": "Brett Sayles",
+        "creator_url": "https://www.pexels.com/@brett-sayles",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/server-racks-on-data-center-4508751/",
+        "provider_asset_id": "4508751"
+      }
+    },
+    {
+      "set_id": "browser-level-pilot-b2-s04",
+      "level": "B2",
+      "search_query": "conflict humanitarian aid navigation map crisis evacuation",
+      "approved_at": "2026-08-29T15:14:58.935Z",
+      "image": {
+        "asset_id": "browser-pexels-10629450",
+        "src": "https://images.pexels.com/photos/10629450/pexels-photo-10629450.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A refugee camp in Idlib, Syria, showing tents and muddy conditions with people nearby.",
+        "caption": "Photo by Ahmed akacha on Pexels.",
+        "creator": "Ahmed akacha",
+        "creator_url": "https://www.pexels.com/@ahmed-akacha-3313934",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/people-in-an-evacuation-center-10629450/",
+        "provider_asset_id": "10629450"
+      }
+    },
+    {
+      "set_id": "browser-b2-massive-08",
+      "level": "B2",
+      "search_query": "data center construction near rural farming community planning",
+      "approved_at": "2026-08-29T15:15:01.257Z",
+      "image": {
+        "asset_id": "browser-pexels-32047266",
+        "src": "https://images.pexels.com/photos/32047266/pexels-photo-32047266.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Aerial shot of lush farmlands with a small village, showcasing rural landscape beauty.",
+        "caption": "Photo by Masood Aslami on Pexels.",
+        "creator": "Masood Aslami",
+        "creator_url": "https://www.pexels.com/@masoodaslami",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/aerial-view-of-expansive-farmlands-and-village-32047266/",
+        "provider_asset_id": "32047266"
+      }
+    },
+    {
+      "set_id": "browser-b2-massive-12",
+      "level": "B2",
+      "search_query": "satellite aerial view archaeological ruins destroyed heritage site",
+      "approved_at": "2026-08-29T15:15:03.621Z",
+      "image": {
+        "asset_id": "browser-pexels-8523626",
+        "src": "https://images.pexels.com/photos/8523626/pexels-photo-8523626.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Explore the aerial perspective of ancient stone ruins surrounded by rugged landscape.",
+        "caption": "Photo by Francesco Ungaro on Pexels.",
+        "creator": "Francesco Ungaro",
+        "creator_url": "https://www.pexels.com/@francesco-ungaro",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/top-view-of-an-old-ruin-8523626/",
+        "provider_asset_id": "8523626"
+      }
+    },
+    {
+      "set_id": "browser-b2-massive-16",
+      "level": "B2",
+      "search_query": "public library urban cooling center refuge summer afternoon",
+      "approved_at": "2026-08-29T15:15:07.323Z",
+      "image": {
+        "asset_id": "browser-pexels-10819233",
+        "src": "https://images.pexels.com/photos/10819233/pexels-photo-10819233.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Wide-angle view of a modern library with extensive bookshelves and a solitary reader.",
+        "caption": "Photo by Red Nguyen on Pexels.",
+        "creator": "Red Nguyen",
+        "creator_url": "https://www.pexels.com/@rednguyen",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/a-man-alon-at-a-public-library-10819233/",
+        "provider_asset_id": "10819233"
+      }
+    },
+    {
+      "set_id": "browser-b2-massive-20",
+      "level": "B2",
+      "search_query": "rapid viral misinformation spread digital network visualization graph",
+      "approved_at": "2026-08-29T15:15:09.456Z",
+      "image": {
+        "asset_id": "browser-pexels-3970330",
+        "src": "https://images.pexels.com/photos/3970330/pexels-photo-3970330.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Digital visualization of COVID-19 statistics showing deaths and recoveries globally.",
+        "caption": "Photo by Markus Spiske on Pexels.",
+        "creator": "Markus Spiske",
+        "creator_url": "https://www.pexels.com/@markusspiske",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/coronavirus-statistics-on-screen-3970330/",
+        "provider_asset_id": "3970330"
+      }
+    },
+    {
+      "set_id": "browser-level-pilot-b2plus-s01",
+      "level": "B2+",
+      "search_query": "hyperscale modern data center building rural landscape",
+      "approved_at": "2026-08-29T15:15:14.263Z",
+      "image": {
+        "asset_id": "browser-pexels-25649119",
+        "src": "https://images.pexels.com/photos/25649119/pexels-photo-25649119.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Scenic view of Zagreb's public media headquarters under a cloudy sky.",
+        "caption": "Photo by Vladimir Srajber on Pexels.",
+        "creator": "Vladimir Srajber",
+        "creator_url": "https://www.pexels.com/@vladimirsrajber",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/headquarters-of-croatian-radio-and-television-in-zagreb-25649119/",
+        "provider_asset_id": "25649119"
+      }
+    },
+    {
+      "set_id": "browser-b2plus-massive-06",
+      "level": "B2+",
+      "search_query": "elite sports telemetry analytics biometric performance tracking monitor",
+      "approved_at": "2026-08-29T15:15:19.202Z",
+      "image": {
+        "asset_id": "browser-pexels-20523364",
+        "src": "https://images.pexels.com/photos/20523364/pexels-photo-20523364.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Adult man reviewing fitness metrics on a tablet during a workout session at the gym.",
+        "caption": "Photo by VO2 Master on Pexels.",
+        "creator": "VO2 Master",
+        "creator_url": "https://www.pexels.com/@vo2-master-1061578389",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/man-with-training-date-on-tablet-20523364/",
+        "provider_asset_id": "20523364"
+      }
+    },
+    {
+      "set_id": "browser-b2plus-massive-09",
+      "level": "B2+",
+      "search_query": "human in the loop AI safety review content moderation office",
+      "approved_at": "2026-08-29T15:15:21.515Z",
+      "image": {
+        "asset_id": "browser-pexels-37198881",
+        "src": "https://images.pexels.com/photos/37198881/pexels-photo-37198881.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Group of engineers in hard hats and safety vests reviewing blueprints in an office setting.",
+        "caption": "Photo by Harrun  Muhammad on Pexels.",
+        "creator": "Harrun  Muhammad",
+        "creator_url": "https://www.pexels.com/@harrun-muhammad-116282236",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/team-of-engineers-reviewing-construction-plans-indoors-37198881/",
+        "provider_asset_id": "37198881"
+      }
+    },
+    {
+      "set_id": "browser-b2plus-massive-13",
+      "level": "B2+",
+      "search_query": "digital platform algorithmic feed engagement optimization design",
+      "approved_at": "2026-08-29T15:15:23.625Z",
+      "image": {
+        "asset_id": "browser-pexels-33607952",
+        "src": "https://images.pexels.com/photos/33607952/pexels-photo-33607952.png?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A detailed view of computer programming code on a screen, showcasing software development.",
+        "caption": "Photo by Simon Petereit on Pexels.",
+        "creator": "Simon Petereit",
+        "creator_url": "https://www.pexels.com/@captrodcocker",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/close-up-of-computer-screen-displaying-code-33607952/",
+        "provider_asset_id": "33607952"
+      }
+    },
+    {
+      "set_id": "browser-b2plus-massive-17",
+      "level": "B2+",
+      "search_query": "global data annotation workers gig economy office desks",
+      "approved_at": "2026-08-29T15:15:29.424Z",
+      "image": {
+        "asset_id": "browser-pexels-6801649",
+        "src": "https://images.pexels.com/photos/6801649/pexels-photo-6801649.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Open laptop with financial documents on a desk, ideal for business and technology themes.",
+        "caption": "Photo by Hanna Pad on Pexels.",
+        "creator": "Hanna Pad",
+        "creator_url": "https://www.pexels.com/@anna-nekrashevich",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/marketing-person-laptop-technology-6801649/",
+        "provider_asset_id": "6801649"
+      }
+    },
+    {
+      "set_id": "browser-level-pilot-b2plus-s02",
+      "level": "B2+",
+      "search_query": "synthetic audio voice deepfake election broadcast microphone",
+      "approved_at": "2026-08-29T15:15:31.383Z",
+      "image": {
+        "asset_id": "browser-pexels-164755",
+        "src": "https://images.pexels.com/photos/164755/pexels-photo-164755.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Close-up of a microphone in a recording studio with a blurred sound engineer in the background.",
+        "caption": "Photo by Pixabay on Pexels.",
+        "creator": "Pixabay",
+        "creator_url": "https://www.pexels.com/@pixabay",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/grey-condenser-microphone-164755/",
+        "provider_asset_id": "164755"
+      }
+    },
+    {
+      "set_id": "browser-b2plus-massive-07",
+      "level": "B2+",
+      "search_query": "town meeting municipal planning hearing infrastructure data center",
+      "approved_at": "2026-08-29T15:15:34.089Z",
+      "image": {
+        "asset_id": "browser-pexels-37721311",
+        "src": "https://images.pexels.com/photos/37721311/pexels-photo-37721311.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Aerial view showcasing the layout of Garešnica, Croatia with buildings and greenery.",
+        "caption": "Photo by Vladimir Srajber on Pexels.",
+        "creator": "Vladimir Srajber",
+        "creator_url": "https://www.pexels.com/@vladimirsrajber",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/aerial-view-of-garesnica-croatia-urban-landscape-37721311/",
+        "provider_asset_id": "37721311"
+      }
+    },
+    {
+      "set_id": "browser-b2plus-massive-10",
+      "level": "B2+",
+      "search_query": "indigenous land mineral extraction lithium mining landscape",
+      "approved_at": "2026-08-29T15:15:36.488Z",
+      "image": {
+        "asset_id": "browser-pexels-13876666",
+        "src": "https://images.pexels.com/photos/13876666/pexels-photo-13876666.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Vast field landscape with salt mines in Salihorsk, Belarus under a clear blue sky.",
+        "caption": "Photo by Siarhei Nester on Pexels.",
+        "creator": "Siarhei Nester",
+        "creator_url": "https://www.pexels.com/@siarhei-nester-318033361",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/construction-site-on-plateau-above-agricultural-fields-13876666/",
+        "provider_asset_id": "13876666"
+      }
+    },
+    {
+      "set_id": "browser-b2plus-massive-14",
+      "level": "B2+",
+      "search_query": "electrical power substation high voltage grid computing infrastructure",
+      "approved_at": "2026-08-29T15:15:39.049Z",
+      "image": {
+        "asset_id": "browser-pexels-36137506",
+        "src": "https://images.pexels.com/photos/36137506/pexels-photo-36137506.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Close-up of outdoor electrical power equipment with insulators and conductors.",
+        "caption": "Photo by Mr Dr3igeteilt on Pexels.",
+        "creator": "Mr Dr3igeteilt",
+        "creator_url": "https://www.pexels.com/@mr-dr3igeteilt-2159455987",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/detailed-view-of-electrical-power-equipment-outdoors-36137506/",
+        "provider_asset_id": "36137506"
+      }
+    },
+    {
+      "set_id": "browser-b2plus-massive-18",
+      "level": "B2+",
+      "search_query": "school classroom climate adaptation heatwave ventilation policy",
+      "approved_at": "2026-08-29T15:15:41.236Z",
+      "image": {
+        "asset_id": "browser-pexels-8423362",
+        "src": "https://images.pexels.com/photos/8423362/pexels-photo-8423362.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Students wearing masks studying diligently in a classroom with social distancing measures.",
+        "caption": "Photo by Pavel Danilyuk on Pexels.",
+        "creator": "Pavel Danilyuk",
+        "creator_url": "https://www.pexels.com/@pavel-danilyuk",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/students-doing-school-work-8423362/",
+        "provider_asset_id": "8423362"
+      }
+    },
+    {
+      "set_id": "browser-level-pilot-b2plus-s03",
+      "level": "B2+",
+      "search_query": "data entry gig workers annotating artificial intelligence training data",
+      "approved_at": "2026-08-29T15:15:48.898Z",
+      "image": {
+        "asset_id": "browser-pexels-5915234",
+        "src": "https://images.pexels.com/photos/5915234/pexels-photo-5915234.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Close-up of a person marking business charts with a red marker, showcasing data analysis and planning.",
+        "caption": "Photo by RDNE Stock project on Pexels.",
+        "creator": "RDNE Stock project",
+        "creator_url": "https://www.pexels.com/@rdne",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/a-person-writing-on-a-document-using-a-red-marker-5915234/",
+        "provider_asset_id": "5915234"
+      }
+    },
+    {
+      "set_id": "browser-b2plus-massive-08",
+      "level": "B2+",
+      "search_query": "press conference journalism speech analysis audio investigation",
+      "approved_at": "2026-08-29T15:15:54.668Z",
+      "image": {
+        "asset_id": "browser-pexels-6950226",
+        "src": "https://images.pexels.com/photos/6950226/pexels-photo-6950226.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Senior man in formal attire being interviewed in a conference room.",
+        "caption": "Photo by Werner Pfennig on Pexels.",
+        "creator": "Werner Pfennig",
+        "creator_url": "https://www.pexels.com/@werner-pfennig",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/man-in-black-suit-wearing-eyeglasses-being-interviewed-by-media-6950226/",
+        "provider_asset_id": "6950226"
+      }
+    },
+    {
+      "set_id": "browser-b2plus-massive-11",
+      "level": "B2+",
+      "search_query": "digital 3d laser scanning archaeological heritage preservation archive",
+      "approved_at": "2026-08-29T15:15:57.344Z",
+      "image": {
+        "asset_id": "browser-pexels-38869980",
+        "src": "https://images.pexels.com/photos/38869980/pexels-photo-38869980.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Historic sculpture display in Istanbul's Archeological Museum, showcasing ancient art.",
+        "caption": "Photo by Rose TheGuide on Pexels.",
+        "creator": "Rose TheGuide",
+        "creator_url": "https://www.pexels.com/@rosetheguide",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/sculpture-in-istanbul-archeological-museum-38869980/",
+        "provider_asset_id": "38869980"
+      }
+    },
+    {
+      "set_id": "browser-b2plus-massive-15",
+      "level": "B2+",
+      "search_query": "humanitarian emergency communications satellite phone relief workers",
+      "approved_at": "2026-08-29T15:15:59.455Z",
+      "image": {
+        "asset_id": "browser-pexels-15808832",
+        "src": "https://images.pexels.com/photos/15808832/pexels-photo-15808832.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Rescue workers at earthquake site in Kahramanmaras, Turkey, wearing protective gear.",
+        "caption": "Photo by Baset Alhasan on Pexels.",
+        "creator": "Baset Alhasan",
+        "creator_url": "https://www.pexels.com/@abedalbaset",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/rescue-team-at-ruins-15808832/",
+        "provider_asset_id": "15808832"
+      }
+    },
+    {
+      "set_id": "browser-b2plus-massive-19",
+      "level": "B2+",
+      "search_query": "digital watermark cryptographic authentication digital trust icon",
+      "approved_at": "2026-08-29T15:16:01.439Z",
+      "image": {
+        "asset_id": "browser-pexels-7806340",
+        "src": "https://images.pexels.com/photos/7806340/pexels-photo-7806340.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Multiple Dash cryptocurrency coins with intricate details on a dark background, showcasing digital finance.",
+        "caption": "Photo by Dash Cryptocurrency on Pexels.",
+        "creator": "Dash Cryptocurrency",
+        "creator_url": "https://www.pexels.com/@dash-cryptocurrency-48865747",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/graphic-design-of-dash-crypto-currency-logo-7806340/",
+        "provider_asset_id": "7806340"
+      }
+    },
+    {
+      "set_id": "browser-level-pilot-b2plus-s04",
+      "level": "B2+",
+      "search_query": "lithium mining exploration landscape green hills agriculture",
+      "approved_at": "2026-08-29T15:16:03.313Z",
+      "image": {
+        "asset_id": "browser-pexels-32472100",
+        "src": "https://images.pexels.com/photos/32472100/pexels-photo-32472100.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A breathtaking view of a quarry with emerald waters in Neem Ka Thana, Rajasthan.",
+        "caption": "Photo by Vikash Kumar meena on Pexels.",
+        "creator": "Vikash Kumar meena",
+        "creator_url": "https://www.pexels.com/@vkm3073",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/stunning-quarry-landscape-in-rajasthan-india-32472100/",
+        "provider_asset_id": "32472100"
+      }
+    },
+    {
+      "set_id": "browser-level-pilot-b2plus-s05",
+      "level": "B2+",
+      "search_query": "satellite synthetic aperture radar cultural heritage site monitoring",
+      "approved_at": "2026-08-29T15:16:06.364Z",
+      "image": {
+        "asset_id": "browser-pexels-22574859",
+        "src": "https://images.pexels.com/photos/22574859/pexels-photo-22574859.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Aerial view of the abandoned Teufelsberg listening station in Berlin, surrounded by lush forest.",
+        "caption": "Photo by Travel with  Lenses on Pexels.",
+        "creator": "Travel with  Lenses",
+        "creator_url": "https://www.pexels.com/@travel-with-lenses-734723610",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/dome-of-former-us-listening-station-tower-in-berlin-in-germany-22574859/",
+        "provider_asset_id": "22574859"
+      }
+    },
+    {
+      "set_id": "browser-b2plus-massive-12",
+      "level": "B2+",
+      "search_query": "ai relational companion smartphone app conversation attachment",
+      "approved_at": "2026-08-29T15:16:08.849Z",
+      "image": {
+        "asset_id": "browser-pexels-20870799",
+        "src": "https://images.pexels.com/photos/20870799/pexels-photo-20870799.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A person holds a smartphone displaying a chat with ChatGPT, inquiring about their location.",
+        "caption": "Photo by Solen Feyissa on Pexels.",
+        "creator": "Solen Feyissa",
+        "creator_url": "https://www.pexels.com/@solenfeyissa",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/close-up-of-a-smartphone-in-a-hand-20870799/",
+        "provider_asset_id": "20870799"
+      }
+    },
+    {
+      "set_id": "browser-b2plus-massive-16",
+      "level": "B2+",
+      "search_query": "rebuilt school community post disaster education climate resilience",
+      "approved_at": "2026-08-29T15:16:11.705Z",
+      "image": {
+        "asset_id": "browser-pexels-14000783",
+        "src": "https://images.pexels.com/photos/14000783/pexels-photo-14000783.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Destruction in Mocoa, Colombia due to natural disaster. Damaged structures and debris.",
+        "caption": "Photo by Franklin Peña Gutierrez on Pexels.",
+        "creator": "Franklin Peña Gutierrez",
+        "creator_url": "https://www.pexels.com/@franklin-pena-gutierrez-337911674",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/wood-lying-down-in-village-14000783/",
+        "provider_asset_id": "14000783"
+      }
+    },
+    {
+      "set_id": "browser-b2plus-massive-20",
+      "level": "B2+",
+      "search_query": "urban heat island mitigation shade canopy trees urban cooling",
+      "approved_at": "2026-08-29T15:16:13.841Z",
+      "image": {
+        "asset_id": "browser-pexels-33990131",
+        "src": "https://images.pexels.com/photos/33990131/pexels-photo-33990131.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Peaceful outdoor café surrounded by trees, creating a tranquil setting for relaxation.",
+        "caption": "Photo by Manh Cuong Le on Pexels.",
+        "creator": "Manh Cuong Le",
+        "creator_url": "https://www.pexels.com/@manh-cuong-le-2155495806",
+        "provider": "pexels",
+        "license": "Pexels License",
+        "license_url": "https://www.pexels.com/license/",
+        "source_url": "https://www.pexels.com/photo/serene-outdoor-cafe-under-lush-greenery-33990131/",
+        "provider_asset_id": "33990131"
+      }
+    }
+  ]
+}

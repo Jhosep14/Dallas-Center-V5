@@ -1,0 +1,67 @@
+@reference "../../styles/globals.css";
+
+@layer utilities {
+  .courseHeading {
+    @apply flex flex-col items-center gap-4 px-5 text-center text-4xl font-bold sm:flex-row sm:gap-5 sm:text-5xl;
+  }
+
+  .groupHeading {
+    @apply flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2;
+  }
+
+  .scheduleRow {
+    @apply flex flex-wrap justify-between gap-x-3 gap-y-1 py-2;
+  }
+}
+
+.page :global(.mvc-class-filter-link) {
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+}
+.page :global(.mvc-classes-filter) {
+  min-width: 10rem;
+}
+.page :global(.mvc-classes-filter) form {
+  margin-bottom: 1.25rem;
+}
+.page :global(.mvc-classes-search) {
+  display: block;
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #56565b;
+  border-radius: 0.5rem;
+  background: var(--color-page);
+  color: var(--color-text);
+  font: inherit;
+}
+:global(body:not(.dark)) .page :global(.mvc-class-card),
+:global(body:not(.dark)) .page :global(.mvc-classes-filter) {
+  border-color: #d6d6da;
+}
+:global(body:not(.dark)) .page :global(.mvc-class-card-price),
+:global(body:not(.dark)) .page :global(.mvc-class-reset) {
+  color: #225e68;
+}
+:global(body:not(.dark)) .page :global(.mvc-class-filter-link):hover {
+  background: #dedee2;
+}
+@media (max-width: 560px) {
+  .page :global(.mvc-classes-layout) {
+    display: flex;
+    flex-direction: column;
+  }
+  .page :global(.mvc-classes-filter) {
+    width: 100%;
+  }
+  .page :global(.mvc-classes-filter) :global(.mvc-classes-levels) {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .page :global(.mvc-classes-filter) :global(.mvc-classes-levels) li {
+    flex: 1 0 5rem;
+  }
+  .page :global(.mvc-classes-filter) :global(.mvc-classes-levels) li:first-child {
+    flex-basis: 100%;
+  }
+}

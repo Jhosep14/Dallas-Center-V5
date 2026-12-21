@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">The match with no referee — Preview the context</title><desc id="desc">An original community illustration for the Browser reading The match with no referee.</desc>
+  <rect width="1200" height="720" fill="#3c2634"/><rect x="28" y="28" width="1144" height="664" rx="42" fill="none" stroke="#b56576" stroke-width="3" opacity=".45"/>
+  <circle cx="950" cy="150" r="170" fill="#eaac8b" opacity=".18"/><path d="M0 610 Q270 500 520 610 T1040 590 T1200 610 V720 H0Z" fill="#fff4ed" opacity=".12"/><g fill="#fff4ed"><circle cx="300" cy="250" r="90"/><circle cx="600" cy="210" r="90"/><circle cx="900" cy="275" r="90"/></g><g fill="#b56576"><path d="M135 575q15-220 165-220t165 220Z"/><path d="M435 575q15-260 165-260t165 260Z"/><path d="M735 575q15-205 165-205t165 205Z"/></g>
+  <g font-family="system-ui, -apple-system, sans-serif"><text x="72" y="90" fill="#fff4ed" font-size="22" font-weight="700" letter-spacing="3">BROWSER · A2+</text><text x="72" y="650" fill="#fff4ed" font-size="34" font-weight="800">The match with no referee</text><text x="1128" y="650" fill="#fff4ed" font-size="18" text-anchor="end" opacity=".78">Preview the context</text></g>
+</svg>

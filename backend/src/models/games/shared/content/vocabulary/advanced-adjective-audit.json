@@ -1,0 +1,885 @@
+{
+  "title": "Advanced adjective gap audit",
+  "status": "candidates_for_review",
+  "checked_on": "2026-11-24",
+  "comparison": {
+    "vocabulary_entries": 4293,
+    "words_sha256": "96920f6aa2e828b2a3604480127393759b0407ca775659527519698640bb1ffa",
+    "proposals_sha256": "4dd0f2db4baac7274eba31f550b7fe7a5d4b0d75f52dda2fefbad68685ec2664",
+    "method": "Exact headword comparison after case, spacing and hyphen normalization. Explicit slash variants and recorded display forms were checked. The counts are headword forms and do not resolve polysemy or infer level equivalence between sources.",
+    "by_profile": {
+      "Oxford 5000 C1": {
+        "adjective_headword_forms": 269,
+        "absent_from_unified_vocabulary": 250,
+        "already_in_proposals": 32,
+        "present_without_adjective_tag": 18
+      },
+      "Octanove C1": {
+        "adjective_headword_forms": 278,
+        "absent_from_unified_vocabulary": 268,
+        "already_in_proposals": 21,
+        "present_without_adjective_tag": 9
+      },
+      "Octanove C2": {
+        "adjective_headword_forms": 281,
+        "absent_from_unified_vocabulary": 278,
+        "already_in_proposals": 6,
+        "present_without_adjective_tag": 3
+      }
+    },
+    "distinct_profile_headword_forms": 793,
+    "distinct_missing_profile_headword_forms": 761,
+    "missing_profile_forms_already_proposed": 56,
+    "new_missing_profile_headword_forms": 705,
+    "additional_dictionary_candidates_checked": 6,
+    "shortlisted_candidates": 70,
+    "level_policy": "A level belongs to the listed source. Null means the dictionary entry did not provide a level for the checked sense."
+  },
+  "sources": {
+    "oxford_5000": {
+      "title": "The Oxford 5000 by CEFR level",
+      "publisher": "Oxford University Press",
+      "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_5000_by_CEFR_level.pdf",
+      "source_sha256": "41bb14648657bb5b6e0ac64fa6172b6c1f91b1960c5c282746470745de560a20"
+    },
+    "octanove": {
+      "title": "Octanove Vocabulary Profile C1/C2 1.0",
+      "publisher": "Octanove Labs",
+      "url": "https://github.com/openlanguageprofiles/olp-en-cefrj/blob/d4e45b75b38f27b30dfc5c44d8c571aec7e7092f/octanove-vocabulary-profile-c1c2-1.0.csv",
+      "license": "CC BY-SA 4.0",
+      "source_sha256": "18c33a407f2f89f7b8de9671c6d45fe3ea0bce45e7d2d7dcaab48d73e0f7b380"
+    },
+    "cambridge_dictionary": {
+      "title": "Cambridge Dictionary",
+      "publisher": "Cambridge University Press & Assessment",
+      "url": "https://dictionary.cambridge.org/"
+    }
+  },
+  "candidates_by_topic": {
+    "Places and landscape": [
+      {
+        "word": "adjoining",
+        "example": "adjoining rooms",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C1",
+            "csv_row": 971
+          }
+        ]
+      },
+      {
+        "word": "architectural",
+        "example": "architectural details",
+        "references": [
+          {
+            "source": "oxford_5000",
+            "level": "C1",
+            "pdf_page": 3
+          }
+        ]
+      },
+      {
+        "word": "coastal",
+        "example": "a coastal trail",
+        "references": [
+          {
+            "source": "oxford_5000",
+            "level": "C1",
+            "pdf_page": 4
+          }
+        ]
+      },
+      {
+        "word": "derelict",
+        "example": "a derelict warehouse",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C2",
+            "csv_row": 1179
+          }
+        ]
+      },
+      {
+        "word": "municipal",
+        "example": "a municipal library",
+        "references": [
+          {
+            "source": "oxford_5000",
+            "level": "C1",
+            "pdf_page": 6
+          }
+        ]
+      },
+      {
+        "word": "neighbouring",
+        "example": "a neighbouring district",
+        "references": [
+          {
+            "source": "oxford_5000",
+            "level": "C1",
+            "pdf_page": 6
+          }
+        ]
+      },
+      {
+        "word": "nondescript",
+        "example": "a nondescript façade",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C1",
+            "csv_row": 750
+          }
+        ]
+      },
+      {
+        "word": "opulent",
+        "example": "an opulent interior",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C2",
+            "csv_row": 1800
+          }
+        ]
+      },
+      {
+        "word": "ornate",
+        "example": "an ornate doorway",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C2",
+            "csv_row": 1310
+          }
+        ]
+      },
+      {
+        "word": "panoramic",
+        "example": "a panoramic viewpoint",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C1",
+            "csv_row": 1057
+          }
+        ]
+      },
+      {
+        "word": "residential",
+        "example": "a residential street",
+        "references": [
+          {
+            "source": "oxford_5000",
+            "level": "C1",
+            "pdf_page": 7
+          }
+        ]
+      },
+      {
+        "word": "spacious",
+        "example": "a spacious courtyard",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C1",
+            "csv_row": 573
+          }
+        ]
+      },
+      {
+        "word": "suburban",
+        "example": "a suburban station",
+        "references": [
+          {
+            "source": "oxford_5000",
+            "level": "C1",
+            "pdf_page": 7
+          },
+          {
+            "source": "octanove",
+            "level": "C1",
+            "csv_row": 1047
+          }
+        ]
+      },
+      {
+        "word": "wooded",
+        "example": "a wooded hillside",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C1",
+            "csv_row": 400
+          }
+        ]
+      },
+      {
+        "word": "desolate",
+        "example": "a desolate railway platform",
+        "references": [
+          {
+            "source": "cambridge_dictionary",
+            "level": null,
+            "url": "https://dictionary.cambridge.org/dictionary/english/desolate"
+          }
+        ]
+      },
+      {
+        "word": "gentrified",
+        "example": "a gentrified warehouse district",
+        "references": [
+          {
+            "source": "cambridge_dictionary",
+            "level": null,
+            "url": "https://dictionary.cambridge.org/us/dictionary/english/gentrified"
+          }
+        ]
+      },
+      {
+        "word": "ramshackle",
+        "example": "a ramshackle boat shed",
+        "references": [
+          {
+            "source": "cambridge_dictionary",
+            "level": null,
+            "url": "https://dictionary.cambridge.org/dictionary/english/ramshackle"
+          }
+        ]
+      },
+      {
+        "word": "unspoiled",
+        "example": "an unspoiled stretch of coastline",
+        "also_spelled": [
+          "unspoilt"
+        ],
+        "references": [
+          {
+            "source": "cambridge_dictionary",
+            "level": "C1",
+            "url": "https://dictionary.cambridge.org/dictionary/english/unspoiled"
+          }
+        ]
+      },
+      {
+        "word": "verdant",
+        "example": "a verdant river valley",
+        "references": [
+          {
+            "source": "cambridge_dictionary",
+            "level": null,
+            "url": "https://dictionary.cambridge.org/dictionary/english/verdant"
+          }
+        ]
+      },
+      {
+        "word": "windswept",
+        "example": "a windswept hilltop",
+        "references": [
+          {
+            "source": "cambridge_dictionary",
+            "level": null,
+            "url": "https://dictionary.cambridge.org/dictionary/english/windswept"
+          }
+        ]
+      }
+    ],
+    "Condition and architecture": [
+      {
+        "word": "antiquated",
+        "example": "antiquated wiring",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C1",
+            "csv_row": 934
+          }
+        ]
+      },
+      {
+        "word": "austere",
+        "example": "an austere interior",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C2",
+            "csv_row": 1632
+          }
+        ]
+      },
+      {
+        "word": "durable",
+        "example": "durable paving",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C1",
+            "csv_row": 846
+          }
+        ]
+      },
+      {
+        "word": "functional",
+        "example": "a functional layout",
+        "references": [
+          {
+            "source": "oxford_5000",
+            "level": "C1",
+            "pdf_page": 5
+          }
+        ]
+      },
+      {
+        "word": "ornamental",
+        "example": "an ornamental fountain",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C1",
+            "csv_row": 136
+          }
+        ]
+      },
+      {
+        "word": "rickety",
+        "example": "a rickety footbridge",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C2",
+            "csv_row": 1795
+          }
+        ]
+      },
+      {
+        "word": "rudimentary",
+        "example": "a rudimentary shelter",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C1",
+            "csv_row": 438
+          }
+        ]
+      },
+      {
+        "word": "spartan",
+        "example": "a spartan hostel room",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C1",
+            "csv_row": 1110
+          }
+        ]
+      },
+      {
+        "word": "stately",
+        "example": "a stately entrance",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C1",
+            "csv_row": 564
+          }
+        ]
+      },
+      {
+        "word": "utilitarian",
+        "example": "a utilitarian building",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C2",
+            "csv_row": 1231
+          }
+        ]
+      }
+    ],
+    "Atmosphere and change": [
+      {
+        "word": "burgeoning",
+        "example": "a burgeoning arts scene",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C2",
+            "csv_row": 1964
+          }
+        ]
+      },
+      {
+        "word": "dismal",
+        "example": "a dismal waiting room",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C1",
+            "csv_row": 289
+          }
+        ]
+      },
+      {
+        "word": "eclectic",
+        "example": "an eclectic streetscape",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C1",
+            "csv_row": 596
+          }
+        ]
+      },
+      {
+        "word": "festive",
+        "example": "a festive street market",
+        "references": [
+          {
+            "source": "oxford_5000",
+            "level": "C1",
+            "pdf_page": 5
+          }
+        ]
+      },
+      {
+        "word": "glitzy",
+        "example": "a glitzy waterfront",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C2",
+            "csv_row": 1205
+          }
+        ]
+      },
+      {
+        "word": "moribund",
+        "example": "a moribund shopping district",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C2",
+            "csv_row": 1464
+          }
+        ]
+      },
+      {
+        "word": "placid",
+        "example": "a placid lake",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C1",
+            "csv_row": 137
+          }
+        ]
+      },
+      {
+        "word": "sombre",
+        "example": "a sombre atmosphere",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C1",
+            "csv_row": 905
+          }
+        ]
+      },
+      {
+        "word": "stark",
+        "example": "a stark contrast",
+        "references": [
+          {
+            "source": "oxford_5000",
+            "level": "C1",
+            "pdf_page": 7
+          }
+        ]
+      },
+      {
+        "word": "unconventional",
+        "example": "an unconventional design",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C1",
+            "csv_row": 40
+          }
+        ]
+      }
+    ],
+    "Personality and interaction": [
+      {
+        "word": "apprehensive",
+        "example": "an apprehensive new employee",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C1",
+            "csv_row": 303
+          }
+        ]
+      },
+      {
+        "word": "candid",
+        "example": "a candid response",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C1",
+            "csv_row": 409
+          }
+        ]
+      },
+      {
+        "word": "conciliatory",
+        "example": "a conciliatory tone",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C2",
+            "csv_row": 1858
+          }
+        ]
+      },
+      {
+        "word": "conscientious",
+        "example": "a conscientious colleague",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C1",
+            "csv_row": 280
+          }
+        ]
+      },
+      {
+        "word": "cynical",
+        "example": "a cynical remark",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C1",
+            "csv_row": 777
+          }
+        ]
+      },
+      {
+        "word": "eccentric",
+        "example": "an eccentric inventor",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C1",
+            "csv_row": 731
+          }
+        ]
+      },
+      {
+        "word": "hostile",
+        "example": "a hostile reception",
+        "references": [
+          {
+            "source": "oxford_5000",
+            "level": "C1",
+            "pdf_page": 5
+          },
+          {
+            "source": "octanove",
+            "level": "C1",
+            "csv_row": 401
+          }
+        ]
+      },
+      {
+        "word": "perceptive",
+        "example": "a perceptive reader",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C1",
+            "csv_row": 714
+          }
+        ]
+      },
+      {
+        "word": "tactful",
+        "example": "a tactful reply",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C1",
+            "csv_row": 101
+          }
+        ]
+      },
+      {
+        "word": "wary",
+        "example": "a wary negotiator",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C1",
+            "csv_row": 45
+          }
+        ]
+      }
+    ],
+    "Evidence and evaluation": [
+      {
+        "word": "cogent",
+        "example": "a cogent argument",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C2",
+            "csv_row": 2100
+          }
+        ]
+      },
+      {
+        "word": "compelling",
+        "example": "compelling evidence",
+        "references": [
+          {
+            "source": "oxford_5000",
+            "level": "C1",
+            "pdf_page": 4
+          }
+        ]
+      },
+      {
+        "word": "credible",
+        "example": "a credible witness",
+        "references": [
+          {
+            "source": "oxford_5000",
+            "level": "C1",
+            "pdf_page": 4
+          },
+          {
+            "source": "octanove",
+            "level": "C1",
+            "csv_row": 952
+          }
+        ]
+      },
+      {
+        "word": "flawed",
+        "example": "a flawed assumption",
+        "references": [
+          {
+            "source": "oxford_5000",
+            "level": "C1",
+            "pdf_page": 5
+          }
+        ]
+      },
+      {
+        "word": "inherent",
+        "example": "an inherent risk",
+        "references": [
+          {
+            "source": "oxford_5000",
+            "level": "C1",
+            "pdf_page": 5
+          },
+          {
+            "source": "octanove",
+            "level": "C1",
+            "csv_row": 381
+          }
+        ]
+      },
+      {
+        "word": "insightful",
+        "example": "an insightful comment",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C1",
+            "csv_row": 258
+          }
+        ]
+      },
+      {
+        "word": "plausible",
+        "example": "a plausible explanation",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C1",
+            "csv_row": 373
+          }
+        ]
+      },
+      {
+        "word": "profound",
+        "example": "a profound effect",
+        "references": [
+          {
+            "source": "oxford_5000",
+            "level": "C1",
+            "pdf_page": 6
+          },
+          {
+            "source": "octanove",
+            "level": "C1",
+            "csv_row": 321
+          }
+        ]
+      },
+      {
+        "word": "robust",
+        "example": "a robust methodology",
+        "references": [
+          {
+            "source": "oxford_5000",
+            "level": "C1",
+            "pdf_page": 7
+          },
+          {
+            "source": "octanove",
+            "level": "C1",
+            "csv_row": 287
+          }
+        ]
+      },
+      {
+        "word": "unequivocal",
+        "example": "an unequivocal answer",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C2",
+            "csv_row": 1233
+          }
+        ]
+      }
+    ],
+    "Development and policy": [
+      {
+        "word": "adverse",
+        "example": "adverse consequences",
+        "references": [
+          {
+            "source": "oxford_5000",
+            "level": "C1",
+            "pdf_page": 3
+          },
+          {
+            "source": "octanove",
+            "level": "C2",
+            "csv_row": 1330
+          }
+        ]
+      },
+      {
+        "word": "cost-effective",
+        "example": "a cost-effective approach",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C1",
+            "csv_row": 855
+          }
+        ]
+      },
+      {
+        "word": "ecological",
+        "example": "an ecological impact",
+        "references": [
+          {
+            "source": "oxford_5000",
+            "level": "C1",
+            "pdf_page": 5
+          }
+        ]
+      },
+      {
+        "word": "elusive",
+        "example": "an elusive solution",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C1",
+            "csv_row": 1022
+          }
+        ]
+      },
+      {
+        "word": "inclusive",
+        "example": "an inclusive policy",
+        "references": [
+          {
+            "source": "oxford_5000",
+            "level": "C1",
+            "pdf_page": 5
+          },
+          {
+            "source": "octanove",
+            "level": "C1",
+            "csv_row": 536
+          }
+        ]
+      },
+      {
+        "word": "nascent",
+        "example": "a nascent industry",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C2",
+            "csv_row": 1996
+          }
+        ]
+      },
+      {
+        "word": "unsustainable",
+        "example": "unsustainable demand",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C1",
+            "csv_row": 769
+          }
+        ]
+      },
+      {
+        "word": "stringent",
+        "example": "stringent standards",
+        "references": [
+          {
+            "source": "octanove",
+            "level": "C2",
+            "csv_row": 1933
+          }
+        ]
+      },
+      {
+        "word": "viable",
+        "example": "a viable alternative",
+        "references": [
+          {
+            "source": "oxford_5000",
+            "level": "C1",
+            "pdf_page": 8
+          }
+        ]
+      },
+      {
+        "word": "unprecedented",
+        "example": "unprecedented growth",
+        "references": [
+          {
+            "source": "oxford_5000",
+            "level": "C1",
+            "pdf_page": 8
+          }
+        ]
+      }
+    ]
+  }
+}

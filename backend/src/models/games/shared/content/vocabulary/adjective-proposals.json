@@ -1,0 +1,5924 @@
+[
+  {
+    "id": "adj_proposal_738b9e19f18c5b138678",
+    "word": "abrupt",
+    "normalized_word": "abrupt",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00640520",
+        "01143585",
+        "01145151",
+        "02294122"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_15dbb2c4361b809a46b8",
+    "word": "absent",
+    "normalized_word": "absent",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00165171",
+        "00927832",
+        "01847672"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_3c5e6a7174e1b887f62d",
+    "word": "absorbed",
+    "normalized_word": "absorbed",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00163948",
+        "02009166"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_3eb9a08fbbd3dcc266af",
+    "word": "abstract",
+    "normalized_word": "abstract",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00011757",
+        "00862526",
+        "01980557"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_4082dc477da2c0e9c3b2",
+    "word": "accepting",
+    "normalized_word": "accepting",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00076127"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_0274f40ce5f47ecb66d5",
+    "word": "accountable",
+    "normalized_word": "accountable",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01996875"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_99dec79c724583f1a4af",
+    "word": "admiring",
+    "normalized_word": "admiring",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [],
+      "adjective_lookup_found": false
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_dee4bdbe4f5ed0ef82ca",
+    "word": "affluent",
+    "normalized_word": "affluent",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "02022167"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_647726309882a60f0a30",
+    "word": "age-old",
+    "normalized_word": "age-old",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01638962"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_834b86722b2527522952",
+    "word": "aggressive",
+    "normalized_word": "aggressive",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00082241",
+        "01244846",
+        "01356143"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_00bb3cc995a618e19cbc",
+    "word": "agitated",
+    "normalized_word": "agitated",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00085264",
+        "00087354"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_89b3d8a01d6fdade10f5",
+    "word": "agreeable",
+    "normalized_word": "agreeable",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00089051",
+        "00553279",
+        "00577122"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_e5f6c67a4e45ec6cc843",
+    "word": "analogue",
+    "normalized_word": "analogue",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00110497"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_7663c0c4c84bc9515a2c",
+    "word": "angular",
+    "normalized_word": "angular",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "02047807",
+        "02930616"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_c6201b8f3602f235cd60",
+    "word": "anti-racist",
+    "normalized_word": "anti-racist",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [],
+      "adjective_lookup_found": false
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_9d3948cacc56e0fce4a5",
+    "word": "apolitical",
+    "normalized_word": "apolitical",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01815219"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_dc6f5ab9f8c6d8388374",
+    "word": "appalling",
+    "normalized_word": "appalling",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00193367"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_08a47b27481267319fd3",
+    "word": "appealing",
+    "normalized_word": "appealing",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00170358",
+        "02376277"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_19c129fc3bb9c73afca7",
+    "word": "approximate",
+    "normalized_word": "approximate",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00448130",
+        "00451872",
+        "00915976"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_4c4b4455dcba7a050c4e",
+    "word": "ashen",
+    "normalized_word": "ashen",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00404568",
+        "02575653"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_0fd02018897345c4df5a",
+    "word": "aspiring",
+    "normalized_word": "aspiring",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00104533"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_be7c7b16bf4487f2b9e1",
+    "word": "authentic",
+    "normalized_word": "authentic",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01115635",
+        "02465115"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_86042e4418bf72bb3157",
+    "word": "averse",
+    "normalized_word": "averse",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01293542"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_816207863ee56b45b4ed",
+    "word": "awake",
+    "normalized_word": "awake",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00186616",
+        "00190653"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_fef71b7639889ce91469",
+    "word": "awkward",
+    "normalized_word": "awkward",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00480439",
+        "00605406",
+        "00746047",
+        "01001180",
+        "01140514",
+        "02564023"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_8a00babf2a26b944bc78",
+    "word": "blameless",
+    "normalized_word": "blameless",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01320705"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_94becd6e58094c7efd53",
+    "word": "blunt",
+    "normalized_word": "blunt",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00556881",
+        "00764484",
+        "00800464",
+        "01811683"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_3305f6f743a789356f2e",
+    "word": "bored stiff",
+    "normalized_word": "bored stiff",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective_phrase",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [],
+      "adjective_lookup_found": false
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_9058ef39478dfe19201b",
+    "word": "broad",
+    "normalized_word": "broad",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00286837",
+        "00428878",
+        "00526062",
+        "01101891",
+        "01211531",
+        "01287160",
+        "01384212",
+        "02560548"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_ecd1258a4efd6274d7c1",
+    "word": "capable",
+    "normalized_word": "capable",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00051373",
+        "00306314",
+        "00308015",
+        "00510348",
+        "02361540"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_84dd42bb018512a4d187",
+    "word": "captivating",
+    "normalized_word": "captivating",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00166753"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_5380d535b44a38d4d28c",
+    "word": "caring",
+    "normalized_word": "caring",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00506601"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_b7b4057335dbf25b9936",
+    "word": "chestnut",
+    "normalized_word": "chestnut",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00373209"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_0527e9281d0c4d0497b0",
+    "word": "chilly",
+    "normalized_word": "chilly",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00857206",
+        "01077263",
+        "01252566"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_bd9de5c11b5e82fefdd0",
+    "word": "circular",
+    "normalized_word": "circular",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00676271",
+        "02040652"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_02e31f51aa8b1b6a622c",
+    "word": "closed",
+    "normalized_word": "closed",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01652782",
+        "01653538",
+        "01655162",
+        "01657760",
+        "01660135",
+        "01986349",
+        "02002580",
+        "02256659",
+        "02474377"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_73434d9c5e354bb7c0c1",
+    "word": "colourless",
+    "normalized_word": "colourless",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00404202",
+        "00408031"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_eea96276bad0ea13c250",
+    "word": "common",
+    "normalized_word": "common",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00485711",
+        "00492677",
+        "00970610",
+        "01046226",
+        "01593079",
+        "01673815",
+        "01950198",
+        "02152473",
+        "02346557"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_575951db5c63b1e721c1",
+    "word": "complete",
+    "normalized_word": "complete",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00520214",
+        "01003277",
+        "01520091",
+        "01750386",
+        "02226028"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_6240671d9d18df424e83",
+    "word": "composed",
+    "normalized_word": "composed",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00529266"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_1fa7f8153e694b1038a6",
+    "word": "comprehensive",
+    "normalized_word": "comprehensive",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00525453",
+        "01863970"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_697d3782188329c567ad",
+    "word": "concealed",
+    "normalized_word": "concealed",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "02088404",
+        "02517817"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_be98ea2302daaacf94a2",
+    "word": "conceited",
+    "normalized_word": "conceited",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01891773"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_ce160ac311b2ef0b966f",
+    "word": "concerning",
+    "normalized_word": "concerning",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [],
+      "adjective_lookup_found": false
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_8410f406c13b2c556c8c",
+    "word": "confidential",
+    "normalized_word": "confidential",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00415696",
+        "00452605",
+        "01859571",
+        "01859801"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_05528933af4473d5f3c4",
+    "word": "considerate",
+    "normalized_word": "considerate",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00638981"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_bcccdaba939d97c0ab00",
+    "word": "contemporary",
+    "normalized_word": "contemporary",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00667079",
+        "01536094",
+        "02378872"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_a071df11dd321d835424",
+    "word": "continuing",
+    "normalized_word": "continuing",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00597988",
+        "01438963"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_f2a58fc77b9faf860e5b",
+    "word": "continuous",
+    "normalized_word": "continuous",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00594413",
+        "00597424"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_625bd9c6fdf017d1a32e",
+    "word": "courageous",
+    "normalized_word": "courageous",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00262792"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_65423e409ba69ea3803d",
+    "word": "courteous",
+    "normalized_word": "courteous",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00639842",
+        "00641460"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_ee904be498c5d85bdeca",
+    "word": "cowardly",
+    "normalized_word": "cowardly",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00264776"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_33ff6ac6ce82f5c71c86",
+    "word": "culpable",
+    "normalized_word": "culpable",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01321529"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_234bfd449bc88812fb74",
+    "word": "daring",
+    "normalized_word": "daring",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00066146",
+        "01686906"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_22a34029c6965a7d8627",
+    "word": "day-to-day",
+    "normalized_word": "day-to-day",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01968165"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_7e482f55e88ecd226581",
+    "word": "deafening",
+    "normalized_word": "deafening",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01453467"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_8f093e53a1247d8a6ec9",
+    "word": "deceased",
+    "normalized_word": "deceased",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00095873"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_c0e875d6d80cd3d75f0e",
+    "word": "deep",
+    "normalized_word": "deep",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00149120",
+        "00403385",
+        "00445937",
+        "00690058",
+        "00692762",
+        "00899226",
+        "00939444",
+        "01206916",
+        "01215935",
+        "01385046",
+        "01511292",
+        "01513776",
+        "01873163",
+        "02410983",
+        "02561391"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_e5275e13f4fce21e3f93",
+    "word": "dejected",
+    "normalized_word": "dejected",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00703109"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_cdfbba05a03206c2f57c",
+    "word": "delightful",
+    "normalized_word": "delightful",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01807964"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_5e7a4796371858c12b98",
+    "word": "demoralising",
+    "normalized_word": "demoralising",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00867615"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_2a73cad20bf6ab00a564",
+    "word": "dense",
+    "normalized_word": "dense",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00440579",
+        "01185264",
+        "01771839",
+        "02416390"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_9901feda729d36070d41",
+    "word": "dependable",
+    "normalized_word": "dependable",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00724081",
+        "02273643",
+        "02301969",
+        "02465519"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_cc6a0f1a4cac06ac84f3",
+    "word": "dilapidated",
+    "normalized_word": "dilapidated",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00679717"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_c7d1a5a65912ac09fcb5",
+    "word": "diligent",
+    "normalized_word": "diligent",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00754107",
+        "01736122"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_fb067b8ef0e2804c2e8f",
+    "word": "dim",
+    "normalized_word": "dim",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00275290",
+        "00284575",
+        "00440579",
+        "00782216",
+        "01229561"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_e095a134d1ac99d543b6",
+    "word": "direct",
+    "normalized_word": "direct",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00005473",
+        "00760916",
+        "00763633",
+        "00763901",
+        "00769239",
+        "00769926",
+        "00770480",
+        "00914808",
+        "01416508",
+        "01852666"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_47bbb290d0c629cb5eab",
+    "word": "disconnected",
+    "normalized_word": "disconnected",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00465221",
+        "01651609",
+        "02293856",
+        "02294122",
+        "02481012"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_c8c38b24cbf0ca473bf7",
+    "word": "disheartening",
+    "normalized_word": "disheartening",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00867615"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_85e9db07fc2232c792e2",
+    "word": "distant",
+    "normalized_word": "distant",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00442917",
+        "00443075",
+        "00445548",
+        "00450606",
+        "01987646"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_16f03247fc90ff3bc883",
+    "word": "divided",
+    "normalized_word": "divided",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00541189",
+        "02221550",
+        "02478749"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_c66239fa087228708185",
+    "word": "eager",
+    "normalized_word": "eager",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00810916"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_a319c63d428904272b12",
+    "word": "earliest",
+    "normalized_word": "earliest",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00814611"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_d013c4447344bb9a4a37",
+    "word": "elaborate",
+    "normalized_word": "elaborate",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00310433",
+        "01795933"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_ca03df8556904d5e3116",
+    "word": "encouraging",
+    "normalized_word": "encouraging",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00866471",
+        "02356244"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_ab0be5c5b873c4d03a1b",
+    "word": "engaged",
+    "normalized_word": "engaged",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00293611",
+        "00567287",
+        "00864203",
+        "01100817",
+        "01516207",
+        "01623360",
+        "01988468"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_65ce9c099580039aa243",
+    "word": "engaging",
+    "normalized_word": "engaging",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00167671"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_ca173d6eafd4d06683f5",
+    "word": "enthusiastic",
+    "normalized_word": "enthusiastic",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00885695"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_d527c649a17aa34ec763",
+    "word": "entire",
+    "normalized_word": "entire",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00515380",
+        "00515870",
+        "02137394",
+        "02244890"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_d8bc566bb7152acb4549",
+    "word": "equivalent",
+    "normalized_word": "equivalent",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00890351"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_ec272779d38641ecaf12",
+    "word": "even",
+    "normalized_word": "even",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00891170",
+        "00892243",
+        "00909545",
+        "00913387",
+        "02302187",
+        "02372520"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_3f137d0e34e5bed2a195",
+    "word": "evident",
+    "normalized_word": "evident",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01287486",
+        "01618376"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_b51a19d6bcf58fd352da",
+    "word": "exasperated",
+    "normalized_word": "exasperated",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01806483"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_f427c3456ea7f043cfe4",
+    "word": "exasperating",
+    "normalized_word": "exasperating",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01340422",
+        "01809245"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_c438bd14b0dcc837c148",
+    "word": "exterior",
+    "normalized_word": "exterior",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00952395"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_ee080af1a91e2ac0b1a3",
+    "word": "external",
+    "normalized_word": "external",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00948103",
+        "00951003",
+        "01037885",
+        "01350225"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_ed1bf81af2770769b227",
+    "word": "extra",
+    "normalized_word": "extra",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00048858",
+        "01581305",
+        "02367319"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_235688a4cdcd10d0df16",
+    "word": "fair-haired",
+    "normalized_word": "fair-haired",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01462461"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_2eb1dfa43228acd1946b",
+    "word": "fake",
+    "normalized_word": "fake",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01117477",
+        "01573238"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_076de6e730df0b4c3860",
+    "word": "false",
+    "normalized_word": "false",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00584403",
+        "00633235",
+        "01116857",
+        "01164420",
+        "01224650",
+        "01573238",
+        "01942507",
+        "02182088",
+        "02461723",
+        "02500379"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_33666e073f5ad23a081b",
+    "word": "fatiguing",
+    "normalized_word": "fatiguing",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [],
+      "adjective_lookup_found": false
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_a89531721b7d3a8ce053",
+    "word": "feeble",
+    "normalized_word": "feeble",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01827766",
+        "02040233",
+        "02325097",
+        "02325304"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_5db424549e2f314c9e13",
+    "word": "fine",
+    "normalized_word": "fine",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00850183",
+        "01838253",
+        "01906817",
+        "02081114",
+        "02232251",
+        "02414031"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_e18fa3dda67ab439f7a8",
+    "word": "firm",
+    "normalized_word": "firm",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00842199",
+        "00959244",
+        "01059711",
+        "01151740",
+        "01171076",
+        "01990653",
+        "02094388",
+        "02130272",
+        "02291336",
+        "02302366"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_317e23bad7c5876304bd",
+    "word": "foolish",
+    "normalized_word": "foolish",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00439905",
+        "02570282"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_34192a95c58e36105fdc",
+    "word": "forbearing",
+    "normalized_word": "forbearing",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01736571"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_2f719805489b73c94c59",
+    "word": "fragile",
+    "normalized_word": "fragile",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00706688",
+        "00709215",
+        "02164913"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_3e07f22f81c02a1dc7a1",
+    "word": "free",
+    "normalized_word": "free",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00916199",
+        "00927978",
+        "01058363",
+        "01060947",
+        "01061489",
+        "01065694",
+        "01624010",
+        "01624115",
+        "01710260"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_00cffba982938909a540",
+    "word": "fulfilling",
+    "normalized_word": "fulfilling",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [],
+      "adjective_lookup_found": false
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_1e5941238a72b1f89a5d",
+    "word": "full",
+    "normalized_word": "full",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00106020",
+        "00106277",
+        "00515380",
+        "00522885",
+        "01083157",
+        "01211531",
+        "01456710",
+        "02300501"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_0ca92235fdcc87dedd73",
+    "word": "fundamental",
+    "normalized_word": "fundamental",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01277097",
+        "01856419",
+        "02162934"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_5ec28b2237881f4ab4b2",
+    "word": "furious",
+    "normalized_word": "furious",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00114454",
+        "00304144",
+        "02511528"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_20407fa1bd9e31ca5127",
+    "word": "giving",
+    "normalized_word": "giving",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01111418"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_f0b23e11c36d7c258799",
+    "word": "gleaming",
+    "normalized_word": "gleaming",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00279092"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_78e6be83352e835bb261",
+    "word": "gradual",
+    "normalized_word": "gradual",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01142804",
+        "01144359"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_e91ef90db98faa65e59c",
+    "word": "grave",
+    "normalized_word": "grave",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00651039",
+        "01278423",
+        "02119213"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_a6aa350402e41deb3aaa",
+    "word": "grimy",
+    "normalized_word": "grimy",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00420650"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_ab87b886f4aea363fdf3",
+    "word": "grown-up",
+    "normalized_word": "grown-up",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [],
+      "adjective_lookup_found": false
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_0bb617577ee47c4ddf81",
+    "word": "gruelling",
+    "normalized_word": "gruelling",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00836544"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_522e84c1dc14d275f066",
+    "word": "handy",
+    "normalized_word": "handy",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00019731",
+        "00062626",
+        "00604897"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_5f653bc261a8138468b4",
+    "word": "heated",
+    "normalized_word": "heated",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01249309",
+        "01256865"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_68719c6d282b4123def1",
+    "word": "hectic",
+    "normalized_word": "hectic",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00086210"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_e9d54e74cd05f7036f56",
+    "word": "high-paid",
+    "normalized_word": "high-paid",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [],
+      "adjective_lookup_found": false
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_7fd318a3f2cb404bb134",
+    "word": "higher",
+    "normalized_word": "higher",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01211828",
+        "01211962"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_fbcf5bf31ef7d12d99ce",
+    "word": "humble",
+    "normalized_word": "humble",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01592857",
+        "01892953",
+        "02229961",
+        "02340458"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_c7b0d38dee2f1b269e3e",
+    "word": "hypothetical",
+    "normalized_word": "hypothetical",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00861216"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_7d124c1a7f40100adef2",
+    "word": "idle",
+    "normalized_word": "idle",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00037188",
+        "00294175",
+        "00865007",
+        "01872265",
+        "01998835",
+        "02121424",
+        "02353211"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_8f944e485805f3340414",
+    "word": "immaculate",
+    "normalized_word": "immaculate",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00418364",
+        "01750847",
+        "01905140"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_b85782cc1f41a2815ade",
+    "word": "important",
+    "normalized_word": "important",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00655779",
+        "01275562",
+        "01539887",
+        "01830403",
+        "02161432"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_38fc92c1b29551f4888b",
+    "word": "impoverished",
+    "normalized_word": "impoverished",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00735195",
+        "02023430"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_0564371bed926eaa08df",
+    "word": "improbable",
+    "normalized_word": "improbable",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00646117",
+        "01413871",
+        "01800169"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_c843e914a0960fc0d3cc",
+    "word": "improper",
+    "normalized_word": "improper",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00136185",
+        "01880531",
+        "01961410"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_5a8c729370cf99d111ba",
+    "word": "impure",
+    "normalized_word": "impure",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00427786",
+        "01905377",
+        "01908039"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_d5a13dd5f891539dbf71",
+    "word": "inadequate",
+    "normalized_word": "inadequate",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00051696",
+        "02336904"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_09d0fe328d6fdddf7c62",
+    "word": "incapable",
+    "normalized_word": "incapable",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00052246",
+        "00307474",
+        "00308188",
+        "02364066"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_452e2fd195078ae1932d",
+    "word": "inconsiderate",
+    "normalized_word": "inconsiderate",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00639356",
+        "02420757"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_82cba6e438e13de7860c",
+    "word": "inconvenient",
+    "normalized_word": "inconvenient",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00605128",
+        "01662384"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_d72b1038dd25c519289b",
+    "word": "indefinite",
+    "normalized_word": "indefinite",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00336564",
+        "00701479"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_d0204cc6870668c87327",
+    "word": "indigenous",
+    "normalized_word": "indigenous",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01036383"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_712cb3fffca3933f0646",
+    "word": "injured",
+    "normalized_word": "injured",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01317954"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_7ebaa32ea315b0e447f3",
+    "word": "inoffensive",
+    "normalized_word": "inoffensive",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00908483",
+        "01627459",
+        "01628677"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_1555b1770dfaaee2a0c4",
+    "word": "inquisitive",
+    "normalized_word": "inquisitive",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00664879",
+        "00879259"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_36fa40ca4d5fd60440de",
+    "word": "insecure",
+    "normalized_word": "insecure",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "02093493",
+        "02094755",
+        "02095786",
+        "02524443"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_2f3e2fc13a0120eb0c62",
+    "word": "insufficient",
+    "normalized_word": "insufficient",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "02336449"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_554816e4fc22cb0e1f62",
+    "word": "insulting",
+    "normalized_word": "insulting",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01995288"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_2081fd17e4a66ecba584",
+    "word": "interior",
+    "normalized_word": "interior",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00463917",
+        "00949115",
+        "00951831",
+        "00952867",
+        "01038332"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_bb44ebee9c3e96fe9fbb",
+    "word": "intermittent",
+    "normalized_word": "intermittent",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00593836"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_b37fd13a9053506782e8",
+    "word": "intersecting",
+    "normalized_word": "intersecting",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00653044"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_5300ed0fabc7e270acce",
+    "word": "invalid",
+    "normalized_word": "invalid",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00938210",
+        "02499750"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_f2d026c85a4fa668ba47",
+    "word": "inventive",
+    "normalized_word": "inventive",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00643863"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_c96db9050943c9972578",
+    "word": "invigorating",
+    "normalized_word": "invigorating",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01356683"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_214d530b3cdbcad1418f",
+    "word": "irritated",
+    "normalized_word": "irritated",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01806106"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_0ae4a7d76f9895e14bc0",
+    "word": "irritating",
+    "normalized_word": "irritating",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00089550",
+        "00478685",
+        "02310185"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_386d4d92708249f916b8",
+    "word": "joined",
+    "normalized_word": "joined",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00567161",
+        "01481812"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_774c4480d6e13c050dc7",
+    "word": "just",
+    "normalized_word": "just",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00956131",
+        "00958151",
+        "01369663",
+        "02036934"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_badd30000654a812d79b",
+    "word": "known",
+    "normalized_word": "known",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01375174"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_8d2f299d238d7459d7a4",
+    "word": "lasting",
+    "normalized_word": "lasting",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01439496",
+        "01754421",
+        "01758339",
+        "02291500"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_86a42c58f9c86912493f",
+    "word": "lawful",
+    "normalized_word": "lawful",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01395617",
+        "01401224",
+        "01407267",
+        "01959807"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_ec6b0cdc50e4aa3583b8",
+    "word": "lengthy",
+    "normalized_word": "lengthy",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01439155"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_4914929db92f365089f2",
+    "word": "lethal",
+    "normalized_word": "lethal",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00993885"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_513039709983c8604ed7",
+    "word": "lifeless",
+    "normalized_word": "lifeless",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00097768",
+        "00100373",
+        "00119533",
+        "01087557"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_4dd109ad15a2481c6cd8",
+    "word": "linear",
+    "normalized_word": "linear",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00110497",
+        "00658259",
+        "01417451",
+        "01445438",
+        "02168699"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_92afe10fe5079842e87f",
+    "word": "linked",
+    "normalized_word": "linked",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00567161"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_ef237ada81f80fb144be",
+    "word": "liquid",
+    "normalized_word": "liquid",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00432453",
+        "00778017",
+        "01139832",
+        "01505041",
+        "01505991",
+        "02261386",
+        "02473371"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_7bf848f3b77a2ba57466",
+    "word": "little",
+    "normalized_word": "little",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00855670",
+        "01280908",
+        "01391351",
+        "01455732",
+        "01467534",
+        "01554510",
+        "01649031",
+        "02386612"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_d3b1591b3751f03923a6",
+    "word": "living",
+    "normalized_word": "living",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00005839",
+        "00099704",
+        "00928781",
+        "00928874",
+        "01941274",
+        "02756129"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_f8d9182efeeabeffbe10",
+    "word": "long-standing",
+    "normalized_word": "long-standing",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [],
+      "adjective_lookup_found": false
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_ad712b7312f171fed717",
+    "word": "low-paid",
+    "normalized_word": "low-paid",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [],
+      "adjective_lookup_found": false
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_e0faa231577b36a37a5d",
+    "word": "lower",
+    "normalized_word": "lower",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [],
+      "adjective_lookup_found": false
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_283f81565fb7607da743",
+    "word": "magical",
+    "normalized_word": "magical",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01576071"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_e4a9e4d8baa71a9d8ebf",
+    "word": "main",
+    "normalized_word": "main",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00730215",
+        "01277426",
+        "01512527"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_5ab8d93f4798e69a129a",
+    "word": "male",
+    "normalized_word": "male",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01476685",
+        "01477077",
+        "01483677"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_87d1bbbc225ff4f35d0b",
+    "word": "meticulous",
+    "normalized_word": "meticulous",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00984879",
+        "01838529"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_d9fff0572349826284fe",
+    "word": "military",
+    "normalized_word": "military",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01517081",
+        "01518386",
+        "02764251"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_6c31d6697aa4aff1e616",
+    "word": "minute",
+    "normalized_word": "minute",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00310716",
+        "01393483"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_2dfb559ab9159796c0ca",
+    "word": "momentous",
+    "normalized_word": "momentous",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "02161982"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_05aba40076a81483f013",
+    "word": "motivated",
+    "normalized_word": "motivated",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01558385"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_092b22f7d164fa277adc",
+    "word": "motivating",
+    "normalized_word": "motivating",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00324195"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_09bd87206e25532e1483",
+    "word": "narrow-minded",
+    "normalized_word": "narrow-minded",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00287640",
+        "02091997",
+        "02155675"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_256e8abbe78fb903c946",
+    "word": "neat",
+    "normalized_word": "neat",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00061664",
+        "00757120",
+        "00850648",
+        "01123879",
+        "02423284",
+        "02423432"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_6d3bc84bf8cc81002a49",
+    "word": "negligent",
+    "normalized_word": "negligent",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00754873"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_b6e1ba937974110cd9b1",
+    "word": "newest",
+    "normalized_word": "newest",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [],
+      "adjective_lookup_found": false
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_d3ce0788d0cd6442ba0a",
+    "word": "non-racial",
+    "normalized_word": "non-racial",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [],
+      "adjective_lookup_found": false
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_82fbb169e79832483951",
+    "word": "normal",
+    "normalized_word": "normal",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01593649",
+        "01598319",
+        "01599445",
+        "01720549"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_5015c1ceb96e069e7735",
+    "word": "obliged",
+    "normalized_word": "obliged",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01616891"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_5d9e29d7347f84d43f97",
+    "word": "occupied",
+    "normalized_word": "occupied",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00293611",
+        "01311814",
+        "01623187",
+        "01624267"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_20d3088b7f6112b5a712",
+    "word": "one-of-a-kind",
+    "normalized_word": "one-of-a-kind",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [],
+      "adjective_lookup_found": false
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_68fb16793075e995e6ff",
+    "word": "one-off",
+    "normalized_word": "one-off",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [],
+      "adjective_lookup_found": false
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_47d1d0b33374b93a697d",
+    "word": "optional",
+    "normalized_word": "optional",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00847399"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_3755a969d621086a6585",
+    "word": "outdated",
+    "normalized_word": "outdated",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00669138"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_f78ea72183ac831b77bd",
+    "word": "outside",
+    "normalized_word": "outside",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00023655",
+        "00948514",
+        "00950002",
+        "00952761",
+        "01037885",
+        "01347749",
+        "01350225",
+        "01413084",
+        "01692222",
+        "01692969"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_cee4b20b48a9148395ec",
+    "word": "outstanding",
+    "normalized_word": "outstanding",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00580805",
+        "01278818",
+        "01710543",
+        "02343762"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_c07dcb6aba9617097b9f",
+    "word": "overseas",
+    "normalized_word": "overseas",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01037763",
+        "01381473"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_0322ce6f35ddf0c897e6",
+    "word": "paired",
+    "normalized_word": "paired",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01483076",
+        "01486960",
+        "01663201"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_8ac24611cfe47c129e37",
+    "word": "partial",
+    "normalized_word": "partial",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00524693",
+        "01292683",
+        "01722965"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_a0cb69a4183875525a5b",
+    "word": "particular",
+    "normalized_word": "particular",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00311044",
+        "00488187",
+        "00984624",
+        "01104026",
+        "01104460",
+        "01853228"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_1b53035523eab14994c4",
+    "word": "pensioned",
+    "normalized_word": "pensioned",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [],
+      "adjective_lookup_found": false
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_256ad3f2663e89453313",
+    "word": "peripheral",
+    "normalized_word": "peripheral",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00331446",
+        "01857743"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_05ad072baae0b1e93afd",
+    "word": "planned",
+    "normalized_word": "planned",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01797148",
+        "01842963"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_a9e5108e26a791b8496a",
+    "word": "pliable",
+    "normalized_word": "pliable",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01022367",
+        "01028163",
+        "02144436",
+        "02362030"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_36fdb64a2b5567542f4d",
+    "word": "poor",
+    "normalized_word": "poor",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01050890",
+        "01128719",
+        "02022953",
+        "02024411",
+        "02025498",
+        "02336904"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_a348587a3c0134f721dc",
+    "word": "poorest",
+    "normalized_word": "poorest",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [],
+      "adjective_lookup_found": false
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_d77c4f310fd740d97e64",
+    "word": "powerful",
+    "normalized_word": "powerful",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01261363",
+        "01825671",
+        "01830599",
+        "02321809",
+        "02323072"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_e411241ecbe4656c623a",
+    "word": "precious",
+    "normalized_word": "precious",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00148642",
+        "01462625",
+        "02501534",
+        "02587556"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_4263a72eee81a85d2e8d",
+    "word": "precipitous",
+    "normalized_word": "precipitous",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01145151",
+        "01270868"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_a59b7f08a822afa1b201",
+    "word": "precise",
+    "normalized_word": "precise",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00631798",
+        "01837744"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_94332144d941eb1212c9",
+    "word": "present",
+    "normalized_word": "present",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01731351",
+        "01846413"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_add8076723729edca952",
+    "word": "previous",
+    "normalized_word": "previous",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00127137",
+        "00815227",
+        "01729819"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_590c90cb661e87bf4a2c",
+    "word": "principal",
+    "normalized_word": "principal",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01277426"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_f2328b625a749749713b",
+    "word": "proficient",
+    "normalized_word": "proficient",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "02226162",
+        "02809220"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_b8c126574aeaa480bfd4",
+    "word": "puzzled",
+    "normalized_word": "puzzled",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01765926"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_f792f436cbec5a56e7ad",
+    "word": "puzzling",
+    "normalized_word": "puzzling",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00430756",
+        "00534524"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_acdbec3949547a4c1070",
+    "word": "quick",
+    "normalized_word": "quick",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00032733",
+        "00919018",
+        "00978754",
+        "00979366",
+        "01270486",
+        "01335903"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_40ec7f71ea684c8b976e",
+    "word": "ready",
+    "normalized_word": "ready",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00185759",
+        "01335903",
+        "01844742",
+        "01930512",
+        "02565701"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_bdacf7da397eac0e1ce4",
+    "word": "real",
+    "normalized_word": "real",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00013662",
+        "00625393",
+        "01932973",
+        "01937994",
+        "01939596",
+        "01941604",
+        "02119716",
+        "02392406",
+        "02460964"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_183f4856485e4c551547",
+    "word": "reasonable",
+    "normalized_word": "reasonable",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01532261",
+        "01926229",
+        "01943406"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_8d97183f61bc5ae0ee6e",
+    "word": "reckless",
+    "normalized_word": "reckless",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00250739",
+        "00312757"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_72d36bf1dbb2a618d9e8",
+    "word": "recurring",
+    "normalized_word": "recurring",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00593276"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_97350e7457be246c4ee1",
+    "word": "regal",
+    "normalized_word": "regal",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01591394"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_9be51574af726fd72f09",
+    "word": "reliant",
+    "normalized_word": "reliant",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00727113"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_9b376b37cb6c40b1060a",
+    "word": "repelled",
+    "normalized_word": "repelled",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [],
+      "adjective_lookup_found": false
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_cf51937bad8b2f6948b8",
+    "word": "required",
+    "normalized_word": "required",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00848466",
+        "01580775"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_d2a28a98aba6869a7474",
+    "word": "resentful",
+    "normalized_word": "resentful",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00116529"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_d2e029510d61b321da78",
+    "word": "resilient",
+    "normalized_word": "resilient",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00843595",
+        "02280566"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_f581cede5d2cf9999271",
+    "word": "resolute",
+    "normalized_word": "resolute",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00685924",
+        "01989669"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_45c7be6476ae5927e09c",
+    "word": "restless",
+    "normalized_word": "restless",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00590271",
+        "01563578",
+        "01922562"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_945f6643424666226e2a",
+    "word": "revealing",
+    "normalized_word": "revealing",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01305344",
+        "02091165"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_fd50f9f49c8994705f03",
+    "word": "revolting",
+    "normalized_word": "revolting",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01625893"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_8e6ce0942610d9df19a0",
+    "word": "rich",
+    "normalized_word": "rich",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00014490",
+        "00403385",
+        "01081340",
+        "01457369",
+        "01866429",
+        "02021905",
+        "02024143",
+        "02024758",
+        "02026785",
+        "02397234",
+        "02501693",
+        "02560402"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_ce7189b1b523cea957d4",
+    "word": "riveting",
+    "normalized_word": "riveting",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01344171"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_c06cef1626f7cb038cf5",
+    "word": "rustic",
+    "normalized_word": "rustic",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00636891",
+        "02051013",
+        "02051616"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_296d2f6d4257af8d63fb",
+    "word": "sacred",
+    "normalized_word": "sacred",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00519823",
+        "02054310",
+        "02054610",
+        "02055062",
+        "02587261"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_3e24d6825faaf846b32d",
+    "word": "satisfactory",
+    "normalized_word": "satisfactory",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01124768",
+        "02080577"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_3c25d04d380985316f24",
+    "word": "scarlet",
+    "normalized_word": "scarlet",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00381097"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_e210a32e8df22c5883eb",
+    "word": "scary",
+    "normalized_word": "scary",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00194924"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_b955e31bc486646bbef0",
+    "word": "scorching",
+    "normalized_word": "scorching",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01249843"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_9254d8836dab66e580be",
+    "word": "self-assured",
+    "normalized_word": "self-assured",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00339742"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_e6f84ad7ee3a71e8b5bf",
+    "word": "self-conscious",
+    "normalized_word": "self-conscious",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00480965",
+        "00570991"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_5bf9d6f204b8d63f3a7b",
+    "word": "self-reliant",
+    "normalized_word": "self-reliant",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00728225"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_c7f5814b92ec94306481",
+    "word": "set",
+    "normalized_word": "set",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01152091",
+        "01564603",
+        "01681307",
+        "01931203",
+        "02126430",
+        "02129908",
+        "02493300"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_33c9043deecf9e3043a7",
+    "word": "severe",
+    "normalized_word": "severe",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00651039",
+        "01129185",
+        "01301316",
+        "01513050",
+        "01792387",
+        "02322512"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_d85d2f040cb7dd072497",
+    "word": "short-term",
+    "normalized_word": "short-term",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01443842"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_fe9e6dd6599672948de6",
+    "word": "simulated",
+    "normalized_word": "simulated",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01217338",
+        "01573238"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_eed47493bd29eee6f1f2",
+    "word": "slack",
+    "normalized_word": "slack",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00755482",
+        "01241455",
+        "02404421"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_20c2ebf1c8eca28ca0ae",
+    "word": "sleeping",
+    "normalized_word": "sleeping",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01238914"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_bc17f9a0e18ae66bfcea",
+    "word": "slender",
+    "normalized_word": "slender",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00990855",
+        "01140290",
+        "01394744",
+        "02415025",
+        "02562566"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_21f1de6aa56ae2d265c5",
+    "word": "sluggish",
+    "normalized_word": "sluggish",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00034322",
+        "00036998",
+        "00981703"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_c043a4f9a3bf2cf0d0dd",
+    "word": "snug",
+    "normalized_word": "snug",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00477284",
+        "01399096",
+        "01447937",
+        "01885991"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_687fa3b4f5941c725aaa",
+    "word": "soiled",
+    "normalized_word": "soiled",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00419289"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_d328fb6f0a9636669ea3",
+    "word": "solitary",
+    "normalized_word": "solitary",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01313649",
+        "02214736",
+        "02250430",
+        "02251212",
+        "02253205"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_54aa75ec6cb3dc6ec2b0",
+    "word": "soothing",
+    "normalized_word": "soothing",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00197151",
+        "00477896"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_4f0e1d1645d89d6aa11a",
+    "word": "sorry",
+    "normalized_word": "sorry",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00364881",
+        "01126841",
+        "01150475",
+        "02502578"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_9ac833127a18a9eea1a0",
+    "word": "sound",
+    "normalized_word": "sound",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00523786",
+        "00693020",
+        "01171213",
+        "01944088",
+        "02037152",
+        "02273326",
+        "02275209",
+        "02499148",
+        "02499511"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_df5ce58eee8c4f47f84a",
+    "word": "soundless",
+    "normalized_word": "soundless",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01919428"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_86741fb1b74b31c60161",
+    "word": "southern",
+    "normalized_word": "southern",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01602966",
+        "01603179",
+        "01605081",
+        "01606648"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_10f077c49e56ba750031",
+    "word": "stiff",
+    "normalized_word": "stiff",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00798103",
+        "01023706",
+        "01043924",
+        "01525659",
+        "01824244",
+        "01990653",
+        "02323726"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_7c63dc2118ee9a8dd3b0",
+    "word": "stingy",
+    "normalized_word": "stingy",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00106456",
+        "01112573"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_7f97bdbb0b95b5c211fd",
+    "word": "straightforward",
+    "normalized_word": "straightforward",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00761734",
+        "00766102",
+        "00897223",
+        "02318728"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_77687cebb7a1375a36e1",
+    "word": "striking",
+    "normalized_word": "striking",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00580805",
+        "01284212"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_31118f75a73ea7360fa7",
+    "word": "stunned",
+    "normalized_word": "stunned",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00436645",
+        "00572714",
+        "02357810"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_2c5973103ef1d375ac77",
+    "word": "stupid",
+    "normalized_word": "stupid",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00436645",
+        "00439588",
+        "01336587"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_f2965cf7f996e3927a03",
+    "word": "subsequent",
+    "normalized_word": "subsequent",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00122626"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_9cfcd990342ee12ab311",
+    "word": "subterranean",
+    "normalized_word": "subterranean",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01707733",
+        "02472384"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_a372ddd583ec5e1085b4",
+    "word": "subtle",
+    "normalized_word": "subtle",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01162406",
+        "01717901",
+        "01745846"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_35fea4362b90782c25a3",
+    "word": "sufficient",
+    "normalized_word": "sufficient",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "02335828"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_7bad2928f38bbf4d5566",
+    "word": "superficial",
+    "normalized_word": "superficial",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01873406",
+        "02165432",
+        "02805490"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_769c0959dc81b638e0bd",
+    "word": "sure",
+    "normalized_word": "sure",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00309740",
+        "00335895",
+        "00336831",
+        "00340239",
+        "00724397",
+        "02094633",
+        "02302822",
+        "02461586",
+        "02465978"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_5fc67c92052a11e9710c",
+    "word": "tame",
+    "normalized_word": "tame",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00923232",
+        "02328916",
+        "02388145",
+        "02389946"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_b73bf8023eb2a311e798",
+    "word": "taxing",
+    "normalized_word": "taxing",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01189109"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_329a7f9fd9c23776ea37",
+    "word": "temporary",
+    "normalized_word": "temporary",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01089775",
+        "01755627"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_7573e64371234b03cc04",
+    "word": "tense",
+    "normalized_word": "tense",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "02403206",
+        "02404868",
+        "02405326"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_0afe3bc25cecf12c09fe",
+    "word": "terrified",
+    "normalized_word": "terrified",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00080357"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_a6940c374639c58d8ba4",
+    "word": "thawed",
+    "normalized_word": "thawed",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01080197",
+        "01506661"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_4d7883c5cd440bcea455",
+    "word": "thrilled",
+    "normalized_word": "thrilled",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00920704"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_bcc9348955156a43eb65",
+    "word": "thrilling",
+    "normalized_word": "thrilling",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00921866",
+        "02307199"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_0a7982e99961bfb80129",
+    "word": "timid",
+    "normalized_word": "timid",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00251809",
+        "00265989",
+        "00339941"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_757989d264b8ebc0ffc1",
+    "word": "touched",
+    "normalized_word": "touched",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01559903",
+        "02075938",
+        "02445093"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_9b35d83eb2b9a4da73f9",
+    "word": "touching",
+    "normalized_word": "touching",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01560821"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_0f5b91211124a1011072",
+    "word": "trivial",
+    "normalized_word": "trivial",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01280908",
+        "02121735",
+        "02165432"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_281cc8a10f861edc0035",
+    "word": "truthful",
+    "normalized_word": "truthful",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01225398",
+        "02461438"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_56aa3eeb0b34206f4659",
+    "word": "ugly",
+    "normalized_word": "ugly",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00193480",
+        "00220956",
+        "01133017",
+        "01139067"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_52593fe8ea36ff7742bc",
+    "word": "unacceptable",
+    "normalized_word": "unacceptable",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00018584",
+        "02083053",
+        "02298766",
+        "02436025"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_b0b8f958fd842f103ce6",
+    "word": "unattractive",
+    "normalized_word": "unattractive",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00169164",
+        "00171447",
+        "01359159"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_af6abd02f7ca1491c389",
+    "word": "unaware",
+    "normalized_word": "unaware",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00191603"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_683144a12969e0fd8551",
+    "word": "unclear",
+    "normalized_word": "unclear",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00430191",
+        "00698088",
+        "01405523"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_af5aaf8f4e5620abf01e",
+    "word": "uncommon",
+    "normalized_word": "uncommon",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00487653",
+        "01678112"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_f7a90a7172dc304e9ea7",
+    "word": "unconvinced",
+    "normalized_word": "unconvinced",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00338551"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_975d5cdccfaee6d64a0a",
+    "word": "uncovered",
+    "normalized_word": "uncovered",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00459330"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_0e3d8ac8d026e70582b0",
+    "word": "uncreative",
+    "normalized_word": "uncreative",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00644372"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_5fa51f1f4f01790a29e3",
+    "word": "uncrowded",
+    "normalized_word": "uncrowded",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00560453"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_9f6dd8875dd38027e042",
+    "word": "undependable",
+    "normalized_word": "undependable",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00724861",
+        "00964590"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_b67125ef989880fc6dc5",
+    "word": "undue",
+    "normalized_word": "undue",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00137641",
+        "00137943",
+        "01533974",
+        "01945350"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_50c9ea9fd255febfef94",
+    "word": "uneconomic",
+    "normalized_word": "uneconomic",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "02422592"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_6ff3c5258369130cc1a8",
+    "word": "unequal",
+    "normalized_word": "unequal",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00051696",
+        "00892379"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_4a918690d251d6fa7813",
+    "word": "uneven",
+    "normalized_word": "uneven",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00578662",
+        "00892773",
+        "00911327",
+        "00913454",
+        "02305651"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_e013275c1462ff7b851b",
+    "word": "unexciting",
+    "normalized_word": "unexciting",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00922594",
+        "02307367"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_b0c9434158ea2d060772",
+    "word": "unexpected",
+    "normalized_word": "unexpected",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00930290"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_90e3589abd9e41d95057",
+    "word": "unholy",
+    "normalized_word": "unholy",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01132515",
+        "02037531",
+        "02054779"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_95d0695bd0714c1af437",
+    "word": "unidentified",
+    "normalized_word": "unidentified",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00120784",
+        "01378088"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_e3fb23d1ff182c50fa74",
+    "word": "unimportant",
+    "normalized_word": "unimportant",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01279978",
+        "02164402"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_0a7aae38e4a18739a490",
+    "word": "unintelligent",
+    "normalized_word": "unintelligent",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01336587"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_a33b4e616bdfa9e6dbaf",
+    "word": "unintended",
+    "normalized_word": "unintended",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01338730"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_bf803ce2f811398b9fa3",
+    "word": "uninterested",
+    "normalized_word": "uninterested",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00665829",
+        "01342759"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_0d798c9057b066f95dcc",
+    "word": "uninvolved",
+    "normalized_word": "uninvolved",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00546155",
+        "01516832"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_25255076656023fe4815",
+    "word": "unlawful",
+    "normalized_word": "unlawful",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01396047",
+        "01403760",
+        "01408421",
+        "01551026",
+        "01961410"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_764ef27eba083b513026",
+    "word": "unmixed",
+    "normalized_word": "unmixed",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01330890",
+        "01907103"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_813591b382ae2d1c4014",
+    "word": "unmotivated",
+    "normalized_word": "unmotivated",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01558912"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_246166eb4278d7cc9ec3",
+    "word": "unnecessary",
+    "normalized_word": "unnecessary",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01581115"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_c315584a837deeed4097",
+    "word": "unprepared",
+    "normalized_word": "unprepared",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01845160"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_34dd830a7088d2242b63",
+    "word": "unrelated",
+    "normalized_word": "unrelated",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01972596",
+        "01974740"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_540928110b586f20aa74",
+    "word": "unsatisfactory",
+    "normalized_word": "unsatisfactory",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "02082218"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_e9a43a651908e43eaef9",
+    "word": "unscientific",
+    "normalized_word": "unscientific",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "02085132"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_134a91cdc120c3d57436",
+    "word": "unsoiled",
+    "normalized_word": "unsoiled",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00418950"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_9a8a663d4b7af27415b4",
+    "word": "unsuccessful",
+    "normalized_word": "unsuccessful",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01082714",
+        "02333453"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_8a73b34839dd716eb262",
+    "word": "untamed",
+    "normalized_word": "untamed",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "02389220"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_ca7e52b89dfd7c185b13",
+    "word": "untrained",
+    "normalized_word": "untrained",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01912613"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_1a62f68db9e22046669c",
+    "word": "unwanted",
+    "normalized_word": "unwanted",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00733905",
+        "02527734"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_67013a9c8f96a748afa2",
+    "word": "vacant",
+    "normalized_word": "vacant",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01087977",
+        "01088164"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_2338e6d5c249540db08b",
+    "word": "variable",
+    "normalized_word": "variable",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01028796",
+        "02504131",
+        "02507515"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_af15433854787d6dd946",
+    "word": "very fast",
+    "normalized_word": "very fast",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective_phrase",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [],
+      "adjective_lookup_found": false
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_360eba3dea9d27442741",
+    "word": "visible",
+    "normalized_word": "visible",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00184792",
+        "01705513",
+        "02515341"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_68d57bb213814a51b2fc",
+    "word": "vivid",
+    "normalized_word": "vivid",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00393683",
+        "00402855",
+        "00430041",
+        "01941026"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_1f1ac4c19ce55cad608f",
+    "word": "weary",
+    "normalized_word": "weary",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "02432428"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_53af9894124ec4e28623",
+    "word": "weighty",
+    "normalized_word": "weighty",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "00987180",
+        "01187611",
+        "01190168",
+        "01278423",
+        "01770392"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_dcf39bcbbd708021c0dc",
+    "word": "well-liked",
+    "normalized_word": "well-liked",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [],
+      "adjective_lookup_found": false
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_866e7ce68683459288d8",
+    "word": "well-maintained",
+    "normalized_word": "well-maintained",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [],
+      "adjective_lookup_found": false
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_5977cc6a4b1d7f7af080",
+    "word": "wicked",
+    "normalized_word": "wicked",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01513050",
+        "01625893",
+        "02037531",
+        "02122715",
+        "02513740"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_946e0b019f18aaf57010",
+    "word": "withdrawn",
+    "normalized_word": "withdrawn",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01988024",
+        "02250691"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_c172889509a58f276dc7",
+    "word": "worn out",
+    "normalized_word": "worn out",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective_phrase",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "02433451"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  },
+  {
+    "id": "adj_proposal_f5b6546be25e9d8016c1",
+    "word": "worthless",
+    "normalized_word": "worthless",
+    "status": "proposed_not_in_word_database",
+    "part_of_speech": "adjective",
+    "cefr_level": null,
+    "unit": null,
+    "wordnet": {
+      "adjective_synsets": [
+        "01133017",
+        "02502163"
+      ],
+      "adjective_lookup_found": true
+    },
+    "source": "curated_missing_partner",
+    "review_status": "requires_linguistic_and_level_review"
+  }
+]

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">The concert with silent headphones — Read and investigate</title><desc id="desc">An original technology illustration for the Browser reading The concert with silent headphones.</desc>
+  <rect width="1200" height="720" fill="#33243f"/><rect x="28" y="28" width="1144" height="664" rx="42" fill="none" stroke="#9b5de5" stroke-width="3" opacity=".45"/>
+  <circle cx="950" cy="150" r="170" fill="#f15bb5" opacity=".18"/><path d="M0 610 Q270 500 520 610 T1040 590 T1200 610 V720 H0Z" fill="#f8f4ff" opacity=".12"/><g fill="none" stroke="#f8f4ff" stroke-width="18"><path d="M110 190h310v170h270v180h390"/><path d="M250 610V440h210V245h310V120"/></g><g fill="#9b5de5" stroke="#f15bb5" stroke-width="12"><circle cx="110" cy="190" r="48"/><circle cx="420" cy="360" r="48"/><circle cx="690" cy="540" r="48"/><circle cx="770" cy="120" r="48"/></g>
+  <g font-family="system-ui, -apple-system, sans-serif"><text x="72" y="90" fill="#f8f4ff" font-size="22" font-weight="700" letter-spacing="3">BROWSER · A1+</text><text x="72" y="650" fill="#f8f4ff" font-size="34" font-weight="800">The concert with silent headphones</text><text x="1128" y="650" fill="#f8f4ff" font-size="18" text-anchor="end" opacity=".78">Read and investigate</text></g>
+</svg>

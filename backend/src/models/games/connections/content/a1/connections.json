@@ -1,0 +1,4340 @@
+{
+  "schema_version": "1.0",
+  "review_status": "pending_user_review_not_playable",
+  "game": "Connections",
+  "game_key": "connections",
+  "level": "A1",
+  "source_book_id": "voices-beginner-a1",
+  "source_book_title": "Voices Beginner Student's Book",
+  "printed_cefr": "A1",
+  "mapping_status": "direct",
+  "sets_per_block": 8,
+  "blocks": [
+    {
+      "block": 1,
+      "progression_units": [
+        1,
+        2,
+        3
+      ],
+      "unmapped_progression_units": [],
+      "sets": [
+        {
+          "set_id": "connections-a1-b1-s01",
+          "block": 1,
+          "progression_units": [
+            1,
+            2
+          ],
+          "source_unit_ids": [
+            "voices-beginner-a1-unit-01",
+            "voices-beginner-a1-unit-02"
+          ],
+          "groups": [
+            {
+              "category": "Countries and nationalities",
+              "terms": [
+                {
+                  "term_id": "a1-u01-german",
+                  "english": "German",
+                  "spanish": "alemán/alemana"
+                },
+                {
+                  "term_id": "a1-u01-germany",
+                  "english": "Germany",
+                  "spanish": "Alemania"
+                },
+                {
+                  "term_id": "a1-u01-turkish",
+                  "english": "Turkish",
+                  "spanish": "turco/a"
+                },
+                {
+                  "term_id": "a1-u01-british",
+                  "english": "British",
+                  "spanish": "británico/a"
+                }
+              ]
+            },
+            {
+              "category": "Numbers 0-10",
+              "terms": [
+                {
+                  "term_id": "a1-u01-seven",
+                  "english": "seven",
+                  "spanish": "siete"
+                },
+                {
+                  "term_id": "a1-u01-three",
+                  "english": "three",
+                  "spanish": "tres"
+                },
+                {
+                  "term_id": "a1-u01-six",
+                  "english": "six",
+                  "spanish": "seis"
+                },
+                {
+                  "term_id": "a1-u01-zero",
+                  "english": "zero",
+                  "spanish": "cero"
+                }
+              ]
+            },
+            {
+              "category": "Rooms in a house",
+              "terms": [
+                {
+                  "term_id": "a1-u02-bedroom",
+                  "english": "bedroom",
+                  "spanish": "dormitorio"
+                },
+                {
+                  "term_id": "a1-u02-kitchen",
+                  "english": "kitchen",
+                  "spanish": "cocina"
+                },
+                {
+                  "term_id": "a1-u02-bathroom",
+                  "english": "bathroom",
+                  "spanish": "baño"
+                },
+                {
+                  "term_id": "a1-u02-living-room",
+                  "english": "living room",
+                  "spanish": "sala de estar"
+                }
+              ]
+            },
+            {
+              "category": "Household objects",
+              "terms": [
+                {
+                  "term_id": "a1-u02-tv",
+                  "english": "TV",
+                  "spanish": "televisión"
+                },
+                {
+                  "term_id": "a1-u02-dining-table",
+                  "english": "dining table",
+                  "spanish": "mesa de comedor"
+                },
+                {
+                  "term_id": "a1-u02-bed",
+                  "english": "bed",
+                  "spanish": "cama"
+                },
+                {
+                  "term_id": "a1-u02-toilet",
+                  "english": "toilet",
+                  "spanish": "inodoro"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-u02-dining-table",
+            "a1-u01-british",
+            "a1-u01-six",
+            "a1-u02-tv",
+            "a1-u02-bedroom",
+            "a1-u02-bed",
+            "a1-u01-zero",
+            "a1-u01-germany",
+            "a1-u02-living-room",
+            "a1-u01-seven",
+            "a1-u02-toilet",
+            "a1-u01-three",
+            "a1-u01-german",
+            "a1-u02-bathroom",
+            "a1-u02-kitchen",
+            "a1-u01-turkish"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-b1-s02",
+          "block": 1,
+          "progression_units": [
+            1,
+            2
+          ],
+          "source_unit_ids": [
+            "voices-beginner-a1-unit-01",
+            "voices-beginner-a1-unit-02"
+          ],
+          "groups": [
+            {
+              "category": "Numbers 0-10",
+              "terms": [
+                {
+                  "term_id": "a1-u01-four",
+                  "english": "four",
+                  "spanish": "cuatro"
+                },
+                {
+                  "term_id": "a1-u01-eight",
+                  "english": "eight",
+                  "spanish": "ocho"
+                },
+                {
+                  "term_id": "a1-u01-one",
+                  "english": "one",
+                  "spanish": "uno"
+                },
+                {
+                  "term_id": "a1-u01-zero",
+                  "english": "zero",
+                  "spanish": "cero"
+                }
+              ]
+            },
+            {
+              "category": "Rooms in a house",
+              "terms": [
+                {
+                  "term_id": "a1-u02-kitchen",
+                  "english": "kitchen",
+                  "spanish": "cocina"
+                },
+                {
+                  "term_id": "a1-u02-dining-room",
+                  "english": "dining room",
+                  "spanish": "comedor"
+                },
+                {
+                  "term_id": "a1-u02-bathroom",
+                  "english": "bathroom",
+                  "spanish": "baño"
+                },
+                {
+                  "term_id": "a1-u02-living-room",
+                  "english": "living room",
+                  "spanish": "sala de estar"
+                }
+              ]
+            },
+            {
+              "category": "Household objects",
+              "terms": [
+                {
+                  "term_id": "a1-u02-sofa",
+                  "english": "sofa",
+                  "spanish": "sofá"
+                },
+                {
+                  "term_id": "a1-u02-bed",
+                  "english": "bed",
+                  "spanish": "cama"
+                },
+                {
+                  "term_id": "a1-u02-shower",
+                  "english": "shower",
+                  "spanish": "ducha"
+                },
+                {
+                  "term_id": "a1-u02-toilet",
+                  "english": "toilet",
+                  "spanish": "inodoro"
+                }
+              ]
+            },
+            {
+              "category": "Places in town",
+              "terms": [
+                {
+                  "term_id": "a1-u02-park",
+                  "english": "park",
+                  "spanish": "parque"
+                },
+                {
+                  "term_id": "a1-u02-shopping-centre",
+                  "english": "shopping centre",
+                  "spanish": "centro comercial"
+                },
+                {
+                  "term_id": "a1-u02-restaurant",
+                  "english": "restaurant",
+                  "spanish": "restaurante"
+                },
+                {
+                  "term_id": "a1-u02-city",
+                  "english": "city",
+                  "spanish": "ciudad"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-u02-bathroom",
+            "a1-u02-city",
+            "a1-u02-dining-room",
+            "a1-u01-four",
+            "a1-u01-eight",
+            "a1-u02-toilet",
+            "a1-u02-kitchen",
+            "a1-u02-shopping-centre",
+            "a1-u02-bed",
+            "a1-u01-one",
+            "a1-u02-park",
+            "a1-u01-zero",
+            "a1-u02-sofa",
+            "a1-u02-shower",
+            "a1-u02-restaurant",
+            "a1-u02-living-room"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-b1-s03",
+          "block": 1,
+          "progression_units": [
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "voices-beginner-a1-unit-02",
+            "voices-beginner-a1-unit-03"
+          ],
+          "groups": [
+            {
+              "category": "Rooms in a house",
+              "terms": [
+                {
+                  "term_id": "a1-u02-bathroom",
+                  "english": "bathroom",
+                  "spanish": "baño"
+                },
+                {
+                  "term_id": "a1-u02-living-room",
+                  "english": "living room",
+                  "spanish": "sala de estar"
+                },
+                {
+                  "term_id": "a1-u02-kitchen",
+                  "english": "kitchen",
+                  "spanish": "cocina"
+                },
+                {
+                  "term_id": "a1-u02-dining-room",
+                  "english": "dining room",
+                  "spanish": "comedor"
+                }
+              ]
+            },
+            {
+              "category": "Household objects",
+              "terms": [
+                {
+                  "term_id": "a1-u02-shower",
+                  "english": "shower",
+                  "spanish": "ducha"
+                },
+                {
+                  "term_id": "a1-u02-bed",
+                  "english": "bed",
+                  "spanish": "cama"
+                },
+                {
+                  "term_id": "a1-u02-sofa",
+                  "english": "sofa",
+                  "spanish": "sofá"
+                },
+                {
+                  "term_id": "a1-u02-fridge",
+                  "english": "fridge",
+                  "spanish": "nevera"
+                }
+              ]
+            },
+            {
+              "category": "Places in town",
+              "terms": [
+                {
+                  "term_id": "a1-u02-train-station",
+                  "english": "train station",
+                  "spanish": "estación de tren"
+                },
+                {
+                  "term_id": "a1-u02-school",
+                  "english": "school",
+                  "spanish": "escuela"
+                },
+                {
+                  "term_id": "a1-u02-restaurant",
+                  "english": "restaurant",
+                  "spanish": "restaurante"
+                },
+                {
+                  "term_id": "a1-u02-supermarket",
+                  "english": "supermarket",
+                  "spanish": "supermercado"
+                }
+              ]
+            },
+            {
+              "category": "Travel items",
+              "terms": [
+                {
+                  "term_id": "a1-u03-phone",
+                  "english": "phone",
+                  "spanish": "teléfono"
+                },
+                {
+                  "term_id": "a1-u03-toothbrush",
+                  "english": "toothbrush",
+                  "spanish": "cepillo de dientes"
+                },
+                {
+                  "term_id": "a1-u03-bag",
+                  "english": "bag",
+                  "spanish": "bolso o mochila"
+                },
+                {
+                  "term_id": "a1-u03-dress",
+                  "english": "dress",
+                  "spanish": "vestido"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-u02-bed",
+            "a1-u02-school",
+            "a1-u02-kitchen",
+            "a1-u02-dining-room",
+            "a1-u02-shower",
+            "a1-u03-dress",
+            "a1-u02-bathroom",
+            "a1-u03-phone",
+            "a1-u02-sofa",
+            "a1-u02-supermarket",
+            "a1-u02-restaurant",
+            "a1-u03-toothbrush",
+            "a1-u03-bag",
+            "a1-u02-fridge",
+            "a1-u02-train-station",
+            "a1-u02-living-room"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-b1-s04",
+          "block": 1,
+          "progression_units": [
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "voices-beginner-a1-unit-02",
+            "voices-beginner-a1-unit-03"
+          ],
+          "groups": [
+            {
+              "category": "Household objects",
+              "terms": [
+                {
+                  "term_id": "a1-u02-dining-table",
+                  "english": "dining table",
+                  "spanish": "mesa de comedor"
+                },
+                {
+                  "term_id": "a1-u02-tv",
+                  "english": "TV",
+                  "spanish": "televisión"
+                },
+                {
+                  "term_id": "a1-u02-toilet",
+                  "english": "toilet",
+                  "spanish": "inodoro"
+                },
+                {
+                  "term_id": "a1-u02-shower",
+                  "english": "shower",
+                  "spanish": "ducha"
+                }
+              ]
+            },
+            {
+              "category": "Places in town",
+              "terms": [
+                {
+                  "term_id": "a1-u02-town",
+                  "english": "town",
+                  "spanish": "ciudad"
+                },
+                {
+                  "term_id": "a1-u02-village",
+                  "english": "village",
+                  "spanish": "aldea"
+                },
+                {
+                  "term_id": "a1-u02-supermarket",
+                  "english": "supermarket",
+                  "spanish": "supermercado"
+                },
+                {
+                  "term_id": "a1-u02-park",
+                  "english": "park",
+                  "spanish": "parque"
+                }
+              ]
+            },
+            {
+              "category": "Travel items",
+              "terms": [
+                {
+                  "term_id": "a1-u03-passport",
+                  "english": "passport",
+                  "spanish": "pasaporte"
+                },
+                {
+                  "term_id": "a1-u03-notepad",
+                  "english": "notepad",
+                  "spanish": "bloc de notas"
+                },
+                {
+                  "term_id": "a1-u03-t-shirt",
+                  "english": "T-shirt",
+                  "spanish": "camiseta"
+                },
+                {
+                  "term_id": "a1-u03-water-bottle",
+                  "english": "water bottle",
+                  "spanish": "botella de agua"
+                }
+              ]
+            },
+            {
+              "category": "Colours",
+              "terms": [
+                {
+                  "term_id": "a1-u03-pink",
+                  "english": "pink",
+                  "spanish": "rosa"
+                },
+                {
+                  "term_id": "a1-u03-blue",
+                  "english": "blue",
+                  "spanish": "azul"
+                },
+                {
+                  "term_id": "a1-u03-black",
+                  "english": "black",
+                  "spanish": "negro"
+                },
+                {
+                  "term_id": "a1-u03-red",
+                  "english": "red",
+                  "spanish": "rojo"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-u02-park",
+            "a1-u03-black",
+            "a1-u02-tv",
+            "a1-u02-town",
+            "a1-u03-water-bottle",
+            "a1-u03-notepad",
+            "a1-u02-shower",
+            "a1-u03-blue",
+            "a1-u03-red",
+            "a1-u03-t-shirt",
+            "a1-u03-pink",
+            "a1-u02-dining-table",
+            "a1-u02-toilet",
+            "a1-u02-village",
+            "a1-u02-supermarket",
+            "a1-u03-passport"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-b1-s05",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "voices-beginner-a1-unit-01",
+            "voices-beginner-a1-unit-02",
+            "voices-beginner-a1-unit-03"
+          ],
+          "groups": [
+            {
+              "category": "Places in town",
+              "terms": [
+                {
+                  "term_id": "a1-u02-museum",
+                  "english": "museum",
+                  "spanish": "museo"
+                },
+                {
+                  "term_id": "a1-u02-library",
+                  "english": "library",
+                  "spanish": "biblioteca"
+                },
+                {
+                  "term_id": "a1-u02-shopping-centre",
+                  "english": "shopping centre",
+                  "spanish": "centro comercial"
+                },
+                {
+                  "term_id": "a1-u02-town",
+                  "english": "town",
+                  "spanish": "ciudad"
+                }
+              ]
+            },
+            {
+              "category": "Travel items",
+              "terms": [
+                {
+                  "term_id": "a1-u03-camera",
+                  "english": "camera",
+                  "spanish": "cámara fotográfica"
+                },
+                {
+                  "term_id": "a1-u03-bag",
+                  "english": "bag",
+                  "spanish": "bolso o mochila"
+                },
+                {
+                  "term_id": "a1-u03-keys",
+                  "english": "keys",
+                  "spanish": "llaves"
+                },
+                {
+                  "term_id": "a1-u03-book",
+                  "english": "book",
+                  "spanish": "libro"
+                }
+              ]
+            },
+            {
+              "category": "Colours",
+              "terms": [
+                {
+                  "term_id": "a1-u03-yellow",
+                  "english": "yellow",
+                  "spanish": "amarillo"
+                },
+                {
+                  "term_id": "a1-u03-purple",
+                  "english": "purple",
+                  "spanish": "morado"
+                },
+                {
+                  "term_id": "a1-u03-orange",
+                  "english": "orange",
+                  "spanish": "naranja"
+                },
+                {
+                  "term_id": "a1-u03-red",
+                  "english": "red",
+                  "spanish": "rojo"
+                }
+              ]
+            },
+            {
+              "category": "Countries and nationalities",
+              "terms": [
+                {
+                  "term_id": "a1-u01-german",
+                  "english": "German",
+                  "spanish": "alemán/alemana"
+                },
+                {
+                  "term_id": "a1-u01-turkish",
+                  "english": "Turkish",
+                  "spanish": "turco/a"
+                },
+                {
+                  "term_id": "a1-u01-argentina",
+                  "english": "Argentina",
+                  "spanish": "Argentina"
+                },
+                {
+                  "term_id": "a1-u01-british",
+                  "english": "British",
+                  "spanish": "británico/a"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-u01-argentina",
+            "a1-u03-bag",
+            "a1-u02-library",
+            "a1-u03-red",
+            "a1-u02-shopping-centre",
+            "a1-u03-book",
+            "a1-u01-turkish",
+            "a1-u03-keys",
+            "a1-u01-german",
+            "a1-u02-museum",
+            "a1-u03-purple",
+            "a1-u03-orange",
+            "a1-u02-town",
+            "a1-u01-british",
+            "a1-u03-camera",
+            "a1-u03-yellow"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-b1-s06",
+          "block": 1,
+          "progression_units": [
+            1,
+            3
+          ],
+          "source_unit_ids": [
+            "voices-beginner-a1-unit-01",
+            "voices-beginner-a1-unit-03"
+          ],
+          "groups": [
+            {
+              "category": "Travel items",
+              "terms": [
+                {
+                  "term_id": "a1-u03-water-bottle",
+                  "english": "water bottle",
+                  "spanish": "botella de agua"
+                },
+                {
+                  "term_id": "a1-u03-toothbrush",
+                  "english": "toothbrush",
+                  "spanish": "cepillo de dientes"
+                },
+                {
+                  "term_id": "a1-u03-dress",
+                  "english": "dress",
+                  "spanish": "vestido"
+                },
+                {
+                  "term_id": "a1-u03-camera",
+                  "english": "camera",
+                  "spanish": "cámara fotográfica"
+                }
+              ]
+            },
+            {
+              "category": "Colours",
+              "terms": [
+                {
+                  "term_id": "a1-u03-yellow",
+                  "english": "yellow",
+                  "spanish": "amarillo"
+                },
+                {
+                  "term_id": "a1-u03-blue",
+                  "english": "blue",
+                  "spanish": "azul"
+                },
+                {
+                  "term_id": "a1-u03-red",
+                  "english": "red",
+                  "spanish": "rojo"
+                },
+                {
+                  "term_id": "a1-u03-white",
+                  "english": "white",
+                  "spanish": "blanco"
+                }
+              ]
+            },
+            {
+              "category": "Countries and nationalities",
+              "terms": [
+                {
+                  "term_id": "a1-u01-german",
+                  "english": "German",
+                  "spanish": "alemán/alemana"
+                },
+                {
+                  "term_id": "a1-u01-omani",
+                  "english": "Omani",
+                  "spanish": "omaní"
+                },
+                {
+                  "term_id": "a1-u01-france",
+                  "english": "France",
+                  "spanish": "Francia"
+                },
+                {
+                  "term_id": "a1-u01-vietnamese",
+                  "english": "Vietnamese",
+                  "spanish": "vietnamita"
+                }
+              ]
+            },
+            {
+              "category": "Numbers 0-10",
+              "terms": [
+                {
+                  "term_id": "a1-u01-five",
+                  "english": "five",
+                  "spanish": "cinco"
+                },
+                {
+                  "term_id": "a1-u01-one",
+                  "english": "one",
+                  "spanish": "uno"
+                },
+                {
+                  "term_id": "a1-u01-six",
+                  "english": "six",
+                  "spanish": "seis"
+                },
+                {
+                  "term_id": "a1-u01-ten",
+                  "english": "ten",
+                  "spanish": "diez"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-u01-france",
+            "a1-u03-water-bottle",
+            "a1-u03-camera",
+            "a1-u03-yellow",
+            "a1-u01-german",
+            "a1-u03-red",
+            "a1-u01-omani",
+            "a1-u01-one",
+            "a1-u03-toothbrush",
+            "a1-u01-ten",
+            "a1-u03-dress",
+            "a1-u01-six",
+            "a1-u03-blue",
+            "a1-u01-vietnamese",
+            "a1-u03-white",
+            "a1-u01-five"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-b1-s07",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "voices-beginner-a1-unit-01",
+            "voices-beginner-a1-unit-02",
+            "voices-beginner-a1-unit-03"
+          ],
+          "groups": [
+            {
+              "category": "Colours",
+              "terms": [
+                {
+                  "term_id": "a1-u03-red",
+                  "english": "red",
+                  "spanish": "rojo"
+                },
+                {
+                  "term_id": "a1-u03-black",
+                  "english": "black",
+                  "spanish": "negro"
+                },
+                {
+                  "term_id": "a1-u03-yellow",
+                  "english": "yellow",
+                  "spanish": "amarillo"
+                },
+                {
+                  "term_id": "a1-u03-green",
+                  "english": "green",
+                  "spanish": "verde"
+                }
+              ]
+            },
+            {
+              "category": "Countries and nationalities",
+              "terms": [
+                {
+                  "term_id": "a1-u01-argentina",
+                  "english": "Argentina",
+                  "spanish": "Argentina"
+                },
+                {
+                  "term_id": "a1-u01-german",
+                  "english": "German",
+                  "spanish": "alemán/alemana"
+                },
+                {
+                  "term_id": "a1-u01-the-united-states",
+                  "english": "the United States",
+                  "spanish": "Estados Unidos"
+                },
+                {
+                  "term_id": "a1-u01-turkish",
+                  "english": "Turkish",
+                  "spanish": "turco/a"
+                }
+              ]
+            },
+            {
+              "category": "Numbers 0-10",
+              "terms": [
+                {
+                  "term_id": "a1-u01-ten",
+                  "english": "ten",
+                  "spanish": "diez"
+                },
+                {
+                  "term_id": "a1-u01-five",
+                  "english": "five",
+                  "spanish": "cinco"
+                },
+                {
+                  "term_id": "a1-u01-eight",
+                  "english": "eight",
+                  "spanish": "ocho"
+                },
+                {
+                  "term_id": "a1-u01-one",
+                  "english": "one",
+                  "spanish": "uno"
+                }
+              ]
+            },
+            {
+              "category": "Rooms in a house",
+              "terms": [
+                {
+                  "term_id": "a1-u02-bathroom",
+                  "english": "bathroom",
+                  "spanish": "baño"
+                },
+                {
+                  "term_id": "a1-u02-living-room",
+                  "english": "living room",
+                  "spanish": "sala de estar"
+                },
+                {
+                  "term_id": "a1-u02-kitchen",
+                  "english": "kitchen",
+                  "spanish": "cocina"
+                },
+                {
+                  "term_id": "a1-u02-bedroom",
+                  "english": "bedroom",
+                  "spanish": "dormitorio"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-u01-turkish",
+            "a1-u03-black",
+            "a1-u02-bedroom",
+            "a1-u02-kitchen",
+            "a1-u01-eight",
+            "a1-u01-ten",
+            "a1-u03-red",
+            "a1-u01-the-united-states",
+            "a1-u01-five",
+            "a1-u02-bathroom",
+            "a1-u03-yellow",
+            "a1-u01-argentina",
+            "a1-u01-german",
+            "a1-u03-green",
+            "a1-u01-one",
+            "a1-u02-living-room"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-b1-s08",
+          "block": 1,
+          "progression_units": [
+            1,
+            2
+          ],
+          "source_unit_ids": [
+            "voices-beginner-a1-unit-01",
+            "voices-beginner-a1-unit-02"
+          ],
+          "groups": [
+            {
+              "category": "Countries and nationalities",
+              "terms": [
+                {
+                  "term_id": "a1-u01-moroccan",
+                  "english": "Moroccan",
+                  "spanish": "marroquí"
+                },
+                {
+                  "term_id": "a1-u01-british",
+                  "english": "British",
+                  "spanish": "británico/a"
+                },
+                {
+                  "term_id": "a1-u01-brazil",
+                  "english": "Brazil",
+                  "spanish": "Brasil"
+                },
+                {
+                  "term_id": "a1-u01-german",
+                  "english": "German",
+                  "spanish": "alemán/alemana"
+                }
+              ]
+            },
+            {
+              "category": "Numbers 0-10",
+              "terms": [
+                {
+                  "term_id": "a1-u01-one",
+                  "english": "one",
+                  "spanish": "uno"
+                },
+                {
+                  "term_id": "a1-u01-seven",
+                  "english": "seven",
+                  "spanish": "siete"
+                },
+                {
+                  "term_id": "a1-u01-eight",
+                  "english": "eight",
+                  "spanish": "ocho"
+                },
+                {
+                  "term_id": "a1-u01-nine",
+                  "english": "nine",
+                  "spanish": "nueve"
+                }
+              ]
+            },
+            {
+              "category": "Rooms in a house",
+              "terms": [
+                {
+                  "term_id": "a1-u02-kitchen",
+                  "english": "kitchen",
+                  "spanish": "cocina"
+                },
+                {
+                  "term_id": "a1-u02-bedroom",
+                  "english": "bedroom",
+                  "spanish": "dormitorio"
+                },
+                {
+                  "term_id": "a1-u02-living-room",
+                  "english": "living room",
+                  "spanish": "sala de estar"
+                },
+                {
+                  "term_id": "a1-u02-bathroom",
+                  "english": "bathroom",
+                  "spanish": "baño"
+                }
+              ]
+            },
+            {
+              "category": "Household objects",
+              "terms": [
+                {
+                  "term_id": "a1-u02-fridge",
+                  "english": "fridge",
+                  "spanish": "nevera"
+                },
+                {
+                  "term_id": "a1-u02-shower",
+                  "english": "shower",
+                  "spanish": "ducha"
+                },
+                {
+                  "term_id": "a1-u02-sofa",
+                  "english": "sofa",
+                  "spanish": "sofá"
+                },
+                {
+                  "term_id": "a1-u02-toilet",
+                  "english": "toilet",
+                  "spanish": "inodoro"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-u01-seven",
+            "a1-u01-one",
+            "a1-u01-moroccan",
+            "a1-u02-sofa",
+            "a1-u01-nine",
+            "a1-u02-shower",
+            "a1-u02-living-room",
+            "a1-u02-bathroom",
+            "a1-u01-eight",
+            "a1-u02-fridge",
+            "a1-u02-toilet",
+            "a1-u01-brazil",
+            "a1-u01-german",
+            "a1-u01-british",
+            "a1-u02-bedroom",
+            "a1-u02-kitchen"
+          ],
+          "shuffle_on_each_play": true
+        }
+      ]
+    },
+    {
+      "block": 2,
+      "progression_units": [
+        4,
+        5,
+        6
+      ],
+      "unmapped_progression_units": [],
+      "sets": [
+        {
+          "set_id": "connections-a1-b2-s01",
+          "block": 2,
+          "progression_units": [
+            4,
+            5
+          ],
+          "source_unit_ids": [
+            "voices-beginner-a1-unit-04",
+            "voices-beginner-a1-unit-05"
+          ],
+          "groups": [
+            {
+              "category": "Numbers 11-100",
+              "terms": [
+                {
+                  "term_id": "a1-u04-fifty",
+                  "english": "fifty",
+                  "spanish": "cincuenta"
+                },
+                {
+                  "term_id": "a1-u04-eighty",
+                  "english": "eighty",
+                  "spanish": "ochenta"
+                },
+                {
+                  "term_id": "a1-u04-forty",
+                  "english": "forty",
+                  "spanish": "cuarenta"
+                },
+                {
+                  "term_id": "a1-u04-eleven",
+                  "english": "eleven",
+                  "spanish": "once"
+                }
+              ]
+            },
+            {
+              "category": "Days of the week",
+              "terms": [
+                {
+                  "term_id": "a1-u04-thursday",
+                  "english": "Thursday",
+                  "spanish": "jueves"
+                },
+                {
+                  "term_id": "a1-u04-monday",
+                  "english": "Monday",
+                  "spanish": "lunes"
+                },
+                {
+                  "term_id": "a1-u04-tuesday",
+                  "english": "Tuesday",
+                  "spanish": "martes"
+                },
+                {
+                  "term_id": "a1-u04-friday",
+                  "english": "Friday",
+                  "spanish": "viernes"
+                }
+              ]
+            },
+            {
+              "category": "Common activities",
+              "terms": [
+                {
+                  "term_id": "a1-u05-read-a-book",
+                  "english": "read a book",
+                  "spanish": "leer un libro"
+                },
+                {
+                  "term_id": "a1-u05-watch-tv",
+                  "english": "watch TV",
+                  "spanish": "ver televisión"
+                },
+                {
+                  "term_id": "a1-u05-listen-to-music",
+                  "english": "listen to music",
+                  "spanish": "escuchar música"
+                },
+                {
+                  "term_id": "a1-u05-sing-a-song",
+                  "english": "sing a song",
+                  "spanish": "cantar una canción"
+                }
+              ]
+            },
+            {
+              "category": "Months",
+              "terms": [
+                {
+                  "term_id": "a1-u05-february",
+                  "english": "February",
+                  "spanish": "febrero"
+                },
+                {
+                  "term_id": "a1-u05-june",
+                  "english": "June",
+                  "spanish": "junio"
+                },
+                {
+                  "term_id": "a1-u05-march",
+                  "english": "March",
+                  "spanish": "marzo"
+                },
+                {
+                  "term_id": "a1-u05-may",
+                  "english": "May",
+                  "spanish": "mayo"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-u05-sing-a-song",
+            "a1-u04-tuesday",
+            "a1-u05-read-a-book",
+            "a1-u04-friday",
+            "a1-u05-february",
+            "a1-u05-march",
+            "a1-u04-fifty",
+            "a1-u04-thursday",
+            "a1-u04-eighty",
+            "a1-u04-forty",
+            "a1-u05-watch-tv",
+            "a1-u05-listen-to-music",
+            "a1-u05-june",
+            "a1-u04-monday",
+            "a1-u04-eleven",
+            "a1-u05-may"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-b2-s02",
+          "block": 2,
+          "progression_units": [
+            4,
+            5
+          ],
+          "source_unit_ids": [
+            "voices-beginner-a1-unit-04",
+            "voices-beginner-a1-unit-05"
+          ],
+          "groups": [
+            {
+              "category": "Days of the week",
+              "terms": [
+                {
+                  "term_id": "a1-u04-saturday",
+                  "english": "Saturday",
+                  "spanish": "sábado"
+                },
+                {
+                  "term_id": "a1-u04-sunday",
+                  "english": "Sunday",
+                  "spanish": "domingo"
+                },
+                {
+                  "term_id": "a1-u04-thursday",
+                  "english": "Thursday",
+                  "spanish": "jueves"
+                },
+                {
+                  "term_id": "a1-u04-tuesday",
+                  "english": "Tuesday",
+                  "spanish": "martes"
+                }
+              ]
+            },
+            {
+              "category": "Common activities",
+              "terms": [
+                {
+                  "term_id": "a1-u05-call-a-friend",
+                  "english": "call a friend",
+                  "spanish": "llamar a un amigo"
+                },
+                {
+                  "term_id": "a1-u05-chat-online",
+                  "english": "chat online",
+                  "spanish": "chatear en línea"
+                },
+                {
+                  "term_id": "a1-u05-read-a-book",
+                  "english": "read a book",
+                  "spanish": "leer un libro"
+                },
+                {
+                  "term_id": "a1-u05-play-video-games",
+                  "english": "play video games",
+                  "spanish": "jugar videojuegos"
+                }
+              ]
+            },
+            {
+              "category": "Months",
+              "terms": [
+                {
+                  "term_id": "a1-u05-january",
+                  "english": "January",
+                  "spanish": "enero"
+                },
+                {
+                  "term_id": "a1-u05-february",
+                  "english": "February",
+                  "spanish": "febrero"
+                },
+                {
+                  "term_id": "a1-u05-november",
+                  "english": "November",
+                  "spanish": "noviembre"
+                },
+                {
+                  "term_id": "a1-u05-march",
+                  "english": "March",
+                  "spanish": "marzo"
+                }
+              ]
+            },
+            {
+              "category": "Seasons",
+              "terms": [
+                {
+                  "term_id": "a1-u05-spring",
+                  "english": "spring",
+                  "spanish": "primavera"
+                },
+                {
+                  "term_id": "a1-u05-summer",
+                  "english": "summer",
+                  "spanish": "verano"
+                },
+                {
+                  "term_id": "a1-u05-winter",
+                  "english": "winter",
+                  "spanish": "invierno"
+                },
+                {
+                  "term_id": "a1-u05-autumn",
+                  "english": "autumn",
+                  "spanish": "otoño"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-u05-february",
+            "a1-u04-saturday",
+            "a1-u05-autumn",
+            "a1-u05-chat-online",
+            "a1-u04-sunday",
+            "a1-u05-summer",
+            "a1-u05-spring",
+            "a1-u05-november",
+            "a1-u05-january",
+            "a1-u04-thursday",
+            "a1-u05-read-a-book",
+            "a1-u05-winter",
+            "a1-u05-call-a-friend",
+            "a1-u05-march",
+            "a1-u04-tuesday",
+            "a1-u05-play-video-games"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-b2-s03",
+          "block": 2,
+          "progression_units": [
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "voices-beginner-a1-unit-05",
+            "voices-beginner-a1-unit-06"
+          ],
+          "groups": [
+            {
+              "category": "Common activities",
+              "terms": [
+                {
+                  "term_id": "a1-u05-sing-a-song",
+                  "english": "sing a song",
+                  "spanish": "cantar una canción"
+                },
+                {
+                  "term_id": "a1-u05-watch-tv",
+                  "english": "watch TV",
+                  "spanish": "ver televisión"
+                },
+                {
+                  "term_id": "a1-u05-chat-online",
+                  "english": "chat online",
+                  "spanish": "chatear en línea"
+                },
+                {
+                  "term_id": "a1-u05-listen-to-music",
+                  "english": "listen to music",
+                  "spanish": "escuchar música"
+                }
+              ]
+            },
+            {
+              "category": "Months",
+              "terms": [
+                {
+                  "term_id": "a1-u05-july",
+                  "english": "July",
+                  "spanish": "julio"
+                },
+                {
+                  "term_id": "a1-u05-may",
+                  "english": "May",
+                  "spanish": "mayo"
+                },
+                {
+                  "term_id": "a1-u05-november",
+                  "english": "November",
+                  "spanish": "noviembre"
+                },
+                {
+                  "term_id": "a1-u05-december",
+                  "english": "December",
+                  "spanish": "diciembre"
+                }
+              ]
+            },
+            {
+              "category": "Seasons",
+              "terms": [
+                {
+                  "term_id": "a1-u05-spring",
+                  "english": "spring",
+                  "spanish": "primavera"
+                },
+                {
+                  "term_id": "a1-u05-autumn",
+                  "english": "autumn",
+                  "spanish": "otoño"
+                },
+                {
+                  "term_id": "a1-u05-winter",
+                  "english": "winter",
+                  "spanish": "invierno"
+                },
+                {
+                  "term_id": "a1-u05-summer",
+                  "english": "summer",
+                  "spanish": "verano"
+                }
+              ]
+            },
+            {
+              "category": "Food",
+              "terms": [
+                {
+                  "term_id": "a1-u06-bread",
+                  "english": "bread",
+                  "spanish": "pan"
+                },
+                {
+                  "term_id": "a1-u06-vegetables",
+                  "english": "vegetables",
+                  "spanish": "verduras"
+                },
+                {
+                  "term_id": "a1-u06-fruit",
+                  "english": "fruit",
+                  "spanish": "fruta"
+                },
+                {
+                  "term_id": "a1-u06-tea",
+                  "english": "tea",
+                  "spanish": "té"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-u05-spring",
+            "a1-u05-chat-online",
+            "a1-u05-july",
+            "a1-u06-bread",
+            "a1-u05-november",
+            "a1-u05-december",
+            "a1-u05-listen-to-music",
+            "a1-u06-tea",
+            "a1-u06-fruit",
+            "a1-u05-winter",
+            "a1-u05-autumn",
+            "a1-u06-vegetables",
+            "a1-u05-watch-tv",
+            "a1-u05-sing-a-song",
+            "a1-u05-may",
+            "a1-u05-summer"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-b2-s04",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "voices-beginner-a1-unit-04",
+            "voices-beginner-a1-unit-05",
+            "voices-beginner-a1-unit-06"
+          ],
+          "groups": [
+            {
+              "category": "Months",
+              "terms": [
+                {
+                  "term_id": "a1-u05-october",
+                  "english": "October",
+                  "spanish": "octubre"
+                },
+                {
+                  "term_id": "a1-u05-august",
+                  "english": "August",
+                  "spanish": "agosto"
+                },
+                {
+                  "term_id": "a1-u05-november",
+                  "english": "November",
+                  "spanish": "noviembre"
+                },
+                {
+                  "term_id": "a1-u05-may",
+                  "english": "May",
+                  "spanish": "mayo"
+                }
+              ]
+            },
+            {
+              "category": "Seasons",
+              "terms": [
+                {
+                  "term_id": "a1-u05-winter",
+                  "english": "winter",
+                  "spanish": "invierno"
+                },
+                {
+                  "term_id": "a1-u05-summer",
+                  "english": "summer",
+                  "spanish": "verano"
+                },
+                {
+                  "term_id": "a1-u05-autumn",
+                  "english": "autumn",
+                  "spanish": "otoño"
+                },
+                {
+                  "term_id": "a1-u05-spring",
+                  "english": "spring",
+                  "spanish": "primavera"
+                }
+              ]
+            },
+            {
+              "category": "Food",
+              "terms": [
+                {
+                  "term_id": "a1-u06-meat",
+                  "english": "meat",
+                  "spanish": "carne"
+                },
+                {
+                  "term_id": "a1-u06-fish",
+                  "english": "fish",
+                  "spanish": "pescado"
+                },
+                {
+                  "term_id": "a1-u06-rice",
+                  "english": "rice",
+                  "spanish": "arroz"
+                },
+                {
+                  "term_id": "a1-u06-eggs",
+                  "english": "eggs",
+                  "spanish": "huevos"
+                }
+              ]
+            },
+            {
+              "category": "Numbers 11-100",
+              "terms": [
+                {
+                  "term_id": "a1-u04-seventeen",
+                  "english": "seventeen",
+                  "spanish": "diecisiete"
+                },
+                {
+                  "term_id": "a1-u04-fourteen",
+                  "english": "fourteen",
+                  "spanish": "catorce"
+                },
+                {
+                  "term_id": "a1-u04-eighteen",
+                  "english": "eighteen",
+                  "spanish": "dieciocho"
+                },
+                {
+                  "term_id": "a1-u04-twenty",
+                  "english": "twenty",
+                  "spanish": "veinte"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-u05-spring",
+            "a1-u06-meat",
+            "a1-u05-august",
+            "a1-u06-fish",
+            "a1-u04-fourteen",
+            "a1-u06-eggs",
+            "a1-u06-rice",
+            "a1-u04-twenty",
+            "a1-u05-november",
+            "a1-u05-winter",
+            "a1-u04-seventeen",
+            "a1-u05-summer",
+            "a1-u05-october",
+            "a1-u04-eighteen",
+            "a1-u05-may",
+            "a1-u05-autumn"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-b2-s05",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "voices-beginner-a1-unit-04",
+            "voices-beginner-a1-unit-05",
+            "voices-beginner-a1-unit-06"
+          ],
+          "groups": [
+            {
+              "category": "Seasons",
+              "terms": [
+                {
+                  "term_id": "a1-u05-autumn",
+                  "english": "autumn",
+                  "spanish": "otoño"
+                },
+                {
+                  "term_id": "a1-u05-summer",
+                  "english": "summer",
+                  "spanish": "verano"
+                },
+                {
+                  "term_id": "a1-u05-spring",
+                  "english": "spring",
+                  "spanish": "primavera"
+                },
+                {
+                  "term_id": "a1-u05-winter",
+                  "english": "winter",
+                  "spanish": "invierno"
+                }
+              ]
+            },
+            {
+              "category": "Food",
+              "terms": [
+                {
+                  "term_id": "a1-u06-fish",
+                  "english": "fish",
+                  "spanish": "pescado"
+                },
+                {
+                  "term_id": "a1-u06-fruit",
+                  "english": "fruit",
+                  "spanish": "fruta"
+                },
+                {
+                  "term_id": "a1-u06-eggs",
+                  "english": "eggs",
+                  "spanish": "huevos"
+                },
+                {
+                  "term_id": "a1-u06-bread",
+                  "english": "bread",
+                  "spanish": "pan"
+                }
+              ]
+            },
+            {
+              "category": "Numbers 11-100",
+              "terms": [
+                {
+                  "term_id": "a1-u04-fifteen",
+                  "english": "fifteen",
+                  "spanish": "quince"
+                },
+                {
+                  "term_id": "a1-u04-eleven",
+                  "english": "eleven",
+                  "spanish": "once"
+                },
+                {
+                  "term_id": "a1-u04-forty",
+                  "english": "forty",
+                  "spanish": "cuarenta"
+                },
+                {
+                  "term_id": "a1-u04-thirty",
+                  "english": "thirty",
+                  "spanish": "treinta"
+                }
+              ]
+            },
+            {
+              "category": "Days of the week",
+              "terms": [
+                {
+                  "term_id": "a1-u04-saturday",
+                  "english": "Saturday",
+                  "spanish": "sábado"
+                },
+                {
+                  "term_id": "a1-u04-monday",
+                  "english": "Monday",
+                  "spanish": "lunes"
+                },
+                {
+                  "term_id": "a1-u04-sunday",
+                  "english": "Sunday",
+                  "spanish": "domingo"
+                },
+                {
+                  "term_id": "a1-u04-tuesday",
+                  "english": "Tuesday",
+                  "spanish": "martes"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-u04-tuesday",
+            "a1-u05-autumn",
+            "a1-u05-winter",
+            "a1-u05-summer",
+            "a1-u06-fruit",
+            "a1-u04-thirty",
+            "a1-u06-fish",
+            "a1-u04-sunday",
+            "a1-u04-monday",
+            "a1-u04-forty",
+            "a1-u04-fifteen",
+            "a1-u04-eleven",
+            "a1-u06-bread",
+            "a1-u05-spring",
+            "a1-u04-saturday",
+            "a1-u06-eggs"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-b2-s06",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "voices-beginner-a1-unit-04",
+            "voices-beginner-a1-unit-05",
+            "voices-beginner-a1-unit-06"
+          ],
+          "groups": [
+            {
+              "category": "Food",
+              "terms": [
+                {
+                  "term_id": "a1-u06-fruit",
+                  "english": "fruit",
+                  "spanish": "fruta"
+                },
+                {
+                  "term_id": "a1-u06-vegetables",
+                  "english": "vegetables",
+                  "spanish": "verduras"
+                },
+                {
+                  "term_id": "a1-u06-bread",
+                  "english": "bread",
+                  "spanish": "pan"
+                },
+                {
+                  "term_id": "a1-u06-eggs",
+                  "english": "eggs",
+                  "spanish": "huevos"
+                }
+              ]
+            },
+            {
+              "category": "Numbers 11-100",
+              "terms": [
+                {
+                  "term_id": "a1-u04-seventeen",
+                  "english": "seventeen",
+                  "spanish": "diecisiete"
+                },
+                {
+                  "term_id": "a1-u04-twenty",
+                  "english": "twenty",
+                  "spanish": "veinte"
+                },
+                {
+                  "term_id": "a1-u04-sixty",
+                  "english": "sixty",
+                  "spanish": "sesenta"
+                },
+                {
+                  "term_id": "a1-u04-sixteen",
+                  "english": "sixteen",
+                  "spanish": "dieciséis"
+                }
+              ]
+            },
+            {
+              "category": "Days of the week",
+              "terms": [
+                {
+                  "term_id": "a1-u04-thursday",
+                  "english": "Thursday",
+                  "spanish": "jueves"
+                },
+                {
+                  "term_id": "a1-u04-wednesday",
+                  "english": "Wednesday",
+                  "spanish": "miércoles"
+                },
+                {
+                  "term_id": "a1-u04-friday",
+                  "english": "Friday",
+                  "spanish": "viernes"
+                },
+                {
+                  "term_id": "a1-u04-monday",
+                  "english": "Monday",
+                  "spanish": "lunes"
+                }
+              ]
+            },
+            {
+              "category": "Common activities",
+              "terms": [
+                {
+                  "term_id": "a1-u05-chat-online",
+                  "english": "chat online",
+                  "spanish": "chatear en línea"
+                },
+                {
+                  "term_id": "a1-u05-watch-tv",
+                  "english": "watch TV",
+                  "spanish": "ver televisión"
+                },
+                {
+                  "term_id": "a1-u05-listen-to-music",
+                  "english": "listen to music",
+                  "spanish": "escuchar música"
+                },
+                {
+                  "term_id": "a1-u05-call-a-friend",
+                  "english": "call a friend",
+                  "spanish": "llamar a un amigo"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-u05-call-a-friend",
+            "a1-u04-seventeen",
+            "a1-u05-watch-tv",
+            "a1-u06-vegetables",
+            "a1-u06-fruit",
+            "a1-u04-friday",
+            "a1-u04-monday",
+            "a1-u04-sixteen",
+            "a1-u05-listen-to-music",
+            "a1-u04-twenty",
+            "a1-u04-wednesday",
+            "a1-u04-sixty",
+            "a1-u06-bread",
+            "a1-u06-eggs",
+            "a1-u04-thursday",
+            "a1-u05-chat-online"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-b2-s07",
+          "block": 2,
+          "progression_units": [
+            4,
+            5
+          ],
+          "source_unit_ids": [
+            "voices-beginner-a1-unit-04",
+            "voices-beginner-a1-unit-05"
+          ],
+          "groups": [
+            {
+              "category": "Numbers 11-100",
+              "terms": [
+                {
+                  "term_id": "a1-u04-eighty",
+                  "english": "eighty",
+                  "spanish": "ochenta"
+                },
+                {
+                  "term_id": "a1-u04-thirteen",
+                  "english": "thirteen",
+                  "spanish": "trece"
+                },
+                {
+                  "term_id": "a1-u04-eighteen",
+                  "english": "eighteen",
+                  "spanish": "dieciocho"
+                },
+                {
+                  "term_id": "a1-u04-one-hundred",
+                  "english": "one hundred",
+                  "spanish": "cien"
+                }
+              ]
+            },
+            {
+              "category": "Days of the week",
+              "terms": [
+                {
+                  "term_id": "a1-u04-thursday",
+                  "english": "Thursday",
+                  "spanish": "jueves"
+                },
+                {
+                  "term_id": "a1-u04-monday",
+                  "english": "Monday",
+                  "spanish": "lunes"
+                },
+                {
+                  "term_id": "a1-u04-saturday",
+                  "english": "Saturday",
+                  "spanish": "sábado"
+                },
+                {
+                  "term_id": "a1-u04-wednesday",
+                  "english": "Wednesday",
+                  "spanish": "miércoles"
+                }
+              ]
+            },
+            {
+              "category": "Common activities",
+              "terms": [
+                {
+                  "term_id": "a1-u05-sing-a-song",
+                  "english": "sing a song",
+                  "spanish": "cantar una canción"
+                },
+                {
+                  "term_id": "a1-u05-watch-tv",
+                  "english": "watch TV",
+                  "spanish": "ver televisión"
+                },
+                {
+                  "term_id": "a1-u05-call-a-friend",
+                  "english": "call a friend",
+                  "spanish": "llamar a un amigo"
+                },
+                {
+                  "term_id": "a1-u05-listen-to-music",
+                  "english": "listen to music",
+                  "spanish": "escuchar música"
+                }
+              ]
+            },
+            {
+              "category": "Months",
+              "terms": [
+                {
+                  "term_id": "a1-u05-february",
+                  "english": "February",
+                  "spanish": "febrero"
+                },
+                {
+                  "term_id": "a1-u05-june",
+                  "english": "June",
+                  "spanish": "junio"
+                },
+                {
+                  "term_id": "a1-u05-april",
+                  "english": "April",
+                  "spanish": "abril"
+                },
+                {
+                  "term_id": "a1-u05-august",
+                  "english": "August",
+                  "spanish": "agosto"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-u04-wednesday",
+            "a1-u05-august",
+            "a1-u05-sing-a-song",
+            "a1-u04-eighteen",
+            "a1-u04-thirteen",
+            "a1-u05-call-a-friend",
+            "a1-u04-one-hundred",
+            "a1-u05-june",
+            "a1-u05-listen-to-music",
+            "a1-u04-thursday",
+            "a1-u05-watch-tv",
+            "a1-u04-eighty",
+            "a1-u04-saturday",
+            "a1-u04-monday",
+            "a1-u05-february",
+            "a1-u05-april"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-b2-s08",
+          "block": 2,
+          "progression_units": [
+            4,
+            5
+          ],
+          "source_unit_ids": [
+            "voices-beginner-a1-unit-04",
+            "voices-beginner-a1-unit-05"
+          ],
+          "groups": [
+            {
+              "category": "Days of the week",
+              "terms": [
+                {
+                  "term_id": "a1-u04-friday",
+                  "english": "Friday",
+                  "spanish": "viernes"
+                },
+                {
+                  "term_id": "a1-u04-wednesday",
+                  "english": "Wednesday",
+                  "spanish": "miércoles"
+                },
+                {
+                  "term_id": "a1-u04-monday",
+                  "english": "Monday",
+                  "spanish": "lunes"
+                },
+                {
+                  "term_id": "a1-u04-saturday",
+                  "english": "Saturday",
+                  "spanish": "sábado"
+                }
+              ]
+            },
+            {
+              "category": "Common activities",
+              "terms": [
+                {
+                  "term_id": "a1-u05-listen-to-music",
+                  "english": "listen to music",
+                  "spanish": "escuchar música"
+                },
+                {
+                  "term_id": "a1-u05-play-video-games",
+                  "english": "play video games",
+                  "spanish": "jugar videojuegos"
+                },
+                {
+                  "term_id": "a1-u05-draw-a-picture",
+                  "english": "draw a picture",
+                  "spanish": "hacer un dibujo"
+                },
+                {
+                  "term_id": "a1-u05-watch-tv",
+                  "english": "watch TV",
+                  "spanish": "ver televisión"
+                }
+              ]
+            },
+            {
+              "category": "Months",
+              "terms": [
+                {
+                  "term_id": "a1-u05-august",
+                  "english": "August",
+                  "spanish": "agosto"
+                },
+                {
+                  "term_id": "a1-u05-december",
+                  "english": "December",
+                  "spanish": "diciembre"
+                },
+                {
+                  "term_id": "a1-u05-march",
+                  "english": "March",
+                  "spanish": "marzo"
+                },
+                {
+                  "term_id": "a1-u05-april",
+                  "english": "April",
+                  "spanish": "abril"
+                }
+              ]
+            },
+            {
+              "category": "Seasons",
+              "terms": [
+                {
+                  "term_id": "a1-u05-summer",
+                  "english": "summer",
+                  "spanish": "verano"
+                },
+                {
+                  "term_id": "a1-u05-autumn",
+                  "english": "autumn",
+                  "spanish": "otoño"
+                },
+                {
+                  "term_id": "a1-u05-spring",
+                  "english": "spring",
+                  "spanish": "primavera"
+                },
+                {
+                  "term_id": "a1-u05-winter",
+                  "english": "winter",
+                  "spanish": "invierno"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-u04-saturday",
+            "a1-u05-autumn",
+            "a1-u04-monday",
+            "a1-u05-august",
+            "a1-u05-march",
+            "a1-u05-summer",
+            "a1-u05-spring",
+            "a1-u05-april",
+            "a1-u05-play-video-games",
+            "a1-u05-watch-tv",
+            "a1-u05-listen-to-music",
+            "a1-u05-december",
+            "a1-u05-draw-a-picture",
+            "a1-u04-wednesday",
+            "a1-u05-winter",
+            "a1-u04-friday"
+          ],
+          "shuffle_on_each_play": true
+        }
+      ]
+    },
+    {
+      "block": 3,
+      "progression_units": [
+        7,
+        8,
+        9
+      ],
+      "unmapped_progression_units": [],
+      "sets": [
+        {
+          "set_id": "connections-a1-b3-s01",
+          "block": 3,
+          "progression_units": [
+            7,
+            8
+          ],
+          "source_unit_ids": [
+            "voices-beginner-a1-unit-07",
+            "voices-beginner-a1-unit-08"
+          ],
+          "groups": [
+            {
+              "category": "Family members",
+              "terms": [
+                {
+                  "term_id": "a1-u07-daughter",
+                  "english": "daughter",
+                  "spanish": "hija"
+                },
+                {
+                  "term_id": "a1-u07-grandfather",
+                  "english": "grandfather",
+                  "spanish": "abuelo"
+                },
+                {
+                  "term_id": "a1-u07-son",
+                  "english": "son",
+                  "spanish": "hijo"
+                },
+                {
+                  "term_id": "a1-u07-grandmother",
+                  "english": "grandmother",
+                  "spanish": "abuela"
+                }
+              ]
+            },
+            {
+              "category": "Appearance and personality",
+              "terms": [
+                {
+                  "term_id": "a1-u07-clever",
+                  "english": "clever",
+                  "spanish": "inteligente"
+                },
+                {
+                  "term_id": "a1-u07-funny",
+                  "english": "funny",
+                  "spanish": "gracioso/a"
+                },
+                {
+                  "term_id": "a1-u07-blonde",
+                  "english": "blonde",
+                  "spanish": "rubio/a"
+                },
+                {
+                  "term_id": "a1-u07-tall",
+                  "english": "tall",
+                  "spanish": "alto/a"
+                }
+              ]
+            },
+            {
+              "category": "Common abilities",
+              "terms": [
+                {
+                  "term_id": "a1-u08-cook-a-meal",
+                  "english": "cook a meal",
+                  "spanish": "cocinar una comida"
+                },
+                {
+                  "term_id": "a1-u08-ride-a-bike",
+                  "english": "ride a bike",
+                  "spanish": "montar en bicicleta"
+                },
+                {
+                  "term_id": "a1-u08-paint-a-picture",
+                  "english": "paint a picture",
+                  "spanish": "pintar un cuadro"
+                },
+                {
+                  "term_id": "a1-u08-play-a-musical-instrument",
+                  "english": "play a musical instrument",
+                  "spanish": "tocar un instrumento musical"
+                }
+              ]
+            },
+            {
+              "category": "Adjectives for animals",
+              "terms": [
+                {
+                  "term_id": "a1-u08-small",
+                  "english": "small",
+                  "spanish": "pequeño/a"
+                },
+                {
+                  "term_id": "a1-u08-beautiful",
+                  "english": "beautiful",
+                  "spanish": "hermoso/a"
+                },
+                {
+                  "term_id": "a1-u08-slow",
+                  "english": "slow",
+                  "spanish": "lento/a"
+                },
+                {
+                  "term_id": "a1-u08-strong",
+                  "english": "strong",
+                  "spanish": "fuerte"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-u08-ride-a-bike",
+            "a1-u08-small",
+            "a1-u07-daughter",
+            "a1-u08-cook-a-meal",
+            "a1-u07-grandmother",
+            "a1-u07-son",
+            "a1-u08-paint-a-picture",
+            "a1-u08-play-a-musical-instrument",
+            "a1-u07-clever",
+            "a1-u07-tall",
+            "a1-u08-beautiful",
+            "a1-u08-slow",
+            "a1-u07-funny",
+            "a1-u07-blonde",
+            "a1-u08-strong",
+            "a1-u07-grandfather"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-b3-s02",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "voices-beginner-a1-unit-07",
+            "voices-beginner-a1-unit-08",
+            "voices-beginner-a1-unit-09"
+          ],
+          "groups": [
+            {
+              "category": "Appearance and personality",
+              "terms": [
+                {
+                  "term_id": "a1-u07-long",
+                  "english": "long",
+                  "spanish": "largo"
+                },
+                {
+                  "term_id": "a1-u07-tall",
+                  "english": "tall",
+                  "spanish": "alto/a"
+                },
+                {
+                  "term_id": "a1-u07-funny",
+                  "english": "funny",
+                  "spanish": "gracioso/a"
+                },
+                {
+                  "term_id": "a1-u07-nice",
+                  "english": "nice",
+                  "spanish": "agradable"
+                }
+              ]
+            },
+            {
+              "category": "Common abilities",
+              "terms": [
+                {
+                  "term_id": "a1-u08-speak-a-language",
+                  "english": "speak a language",
+                  "spanish": "hablar un idioma"
+                },
+                {
+                  "term_id": "a1-u08-bake-a-cake",
+                  "english": "bake a cake",
+                  "spanish": "hornear un pastel"
+                },
+                {
+                  "term_id": "a1-u08-climb-a-mountain",
+                  "english": "climb a mountain",
+                  "spanish": "escalar una montaña"
+                },
+                {
+                  "term_id": "a1-u08-ride-a-bike",
+                  "english": "ride a bike",
+                  "spanish": "montar en bicicleta"
+                }
+              ]
+            },
+            {
+              "category": "Adjectives for animals",
+              "terms": [
+                {
+                  "term_id": "a1-u08-heavy",
+                  "english": "heavy",
+                  "spanish": "pesado/a"
+                },
+                {
+                  "term_id": "a1-u08-large",
+                  "english": "large",
+                  "spanish": "grande"
+                },
+                {
+                  "term_id": "a1-u08-light",
+                  "english": "light",
+                  "spanish": "ligero/a"
+                },
+                {
+                  "term_id": "a1-u08-slow",
+                  "english": "slow",
+                  "spanish": "lento/a"
+                }
+              ]
+            },
+            {
+              "category": "Different ways to travel",
+              "terms": [
+                {
+                  "term_id": "a1-u09-car",
+                  "english": "car",
+                  "spanish": "coche"
+                },
+                {
+                  "term_id": "a1-u09-ride",
+                  "english": "ride",
+                  "spanish": "montar"
+                },
+                {
+                  "term_id": "a1-u09-bus",
+                  "english": "bus",
+                  "spanish": "autobús"
+                },
+                {
+                  "term_id": "a1-u09-taxi",
+                  "english": "taxi",
+                  "spanish": "taxi"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-u08-bake-a-cake",
+            "a1-u08-speak-a-language",
+            "a1-u09-taxi",
+            "a1-u08-climb-a-mountain",
+            "a1-u08-heavy",
+            "a1-u08-ride-a-bike",
+            "a1-u07-long",
+            "a1-u07-funny",
+            "a1-u09-ride",
+            "a1-u08-slow",
+            "a1-u09-bus",
+            "a1-u08-light",
+            "a1-u07-tall",
+            "a1-u07-nice",
+            "a1-u08-large",
+            "a1-u09-car"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-b3-s03",
+          "block": 3,
+          "progression_units": [
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "voices-beginner-a1-unit-08",
+            "voices-beginner-a1-unit-09"
+          ],
+          "groups": [
+            {
+              "category": "Common abilities",
+              "terms": [
+                {
+                  "term_id": "a1-u08-climb-a-mountain",
+                  "english": "climb a mountain",
+                  "spanish": "escalar una montaña"
+                },
+                {
+                  "term_id": "a1-u08-ride-a-bike",
+                  "english": "ride a bike",
+                  "spanish": "montar en bicicleta"
+                },
+                {
+                  "term_id": "a1-u08-play-a-musical-instrument",
+                  "english": "play a musical instrument",
+                  "spanish": "tocar un instrumento musical"
+                },
+                {
+                  "term_id": "a1-u08-drive-a-car",
+                  "english": "drive a car",
+                  "spanish": "conducir un automóvil"
+                }
+              ]
+            },
+            {
+              "category": "Adjectives for animals",
+              "terms": [
+                {
+                  "term_id": "a1-u08-small",
+                  "english": "small",
+                  "spanish": "pequeño/a"
+                },
+                {
+                  "term_id": "a1-u08-slow",
+                  "english": "slow",
+                  "spanish": "lento/a"
+                },
+                {
+                  "term_id": "a1-u08-fast",
+                  "english": "fast",
+                  "spanish": "rápido/a"
+                },
+                {
+                  "term_id": "a1-u08-large",
+                  "english": "large",
+                  "spanish": "grande"
+                }
+              ]
+            },
+            {
+              "category": "Different ways to travel",
+              "terms": [
+                {
+                  "term_id": "a1-u09-plane",
+                  "english": "plane",
+                  "spanish": "avión"
+                },
+                {
+                  "term_id": "a1-u09-ride",
+                  "english": "ride",
+                  "spanish": "montar"
+                },
+                {
+                  "term_id": "a1-u09-motorbike",
+                  "english": "motorbike",
+                  "spanish": "moto"
+                },
+                {
+                  "term_id": "a1-u09-bus",
+                  "english": "bus",
+                  "spanish": "autobús"
+                }
+              ]
+            },
+            {
+              "category": "The weather",
+              "terms": [
+                {
+                  "term_id": "a1-u09-wind",
+                  "english": "wind",
+                  "spanish": "viento"
+                },
+                {
+                  "term_id": "a1-u09-sun",
+                  "english": "sun",
+                  "spanish": "sol"
+                },
+                {
+                  "term_id": "a1-u09-rain",
+                  "english": "rain",
+                  "spanish": "lluvia"
+                },
+                {
+                  "term_id": "a1-u09-snow",
+                  "english": "snow",
+                  "spanish": "nieve"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-u09-ride",
+            "a1-u08-small",
+            "a1-u08-fast",
+            "a1-u08-climb-a-mountain",
+            "a1-u09-bus",
+            "a1-u09-motorbike",
+            "a1-u09-wind",
+            "a1-u09-plane",
+            "a1-u08-play-a-musical-instrument",
+            "a1-u08-drive-a-car",
+            "a1-u09-rain",
+            "a1-u08-large",
+            "a1-u08-ride-a-bike",
+            "a1-u08-slow",
+            "a1-u09-snow",
+            "a1-u09-sun"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-b3-s04",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "voices-beginner-a1-unit-07",
+            "voices-beginner-a1-unit-08",
+            "voices-beginner-a1-unit-09"
+          ],
+          "groups": [
+            {
+              "category": "Adjectives for animals",
+              "terms": [
+                {
+                  "term_id": "a1-u08-beautiful",
+                  "english": "beautiful",
+                  "spanish": "hermoso/a"
+                },
+                {
+                  "term_id": "a1-u08-small",
+                  "english": "small",
+                  "spanish": "pequeño/a"
+                },
+                {
+                  "term_id": "a1-u08-large",
+                  "english": "large",
+                  "spanish": "grande"
+                },
+                {
+                  "term_id": "a1-u08-slow",
+                  "english": "slow",
+                  "spanish": "lento/a"
+                }
+              ]
+            },
+            {
+              "category": "Different ways to travel",
+              "terms": [
+                {
+                  "term_id": "a1-u09-drive",
+                  "english": "drive",
+                  "spanish": "conducir"
+                },
+                {
+                  "term_id": "a1-u09-take",
+                  "english": "take",
+                  "spanish": "tomar"
+                },
+                {
+                  "term_id": "a1-u09-travel-by",
+                  "english": "travel by",
+                  "spanish": "viajar en"
+                },
+                {
+                  "term_id": "a1-u09-train",
+                  "english": "train",
+                  "spanish": "tren"
+                }
+              ]
+            },
+            {
+              "category": "The weather",
+              "terms": [
+                {
+                  "term_id": "a1-u09-sun",
+                  "english": "sun",
+                  "spanish": "sol"
+                },
+                {
+                  "term_id": "a1-u09-snow",
+                  "english": "snow",
+                  "spanish": "nieve"
+                },
+                {
+                  "term_id": "a1-u09-wind",
+                  "english": "wind",
+                  "spanish": "viento"
+                },
+                {
+                  "term_id": "a1-u09-rain",
+                  "english": "rain",
+                  "spanish": "lluvia"
+                }
+              ]
+            },
+            {
+              "category": "Family members",
+              "terms": [
+                {
+                  "term_id": "a1-u07-mother",
+                  "english": "mother",
+                  "spanish": "madre"
+                },
+                {
+                  "term_id": "a1-u07-daughter",
+                  "english": "daughter",
+                  "spanish": "hija"
+                },
+                {
+                  "term_id": "a1-u07-son",
+                  "english": "son",
+                  "spanish": "hijo"
+                },
+                {
+                  "term_id": "a1-u07-brother",
+                  "english": "brother",
+                  "spanish": "hermano"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-u07-son",
+            "a1-u08-slow",
+            "a1-u08-beautiful",
+            "a1-u09-sun",
+            "a1-u09-take",
+            "a1-u07-mother",
+            "a1-u09-train",
+            "a1-u09-rain",
+            "a1-u07-brother",
+            "a1-u09-travel-by",
+            "a1-u09-snow",
+            "a1-u08-large",
+            "a1-u09-wind",
+            "a1-u08-small",
+            "a1-u09-drive",
+            "a1-u07-daughter"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-b3-s05",
+          "block": 3,
+          "progression_units": [
+            7,
+            9
+          ],
+          "source_unit_ids": [
+            "voices-beginner-a1-unit-07",
+            "voices-beginner-a1-unit-09"
+          ],
+          "groups": [
+            {
+              "category": "Different ways to travel",
+              "terms": [
+                {
+                  "term_id": "a1-u09-train",
+                  "english": "train",
+                  "spanish": "tren"
+                },
+                {
+                  "term_id": "a1-u09-motorbike",
+                  "english": "motorbike",
+                  "spanish": "moto"
+                },
+                {
+                  "term_id": "a1-u09-taxi",
+                  "english": "taxi",
+                  "spanish": "taxi"
+                },
+                {
+                  "term_id": "a1-u09-bus",
+                  "english": "bus",
+                  "spanish": "autobús"
+                }
+              ]
+            },
+            {
+              "category": "The weather",
+              "terms": [
+                {
+                  "term_id": "a1-u09-wind",
+                  "english": "wind",
+                  "spanish": "viento"
+                },
+                {
+                  "term_id": "a1-u09-snow",
+                  "english": "snow",
+                  "spanish": "nieve"
+                },
+                {
+                  "term_id": "a1-u09-sun",
+                  "english": "sun",
+                  "spanish": "sol"
+                },
+                {
+                  "term_id": "a1-u09-rain",
+                  "english": "rain",
+                  "spanish": "lluvia"
+                }
+              ]
+            },
+            {
+              "category": "Family members",
+              "terms": [
+                {
+                  "term_id": "a1-u07-grandfather",
+                  "english": "grandfather",
+                  "spanish": "abuelo"
+                },
+                {
+                  "term_id": "a1-u07-husband",
+                  "english": "husband",
+                  "spanish": "marido"
+                },
+                {
+                  "term_id": "a1-u07-mother",
+                  "english": "mother",
+                  "spanish": "madre"
+                },
+                {
+                  "term_id": "a1-u07-wife",
+                  "english": "wife",
+                  "spanish": "esposa"
+                }
+              ]
+            },
+            {
+              "category": "Appearance and personality",
+              "terms": [
+                {
+                  "term_id": "a1-u07-quiet",
+                  "english": "quiet",
+                  "spanish": "tranquilo/a"
+                },
+                {
+                  "term_id": "a1-u07-long",
+                  "english": "long",
+                  "spanish": "largo"
+                },
+                {
+                  "term_id": "a1-u07-short",
+                  "english": "short",
+                  "spanish": "bajo/a"
+                },
+                {
+                  "term_id": "a1-u07-blonde",
+                  "english": "blonde",
+                  "spanish": "rubio/a"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-u09-rain",
+            "a1-u07-long",
+            "a1-u07-short",
+            "a1-u09-motorbike",
+            "a1-u09-bus",
+            "a1-u09-snow",
+            "a1-u09-wind",
+            "a1-u07-quiet",
+            "a1-u07-grandfather",
+            "a1-u07-husband",
+            "a1-u09-train",
+            "a1-u07-blonde",
+            "a1-u07-wife",
+            "a1-u09-taxi",
+            "a1-u09-sun",
+            "a1-u07-mother"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-b3-s06",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "voices-beginner-a1-unit-07",
+            "voices-beginner-a1-unit-08",
+            "voices-beginner-a1-unit-09"
+          ],
+          "groups": [
+            {
+              "category": "The weather",
+              "terms": [
+                {
+                  "term_id": "a1-u09-sun",
+                  "english": "sun",
+                  "spanish": "sol"
+                },
+                {
+                  "term_id": "a1-u09-wind",
+                  "english": "wind",
+                  "spanish": "viento"
+                },
+                {
+                  "term_id": "a1-u09-snow",
+                  "english": "snow",
+                  "spanish": "nieve"
+                },
+                {
+                  "term_id": "a1-u09-rain",
+                  "english": "rain",
+                  "spanish": "lluvia"
+                }
+              ]
+            },
+            {
+              "category": "Family members",
+              "terms": [
+                {
+                  "term_id": "a1-u07-parent",
+                  "english": "parent",
+                  "spanish": "padre o madre"
+                },
+                {
+                  "term_id": "a1-u07-wife",
+                  "english": "wife",
+                  "spanish": "esposa"
+                },
+                {
+                  "term_id": "a1-u07-mother",
+                  "english": "mother",
+                  "spanish": "madre"
+                },
+                {
+                  "term_id": "a1-u07-son",
+                  "english": "son",
+                  "spanish": "hijo"
+                }
+              ]
+            },
+            {
+              "category": "Appearance and personality",
+              "terms": [
+                {
+                  "term_id": "a1-u07-quiet",
+                  "english": "quiet",
+                  "spanish": "tranquilo/a"
+                },
+                {
+                  "term_id": "a1-u07-tall",
+                  "english": "tall",
+                  "spanish": "alto/a"
+                },
+                {
+                  "term_id": "a1-u07-nice",
+                  "english": "nice",
+                  "spanish": "agradable"
+                },
+                {
+                  "term_id": "a1-u07-long",
+                  "english": "long",
+                  "spanish": "largo"
+                }
+              ]
+            },
+            {
+              "category": "Common abilities",
+              "terms": [
+                {
+                  "term_id": "a1-u08-climb-a-mountain",
+                  "english": "climb a mountain",
+                  "spanish": "escalar una montaña"
+                },
+                {
+                  "term_id": "a1-u08-paint-a-picture",
+                  "english": "paint a picture",
+                  "spanish": "pintar un cuadro"
+                },
+                {
+                  "term_id": "a1-u08-speak-a-language",
+                  "english": "speak a language",
+                  "spanish": "hablar un idioma"
+                },
+                {
+                  "term_id": "a1-u08-cook-a-meal",
+                  "english": "cook a meal",
+                  "spanish": "cocinar una comida"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-u07-tall",
+            "a1-u08-paint-a-picture",
+            "a1-u07-nice",
+            "a1-u09-sun",
+            "a1-u07-wife",
+            "a1-u07-mother",
+            "a1-u09-snow",
+            "a1-u09-rain",
+            "a1-u08-speak-a-language",
+            "a1-u07-long",
+            "a1-u07-son",
+            "a1-u08-climb-a-mountain",
+            "a1-u08-cook-a-meal",
+            "a1-u07-quiet",
+            "a1-u09-wind",
+            "a1-u07-parent"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-b3-s07",
+          "block": 3,
+          "progression_units": [
+            7,
+            8
+          ],
+          "source_unit_ids": [
+            "voices-beginner-a1-unit-07",
+            "voices-beginner-a1-unit-08"
+          ],
+          "groups": [
+            {
+              "category": "Family members",
+              "terms": [
+                {
+                  "term_id": "a1-u07-son",
+                  "english": "son",
+                  "spanish": "hijo"
+                },
+                {
+                  "term_id": "a1-u07-parent",
+                  "english": "parent",
+                  "spanish": "padre o madre"
+                },
+                {
+                  "term_id": "a1-u07-sister",
+                  "english": "sister",
+                  "spanish": "hermana"
+                },
+                {
+                  "term_id": "a1-u07-grandmother",
+                  "english": "grandmother",
+                  "spanish": "abuela"
+                }
+              ]
+            },
+            {
+              "category": "Appearance and personality",
+              "terms": [
+                {
+                  "term_id": "a1-u07-clever",
+                  "english": "clever",
+                  "spanish": "inteligente"
+                },
+                {
+                  "term_id": "a1-u07-tall",
+                  "english": "tall",
+                  "spanish": "alto/a"
+                },
+                {
+                  "term_id": "a1-u07-long",
+                  "english": "long",
+                  "spanish": "largo"
+                },
+                {
+                  "term_id": "a1-u07-dark",
+                  "english": "dark",
+                  "spanish": "oscuro/a"
+                }
+              ]
+            },
+            {
+              "category": "Common abilities",
+              "terms": [
+                {
+                  "term_id": "a1-u08-speak-a-language",
+                  "english": "speak a language",
+                  "spanish": "hablar un idioma"
+                },
+                {
+                  "term_id": "a1-u08-drive-a-car",
+                  "english": "drive a car",
+                  "spanish": "conducir un automóvil"
+                },
+                {
+                  "term_id": "a1-u08-bake-a-cake",
+                  "english": "bake a cake",
+                  "spanish": "hornear un pastel"
+                },
+                {
+                  "term_id": "a1-u08-paint-a-picture",
+                  "english": "paint a picture",
+                  "spanish": "pintar un cuadro"
+                }
+              ]
+            },
+            {
+              "category": "Adjectives for animals",
+              "terms": [
+                {
+                  "term_id": "a1-u08-slow",
+                  "english": "slow",
+                  "spanish": "lento/a"
+                },
+                {
+                  "term_id": "a1-u08-beautiful",
+                  "english": "beautiful",
+                  "spanish": "hermoso/a"
+                },
+                {
+                  "term_id": "a1-u08-light",
+                  "english": "light",
+                  "spanish": "ligero/a"
+                },
+                {
+                  "term_id": "a1-u08-small",
+                  "english": "small",
+                  "spanish": "pequeño/a"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-u08-bake-a-cake",
+            "a1-u08-paint-a-picture",
+            "a1-u07-grandmother",
+            "a1-u07-parent",
+            "a1-u07-clever",
+            "a1-u08-drive-a-car",
+            "a1-u07-tall",
+            "a1-u08-slow",
+            "a1-u07-dark",
+            "a1-u07-son",
+            "a1-u07-sister",
+            "a1-u08-small",
+            "a1-u08-light",
+            "a1-u07-long",
+            "a1-u08-beautiful",
+            "a1-u08-speak-a-language"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-b3-s08",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "voices-beginner-a1-unit-07",
+            "voices-beginner-a1-unit-08",
+            "voices-beginner-a1-unit-09"
+          ],
+          "groups": [
+            {
+              "category": "Appearance and personality",
+              "terms": [
+                {
+                  "term_id": "a1-u07-nice",
+                  "english": "nice",
+                  "spanish": "agradable"
+                },
+                {
+                  "term_id": "a1-u07-clever",
+                  "english": "clever",
+                  "spanish": "inteligente"
+                },
+                {
+                  "term_id": "a1-u07-quiet",
+                  "english": "quiet",
+                  "spanish": "tranquilo/a"
+                },
+                {
+                  "term_id": "a1-u07-short",
+                  "english": "short",
+                  "spanish": "bajo/a"
+                }
+              ]
+            },
+            {
+              "category": "Common abilities",
+              "terms": [
+                {
+                  "term_id": "a1-u08-bake-a-cake",
+                  "english": "bake a cake",
+                  "spanish": "hornear un pastel"
+                },
+                {
+                  "term_id": "a1-u08-play-a-musical-instrument",
+                  "english": "play a musical instrument",
+                  "spanish": "tocar un instrumento musical"
+                },
+                {
+                  "term_id": "a1-u08-speak-a-language",
+                  "english": "speak a language",
+                  "spanish": "hablar un idioma"
+                },
+                {
+                  "term_id": "a1-u08-ride-a-bike",
+                  "english": "ride a bike",
+                  "spanish": "montar en bicicleta"
+                }
+              ]
+            },
+            {
+              "category": "Adjectives for animals",
+              "terms": [
+                {
+                  "term_id": "a1-u08-large",
+                  "english": "large",
+                  "spanish": "grande"
+                },
+                {
+                  "term_id": "a1-u08-small",
+                  "english": "small",
+                  "spanish": "pequeño/a"
+                },
+                {
+                  "term_id": "a1-u08-strong",
+                  "english": "strong",
+                  "spanish": "fuerte"
+                },
+                {
+                  "term_id": "a1-u08-slow",
+                  "english": "slow",
+                  "spanish": "lento/a"
+                }
+              ]
+            },
+            {
+              "category": "Different ways to travel",
+              "terms": [
+                {
+                  "term_id": "a1-u09-plane",
+                  "english": "plane",
+                  "spanish": "avión"
+                },
+                {
+                  "term_id": "a1-u09-taxi",
+                  "english": "taxi",
+                  "spanish": "taxi"
+                },
+                {
+                  "term_id": "a1-u09-train",
+                  "english": "train",
+                  "spanish": "tren"
+                },
+                {
+                  "term_id": "a1-u09-fly",
+                  "english": "fly",
+                  "spanish": "volar"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-u09-fly",
+            "a1-u08-play-a-musical-instrument",
+            "a1-u08-large",
+            "a1-u07-nice",
+            "a1-u07-clever",
+            "a1-u08-strong",
+            "a1-u08-bake-a-cake",
+            "a1-u08-slow",
+            "a1-u08-ride-a-bike",
+            "a1-u09-taxi",
+            "a1-u08-speak-a-language",
+            "a1-u08-small",
+            "a1-u07-quiet",
+            "a1-u07-short",
+            "a1-u09-plane",
+            "a1-u09-train"
+          ],
+          "shuffle_on_each_play": true
+        }
+      ]
+    },
+    {
+      "block": 4,
+      "progression_units": [
+        10,
+        11,
+        12
+      ],
+      "unmapped_progression_units": [],
+      "sets": [
+        {
+          "set_id": "connections-a1-b4-s01",
+          "block": 4,
+          "progression_units": [
+            10,
+            11
+          ],
+          "source_unit_ids": [
+            "voices-beginner-a1-unit-10",
+            "voices-beginner-a1-unit-11"
+          ],
+          "groups": [
+            {
+              "category": "Body parts",
+              "terms": [
+                {
+                  "term_id": "a1-u10-leg",
+                  "english": "leg",
+                  "spanish": "pierna"
+                },
+                {
+                  "term_id": "a1-u10-ear",
+                  "english": "ear",
+                  "spanish": "oreja"
+                },
+                {
+                  "term_id": "a1-u10-head",
+                  "english": "head",
+                  "spanish": "cabeza"
+                },
+                {
+                  "term_id": "a1-u10-nose",
+                  "english": "nose",
+                  "spanish": "nariz"
+                }
+              ]
+            },
+            {
+              "category": "Exercise and training",
+              "terms": [
+                {
+                  "term_id": "a1-u10-learn",
+                  "english": "learn",
+                  "spanish": "aprender"
+                },
+                {
+                  "term_id": "a1-u10-exercise",
+                  "english": "exercise",
+                  "spanish": "ejercicio"
+                },
+                {
+                  "term_id": "a1-u10-practise",
+                  "english": "practise",
+                  "spanish": "practicar"
+                },
+                {
+                  "term_id": "a1-u10-prepare-for",
+                  "english": "prepare for",
+                  "spanish": "prepararse para"
+                }
+              ]
+            },
+            {
+              "category": "Life events",
+              "terms": [
+                {
+                  "term_id": "a1-u11-died",
+                  "english": "died",
+                  "spanish": "morir"
+                },
+                {
+                  "term_id": "a1-u11-ago",
+                  "english": "ago",
+                  "spanish": "hace"
+                },
+                {
+                  "term_id": "a1-u11-lived",
+                  "english": "lived",
+                  "spanish": "vivir"
+                },
+                {
+                  "term_id": "a1-u11-for",
+                  "english": "for",
+                  "spanish": "durante"
+                }
+              ]
+            },
+            {
+              "category": "Past time expressions",
+              "terms": [
+                {
+                  "term_id": "a1-u11-last-week",
+                  "english": "last week",
+                  "spanish": "la semana pasada"
+                },
+                {
+                  "term_id": "a1-u11-the-year-2000",
+                  "english": "the year 2000",
+                  "spanish": "el año 2000"
+                },
+                {
+                  "term_id": "a1-u11-last-century",
+                  "english": "last century",
+                  "spanish": "el siglo pasado"
+                },
+                {
+                  "term_id": "a1-u11-yesterday",
+                  "english": "yesterday",
+                  "spanish": "ayer"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-u10-prepare-for",
+            "a1-u11-died",
+            "a1-u11-yesterday",
+            "a1-u10-head",
+            "a1-u10-exercise",
+            "a1-u11-lived",
+            "a1-u10-leg",
+            "a1-u11-for",
+            "a1-u10-learn",
+            "a1-u10-ear",
+            "a1-u10-practise",
+            "a1-u11-ago",
+            "a1-u10-nose",
+            "a1-u11-last-week",
+            "a1-u11-the-year-2000",
+            "a1-u11-last-century"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-b4-s02",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "voices-beginner-a1-unit-10",
+            "voices-beginner-a1-unit-11",
+            "voices-beginner-a1-unit-12"
+          ],
+          "groups": [
+            {
+              "category": "Exercise and training",
+              "terms": [
+                {
+                  "term_id": "a1-u10-practise",
+                  "english": "practise",
+                  "spanish": "practicar"
+                },
+                {
+                  "term_id": "a1-u10-learn",
+                  "english": "learn",
+                  "spanish": "aprender"
+                },
+                {
+                  "term_id": "a1-u10-exercise",
+                  "english": "exercise",
+                  "spanish": "ejercicio"
+                },
+                {
+                  "term_id": "a1-u10-prepare-for",
+                  "english": "prepare for",
+                  "spanish": "prepararse para"
+                }
+              ]
+            },
+            {
+              "category": "Life events",
+              "terms": [
+                {
+                  "term_id": "a1-u11-lived",
+                  "english": "lived",
+                  "spanish": "vivir"
+                },
+                {
+                  "term_id": "a1-u11-from",
+                  "english": "from",
+                  "spanish": "desde"
+                },
+                {
+                  "term_id": "a1-u11-was-born",
+                  "english": "was born",
+                  "spanish": "nacer"
+                },
+                {
+                  "term_id": "a1-u11-died",
+                  "english": "died",
+                  "spanish": "morir"
+                }
+              ]
+            },
+            {
+              "category": "Past time expressions",
+              "terms": [
+                {
+                  "term_id": "a1-u11-the-19th-century",
+                  "english": "the 19th century",
+                  "spanish": "del siglo XIX"
+                },
+                {
+                  "term_id": "a1-u11-last-week",
+                  "english": "last week",
+                  "spanish": "la semana pasada"
+                },
+                {
+                  "term_id": "a1-u11-last-year",
+                  "english": "last year",
+                  "spanish": "el año pasado"
+                },
+                {
+                  "term_id": "a1-u11-last-century",
+                  "english": "last century",
+                  "spanish": "el siglo pasado"
+                }
+              ]
+            },
+            {
+              "category": "Life stages",
+              "terms": [
+                {
+                  "term_id": "a1-u12-live-in-another-country",
+                  "english": "live in another country",
+                  "spanish": "vivir en otro país"
+                },
+                {
+                  "term_id": "a1-u12-get-married",
+                  "english": "get married",
+                  "spanish": "casarse"
+                },
+                {
+                  "term_id": "a1-u12-finish-university",
+                  "english": "finish university",
+                  "spanish": "terminar la universidad"
+                },
+                {
+                  "term_id": "a1-u12-go-to-university",
+                  "english": "go to university",
+                  "spanish": "ir a la universidad"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-u11-last-week",
+            "a1-u11-was-born",
+            "a1-u11-last-century",
+            "a1-u10-prepare-for",
+            "a1-u10-practise",
+            "a1-u12-get-married",
+            "a1-u10-learn",
+            "a1-u11-the-19th-century",
+            "a1-u12-live-in-another-country",
+            "a1-u11-last-year",
+            "a1-u11-from",
+            "a1-u12-go-to-university",
+            "a1-u12-finish-university",
+            "a1-u10-exercise",
+            "a1-u11-died",
+            "a1-u11-lived"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-b4-s03",
+          "block": 4,
+          "progression_units": [
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "voices-beginner-a1-unit-11",
+            "voices-beginner-a1-unit-12"
+          ],
+          "groups": [
+            {
+              "category": "Life events",
+              "terms": [
+                {
+                  "term_id": "a1-u11-was-born",
+                  "english": "was born",
+                  "spanish": "nacer"
+                },
+                {
+                  "term_id": "a1-u11-for",
+                  "english": "for",
+                  "spanish": "durante"
+                },
+                {
+                  "term_id": "a1-u11-lived",
+                  "english": "lived",
+                  "spanish": "vivir"
+                },
+                {
+                  "term_id": "a1-u11-from",
+                  "english": "from",
+                  "spanish": "desde"
+                }
+              ]
+            },
+            {
+              "category": "Past time expressions",
+              "terms": [
+                {
+                  "term_id": "a1-u11-century",
+                  "english": "century",
+                  "spanish": "siglo"
+                },
+                {
+                  "term_id": "a1-u11-last-night",
+                  "english": "last night",
+                  "spanish": "anoche"
+                },
+                {
+                  "term_id": "a1-u11-the-19th-century",
+                  "english": "the 19th century",
+                  "spanish": "del siglo XIX"
+                },
+                {
+                  "term_id": "a1-u11-the-year-2000",
+                  "english": "the year 2000",
+                  "spanish": "el año 2000"
+                }
+              ]
+            },
+            {
+              "category": "Life stages",
+              "terms": [
+                {
+                  "term_id": "a1-u12-start-a-business",
+                  "english": "start a business",
+                  "spanish": "iniciar un negocio"
+                },
+                {
+                  "term_id": "a1-u12-go-to-university",
+                  "english": "go to university",
+                  "spanish": "ir a la universidad"
+                },
+                {
+                  "term_id": "a1-u12-buy-a-house",
+                  "english": "buy a house",
+                  "spanish": "comprar una casa"
+                },
+                {
+                  "term_id": "a1-u12-have-children",
+                  "english": "have children",
+                  "spanish": "tener hijos"
+                }
+              ]
+            },
+            {
+              "category": "Feelings",
+              "terms": [
+                {
+                  "term_id": "a1-u12-bored",
+                  "english": "bored",
+                  "spanish": "aburrido/a"
+                },
+                {
+                  "term_id": "a1-u12-afraid",
+                  "english": "afraid",
+                  "spanish": "asustado/a"
+                },
+                {
+                  "term_id": "a1-u12-sad",
+                  "english": "sad",
+                  "spanish": "triste"
+                },
+                {
+                  "term_id": "a1-u12-tired",
+                  "english": "tired",
+                  "spanish": "cansado/a"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-u12-start-a-business",
+            "a1-u11-lived",
+            "a1-u11-was-born",
+            "a1-u12-afraid",
+            "a1-u11-for",
+            "a1-u11-last-night",
+            "a1-u11-from",
+            "a1-u11-the-year-2000",
+            "a1-u12-tired",
+            "a1-u11-century",
+            "a1-u12-buy-a-house",
+            "a1-u11-the-19th-century",
+            "a1-u12-bored",
+            "a1-u12-go-to-university",
+            "a1-u12-sad",
+            "a1-u12-have-children"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-b4-s04",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "voices-beginner-a1-unit-10",
+            "voices-beginner-a1-unit-11",
+            "voices-beginner-a1-unit-12"
+          ],
+          "groups": [
+            {
+              "category": "Past time expressions",
+              "terms": [
+                {
+                  "term_id": "a1-u11-last-century",
+                  "english": "last century",
+                  "spanish": "el siglo pasado"
+                },
+                {
+                  "term_id": "a1-u11-the-year-2000",
+                  "english": "the year 2000",
+                  "spanish": "el año 2000"
+                },
+                {
+                  "term_id": "a1-u11-century",
+                  "english": "century",
+                  "spanish": "siglo"
+                },
+                {
+                  "term_id": "a1-u11-the-19th-century",
+                  "english": "the 19th century",
+                  "spanish": "del siglo XIX"
+                }
+              ]
+            },
+            {
+              "category": "Life stages",
+              "terms": [
+                {
+                  "term_id": "a1-u12-have-children",
+                  "english": "have children",
+                  "spanish": "tener hijos"
+                },
+                {
+                  "term_id": "a1-u12-live-in-another-country",
+                  "english": "live in another country",
+                  "spanish": "vivir en otro país"
+                },
+                {
+                  "term_id": "a1-u12-finish-university",
+                  "english": "finish university",
+                  "spanish": "terminar la universidad"
+                },
+                {
+                  "term_id": "a1-u12-go-to-university",
+                  "english": "go to university",
+                  "spanish": "ir a la universidad"
+                }
+              ]
+            },
+            {
+              "category": "Feelings",
+              "terms": [
+                {
+                  "term_id": "a1-u12-surprised",
+                  "english": "surprised",
+                  "spanish": "sorprendido/a"
+                },
+                {
+                  "term_id": "a1-u12-angry",
+                  "english": "angry",
+                  "spanish": "enojado/a"
+                },
+                {
+                  "term_id": "a1-u12-sad",
+                  "english": "sad",
+                  "spanish": "triste"
+                },
+                {
+                  "term_id": "a1-u12-happy",
+                  "english": "happy",
+                  "spanish": "feliz"
+                }
+              ]
+            },
+            {
+              "category": "Body parts",
+              "terms": [
+                {
+                  "term_id": "a1-u10-ear",
+                  "english": "ear",
+                  "spanish": "oreja"
+                },
+                {
+                  "term_id": "a1-u10-foot",
+                  "english": "foot",
+                  "spanish": "pie"
+                },
+                {
+                  "term_id": "a1-u10-hand",
+                  "english": "hand",
+                  "spanish": "mano"
+                },
+                {
+                  "term_id": "a1-u10-nose",
+                  "english": "nose",
+                  "spanish": "nariz"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-u12-sad",
+            "a1-u12-happy",
+            "a1-u12-surprised",
+            "a1-u12-angry",
+            "a1-u10-nose",
+            "a1-u11-century",
+            "a1-u10-ear",
+            "a1-u12-have-children",
+            "a1-u12-go-to-university",
+            "a1-u11-last-century",
+            "a1-u11-the-year-2000",
+            "a1-u10-foot",
+            "a1-u11-the-19th-century",
+            "a1-u12-finish-university",
+            "a1-u12-live-in-another-country",
+            "a1-u10-hand"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-b4-s05",
+          "block": 4,
+          "progression_units": [
+            10,
+            12
+          ],
+          "source_unit_ids": [
+            "voices-beginner-a1-unit-10",
+            "voices-beginner-a1-unit-12"
+          ],
+          "groups": [
+            {
+              "category": "Life stages",
+              "terms": [
+                {
+                  "term_id": "a1-u12-get-married",
+                  "english": "get married",
+                  "spanish": "casarse"
+                },
+                {
+                  "term_id": "a1-u12-get-a-job",
+                  "english": "get a job",
+                  "spanish": "conseguir un trabajo"
+                },
+                {
+                  "term_id": "a1-u12-buy-a-house",
+                  "english": "buy a house",
+                  "spanish": "comprar una casa"
+                },
+                {
+                  "term_id": "a1-u12-have-children",
+                  "english": "have children",
+                  "spanish": "tener hijos"
+                }
+              ]
+            },
+            {
+              "category": "Feelings",
+              "terms": [
+                {
+                  "term_id": "a1-u12-afraid",
+                  "english": "afraid",
+                  "spanish": "asustado/a"
+                },
+                {
+                  "term_id": "a1-u12-sad",
+                  "english": "sad",
+                  "spanish": "triste"
+                },
+                {
+                  "term_id": "a1-u12-happy",
+                  "english": "happy",
+                  "spanish": "feliz"
+                },
+                {
+                  "term_id": "a1-u12-excited",
+                  "english": "excited",
+                  "spanish": "emocionado/a"
+                }
+              ]
+            },
+            {
+              "category": "Body parts",
+              "terms": [
+                {
+                  "term_id": "a1-u10-eye",
+                  "english": "eye",
+                  "spanish": "ojo"
+                },
+                {
+                  "term_id": "a1-u10-hand",
+                  "english": "hand",
+                  "spanish": "mano"
+                },
+                {
+                  "term_id": "a1-u10-nose",
+                  "english": "nose",
+                  "spanish": "nariz"
+                },
+                {
+                  "term_id": "a1-u10-hair",
+                  "english": "hair",
+                  "spanish": "cabello"
+                }
+              ]
+            },
+            {
+              "category": "Exercise and training",
+              "terms": [
+                {
+                  "term_id": "a1-u10-practise",
+                  "english": "practise",
+                  "spanish": "practicar"
+                },
+                {
+                  "term_id": "a1-u10-learn",
+                  "english": "learn",
+                  "spanish": "aprender"
+                },
+                {
+                  "term_id": "a1-u10-prepare-for",
+                  "english": "prepare for",
+                  "spanish": "prepararse para"
+                },
+                {
+                  "term_id": "a1-u10-exercise",
+                  "english": "exercise",
+                  "spanish": "ejercicio"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-u12-excited",
+            "a1-u10-hair",
+            "a1-u12-buy-a-house",
+            "a1-u12-have-children",
+            "a1-u12-happy",
+            "a1-u10-learn",
+            "a1-u10-prepare-for",
+            "a1-u10-exercise",
+            "a1-u12-get-married",
+            "a1-u10-eye",
+            "a1-u12-afraid",
+            "a1-u10-practise",
+            "a1-u10-hand",
+            "a1-u12-get-a-job",
+            "a1-u12-sad",
+            "a1-u10-nose"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-b4-s06",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "voices-beginner-a1-unit-10",
+            "voices-beginner-a1-unit-11",
+            "voices-beginner-a1-unit-12"
+          ],
+          "groups": [
+            {
+              "category": "Feelings",
+              "terms": [
+                {
+                  "term_id": "a1-u12-bored",
+                  "english": "bored",
+                  "spanish": "aburrido/a"
+                },
+                {
+                  "term_id": "a1-u12-surprised",
+                  "english": "surprised",
+                  "spanish": "sorprendido/a"
+                },
+                {
+                  "term_id": "a1-u12-happy",
+                  "english": "happy",
+                  "spanish": "feliz"
+                },
+                {
+                  "term_id": "a1-u12-angry",
+                  "english": "angry",
+                  "spanish": "enojado/a"
+                }
+              ]
+            },
+            {
+              "category": "Body parts",
+              "terms": [
+                {
+                  "term_id": "a1-u10-hair",
+                  "english": "hair",
+                  "spanish": "cabello"
+                },
+                {
+                  "term_id": "a1-u10-head",
+                  "english": "head",
+                  "spanish": "cabeza"
+                },
+                {
+                  "term_id": "a1-u10-leg",
+                  "english": "leg",
+                  "spanish": "pierna"
+                },
+                {
+                  "term_id": "a1-u10-ear",
+                  "english": "ear",
+                  "spanish": "oreja"
+                }
+              ]
+            },
+            {
+              "category": "Exercise and training",
+              "terms": [
+                {
+                  "term_id": "a1-u10-exercise",
+                  "english": "exercise",
+                  "spanish": "ejercicio"
+                },
+                {
+                  "term_id": "a1-u10-learn",
+                  "english": "learn",
+                  "spanish": "aprender"
+                },
+                {
+                  "term_id": "a1-u10-practise",
+                  "english": "practise",
+                  "spanish": "practicar"
+                },
+                {
+                  "term_id": "a1-u10-prepare-for",
+                  "english": "prepare for",
+                  "spanish": "prepararse para"
+                }
+              ]
+            },
+            {
+              "category": "Life events",
+              "terms": [
+                {
+                  "term_id": "a1-u11-lived",
+                  "english": "lived",
+                  "spanish": "vivir"
+                },
+                {
+                  "term_id": "a1-u11-for",
+                  "english": "for",
+                  "spanish": "durante"
+                },
+                {
+                  "term_id": "a1-u11-ago",
+                  "english": "ago",
+                  "spanish": "hace"
+                },
+                {
+                  "term_id": "a1-u11-died",
+                  "english": "died",
+                  "spanish": "morir"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-u12-happy",
+            "a1-u11-ago",
+            "a1-u12-bored",
+            "a1-u10-head",
+            "a1-u11-for",
+            "a1-u11-lived",
+            "a1-u12-surprised",
+            "a1-u10-learn",
+            "a1-u10-hair",
+            "a1-u10-ear",
+            "a1-u10-exercise",
+            "a1-u10-prepare-for",
+            "a1-u11-died",
+            "a1-u10-practise",
+            "a1-u10-leg",
+            "a1-u12-angry"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-b4-s07",
+          "block": 4,
+          "progression_units": [
+            10,
+            11
+          ],
+          "source_unit_ids": [
+            "voices-beginner-a1-unit-10",
+            "voices-beginner-a1-unit-11"
+          ],
+          "groups": [
+            {
+              "category": "Body parts",
+              "terms": [
+                {
+                  "term_id": "a1-u10-ear",
+                  "english": "ear",
+                  "spanish": "oreja"
+                },
+                {
+                  "term_id": "a1-u10-foot",
+                  "english": "foot",
+                  "spanish": "pie"
+                },
+                {
+                  "term_id": "a1-u10-hand",
+                  "english": "hand",
+                  "spanish": "mano"
+                },
+                {
+                  "term_id": "a1-u10-head",
+                  "english": "head",
+                  "spanish": "cabeza"
+                }
+              ]
+            },
+            {
+              "category": "Exercise and training",
+              "terms": [
+                {
+                  "term_id": "a1-u10-prepare-for",
+                  "english": "prepare for",
+                  "spanish": "prepararse para"
+                },
+                {
+                  "term_id": "a1-u10-exercise",
+                  "english": "exercise",
+                  "spanish": "ejercicio"
+                },
+                {
+                  "term_id": "a1-u10-practise",
+                  "english": "practise",
+                  "spanish": "practicar"
+                },
+                {
+                  "term_id": "a1-u10-learn",
+                  "english": "learn",
+                  "spanish": "aprender"
+                }
+              ]
+            },
+            {
+              "category": "Life events",
+              "terms": [
+                {
+                  "term_id": "a1-u11-died",
+                  "english": "died",
+                  "spanish": "morir"
+                },
+                {
+                  "term_id": "a1-u11-ago",
+                  "english": "ago",
+                  "spanish": "hace"
+                },
+                {
+                  "term_id": "a1-u11-lived",
+                  "english": "lived",
+                  "spanish": "vivir"
+                },
+                {
+                  "term_id": "a1-u11-from",
+                  "english": "from",
+                  "spanish": "desde"
+                }
+              ]
+            },
+            {
+              "category": "Past time expressions",
+              "terms": [
+                {
+                  "term_id": "a1-u11-yesterday",
+                  "english": "yesterday",
+                  "spanish": "ayer"
+                },
+                {
+                  "term_id": "a1-u11-last-century",
+                  "english": "last century",
+                  "spanish": "el siglo pasado"
+                },
+                {
+                  "term_id": "a1-u11-the-19th-century",
+                  "english": "the 19th century",
+                  "spanish": "del siglo XIX"
+                },
+                {
+                  "term_id": "a1-u11-century",
+                  "english": "century",
+                  "spanish": "siglo"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-u10-prepare-for",
+            "a1-u10-exercise",
+            "a1-u10-foot",
+            "a1-u11-died",
+            "a1-u11-yesterday",
+            "a1-u11-lived",
+            "a1-u10-learn",
+            "a1-u10-practise",
+            "a1-u11-last-century",
+            "a1-u10-ear",
+            "a1-u11-century",
+            "a1-u11-ago",
+            "a1-u10-hand",
+            "a1-u11-from",
+            "a1-u11-the-19th-century",
+            "a1-u10-head"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-b4-s08",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "voices-beginner-a1-unit-10",
+            "voices-beginner-a1-unit-11",
+            "voices-beginner-a1-unit-12"
+          ],
+          "groups": [
+            {
+              "category": "Exercise and training",
+              "terms": [
+                {
+                  "term_id": "a1-u10-exercise",
+                  "english": "exercise",
+                  "spanish": "ejercicio"
+                },
+                {
+                  "term_id": "a1-u10-practise",
+                  "english": "practise",
+                  "spanish": "practicar"
+                },
+                {
+                  "term_id": "a1-u10-learn",
+                  "english": "learn",
+                  "spanish": "aprender"
+                },
+                {
+                  "term_id": "a1-u10-prepare-for",
+                  "english": "prepare for",
+                  "spanish": "prepararse para"
+                }
+              ]
+            },
+            {
+              "category": "Life events",
+              "terms": [
+                {
+                  "term_id": "a1-u11-lived",
+                  "english": "lived",
+                  "spanish": "vivir"
+                },
+                {
+                  "term_id": "a1-u11-died",
+                  "english": "died",
+                  "spanish": "morir"
+                },
+                {
+                  "term_id": "a1-u11-ago",
+                  "english": "ago",
+                  "spanish": "hace"
+                },
+                {
+                  "term_id": "a1-u11-for",
+                  "english": "for",
+                  "spanish": "durante"
+                }
+              ]
+            },
+            {
+              "category": "Past time expressions",
+              "terms": [
+                {
+                  "term_id": "a1-u11-last-week",
+                  "english": "last week",
+                  "spanish": "la semana pasada"
+                },
+                {
+                  "term_id": "a1-u11-last-century",
+                  "english": "last century",
+                  "spanish": "el siglo pasado"
+                },
+                {
+                  "term_id": "a1-u11-last-night",
+                  "english": "last night",
+                  "spanish": "anoche"
+                },
+                {
+                  "term_id": "a1-u11-last-year",
+                  "english": "last year",
+                  "spanish": "el año pasado"
+                }
+              ]
+            },
+            {
+              "category": "Life stages",
+              "terms": [
+                {
+                  "term_id": "a1-u12-get-married",
+                  "english": "get married",
+                  "spanish": "casarse"
+                },
+                {
+                  "term_id": "a1-u12-go-to-university",
+                  "english": "go to university",
+                  "spanish": "ir a la universidad"
+                },
+                {
+                  "term_id": "a1-u12-finish-university",
+                  "english": "finish university",
+                  "spanish": "terminar la universidad"
+                },
+                {
+                  "term_id": "a1-u12-start-a-business",
+                  "english": "start a business",
+                  "spanish": "iniciar un negocio"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-u12-go-to-university",
+            "a1-u12-start-a-business",
+            "a1-u11-last-century",
+            "a1-u11-for",
+            "a1-u11-died",
+            "a1-u12-get-married",
+            "a1-u10-prepare-for",
+            "a1-u11-last-week",
+            "a1-u11-last-year",
+            "a1-u10-practise",
+            "a1-u11-lived",
+            "a1-u11-last-night",
+            "a1-u12-finish-university",
+            "a1-u10-learn",
+            "a1-u11-ago",
+            "a1-u10-exercise"
+          ],
+          "shuffle_on_each_play": true
+        }
+      ]
+    }
+  ]
+}

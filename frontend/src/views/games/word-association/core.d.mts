@@ -1,0 +1,13 @@
+export const ROUND_DURATION_MS: number;
+export const NORMALIZATION_VERSION: string;
+export type Segment = { id: string; text: string };
+export type RecentWord = { id: string; word: string; duplicate: boolean; at: number };
+export type Round = { id: string; topicId: string; startedAt: number; deadline: number; segments: Segment[]; words: string[]; recent: RecentWord[]; interim: string; remainingMs: number; phase: string; endReason: string | null; elapsedMs?: number };
+export type SavedInput = { id: string; topicId: string; requestId: string; segments: Segment[]; elapsedMs: number; endReason: string; normalizationVersion: string; words: string[]; count: number };
+export function normalizeWords(text: string): string[];
+export function uniqueWords(segments: Segment[]): string[];
+export function createRound(id: string, topicId: string, now: number): Round;
+export function commitSegment(round: Round, segmentId: string, text: string, now: number, getWords?: (text: string) => string[]): Round;
+export function applyRecognitionEvent(round: Round, epoch: number, event: { resultIndex: number; results: { length: number; [index: number]: { isFinal: boolean; [index: number]: { transcript: string } } } }, now: number, getWords?: (text: string) => string[]): Round;
+export function finishRound(round: Round, reason: string, now: number): Round;
+export function validateResult(value: unknown, topicIds: string[]): SavedInput;

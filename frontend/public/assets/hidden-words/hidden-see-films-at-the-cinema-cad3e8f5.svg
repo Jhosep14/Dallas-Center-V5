@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" role="img">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff5fa"/><stop offset="1" stop-color="#f6aecc"/></linearGradient></defs>
+  <rect width="640" height="480" rx="42" fill="url(#bg)"/>
+  <circle cx="548" cy="76" r="70" fill="#73a6ff" opacity=".28"/><circle cx="92" cy="410" r="105" fill="#73a6ff" opacity=".18"/>
+  <rect x="78" y="34" width="484" height="412" rx="92" fill="#fff" opacity=".3"/>
+  <svg x="126" y="56" width="388" height="388" viewBox="0 0 32 32" color="#3d2740"><g fill="none"><path fill="#00A6ED" d="M2 6a4 4 0 0 1 4-4h20a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z"/><path fill="#fff" d="M19 9.5a3.5 3.5 0 1 1-7 0a3.5 3.5 0 0 1 7 0M14.5 14a2.5 2.5 0 0 0-2.5 2.5v5a2.5 2.5 0 0 0 2.5 2.5h8a2.5 2.5 0 0 0 2.5-2.5v-5a2.5 2.5 0 0 0-2.5-2.5zm-7.453.863v8.326a.75.75 0 0 0 1.28.53l2.469-2.468a.75.75 0 0 0 .22-.53v-3.409a.75.75 0 0 0-.222-.532l-2.469-2.45a.75.75 0 0 0-1.278.533M22.5 13a2.5 2.5 0 1 0 0-5a2.5 2.5 0 0 0 0 5"/></g></svg>
+</svg>

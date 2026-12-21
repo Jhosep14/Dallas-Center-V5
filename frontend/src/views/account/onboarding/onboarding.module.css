@@ -1,0 +1,22 @@
+@reference "../../../styles/globals.css";
+
+.steps {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+.steps button {
+  background: var(--page);
+  color: var(--muted);
+  border: 0;
+  border-radius: 4px;
+  padding: 10px;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+.steps .active {
+  background: var(--tint);
+  color: var(--ink);
+}

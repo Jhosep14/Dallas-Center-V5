@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Why stopping is harder than choosing — Read and investigate</title><desc id="desc">An original learning illustration for the Browser reading Why stopping is harder than choosing.</desc>
+  <rect width="1200" height="720" fill="#3d2921"/><rect x="28" y="28" width="1144" height="664" rx="42" fill="none" stroke="#e76f51" stroke-width="3" opacity=".45"/>
+  <circle cx="950" cy="150" r="170" fill="#f4a261" opacity=".18"/><path d="M0 610 Q270 500 520 610 T1040 590 T1200 610 V720 H0Z" fill="#fff3df" opacity=".12"/><g transform="translate(110 170)"><rect width="420" height="390" rx="34" fill="#fff3df"/><path d="M65 95h290M65 165h240M65 235h275M65 305h185" stroke="#e76f51" stroke-width="18" stroke-linecap="round"/></g><path d="M715 210h270v330H715Z" fill="#e76f51"/><path d="m770 310 65-65 95 95-65 65Z" fill="#f4a261"/>
+  <g font-family="system-ui, -apple-system, sans-serif"><text x="72" y="90" fill="#fff3df" font-size="22" font-weight="700" letter-spacing="3">BROWSER · B1</text><text x="72" y="650" fill="#fff3df" font-size="34" font-weight="800">Why stopping is harder than choosing</text><text x="1128" y="650" fill="#fff3df" font-size="18" text-anchor="end" opacity=".78">Read and investigate</text></g>
+</svg>

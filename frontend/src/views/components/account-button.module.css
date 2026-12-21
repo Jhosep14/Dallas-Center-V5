@@ -1,0 +1,38 @@
+@reference "../../styles/globals.css";
+
+.control:global(.mvc-account-control) {
+  display: contents;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+}
+.control :global(.mvc-account-trigger) {
+  color: inherit;
+}
+.control :global(.mvc-account-popover-title) {
+  padding: 0.75rem;
+  margin: 0;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.125rem;
+  text-transform: uppercase;
+  border-bottom: 1px solid #343438;
+}
+.control :global(.mvc-account-popover) form {
+  display: block;
+}
+.control :global(.mvc-account-popover):not(:popover-open) {
+  display: none;
+}
+:global(body:not(.dark)) .control {
+  --color-page: #fff;
+  --color-surface: #fff;
+  --color-raised: #f0f0f2;
+  --color-text: #202024;
+  --color-muted: #56565d;
+  --color-accent: #202024;
+  color-scheme: light;
+}
+:global(body:not(.dark)) .control :global(.mvc-login-trigger) {
+  color: var(--color-text);
+}

@@ -1,0 +1,265 @@
+.games-banner {
+  border-radius: 1.5rem;
+  padding: 2rem 2.5rem;
+  color: #ffffff;
+  border: 1px solid #27272a;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2rem;
+  background: linear-gradient(135deg, #18181b 0%, #27272a 45%, #1c1917 100%);
+}
+
+@media (min-width: 1024px) {
+  .games-banner {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+.games-banner-bg-glow {
+  position: absolute;
+  right: -5rem;
+  bottom: -5rem;
+  width: 20rem;
+  height: 20rem;
+  border-radius: 9999px;
+  background-color: rgba(245, 158, 11, 0.1);
+  filter: blur(48px);
+  pointer-events: none;
+}
+
+.games-banner-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  z-index: 10;
+  max-width: 42rem;
+}
+
+.games-banner-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.35rem 0.875rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  background-color: rgba(245, 158, 11, 0.15);
+  color: #fbbf24;
+  border: 1px solid rgba(245, 158, 11, 0.3);
+  width: fit-content;
+  letter-spacing: 0.025em;
+}
+
+.games-banner-title {
+  font-size: clamp(1.75rem, 4vw, 2.25rem);
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.games-banner-subtitle {
+  font-size: 0.95rem;
+  color: #a1a1aa;
+  line-height: 1.6;
+  max-width: 36rem;
+  margin: 0;
+}
+
+.games-banner-stats {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  padding-top: 0.5rem;
+}
+
+.games-search-box {
+  width: 100%;
+  position: relative;
+  z-index: 10;
+}
+
+@media (min-width: 1024px) {
+  .games-search-box {
+    width: 20rem;
+  }
+}
+
+.games-search-input {
+  width: 100%;
+  padding: 0.75rem 1rem 0.75rem 2.5rem;
+  border-radius: 1rem;
+  background-color: rgba(39, 39, 42, 0.9);
+  border: 1px solid #3f3f46;
+  color: #ffffff;
+  font-size: 0.875rem;
+  outline: none;
+  transition: all 0.15s ease;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.games-search-input:focus {
+  border-color: #f59e0b;
+  box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.4);
+}
+
+.games-search-input::placeholder {
+  color: #71717a;
+}
+
+.games-search-icon {
+  position: absolute;
+  left: 0.875rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #71717a;
+  font-size: 0.875rem;
+  pointer-events: none;
+}
+
+.account-banner-profile {
+  z-index: 10;
+  display: flex;
+  min-width: 0;
+  flex: 1;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.account-avatar {
+  position: relative;
+  display: grid;
+  width: 5rem;
+  height: 5rem;
+  flex-shrink: 0;
+  place-items: center;
+  border-radius: 1rem;
+  border: 1px solid rgba(251, 191, 36, 0.4);
+  background-color: #f59e0b;
+  font-size: 1.5rem;
+  font-weight: 900;
+  color: #000000;
+  box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
+  overflow: hidden;
+}
+
+.account-avatar img {
+  object-fit: cover;
+}
+
+.account-avatar--guest {
+  border-color: #52525b;
+  background-color: #27272a;
+  color: #d4d4d8;
+}
+
+.account-banner-copy {
+  min-width: 0;
+  flex: 1;
+}
+
+.account-banner-stats {
+  margin-top: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 0.75rem;
+}
+
+.account-stat {
+  display: flex;
+  min-width: 7rem;
+  flex-direction: column;
+  border-radius: 0.75rem;
+  border: 1px solid #3f3f46;
+  background-color: rgba(39, 39, 42, 0.9);
+  padding: 0.5rem 1rem;
+}
+
+.account-stat small {
+  font-size: 0.6rem;
+  font-weight: 900;
+  letter-spacing: 0.15em;
+  color: #a1a1aa;
+}
+
+.account-stat strong {
+  font-size: 1.25rem;
+  font-weight: 900;
+  color: #ffffff;
+}
+
+.account-stat em {
+  font-size: 0.6rem;
+  font-style: normal;
+  color: #71717a;
+}
+
+.account-banner-login {
+  margin-top: 1rem;
+  border-radius: 0.75rem;
+  background-color: #f59e0b;
+  padding: 0.625rem 1.25rem;
+  font-size: 0.75rem;
+  font-weight: 900;
+  color: #000000;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.account-banner-login:hover {
+  background-color: #fbbf24;
+}
+
+@media (max-width: 720px) {
+  .games-banner {
+    gap: 1.25rem;
+    padding: 1.25rem;
+    border-radius: 1.125rem;
+  }
+
+  .account-banner-profile {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .account-avatar {
+    width: 3.5rem;
+    height: 3.5rem;
+    border-radius: 0.75rem;
+    font-size: 1rem;
+  }
+
+  .games-banner-title {
+    font-size: clamp(1.5rem, 8vw, 2rem);
+  }
+
+  .games-banner-subtitle {
+    font-size: 0.9rem;
+  }
+
+  .games-search-input {
+    min-height: 3rem;
+    font-size: 1rem;
+  }
+
+  .account-banner-login {
+    min-height: 2.75rem;
+    width: 100%;
+  }
+
+  .account-stat,
+  .developer-level-control {
+    min-width: min(100%, 8rem);
+    flex: 1 1 8rem;
+  }
+}

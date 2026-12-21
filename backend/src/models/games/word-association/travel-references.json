@@ -1,0 +1,36 @@
+{
+  "version": "travel-open-v2",
+  "model": "@cf/baai/bge-small-en-v1.5",
+  "dimensions": 384,
+  "minimumSimilarity": 0.63,
+  "minimumMargin": 0.055,
+  "travel": [
+    "air travel, passenger flights, aircraft and airport operations",
+    "passenger rail services and urban public transport by bus or metro",
+    "road trips by car and road infrastructure for drivers and people on foot",
+    "sea journeys aboard boats and ships and arrival at harbors",
+    "international travel documents, entry permits and inspections at borders",
+    "planning a trip, route schedules, connections and intermediate stops",
+    "visitors staying overnight in hotels and other temporary lodging",
+    "guided tours, cultural attractions and recreational travel",
+    "responsible travel in natural areas and holidays outdoors",
+    "cities, countries and geographical places that people visit on trips",
+    "transport safety, vehicle operation and hazards during journeys",
+    "walking routes, landscapes, and geographic features encountered on journeys"
+  ],
+  "other": [
+    "home appliances, consumer electronics, electricity, batteries and electronic devices",
+    "classroom education, instruments used for science and laboratory equipment",
+    "household objects, tools and furniture, ordinary objects in daily life",
+    "plants, cooking, food and ingredients",
+    "financial payments, billing, banking, account balances, receipts and transactions",
+    "healthcare, illness, hospital treatment and medical equipment",
+    "music, performances, instruments and musicians",
+    "exercise, games, recreational sports and equipment",
+    "animals and plants in their natural habitat",
+    "geography of natural features such as mountains, rivers and deserts",
+    "employment, professional work, business and offices",
+    "legal proceedings, courts, criminal trials and contracts",
+    "weather, rainfall, rain overnight, storms, clouds, snow, winds and weather forecasts"
+  ]
+}

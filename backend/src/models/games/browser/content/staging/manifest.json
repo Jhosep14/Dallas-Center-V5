@@ -1,0 +1,114 @@
+{
+  "schema_version": "browser-ingestion-manifest-v1",
+  "status": "prepared_not_playable",
+  "source": "../Dallas Center Games/game-documentation/recall-massive-catalog/catalog.json",
+  "source_schema_version": "recall-massive-candidates-v1",
+  "source_sha256": "12e7779be3c9266becb79d89fe5d70b60887ba0f65d4c29fc11f55775e3c97d4",
+  "game_key": "browser",
+  "previous_game_key": "recall",
+  "levels": [
+    "A1+",
+    "A2",
+    "A2+",
+    "B1",
+    "B1+",
+    "B2",
+    "B2+"
+  ],
+  "files": [
+    "a1-plus.json",
+    "a2.json",
+    "a2-plus.json",
+    "b1.json",
+    "b1-plus.json",
+    "b2.json",
+    "b2-plus.json"
+  ],
+  "totals": {
+    "levels": 7,
+    "sets": 140,
+    "questions": 840
+  },
+  "distribution": {
+    "sets_per_level": 20,
+    "sets_per_block": 5,
+    "questions_per_set": 6
+  },
+  "corrected_source_word_counts": [
+    {
+      "source_set_id": "recall-level-pilot-a2plus-s04",
+      "reported": 97,
+      "computed": 96
+    },
+    {
+      "source_set_id": "recall-level-pilot-b1-s02",
+      "reported": 216,
+      "computed": 215
+    },
+    {
+      "source_set_id": "recall-level-pilot-b1-s05",
+      "reported": 211,
+      "computed": 210
+    },
+    {
+      "source_set_id": "recall-level-pilot-b1plus-s02",
+      "reported": 247,
+      "computed": 246
+    },
+    {
+      "source_set_id": "recall-level-pilot-b1plus-s03",
+      "reported": 238,
+      "computed": 237
+    },
+    {
+      "source_set_id": "recall-level-pilot-b1plus-s05",
+      "reported": 249,
+      "computed": 243
+    },
+    {
+      "source_set_id": "recall-level-pilot-b2-s01",
+      "reported": 325,
+      "computed": 324
+    },
+    {
+      "source_set_id": "recall-level-pilot-b2-s02",
+      "reported": 323,
+      "computed": 321
+    },
+    {
+      "source_set_id": "recall-level-pilot-b2-s04",
+      "reported": 324,
+      "computed": 323
+    },
+    {
+      "source_set_id": "recall-level-pilot-b2plus-s01",
+      "reported": 340,
+      "computed": 338
+    },
+    {
+      "source_set_id": "recall-level-pilot-b2plus-s02",
+      "reported": 335,
+      "computed": 334
+    },
+    {
+      "source_set_id": "recall-level-pilot-b2plus-s03",
+      "reported": 362,
+      "computed": 358
+    },
+    {
+      "source_set_id": "recall-level-pilot-b2plus-s04",
+      "reported": 379,
+      "computed": 375
+    }
+  ],
+  "logos": [
+    "/games/browser-lm.webp",
+    "/games/browser-dm.webp"
+  ],
+  "runtime_registration": false,
+  "blockers": [
+    "Manual approval of the candidate readings is still required.",
+    "The source catalog has no distinct introduction and reading images for each set.",
+    "Five sets per block makes the current 85% progression threshold require five correct completions out of five."
+  ]
+}

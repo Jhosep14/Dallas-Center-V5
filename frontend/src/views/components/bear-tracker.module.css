@@ -1,0 +1,9 @@
+@reference "../../styles/globals.css";
+
+.bear {
+  @apply block h-auto w-full overflow-hidden rounded-[inherit] outline-offset-[6px];
+}
+
+.bear:focus-visible {
+  @apply outline-[3px] outline-[#825313];
+}

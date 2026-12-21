@@ -1,0 +1,1808 @@
+{
+  "schema_version": "3.0",
+  "game": "Words Per Minute",
+  "game_key": "processing-information",
+  "level": "A1+",
+  "source_level": "A1",
+  "source_book_id": "uploaded-wpm-a1",
+  "source_book_title": "User-provided A1 WPM reading database",
+  "source_file": "a1_20_readings_diverse.json",
+  "mapping_status": "A1 source language mapped to A1+ playable level",
+  "review_status": "approved_for_runtime",
+  "sets_per_block": 5,
+  "total_sets": 20,
+  "sections_per_set": 5,
+  "pace_policy": {
+    "starting_wpm": 120,
+    "correct_answer_increase_wpm": 30,
+    "incorrect_answer_increase_wpm": 0
+  },
+  "source_dataset": {
+    "reading_count": 20,
+    "sections_per_reading": 5,
+    "words_per_section": {
+      "min": 20,
+      "max": 25
+    },
+    "question_type": "3-option multiple choice",
+    "validation": {
+      "all_sections_within_word_range": true,
+      "maximum_sentence_length_words": 13,
+      "answer_position_counts": {
+        "B": 33,
+        "C": 33,
+        "A": 34
+      },
+      "duplicate_five_answer_patterns": 0,
+      "three_identical_answer_positions_in_a_row": 0,
+      "avoided_connectors_in_reading_text": {
+        "while": 0,
+        "although": 0,
+        "however": 0
+      },
+      "total_sections": 100
+    }
+  },
+  "blocks": [
+    {
+      "block": 1,
+      "progression_units": [
+        1,
+        2,
+        3
+      ],
+      "sets": [
+        {
+          "set_id": "processing-information-a1plus-r01",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a1-reading-01"
+          ],
+          "source_reading_id": 1,
+          "source_level": "A1",
+          "title": "A Late Morning",
+          "domain": "Personal life and routines",
+          "text_type": "short narrative",
+          "communicative_function": "understand a simple change in a routine",
+          "starting_wpm": 120,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Daniel usually gets up at seven. Today he wakes up at seven thirty. He gets dressed quickly and goes to the kitchen.",
+              "word_count": 22,
+              "reported_word_count": 22,
+              "question": "What time does Daniel wake up today?",
+              "options": [
+                "At seven",
+                "At seven thirty",
+                "At eight"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s02",
+              "passage": "There is no time for a big breakfast. Daniel eats a banana and drinks some milk. He puts lunch in his bag.",
+              "word_count": 22,
+              "reported_word_count": 22,
+              "question": "What does Daniel eat?",
+              "options": [
+                "An apple",
+                "A banana",
+                "Some bread"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s03",
+              "passage": "Daniel leaves home at eight. His bus usually comes at eight five. He walks fast to the bus stop near home.",
+              "word_count": 21,
+              "reported_word_count": 21,
+              "question": "Where does Daniel go after leaving home?",
+              "options": [
+                "To a café",
+                "To school on foot",
+                "To the bus stop"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s04",
+              "passage": "The bus is still there. Daniel gets on quickly and finds a seat. Then he checks the time on his phone.",
+              "word_count": 21,
+              "reported_word_count": 21,
+              "question": "What does Daniel do when he arrives?",
+              "options": [
+                "He goes back home",
+                "He gets on the bus",
+                "He calls a taxi"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s05",
+              "passage": "Daniel gets to school before class starts. He is happy. Tomorrow, he wants to get up earlier and eat breakfast slowly.",
+              "word_count": 21,
+              "reported_word_count": 21,
+              "question": "What does Daniel want to do tomorrow?",
+              "options": [
+                "Miss the bus",
+                "Stay home",
+                "Get up earlier"
+              ],
+              "correct_index": 2
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-a1plus-r02",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a1-reading-02"
+          ],
+          "source_reading_id": 2,
+          "source_level": "A1",
+          "title": "At the Café",
+          "domain": "Food and cafés",
+          "text_type": "dialogue-based narrative",
+          "communicative_function": "identify and correct a simple order problem",
+          "starting_wpm": 120,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Maya meets her friend at a café after class. She looks at the menu and asks for tea and a cheese sandwich.",
+              "word_count": 22,
+              "reported_word_count": 22,
+              "question": "What drink does Maya ask for?",
+              "options": [
+                "Tea",
+                "Coffee",
+                "Juice"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s02",
+              "passage": "Her friend orders coffee and cake. They sit near the window. They talk about class. Their food comes a few minutes later.",
+              "word_count": 22,
+              "reported_word_count": 22,
+              "question": "What does Maya's friend order to drink?",
+              "options": [
+                "Tea",
+                "Coffee",
+                "Water"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s03",
+              "passage": "A worker brings two coffees and one sandwich. Maya looks at the drinks and says, 'Sorry, I asked for tea.'",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "What is wrong with Maya's order?",
+              "options": [
+                "She gets no sandwich",
+                "She gets coffee, not tea",
+                "She gets two cakes"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s04",
+              "passage": "The worker says sorry and takes one coffee away. A minute later, he comes back with a cup of tea.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "What does the worker bring back?",
+              "options": [
+                "A cup of tea",
+                "A glass of water",
+                "Another coffee"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s05",
+              "passage": "Maya smiles and thanks the worker. She eats with her friend. They stay at the café and talk for another hour.",
+              "word_count": 21,
+              "reported_word_count": 21,
+              "question": "How does Maya feel after getting her tea?",
+              "options": [
+                "Happy",
+                "Angry",
+                "Tired"
+              ],
+              "correct_index": 0
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-a1plus-r03",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a1-reading-03"
+          ],
+          "source_reading_id": 3,
+          "source_level": "A1",
+          "title": "The Wrong Bus",
+          "domain": "Travel and transport",
+          "text_type": "short narrative",
+          "communicative_function": "understand a simple travel problem",
+          "starting_wpm": 120,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Luis needs bus twelve to go home. He waits near the station and sees a bus coming down the road.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "Which bus does Luis need?",
+              "options": [
+                "Bus ten",
+                "Bus twenty",
+                "Bus twelve"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s02",
+              "passage": "The bus stops, and Luis gets on quickly. He finds a seat before he looks at the number near the driver.",
+              "word_count": 21,
+              "reported_word_count": 21,
+              "question": "What does Luis do first?",
+              "options": [
+                "He checks the number",
+                "He gets on the bus",
+                "He calls home"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s03",
+              "passage": "Luis sees number twenty on the bus. He knows it is the wrong bus. He gets off at the next stop.",
+              "word_count": 21,
+              "reported_word_count": 21,
+              "question": "Why does Luis get off?",
+              "options": [
+                "The bus is full",
+                "He is at home",
+                "He is on the wrong bus"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s04",
+              "passage": "Luis walks back to the station. This time, he looks at the bus number first. Then he gets on the right bus.",
+              "word_count": 22,
+              "reported_word_count": 22,
+              "question": "What does Luis do before getting on again?",
+              "options": [
+                "He checks the bus number",
+                "He buys food",
+                "He phones a friend"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s05",
+              "passage": "Bus twelve arrives five minutes later. Luis gets on and sits near the front. The bus takes him home at last.",
+              "word_count": 21,
+              "reported_word_count": 21,
+              "question": "Which bus takes Luis home?",
+              "options": [
+                "Bus twenty",
+                "Bus five",
+                "Bus twelve"
+              ],
+              "correct_index": 2
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-a1plus-r04",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a1-reading-04"
+          ],
+          "source_reading_id": 4,
+          "source_level": "A1",
+          "title": "Buying a T-Shirt",
+          "domain": "Shopping and services",
+          "text_type": "dialogue-based narrative",
+          "communicative_function": "choose an item and size",
+          "starting_wpm": 120,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Nina goes to a clothes shop on Saturday. She wants a new T-shirt for a birthday party next week.",
+              "word_count": 19,
+              "reported_word_count": 20,
+              "question": "Why does Nina want a new T-shirt?",
+              "options": [
+                "For a birthday party",
+                "For school",
+                "For work"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s02",
+              "passage": "She finds a blue T-shirt and a green one. Nina likes the blue color more, so she takes it.",
+              "word_count": 19,
+              "reported_word_count": 20,
+              "question": "Which T-shirt does Nina like more?",
+              "options": [
+                "The green one",
+                "The red one",
+                "The blue one"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s03",
+              "passage": "Nina tries the T-shirt on. It is too small. She asks a worker for the same shirt in a bigger size.",
+              "word_count": 21,
+              "reported_word_count": 22,
+              "question": "What is wrong with the first T-shirt?",
+              "options": [
+                "It is too small",
+                "It is too big",
+                "It is too long"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s04",
+              "passage": "The worker brings another one. Nina tries it on and smiles. This size feels good, and the shirt looks nice.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "How does the second T-shirt feel?",
+              "options": [
+                "Too small",
+                "Good",
+                "Too heavy"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s05",
+              "passage": "Nina pays for the blue T-shirt and puts it in her bag. She plans to wear it to the party.",
+              "word_count": 20,
+              "reported_word_count": 21,
+              "question": "What does Nina buy?",
+              "options": [
+                "The green T-shirt",
+                "The blue T-shirt",
+                "A blue jacket"
+              ],
+              "correct_index": 1
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-a1plus-r05",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a1-reading-05"
+          ],
+          "source_reading_id": 5,
+          "source_level": "A1",
+          "title": "A New Class Time",
+          "domain": "School and learning",
+          "text_type": "notice and narrative",
+          "communicative_function": "understand a timetable change",
+          "starting_wpm": 120,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "On Monday, Sara sees a notice on her classroom door. It says English class is at ten o'clock today, not nine.",
+              "word_count": 21,
+              "reported_word_count": 21,
+              "question": "What time is the English class today?",
+              "options": [
+                "At ten",
+                "At nine",
+                "At eleven"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s02",
+              "passage": "Sara usually has English at nine. She checks her school timetable. Today, math is at nine and English is later.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "What class does Sara have at nine today?",
+              "options": [
+                "English",
+                "Music",
+                "Math"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s03",
+              "passage": "Her friend Tom has not seen the notice. Sara tells him about the new time before he goes to class.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "Who tells Tom about the new time?",
+              "options": [
+                "The teacher",
+                "His mother",
+                "Sara"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s04",
+              "passage": "Tom thanks Sara and goes to math with her. After math, they wait. At ten, they return to the English classroom.",
+              "word_count": 21,
+              "reported_word_count": 21,
+              "question": "Where do Sara and Tom go at ten?",
+              "options": [
+                "To English class",
+                "To math class",
+                "To lunch"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s05",
+              "passage": "Their English teacher explains the change. Another class needs the room at nine today. English starts one hour later this morning.",
+              "word_count": 21,
+              "reported_word_count": 21,
+              "question": "Why does English start later?",
+              "options": [
+                "The teacher is sick",
+                "Another class needs the room",
+                "The school closes early"
+              ],
+              "correct_index": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": 2,
+      "progression_units": [
+        4,
+        5,
+        6
+      ],
+      "sets": [
+        {
+          "set_id": "processing-information-a1plus-r06",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a1-reading-06"
+          ],
+          "source_reading_id": 6,
+          "source_level": "A1",
+          "title": "Weekend Messages",
+          "domain": "Friends and social life",
+          "text_type": "message conversation",
+          "communicative_function": "make a simple plan",
+          "starting_wpm": 120,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Ben sends Mia a message on Friday evening. He asks, 'Do you want to meet at the park tomorrow afternoon?'",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "Where does Ben want to go?",
+              "options": [
+                "To the cinema",
+                "To the park",
+                "To a shop"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s02",
+              "passage": "Mia answers, 'Yes, but I am busy in the morning.' She can meet Ben after lunch, at two in the afternoon.",
+              "word_count": 21,
+              "reported_word_count": 21,
+              "question": "When can Mia meet Ben?",
+              "options": [
+                "In the morning",
+                "At six",
+                "At two"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s03",
+              "passage": "Ben says two is good. He wants to bring a football. Mia says she can bring two bottles of water.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "What does Ben want to bring?",
+              "options": [
+                "Water",
+                "A football",
+                "Sandwiches"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s04",
+              "passage": "They choose the small park near Mia's house. Ben knows the place well. It is easy for both friends to reach.",
+              "word_count": 21,
+              "reported_word_count": 21,
+              "question": "Which park do they choose?",
+              "options": [
+                "The park near school",
+                "A park far away",
+                "The small park near Mia's house"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s05",
+              "passage": "On Saturday, Mia gets to the park first. Ben arrives a few minutes later. They say hello and start playing football.",
+              "word_count": 21,
+              "reported_word_count": 21,
+              "question": "Who arrives first?",
+              "options": [
+                "Ben",
+                "Both at the same time",
+                "Mia"
+              ],
+              "correct_index": 2
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-a1plus-r07",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a1-reading-07"
+          ],
+          "source_reading_id": 7,
+          "source_level": "A1",
+          "title": "A Message for Alex",
+          "domain": "Technology and communication",
+          "text_type": "message-based narrative",
+          "communicative_function": "understand a simple message problem",
+          "starting_wpm": 120,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Eva gets a new phone number from her friend Alex. She writes the number in her phone when she gets home.",
+              "word_count": 21,
+              "reported_word_count": 21,
+              "question": "Whose number does Eva get?",
+              "options": [
+                "Her teacher's",
+                "Alex's",
+                "Her brother's"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s02",
+              "passage": "Eva sends a message: 'Hi Alex. This is Eva.' A minute later, someone answers, 'Sorry, you have the wrong number.'",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "Who answers Eva's first message?",
+              "options": [
+                "Alex",
+                "A different person",
+                "Eva's mother"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s03",
+              "passage": "Eva checks the number again. One number is wrong. She changes it in her phone and sends the message again.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "What is wrong with the first number?",
+              "options": [
+                "It has no name",
+                "It is too short",
+                "One number is wrong"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s04",
+              "passage": "This time, Alex answers, 'Hi Eva!' He asks about their homework. Eva tells him the page number they need tonight.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "What does Alex ask about?",
+              "options": [
+                "Their homework",
+                "The weather",
+                "A football game"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s05",
+              "passage": "Eva saves the correct number in her phone. Now she can send Alex messages without looking at the paper again.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "What does Eva save?",
+              "options": [
+                "A school photo",
+                "The correct phone number",
+                "A bus time"
+              ],
+              "correct_index": 1
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-a1plus-r08",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a1-reading-08"
+          ],
+          "source_reading_id": 8,
+          "source_level": "A1",
+          "title": "A Package at the Door",
+          "domain": "Home and neighborhood",
+          "text_type": "short narrative",
+          "communicative_function": "identify a simple delivery situation",
+          "starting_wpm": 120,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Jon hears a knock at the door in the afternoon. A delivery worker is standing outside with a small box.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "Who is at the door?",
+              "options": [
+                "A delivery worker",
+                "Jon's teacher",
+                "A friend"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s02",
+              "passage": "The worker asks, 'Is Maria home?' Maria is Jon's sister. She is still at work and will come home later today.",
+              "word_count": 21,
+              "reported_word_count": 21,
+              "question": "Who is Maria?",
+              "options": [
+                "Jon's sister",
+                "The delivery worker",
+                "Jon's mother"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s03",
+              "passage": "The worker says Jon can take the box for Maria. Jon writes his name. Then he carries the package inside.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "What does Jon take inside?",
+              "options": [
+                "A letter",
+                "Some food",
+                "The package"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s04",
+              "passage": "Jon puts the box on the kitchen table. Then he sends Maria a message. He tells her a package is here.",
+              "word_count": 21,
+              "reported_word_count": 21,
+              "question": "Where does Jon put the box?",
+              "options": [
+                "On the kitchen table",
+                "On his bed",
+                "By the front door"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s05",
+              "passage": "Maria comes home at six and sees the box. She thanks Jon for taking it. Then she opens it in the kitchen.",
+              "word_count": 22,
+              "reported_word_count": 22,
+              "question": "When does Maria come home?",
+              "options": [
+                "At four",
+                "At eight",
+                "At six"
+              ],
+              "correct_index": 2
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-a1plus-r09",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a1-reading-09"
+          ],
+          "source_reading_id": 9,
+          "source_level": "A1",
+          "title": "Dinner for Two",
+          "domain": "Food and home",
+          "text_type": "short narrative",
+          "communicative_function": "follow a simple cooking plan",
+          "starting_wpm": 120,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Amir wants to make dinner for his sister. He checks the kitchen and finds pasta, tomatoes, cheese, and two eggs.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "What food does Amir find?",
+              "options": [
+                "Rice and chicken",
+                "Pasta, tomatoes, cheese, and eggs",
+                "Soup and bread"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s02",
+              "passage": "Amir puts water in a pot and makes it hot. Then he adds the pasta and waits for about ten minutes.",
+              "word_count": 21,
+              "reported_word_count": 21,
+              "question": "What does Amir put in the pot first?",
+              "options": [
+                "Cheese",
+                "Water",
+                "Tomatoes"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s03",
+              "passage": "Amir cuts the tomatoes and puts them in a small pan. He adds some cheese after the tomatoes are hot.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "What does Amir add after the tomatoes are hot?",
+              "options": [
+                "Eggs",
+                "Pasta",
+                "Cheese"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s04",
+              "passage": "His sister comes home at seven. The pasta is ready. Amir puts the food on two plates for their dinner.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "How many plates does Amir use?",
+              "options": [
+                "Three",
+                "Four",
+                "Two"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s05",
+              "passage": "They eat together at the table. Amir's sister likes the meal. She asks him to make the same dinner next week.",
+              "word_count": 21,
+              "reported_word_count": 21,
+              "question": "What does Amir's sister want?",
+              "options": [
+                "The same meal next week",
+                "A different dinner tonight",
+                "To eat outside"
+              ],
+              "correct_index": 0
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-a1plus-r10",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a1-reading-10"
+          ],
+          "source_reading_id": 10,
+          "source_level": "A1",
+          "title": "Rain Changes the Plan",
+          "domain": "Weather and plans",
+          "text_type": "short narrative",
+          "communicative_function": "understand a change of plan",
+          "starting_wpm": 120,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Lena and Paul plan to play tennis on Sunday. In the morning, heavy rain starts and the tennis court gets wet.",
+              "word_count": 21,
+              "reported_word_count": 21,
+              "question": "What is the weather like on Sunday morning?",
+              "options": [
+                "Rainy",
+                "Sunny",
+                "Snowy"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s02",
+              "passage": "Paul sends Lena a message. He says the tennis court is too wet now. Then he asks her for another idea.",
+              "word_count": 21,
+              "reported_word_count": 21,
+              "question": "Why can they not play tennis?",
+              "options": [
+                "They have no tennis balls",
+                "Paul is at work",
+                "The court is wet"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s03",
+              "passage": "Lena wants to go to the cinema instead. Paul checks the film times on his phone and finds one at two.",
+              "word_count": 21,
+              "reported_word_count": 21,
+              "question": "What does Lena want to do instead?",
+              "options": [
+                "Play football",
+                "Stay at the tennis court",
+                "Go to the cinema"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s04",
+              "passage": "They meet outside the cinema at one forty-five. Paul buys two tickets. Lena gets drinks before they go inside.",
+              "word_count": 19,
+              "reported_word_count": 20,
+              "question": "Who buys the tickets?",
+              "options": [
+                "Paul",
+                "Lena",
+                "The cinema worker"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s05",
+              "passage": "After the film, the rain stops. Lena and Paul walk home together. They plan to play tennis next Sunday instead.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "What do they plan to do next Sunday?",
+              "options": [
+                "Play tennis",
+                "See the same film",
+                "Go shopping"
+              ],
+              "correct_index": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": 3,
+      "progression_units": [
+        7,
+        8,
+        9
+      ],
+      "sets": [
+        {
+          "set_id": "processing-information-a1plus-r11",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a1-reading-11"
+          ],
+          "source_reading_id": 11,
+          "source_level": "A1",
+          "title": "The New Shop",
+          "domain": "Home and neighborhood",
+          "text_type": "description and narrative",
+          "communicative_function": "find a new place and buy one item",
+          "starting_wpm": 120,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "A new shop opens near Carla's home. It sells fruit, bread, and drinks. It also has things for the home.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "What can people buy at the new shop?",
+              "options": [
+                "Only clothes",
+                "Everyday food and drinks",
+                "Only books"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s02",
+              "passage": "Carla visits the new shop after work. She needs milk for breakfast. She looks for it near the other drinks.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "What does Carla need?",
+              "options": [
+                "Bread",
+                "Milk",
+                "Apples"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s03",
+              "passage": "Carla finds the milk and sees orange juice too. She takes one bottle of milk and one small bottle of juice.",
+              "word_count": 21,
+              "reported_word_count": 21,
+              "question": "What two drinks does Carla take?",
+              "options": [
+                "Milk and orange juice",
+                "Milk and water",
+                "Tea and coffee"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s04",
+              "passage": "At the front, the shop owner says hello. Carla pays for her drinks. She asks what time the shop closes.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "What does Carla ask about?",
+              "options": [
+                "The closing time",
+                "The price of bread",
+                "The shop owner's name"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s05",
+              "passage": "The shop closes at eight every evening. Carla is happy. She can buy things there after she finishes work each day.",
+              "word_count": 21,
+              "reported_word_count": 21,
+              "question": "Why is Carla happy?",
+              "options": [
+                "The shop is free",
+                "She can shop after work",
+                "It opens only in the morning"
+              ],
+              "correct_index": 1
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-a1plus-r12",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a1-reading-12"
+          ],
+          "source_reading_id": 12,
+          "source_level": "A1",
+          "title": "First Swimming Class",
+          "domain": "Leisure and sport",
+          "text_type": "short narrative",
+          "communicative_function": "understand instructions in a beginner activity",
+          "starting_wpm": 120,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Omar joins a swimming class on Saturday morning. He can swim a little. This is his first lesson with a teacher.",
+              "word_count": 21,
+              "reported_word_count": 21,
+              "question": "What is new for Omar?",
+              "options": [
+                "He has never seen water",
+                "It is his first swimming class",
+                "He is teaching the class"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s02",
+              "passage": "The teacher asks everyone to start in the small pool. Omar gets into the water with four other students from the class.",
+              "word_count": 22,
+              "reported_word_count": 22,
+              "question": "Where does the class start?",
+              "options": [
+                "In the changing room",
+                "Outside the building",
+                "In the small pool"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s03",
+              "passage": "First, the students swim to the other side and back. Omar goes slowly. He watches the teacher when he needs help.",
+              "word_count": 21,
+              "reported_word_count": 21,
+              "question": "How does Omar swim?",
+              "options": [
+                "Slowly",
+                "Very fast",
+                "Only underwater"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s04",
+              "passage": "Next, the teacher shows them how to move their arms. Omar tries it again. He feels better in the water.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "What does the teacher show them?",
+              "options": [
+                "How to run",
+                "How to open a door",
+                "How to move their arms"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s05",
+              "passage": "After class, Omar is tired but happy. He thanks the teacher. He wants to come back for class next Saturday.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "What does Omar want to do?",
+              "options": [
+                "Stop swimming",
+                "Return next Saturday",
+                "Change teachers"
+              ],
+              "correct_index": 1
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-a1plus-r13",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a1-reading-13"
+          ],
+          "source_reading_id": 13,
+          "source_level": "A1",
+          "title": "At the Train Station",
+          "domain": "Travel and transport",
+          "text_type": "dialogue-based narrative",
+          "communicative_function": "buy a ticket and find a train",
+          "starting_wpm": 120,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Nora goes to the train station on Friday morning. She wants to visit her cousin. Her cousin lives in a nearby town.",
+              "word_count": 22,
+              "reported_word_count": 22,
+              "question": "Why does Nora go to the station?",
+              "options": [
+                "To go to work",
+                "To visit her cousin",
+                "To meet a teacher"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s02",
+              "passage": "At the ticket desk, Nora asks for a ticket to Greenfield. The worker says the next train leaves at ten.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "What time does the next train leave?",
+              "options": [
+                "At nine",
+                "At eleven",
+                "At ten"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s03",
+              "passage": "Nora buys one ticket and asks where the train leaves from. The worker tells her to go to platform three.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "Which platform does Nora need?",
+              "options": [
+                "Platform one",
+                "Platform three",
+                "Platform five"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s04",
+              "passage": "Nora walks to platform three and checks the sign. It says Greenfield, ten o'clock, so she knows she is right.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "How does Nora know she is in the right place?",
+              "options": [
+                "Her cousin is there",
+                "The train is blue",
+                "The sign says Greenfield"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s05",
+              "passage": "The train arrives a few minutes early. Nora gets on and finds her seat. She puts her bag beside her feet.",
+              "word_count": 21,
+              "reported_word_count": 21,
+              "question": "What does Nora do after getting on?",
+              "options": [
+                "She finds her seat",
+                "She buys another ticket",
+                "She goes home"
+              ],
+              "correct_index": 0
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-a1plus-r14",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a1-reading-14"
+          ],
+          "source_reading_id": 14,
+          "source_level": "A1",
+          "title": "A Family Visit",
+          "domain": "Family and social life",
+          "text_type": "message and plan",
+          "communicative_function": "understand a simple visit plan",
+          "starting_wpm": 120,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Tina's aunt sends a message on Tuesday. She wants to visit Tina and her family at home on Saturday afternoon.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "Who wants to visit Tina's family?",
+              "options": [
+                "Her teacher",
+                "Her friend",
+                "Her aunt"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s02",
+              "passage": "Tina asks her mother about the visit. Her mother says Saturday is good and asks Tina to answer the message.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "What does Tina's mother say about Saturday?",
+              "options": [
+                "It is a good day",
+                "They are too busy",
+                "They will be away"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s03",
+              "passage": "Tina writes, 'Please come at three.' Her aunt says three is fine. Then she asks, 'Should I bring anything with me?'",
+              "word_count": 21,
+              "reported_word_count": 21,
+              "question": "What time will Tina's aunt come?",
+              "options": [
+                "At two",
+                "At three",
+                "At five"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s04",
+              "passage": "Tina's mother asks for some fruit. Her aunt says yes. She can bring apples and oranges from the market nearby.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "What will Tina's aunt bring?",
+              "options": [
+                "Bread and cheese",
+                "Apples and oranges",
+                "Cake and coffee"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s05",
+              "passage": "On Saturday, Tina helps clean the living room before three. Then she waits by the window for her aunt to arrive.",
+              "word_count": 21,
+              "reported_word_count": 21,
+              "question": "What does Tina do before her aunt comes?",
+              "options": [
+                "She helps clean the living room",
+                "She goes shopping",
+                "She goes to school"
+              ],
+              "correct_index": 0
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-a1plus-r15",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a1-reading-15"
+          ],
+          "source_reading_id": 15,
+          "source_level": "A1",
+          "title": "The Wrong Lunch",
+          "domain": "Food and restaurants",
+          "text_type": "dialogue-based narrative",
+          "communicative_function": "identify and correct a restaurant order",
+          "starting_wpm": 120,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Carlos goes to a small restaurant with a friend. Carlos orders chicken with rice. His friend orders fish with vegetables.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "What does Carlos order?",
+              "options": [
+                "Fish",
+                "Soup",
+                "Chicken with rice"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s02",
+              "passage": "A worker brings two plates to the table. Carlos looks at his plate. He sees fish, not chicken with rice.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "What is on Carlos's plate?",
+              "options": [
+                "Fish",
+                "Chicken with rice",
+                "Pasta"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s03",
+              "passage": "Carlos calls the worker and says, 'Sorry, this is not my lunch.' Then he tells the worker what he ordered.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "What does Carlos tell the worker?",
+              "options": [
+                "The food is too hot",
+                "He wants to leave",
+                "This is not his lunch"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s04",
+              "passage": "The worker checks the order and takes the fish away. A few minutes later, he brings Carlos chicken with rice.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "What does the worker bring next?",
+              "options": [
+                "Another fish",
+                "A salad",
+                "Chicken and rice"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s05",
+              "passage": "Carlos thanks the worker and starts eating. His friend already has the right food. Now they can eat their lunch together.",
+              "word_count": 21,
+              "reported_word_count": 21,
+              "question": "Who already has the right food?",
+              "options": [
+                "Carlos's friend",
+                "Carlos",
+                "The worker"
+              ],
+              "correct_index": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": 4,
+      "progression_units": [
+        10,
+        11,
+        12
+      ],
+      "sets": [
+        {
+          "set_id": "processing-information-a1plus-r16",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a1-reading-16"
+          ],
+          "source_reading_id": 16,
+          "source_level": "A1",
+          "title": "The New Neighbor",
+          "domain": "People and neighborhood",
+          "text_type": "profile and narrative",
+          "communicative_function": "understand basic personal information",
+          "starting_wpm": 120,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "A new woman moves into the flat next to Rosa. Her name is Elena, and she comes from another city.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "What is the new neighbor's name?",
+              "options": [
+                "Rosa",
+                "Elena",
+                "Marta"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s02",
+              "passage": "Rosa sees Elena in the hall and says hello. Elena tells Rosa she works at a hospital near the town center.",
+              "word_count": 21,
+              "reported_word_count": 21,
+              "question": "Where does Elena work?",
+              "options": [
+                "At a school",
+                "At a café",
+                "At a hospital"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s03",
+              "passage": "Elena has a small dog called Coco. Rosa likes dogs, and she asks if she can say hello to Coco.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "What pet does Elena have?",
+              "options": [
+                "A dog",
+                "A cat",
+                "A bird"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s04",
+              "passage": "They talk for a few minutes. Elena asks about a good food shop nearby. Rosa tells her about one on King Street.",
+              "word_count": 22,
+              "reported_word_count": 22,
+              "question": "What place does Elena ask about?",
+              "options": [
+                "A food shop",
+                "A cinema",
+                "A station"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s05",
+              "passage": "Before leaving, Rosa gives Elena her phone number. She says Elena can call if she needs help in the building.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "What does Rosa give Elena?",
+              "options": [
+                "A house key",
+                "A bus ticket",
+                "Her phone number"
+              ],
+              "correct_index": 2
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-a1plus-r17",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a1-reading-17"
+          ],
+          "source_reading_id": 17,
+          "source_level": "A1",
+          "title": "Clothes for the Party",
+          "domain": "Clothes and social life",
+          "text_type": "short narrative",
+          "communicative_function": "make a simple choice",
+          "starting_wpm": 120,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Marco has a family party on Saturday evening. He wants to wear something nice, so he looks in his room.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "Why is Marco choosing clothes?",
+              "options": [
+                "For school",
+                "For a football game",
+                "For a family party"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s02",
+              "passage": "He finds a white shirt and a blue shirt. The white one is clean, but the blue one is not.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "Which shirt is clean?",
+              "options": [
+                "The blue shirt",
+                "The white shirt",
+                "Both shirts"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s03",
+              "passage": "Marco puts on the white shirt with black trousers. He looks in the mirror. He likes how the clothes look together.",
+              "word_count": 21,
+              "reported_word_count": 21,
+              "question": "What trousers does Marco wear?",
+              "options": [
+                "Blue trousers",
+                "Black trousers",
+                "White trousers"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s04",
+              "passage": "Marco cannot find his black shoes. He looks in his room first. Then he remembers they are near the front door.",
+              "word_count": 21,
+              "reported_word_count": 21,
+              "question": "Where are Marco's black shoes?",
+              "options": [
+                "Near the front door",
+                "Under his bed",
+                "In the kitchen"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s05",
+              "passage": "Marco gets the shoes and finishes getting ready. His sister says he looks nice, and they leave for the party.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "Who says Marco looks nice?",
+              "options": [
+                "His sister",
+                "His mother",
+                "His friend"
+              ],
+              "correct_index": 0
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-a1plus-r18",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a1-reading-18"
+          ],
+          "source_reading_id": 18,
+          "source_level": "A1",
+          "title": "At the Pharmacy",
+          "domain": "Everyday services",
+          "text_type": "dialogue-based narrative",
+          "communicative_function": "ask for a simple everyday item",
+          "starting_wpm": 120,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Julia goes to the pharmacy after work. She needs some tissues for home and a new toothbrush for the bathroom.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "What two things does Julia need?",
+              "options": [
+                "Soap and water",
+                "Food and juice",
+                "Tissues and a toothbrush"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s02",
+              "passage": "Julia finds the toothbrushes first. There are blue, green, and white ones. She looks at them and chooses a green toothbrush.",
+              "word_count": 21,
+              "reported_word_count": 21,
+              "question": "What color toothbrush does Julia choose?",
+              "options": [
+                "Blue",
+                "Green",
+                "White"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s03",
+              "passage": "Julia cannot find the tissues, so she asks a worker for help. The worker points to a shelf near the door.",
+              "word_count": 21,
+              "reported_word_count": 21,
+              "question": "Why does Julia ask a worker?",
+              "options": [
+                "She cannot find the tissues",
+                "She needs a doctor",
+                "She wants a bus ticket"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s04",
+              "passage": "Julia takes one box of tissues from the shelf. Then she walks to the front and pays for both things.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "What does Julia take from the shelf?",
+              "options": [
+                "A box of tissues",
+                "A bottle of water",
+                "A bag of food"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s05",
+              "passage": "Before leaving, Julia puts the toothbrush and tissues in her bag. Then she leaves the pharmacy and walks home after work.",
+              "word_count": 21,
+              "reported_word_count": 21,
+              "question": "Where does Julia go after the pharmacy?",
+              "options": [
+                "To work",
+                "To school",
+                "Home"
+              ],
+              "correct_index": 2
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-a1plus-r19",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a1-reading-19"
+          ],
+          "source_reading_id": 19,
+          "source_level": "A1",
+          "title": "Choosing a Film",
+          "domain": "Free time and entertainment",
+          "text_type": "schedule and narrative",
+          "communicative_function": "choose between simple options",
+          "starting_wpm": 120,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Kim and Leo want to see a film on Friday evening. They check the cinema times together on Kim's phone.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "What do Kim and Leo want to do?",
+              "options": [
+                "Play tennis",
+                "See a film",
+                "Go shopping"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s02",
+              "passage": "One film starts at six, and another starts at eight. Leo finishes work at seven, so six is too early.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "Why can Leo not see the film at six?",
+              "options": [
+                "He does not like the film",
+                "He finishes work at seven",
+                "The cinema is closed"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s03",
+              "passage": "Kim chooses the film at eight. Leo agrees. They decide to meet outside the cinema at seven forty-five that evening.",
+              "word_count": 20,
+              "reported_word_count": 21,
+              "question": "What time will Kim and Leo meet?",
+              "options": [
+                "At seven forty-five",
+                "At six",
+                "At eight thirty"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s04",
+              "passage": "On Friday, Kim arrives first and buys two tickets. Leo comes five minutes later and brings a bag of popcorn.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "What does Kim buy?",
+              "options": [
+                "Popcorn",
+                "Two tickets",
+                "Two drinks"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s05",
+              "passage": "They go inside before eight and find their seats. The room gets dark. The film starts at eight o'clock on time.",
+              "word_count": 21,
+              "reported_word_count": 21,
+              "question": "What happens at eight?",
+              "options": [
+                "The film starts",
+                "Leo finishes work",
+                "Kim buys tickets"
+              ],
+              "correct_index": 0
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-a1plus-r20",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-a1-reading-20"
+          ],
+          "source_reading_id": 20,
+          "source_level": "A1",
+          "title": "First Day at the Bookshop",
+          "domain": "Work and everyday responsibility",
+          "text_type": "short narrative",
+          "communicative_function": "understand a simple work routine",
+          "starting_wpm": 120,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Adam starts a part-time job at a bookshop on Saturday. He works there from nine in the morning until one.",
+              "word_count": 20,
+              "reported_word_count": 21,
+              "question": "Where does Adam work?",
+              "options": [
+                "At a bookshop",
+                "At a café",
+                "At a school"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s02",
+              "passage": "His manager shows him the front desk and the shelves. Adam learns where the children's books and travel books are.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "Who shows Adam around the shop?",
+              "options": [
+                "A customer",
+                "His brother",
+                "His manager"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s03",
+              "passage": "A customer asks for a book about Italy. Adam remembers the travel books and takes her to the right shelf.",
+              "word_count": 20,
+              "reported_word_count": 20,
+              "question": "What kind of book does the customer want?",
+              "options": [
+                "A travel book about Italy",
+                "A children's book",
+                "A cooking book"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s04",
+              "passage": "Later, Adam puts new books on a table near the door. He checks each book and puts it in the right place.",
+              "word_count": 22,
+              "reported_word_count": 22,
+              "question": "Where does Adam put the new books?",
+              "options": [
+                "Under the desk",
+                "On a table near the door",
+                "In his bag"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s05",
+              "passage": "At one, Adam finishes work. His manager thanks him and says, 'See you next Saturday.' Adam leaves the shop feeling happy.",
+              "word_count": 21,
+              "reported_word_count": 21,
+              "question": "When will Adam work there again?",
+              "options": [
+                "Tomorrow morning",
+                "Next month",
+                "Next Saturday"
+              ],
+              "correct_index": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

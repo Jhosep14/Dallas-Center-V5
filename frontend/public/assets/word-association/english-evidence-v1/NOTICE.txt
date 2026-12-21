@@ -1,0 +1,58 @@
+English spelling evidence derived from wordfreq 3.1.1 by Robyn Speer and from Open English WordNet 2025. This adaptation uses relative written word frequencies and dictionary word classes to produce an English spelling list and a list of verb-only or adverb-only forms. It does not redistribute raw frequencies.
+
+The derived lookup files are shared under Creative Commons Attribution-ShareAlike 4.0 International.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+wordfreq and original data sources and credits
+https://github.com/rspeer/wordfreq#license
+https://doi.org/10.5281/zenodo.7199437
+
+This includes freely available SUBTLEX data from Marc Brysbaert and colleagues.
+https://crr.ugent.be/programs-data/subtitle-frequencies
+
+Other sources include the Google Books Ngram Viewer, Leeds Internet Corpus, Wikipedia, ParaCrawl, and OPUS OpenSubtitles.
+https://books.google.com/ngrams/
+https://corpus.leeds.ac.uk/list.html
+https://www.wikipedia.org/
+https://paracrawl.eu/
+https://www.opensubtitles.org/
+
+Open English WordNet 2025
+https://en-word.net/downloads
+https://creativecommons.org/licenses/by/4.0/
+Lookup files derived from Open English WordNet 2025. The files select and normalize noun and adjective forms, omit long definitions and examples, and split the results for lookup.
+
+Source: https://en-word.net/downloads
+
+License: https://creativecommons.org/licenses/by/4.0/
+
+  2 the Open English Wordnet team under the Creative Commons Attribution 4.0  
+  3 International License (CC-BY 4.0).  
+  4                  
+  5 Open English Wordnet 2023 Copyright 2023 by the Open English Wordnet team.  
+  6   
+  7 Permission to use, copy, modify and distribute this software and  
+  8 database and its documentation for any purpose and without fee or  
+  9 royalty is hereby granted, provided that you agree to comply with  
+  10 the following copyright notice and statements, including the disclaimer,  
+  11 and that the same appear on ALL copies of the software, database and  
+  12 documentation, including modifications that you make for internal  
+  13 use or for distribution.  
+  14   
+  15 WordNet 3.1 Copyright 2011 by Princeton University.  All rights reserved.  
+  16   
+  17 THIS SOFTWARE AND DATABASE IS PROVIDED "AS IS" AND PRINCETON  
+  18 UNIVERSITY MAKES NO REPRESENTATIONS OR WARRANTIES, EXPRESS OR  
+  19 IMPLIED.  BY WAY OF EXAMPLE, BUT NOT LIMITATION, PRINCETON  
+  20 UNIVERSITY MAKES NO REPRESENTATIONS OR WARRANTIES OF MERCHANT-  
+  21 ABILITY OR FITNESS FOR ANY PARTICULAR PURPOSE OR THAT THE USE  
+  22 OF THE LICENSED SOFTWARE, DATABASE OR DOCUMENTATION WILL NOT  
+  23 INFRINGE ANY THIRD PARTY PATENTS, COPYRIGHTS, TRADEMARKS OR  
+  24 OTHER RIGHTS.  
+  25   
+  26 The name of Princeton University or Princeton may not be used in  
+  27 advertising or publicity pertaining to distribution of the software  
+  28 and/or database.  Title to copyright in this software, database and  
+  29 any associated documentation shall at all times remain with  
+  30 Princeton University and LICENSEE agrees to preserve same.  
+00001740 03 n 01 entity 0 003 ~ 00001930 n 0000 ~ 00002137 n 0000 ~ 03795403 n 0000 | that which is perceived or known or inferred to have its own distinct existence (living or nonliving)  

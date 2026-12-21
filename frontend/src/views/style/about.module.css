@@ -1,0 +1,14 @@
+@reference "../../styles/globals.css";
+
+@layer utilities {
+  .contactLinks {
+    @apply mt-7 flex flex-wrap items-center gap-x-6 gap-y-4;
+  }
+}
+
+.page :global(.mvc-empty-detail) {
+  min-height: 1.5em;
+}
+:global(body:not(.dark)) .page :global(.mvc-about-levels) dt {
+  color: #815000;
+}

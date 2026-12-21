@@ -1,0 +1,31 @@
+{
+  "name": "dallas-center-v5",
+  "version": "5.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "node tools/dev.mjs",
+    "dev:backend": "npm run dev --workspace backend",
+    "dev:frontend": "npm run dev --workspace frontend",
+    "db:setup": "npm run db:setup --workspace backend",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "build": "npm run build --workspace frontend",
+    "test": "npm run test --workspace backend",
+    "test:loading": "node --import tsx tools/testing/page-loading.mjs",
+    "verify:sources": "python3 tools/migration/verify_sources.py"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.0",
+    "@types/node": "^26.0.0",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.0",
+    "typescript": "5.9.3"
+  }
+}

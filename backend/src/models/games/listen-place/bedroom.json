@@ -1,0 +1,9 @@
+[
+  { "word": "cat", "place": "bed", "english": "Put the cat on the bed.", "spanish": "Pon el gato sobre la cama." },
+  { "word": "book", "place": "chair", "english": "Put the red book on the chair.", "spanish": "Pon el libro rojo sobre la silla." },
+  { "word": "bag", "place": "door", "english": "Put the blue bag in front of the door.", "spanish": "Pon la mochila azul delante de la puerta." },
+  { "word": "camera", "place": "table", "english": "Put the camera on the table.", "spanish": "Pon la cámara sobre la mesa." },
+  { "word": "apple", "place": "window", "english": "Put the apple by the window.", "spanish": "Pon la manzana junto a la ventana." },
+  { "word": "water bottle", "place": "under", "english": "Put the water bottle under the table.", "spanish": "Pon la botella de agua debajo de la mesa." },
+  { "word": "T-shirt", "place": "floor", "english": "Put the yellow T-shirt on the floor between the bed and the chair.", "spanish": "Pon la camiseta amarilla en el piso entre la cama y la silla." }
+]

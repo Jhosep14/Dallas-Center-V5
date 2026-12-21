@@ -1,0 +1,15 @@
+@reference "../../../styles/globals.css";
+
+@layer utilities {
+  .levelSelect {
+    @apply min-w-[42px] cursor-pointer border-0 bg-transparent [font:inherit] font-black tracking-[.08em] text-[#ffd768] outline-none disabled:cursor-default;
+  }
+
+  .levelPosition {
+    @apply fixed top-6 right-7 z-[125] max-[760px]:top-3.5 max-[760px]:right-3 max-[420px]:max-w-[164px];
+  }
+
+  .levelControl {
+    @apply inline-flex min-h-[38px] max-w-[calc(100vw-96px)] items-center gap-2 rounded-full border border-[rgba(255,211,105,.68)] bg-[rgba(34,28,23,.92)] px-3 py-2 text-[10px] tracking-[.12em] text-[#fff7e7] shadow-[0_10px_24px_rgba(38,23,10,.28),inset_0_1px_rgba(255,255,255,.13)] backdrop-blur-xl focus-within:border-[#ffe39b] focus-within:shadow-[0_0_0_3px_rgba(255,211,105,.24),0_12px_28px_rgba(0,0,0,.28)] max-[760px]:min-h-10 max-[420px]:text-[8px] max-[420px]:tracking-[.08em];
+  }
+}

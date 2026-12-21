@@ -1,0 +1,93 @@
+@reference "../../styles/globals.css";
+@custom-variant dark (&:where(:global(.dark), :global(.dark) *));
+
+@layer components {
+  .books-page-shell {
+    @apply px-5 py-8 sm:py-10;
+  }
+  .dashboard-layout {
+    @apply grid grid-cols-1 lg:grid-cols-4 gap-6 max-w-7xl mx-auto w-full;
+  }
+  .dashboard-banner {
+    @apply col-span-1 lg:col-span-4 rounded-2xl p-6 sm:p-8 text-white border border-zinc-800 shadow-sm relative overflow-hidden flex flex-col md:flex-row items-start md:items-center justify-between gap-6;
+    background: linear-gradient(135deg, #18181b 0%, #27272a 50%, #1c1917 100%);
+  }
+
+  .banner-text-box {
+    @apply flex flex-col gap-2 z-10 max-w-xl;
+  }
+
+  .banner-badge {
+    @apply inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-500/10 text-amber-400 border border-amber-500/20 w-fit;
+  }
+
+  .banner-heading {
+    @apply text-2xl sm:text-3xl font-extrabold text-white tracking-tight;
+  }
+
+  .banner-subtext {
+    @apply text-sm text-zinc-400 leading-relaxed;
+  }
+
+  .banner-search-wrapper {
+    @apply w-full md:w-72 relative z-10;
+  }
+
+  .banner-search-input {
+    @apply w-full pl-10 pr-4 py-2.5 rounded-xl bg-zinc-800/90 border border-zinc-700 text-white placeholder-zinc-400 text-sm focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition-all;
+  }
+
+  .banner-search-icon {
+    @apply absolute left-3.5 top-1/2 -translate-y-1/2 text-zinc-400 text-xs pointer-events-none;
+  }
+  .books-content {
+    @apply col-span-1 lg:col-span-3 flex flex-col gap-4;
+  }
+
+  .books-grid-wrapper {
+    @apply grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-5;
+  }
+
+  .books-results-summary {
+    @apply text-xs font-bold uppercase tracking-wider text-gray-500 dark:text-gray-400;
+  }
+  .no-books-container {
+    @apply flex-col items-center justify-center py-16 px-4 text-center bg-white dark:bg-zinc-900 rounded-2xl border border-gray-200 dark:border-zinc-800;
+  }
+
+  .no-books-icon {
+    @apply text-3xl mb-2;
+  }
+
+  .no-books-title {
+    @apply text-base font-bold text-gray-900 dark:text-white mb-1;
+  }
+
+  .no-books-desc {
+    @apply text-xs text-gray-500 dark:text-gray-400 mb-4;
+  }
+
+  .no-books-btn {
+    @apply inline-flex items-center gap-1.5 px-4 py-2 bg-amber-500 hover:bg-amber-600 text-black text-xs font-bold rounded-xl cursor-pointer transition-all;
+  }
+
+  .books-access-gate {
+    @apply col-span-1 lg:col-span-4 flex flex-col items-center justify-center gap-3 py-16 px-6 text-center bg-white dark:bg-zinc-900 rounded-2xl border border-amber-200 dark:border-amber-500/20 shadow-sm;
+  }
+
+  .books-access-icon {
+    @apply grid place-items-center w-14 h-14 rounded-2xl bg-amber-100 text-amber-700 dark:bg-amber-500/10 dark:text-amber-400;
+  }
+
+  .books-access-title {
+    @apply text-xl sm:text-2xl font-extrabold text-gray-900 dark:text-white;
+  }
+
+  .books-access-desc {
+    @apply max-w-xl text-sm leading-relaxed text-gray-600 dark:text-gray-400;
+  }
+
+  .books-access-btn {
+    @apply inline-flex items-center justify-center mt-2 px-5 py-2.5 bg-amber-500 hover:bg-amber-400 text-black text-xs font-black uppercase tracking-wide rounded-xl transition-colors;
+  }
+}

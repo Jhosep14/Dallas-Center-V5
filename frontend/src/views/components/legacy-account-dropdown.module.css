@@ -1,0 +1,293 @@
+@reference "../../styles/globals.css";
+@custom-variant dark (&:where(:global(.dark), :global(.dark) *));
+
+.container {
+  position: relative;
+  display: inline-block;
+}
+
+.btnLogin {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 16px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #1a120b;
+  background: #f59e0b;
+  border: 1px solid #d97706;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.btnLogin:hover {
+  background: #d97706;
+  color: #ffffff;
+}
+
+.avatarTrigger {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 3px 8px 3px 3px;
+  border-radius: 9999px;
+  border: 1.5px solid #d1d5db;
+  background: #ffffff;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  user-select: none;
+}
+
+:global(.dark) .avatarTrigger {
+  background: #18181b;
+  border-color: #3f3f46;
+}
+
+.avatarTrigger:hover,
+.avatarTriggerActive {
+  border-color: #f59e0b;
+  box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.25);
+}
+
+.avatarCircle {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #0056d2;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 800;
+  overflow: visible;
+}
+
+.avatarCircle > img {
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.badgePlus {
+  position: absolute;
+  bottom: -4px;
+  right: -6px;
+  padding: 1px 4px;
+  border-radius: 4px;
+  background: #0056d2;
+  color: #ffffff;
+  font-size: 7px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  border: 1px solid #ffffff;
+  line-height: 1;
+}
+
+.triggerName {
+  font-size: 12px;
+  font-weight: 700;
+  color: #1f2937;
+  max-width: 110px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+:global(.dark) .triggerName {
+  color: #f3f4f6;
+}
+
+.chevron {
+  color: #6b7280;
+  transition: transform 0.2s ease;
+}
+
+.chevronOpen {
+  color: #1f2937;
+  transform: rotate(180deg);
+}
+
+:global(.dark) .chevronOpen {
+  color: #f3f4f6;
+}
+
+/* THE COURSERA-STYLE DROPDOWN MENU */
+.dropdownMenu {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  width: 256px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.12),
+    0 2px 6px rgba(0, 0, 0, 0.04);
+  z-index: 100;
+  overflow: hidden;
+  animation: slideDown 0.15s ease-out;
+}
+
+:global(.dark) .dropdownMenu {
+  background: #18181b;
+  border-color: #27272a;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.5);
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.statusHeader {
+  padding: 16px 18px 14px;
+  background: #ffffff;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+:global(.dark) .statusHeader {
+  background: #18181b;
+  border-bottom-color: #27272a;
+}
+
+.statusCaption {
+  margin: 0;
+  font-size: 12px;
+  color: #4b5563;
+  line-height: 1.3;
+}
+
+:global(.dark) .statusCaption {
+  color: #9ca3af;
+}
+
+.statusTitle {
+  margin: 3px 0 0;
+  font-size: 14px;
+  font-weight: 800;
+  color: #111827;
+  letter-spacing: -0.01em;
+}
+
+:global(.dark) .statusTitle {
+  color: #f9fafb;
+}
+
+.userSubtext {
+  margin: 4px 0 0;
+  font-size: 11px;
+  color: #6b7280;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+:global(.dark) .userSubtext {
+  color: #9ca3af;
+}
+
+.menuList {
+  list-style: none;
+  margin: 0;
+  padding: 8px 0;
+}
+
+.menuItemLink,
+.menuItemButton {
+  display: block;
+  width: 100%;
+  padding: 10px 20px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #1f2937;
+  text-align: left;
+  text-decoration: none;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  transition:
+    background-color 0.12s ease,
+    color 0.12s ease;
+}
+
+:global(.dark) .menuItemLink,
+:global(.dark) .menuItemButton {
+  color: #e5e7eb;
+}
+
+.menuItemLink:hover,
+.menuItemButton:hover {
+  background: #f3f4f6;
+  color: #0056d2;
+}
+
+:global(.dark) .menuItemLink:hover,
+:global(.dark) .menuItemButton:hover {
+  background: #27272a;
+  color: #60a5fa;
+}
+
+.menuDivider {
+  height: 1px;
+  margin: 6px 0;
+  background: #f3f4f6;
+}
+
+:global(.dark) .menuDivider {
+  background: #27272a;
+}
+
+.logoutItem {
+  color: #b91c1c;
+}
+
+:global(.dark) .logoutItem {
+  color: #f87171;
+}
+
+.logoutItem:hover {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+:global(.dark) .logoutItem:hover {
+  background: #271414;
+  color: #fca5a5;
+}
+
+@media (max-width: 620px) {
+  .avatarTrigger {
+    min-width: 2.625rem;
+    min-height: 2.625rem;
+    justify-content: center;
+    padding: 0.25rem;
+  }
+
+  .triggerName,
+  .chevron {
+    display: none;
+  }
+
+  .dropdownMenu {
+    position: fixed;
+    top: 4.5rem;
+    right: 0.75rem;
+    left: 0.75rem;
+    width: auto;
+    max-height: calc(100dvh - 5.25rem);
+    overflow-y: auto;
+  }
+
+  .btnLogin {
+    min-height: 2.625rem;
+    padding-inline: 0.75rem;
+  }
+}

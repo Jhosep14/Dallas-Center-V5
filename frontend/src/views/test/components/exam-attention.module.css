@@ -1,0 +1,39 @@
+.dialog {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(29rem, calc(100% - 2rem));
+  max-height: calc(100dvh - 2rem);
+  overflow-y: auto;
+  padding: 1.5rem;
+  border: 1px solid #d1d5db;
+  border-radius: 1rem;
+  background: #fff;
+  color: #111827;
+  line-height: 1.6;
+}
+.dialog::backdrop {
+  background: rgb(0 0 0 / 65%);
+}
+.icon {
+  color: #92400e;
+  margin-bottom: 0.75rem;
+}
+.dialog p {
+  margin-block: 0.75rem 1.5rem;
+}
+.dialog button:focus-visible {
+  outline: 2px solid #b45309;
+  outline-offset: 3px;
+}
+:global(.dark) .dialog {
+  background: #18181b;
+  color: #f4f4f5;
+  border-color: #3f3f46;
+}
+:global(.dark) .icon {
+  color: #fde68a;
+}
+:global(.dark) .dialog button:focus-visible {
+  outline-color: #fbbf24;
+}

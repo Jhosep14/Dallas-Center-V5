@@ -1,0 +1,4309 @@
+{
+  "schema_version": "1.0",
+  "review_status": "pending_user_review_not_playable",
+  "game": "Connections",
+  "game_key": "connections",
+  "level": "A1+",
+  "source_book_id": "gateway-a1plus",
+  "source_book_title": "Gateway to the World A1+ Student's Book",
+  "printed_cefr": "A1+",
+  "mapping_status": "direct",
+  "sets_per_block": 8,
+  "blocks": [
+    {
+      "block": 1,
+      "progression_units": [
+        1,
+        2,
+        3
+      ],
+      "unmapped_progression_units": [],
+      "sets": [
+        {
+          "set_id": "connections-a1-plus-b1-s01",
+          "block": 1,
+          "progression_units": [
+            1
+          ],
+          "source_unit_ids": [
+            "gateway-a1plus-unit-00"
+          ],
+          "groups": [
+            {
+              "category": "The classroom",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u01-notebook",
+                  "english": "notebook",
+                  "spanish": "cuaderno"
+                },
+                {
+                  "term_id": "a1-plus-u01-computer",
+                  "english": "computer",
+                  "spanish": "computadora"
+                },
+                {
+                  "term_id": "a1-plus-u01-chair",
+                  "english": "chair",
+                  "spanish": "silla"
+                },
+                {
+                  "term_id": "a1-plus-u01-pencil-sharpener",
+                  "english": "pencil sharpener",
+                  "spanish": "sacapuntas"
+                }
+              ]
+            },
+            {
+              "category": "Colours",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u01-brown",
+                  "english": "brown",
+                  "spanish": "marrón"
+                },
+                {
+                  "term_id": "a1-plus-u01-green",
+                  "english": "green",
+                  "spanish": "verde"
+                },
+                {
+                  "term_id": "a1-plus-u01-red",
+                  "english": "red",
+                  "spanish": "rojo"
+                },
+                {
+                  "term_id": "a1-plus-u01-blue",
+                  "english": "blue",
+                  "spanish": "azul"
+                }
+              ]
+            },
+            {
+              "category": "Numbers - cardinal",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u01-five",
+                  "english": "five",
+                  "spanish": "cinco"
+                },
+                {
+                  "term_id": "a1-plus-u01-twelve",
+                  "english": "twelve",
+                  "spanish": "doce"
+                },
+                {
+                  "term_id": "a1-plus-u01-thirteen",
+                  "english": "thirteen",
+                  "spanish": "trece"
+                },
+                {
+                  "term_id": "a1-plus-u01-twenty",
+                  "english": "twenty",
+                  "spanish": "veinte"
+                }
+              ]
+            },
+            {
+              "category": "Numbers - ordinal",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u01-seventh",
+                  "english": "seventh",
+                  "spanish": "séptimo"
+                },
+                {
+                  "term_id": "a1-plus-u01-third",
+                  "english": "third",
+                  "spanish": "tercero"
+                },
+                {
+                  "term_id": "a1-plus-u01-first",
+                  "english": "first",
+                  "spanish": "primero"
+                },
+                {
+                  "term_id": "a1-plus-u01-twenty-first",
+                  "english": "twenty-first",
+                  "spanish": "vigesimoprimero"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-plus-u01-five",
+            "a1-plus-u01-red",
+            "a1-plus-u01-chair",
+            "a1-plus-u01-blue",
+            "a1-plus-u01-notebook",
+            "a1-plus-u01-first",
+            "a1-plus-u01-computer",
+            "a1-plus-u01-pencil-sharpener",
+            "a1-plus-u01-twenty",
+            "a1-plus-u01-twenty-first",
+            "a1-plus-u01-twelve",
+            "a1-plus-u01-seventh",
+            "a1-plus-u01-third",
+            "a1-plus-u01-green",
+            "a1-plus-u01-brown",
+            "a1-plus-u01-thirteen"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-plus-b1-s02",
+          "block": 1,
+          "progression_units": [
+            1
+          ],
+          "source_unit_ids": [
+            "gateway-a1plus-unit-00"
+          ],
+          "groups": [
+            {
+              "category": "Colours",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u01-yellow",
+                  "english": "yellow",
+                  "spanish": "amarillo"
+                },
+                {
+                  "term_id": "a1-plus-u01-brown",
+                  "english": "brown",
+                  "spanish": "marrón"
+                },
+                {
+                  "term_id": "a1-plus-u01-purple",
+                  "english": "purple",
+                  "spanish": "morado"
+                },
+                {
+                  "term_id": "a1-plus-u01-orange",
+                  "english": "orange",
+                  "spanish": "naranja"
+                }
+              ]
+            },
+            {
+              "category": "Numbers - cardinal",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u01-thirty",
+                  "english": "thirty",
+                  "spanish": "treinta"
+                },
+                {
+                  "term_id": "a1-plus-u01-three",
+                  "english": "three",
+                  "spanish": "tres"
+                },
+                {
+                  "term_id": "a1-plus-u01-nineteen",
+                  "english": "nineteen",
+                  "spanish": "diecinueve"
+                },
+                {
+                  "term_id": "a1-plus-u01-five",
+                  "english": "five",
+                  "spanish": "cinco"
+                }
+              ]
+            },
+            {
+              "category": "Numbers - ordinal",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u01-tenth",
+                  "english": "tenth",
+                  "spanish": "décimo"
+                },
+                {
+                  "term_id": "a1-plus-u01-twentieth",
+                  "english": "twentieth",
+                  "spanish": "vigésimo"
+                },
+                {
+                  "term_id": "a1-plus-u01-sixth",
+                  "english": "sixth",
+                  "spanish": "sexto"
+                },
+                {
+                  "term_id": "a1-plus-u01-fifth",
+                  "english": "fifth",
+                  "spanish": "quinto"
+                }
+              ]
+            },
+            {
+              "category": "Days",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u01-monday",
+                  "english": "Monday",
+                  "spanish": "lunes"
+                },
+                {
+                  "term_id": "a1-plus-u01-tuesday",
+                  "english": "Tuesday",
+                  "spanish": "martes"
+                },
+                {
+                  "term_id": "a1-plus-u01-thursday",
+                  "english": "Thursday",
+                  "spanish": "jueves"
+                },
+                {
+                  "term_id": "a1-plus-u01-sunday",
+                  "english": "Sunday",
+                  "spanish": "domingo"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-plus-u01-fifth",
+            "a1-plus-u01-sunday",
+            "a1-plus-u01-tuesday",
+            "a1-plus-u01-nineteen",
+            "a1-plus-u01-three",
+            "a1-plus-u01-monday",
+            "a1-plus-u01-tenth",
+            "a1-plus-u01-brown",
+            "a1-plus-u01-yellow",
+            "a1-plus-u01-twentieth",
+            "a1-plus-u01-thirty",
+            "a1-plus-u01-thursday",
+            "a1-plus-u01-sixth",
+            "a1-plus-u01-five",
+            "a1-plus-u01-purple",
+            "a1-plus-u01-orange"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-plus-b1-s03",
+          "block": 1,
+          "progression_units": [
+            1
+          ],
+          "source_unit_ids": [
+            "gateway-a1plus-unit-00"
+          ],
+          "groups": [
+            {
+              "category": "Numbers - cardinal",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u01-eight",
+                  "english": "eight",
+                  "spanish": "ocho"
+                },
+                {
+                  "term_id": "a1-plus-u01-sixteen",
+                  "english": "sixteen",
+                  "spanish": "dieciséis"
+                },
+                {
+                  "term_id": "a1-plus-u01-twenty",
+                  "english": "twenty",
+                  "spanish": "veinte"
+                },
+                {
+                  "term_id": "a1-plus-u01-two",
+                  "english": "two",
+                  "spanish": "dos"
+                }
+              ]
+            },
+            {
+              "category": "Numbers - ordinal",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u01-thirteenth",
+                  "english": "thirteenth",
+                  "spanish": "decimotercero"
+                },
+                {
+                  "term_id": "a1-plus-u01-ninth",
+                  "english": "ninth",
+                  "spanish": "noveno"
+                },
+                {
+                  "term_id": "a1-plus-u01-third",
+                  "english": "third",
+                  "spanish": "tercero"
+                },
+                {
+                  "term_id": "a1-plus-u01-sixth",
+                  "english": "sixth",
+                  "spanish": "sexto"
+                }
+              ]
+            },
+            {
+              "category": "Days",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u01-friday",
+                  "english": "Friday",
+                  "spanish": "viernes"
+                },
+                {
+                  "term_id": "a1-plus-u01-monday",
+                  "english": "Monday",
+                  "spanish": "lunes"
+                },
+                {
+                  "term_id": "a1-plus-u01-sunday",
+                  "english": "Sunday",
+                  "spanish": "domingo"
+                },
+                {
+                  "term_id": "a1-plus-u01-wednesday",
+                  "english": "Wednesday",
+                  "spanish": "miércoles"
+                }
+              ]
+            },
+            {
+              "category": "Months",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u01-july",
+                  "english": "July",
+                  "spanish": "julio"
+                },
+                {
+                  "term_id": "a1-plus-u01-october",
+                  "english": "October",
+                  "spanish": "octubre"
+                },
+                {
+                  "term_id": "a1-plus-u01-march",
+                  "english": "March",
+                  "spanish": "marzo"
+                },
+                {
+                  "term_id": "a1-plus-u01-november",
+                  "english": "November",
+                  "spanish": "noviembre"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-plus-u01-thirteenth",
+            "a1-plus-u01-november",
+            "a1-plus-u01-ninth",
+            "a1-plus-u01-third",
+            "a1-plus-u01-friday",
+            "a1-plus-u01-sunday",
+            "a1-plus-u01-sixteen",
+            "a1-plus-u01-two",
+            "a1-plus-u01-july",
+            "a1-plus-u01-sixth",
+            "a1-plus-u01-march",
+            "a1-plus-u01-wednesday",
+            "a1-plus-u01-monday",
+            "a1-plus-u01-eight",
+            "a1-plus-u01-october",
+            "a1-plus-u01-twenty"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-plus-b1-s04",
+          "block": 1,
+          "progression_units": [
+            1,
+            2
+          ],
+          "source_unit_ids": [
+            "gateway-a1plus-unit-00",
+            "gateway-a1plus-unit-01"
+          ],
+          "groups": [
+            {
+              "category": "Numbers - ordinal",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u01-thirteenth",
+                  "english": "thirteenth",
+                  "spanish": "decimotercero"
+                },
+                {
+                  "term_id": "a1-plus-u01-fourteenth",
+                  "english": "fourteenth",
+                  "spanish": "decimocuarto"
+                },
+                {
+                  "term_id": "a1-plus-u01-fifth",
+                  "english": "fifth",
+                  "spanish": "quinto"
+                },
+                {
+                  "term_id": "a1-plus-u01-fortieth",
+                  "english": "fortieth",
+                  "spanish": "cuadragésimo"
+                }
+              ]
+            },
+            {
+              "category": "Days",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u01-wednesday",
+                  "english": "Wednesday",
+                  "spanish": "miércoles"
+                },
+                {
+                  "term_id": "a1-plus-u01-thursday",
+                  "english": "Thursday",
+                  "spanish": "jueves"
+                },
+                {
+                  "term_id": "a1-plus-u01-friday",
+                  "english": "Friday",
+                  "spanish": "viernes"
+                },
+                {
+                  "term_id": "a1-plus-u01-saturday",
+                  "english": "Saturday",
+                  "spanish": "sábado"
+                }
+              ]
+            },
+            {
+              "category": "Months",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u01-march",
+                  "english": "March",
+                  "spanish": "marzo"
+                },
+                {
+                  "term_id": "a1-plus-u01-september",
+                  "english": "September",
+                  "spanish": "septiembre"
+                },
+                {
+                  "term_id": "a1-plus-u01-november",
+                  "english": "November",
+                  "spanish": "noviembre"
+                },
+                {
+                  "term_id": "a1-plus-u01-july",
+                  "english": "July",
+                  "spanish": "julio"
+                }
+              ]
+            },
+            {
+              "category": "Countries",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u02-germany",
+                  "english": "Germany",
+                  "spanish": "Alemania"
+                },
+                {
+                  "term_id": "a1-plus-u02-brazil",
+                  "english": "Brazil",
+                  "spanish": "Brasil"
+                },
+                {
+                  "term_id": "a1-plus-u02-russia",
+                  "english": "Russia",
+                  "spanish": "Rusia"
+                },
+                {
+                  "term_id": "a1-plus-u02-china",
+                  "english": "China",
+                  "spanish": "China"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-plus-u01-november",
+            "a1-plus-u01-fourteenth",
+            "a1-plus-u01-thirteenth",
+            "a1-plus-u01-thursday",
+            "a1-plus-u01-fifth",
+            "a1-plus-u01-wednesday",
+            "a1-plus-u01-saturday",
+            "a1-plus-u01-march",
+            "a1-plus-u02-brazil",
+            "a1-plus-u02-china",
+            "a1-plus-u02-germany",
+            "a1-plus-u02-russia",
+            "a1-plus-u01-fortieth",
+            "a1-plus-u01-july",
+            "a1-plus-u01-september",
+            "a1-plus-u01-friday"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-plus-b1-s05",
+          "block": 1,
+          "progression_units": [
+            1,
+            2
+          ],
+          "source_unit_ids": [
+            "gateway-a1plus-unit-00",
+            "gateway-a1plus-unit-01"
+          ],
+          "groups": [
+            {
+              "category": "Days",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u01-monday",
+                  "english": "Monday",
+                  "spanish": "lunes"
+                },
+                {
+                  "term_id": "a1-plus-u01-thursday",
+                  "english": "Thursday",
+                  "spanish": "jueves"
+                },
+                {
+                  "term_id": "a1-plus-u01-sunday",
+                  "english": "Sunday",
+                  "spanish": "domingo"
+                },
+                {
+                  "term_id": "a1-plus-u01-friday",
+                  "english": "Friday",
+                  "spanish": "viernes"
+                }
+              ]
+            },
+            {
+              "category": "Months",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u01-july",
+                  "english": "July",
+                  "spanish": "julio"
+                },
+                {
+                  "term_id": "a1-plus-u01-june",
+                  "english": "June",
+                  "spanish": "junio"
+                },
+                {
+                  "term_id": "a1-plus-u01-march",
+                  "english": "March",
+                  "spanish": "marzo"
+                },
+                {
+                  "term_id": "a1-plus-u01-april",
+                  "english": "April",
+                  "spanish": "abril"
+                }
+              ]
+            },
+            {
+              "category": "Countries",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u02-spain",
+                  "english": "Spain",
+                  "spanish": "España"
+                },
+                {
+                  "term_id": "a1-plus-u02-germany",
+                  "english": "Germany",
+                  "spanish": "Alemania"
+                },
+                {
+                  "term_id": "a1-plus-u02-egypt",
+                  "english": "Egypt",
+                  "spanish": "Egipto"
+                },
+                {
+                  "term_id": "a1-plus-u02-argentina",
+                  "english": "Argentina",
+                  "spanish": "Argentina"
+                }
+              ]
+            },
+            {
+              "category": "Nationalities",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u02-turkish",
+                  "english": "Turkish",
+                  "spanish": "turco/a"
+                },
+                {
+                  "term_id": "a1-plus-u02-brazilian",
+                  "english": "Brazilian",
+                  "spanish": "brasileño/a"
+                },
+                {
+                  "term_id": "a1-plus-u02-spanish",
+                  "english": "Spanish",
+                  "spanish": "español/a"
+                },
+                {
+                  "term_id": "a1-plus-u02-australian",
+                  "english": "Australian",
+                  "spanish": "australiano/a"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-plus-u02-argentina",
+            "a1-plus-u01-thursday",
+            "a1-plus-u01-march",
+            "a1-plus-u02-brazilian",
+            "a1-plus-u02-turkish",
+            "a1-plus-u01-friday",
+            "a1-plus-u02-spain",
+            "a1-plus-u02-australian",
+            "a1-plus-u01-june",
+            "a1-plus-u01-april",
+            "a1-plus-u02-spanish",
+            "a1-plus-u01-sunday",
+            "a1-plus-u01-monday",
+            "a1-plus-u02-germany",
+            "a1-plus-u02-egypt",
+            "a1-plus-u01-july"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-plus-b1-s06",
+          "block": 1,
+          "progression_units": [
+            1,
+            2
+          ],
+          "source_unit_ids": [
+            "gateway-a1plus-unit-00",
+            "gateway-a1plus-unit-01"
+          ],
+          "groups": [
+            {
+              "category": "Months",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u01-january",
+                  "english": "January",
+                  "spanish": "enero"
+                },
+                {
+                  "term_id": "a1-plus-u01-may",
+                  "english": "May",
+                  "spanish": "mayo"
+                },
+                {
+                  "term_id": "a1-plus-u01-july",
+                  "english": "July",
+                  "spanish": "julio"
+                },
+                {
+                  "term_id": "a1-plus-u01-december",
+                  "english": "December",
+                  "spanish": "diciembre"
+                }
+              ]
+            },
+            {
+              "category": "Countries",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u02-mexico",
+                  "english": "Mexico",
+                  "spanish": "México"
+                },
+                {
+                  "term_id": "a1-plus-u02-germany",
+                  "english": "Germany",
+                  "spanish": "Alemania"
+                },
+                {
+                  "term_id": "a1-plus-u02-egypt",
+                  "english": "Egypt",
+                  "spanish": "Egipto"
+                },
+                {
+                  "term_id": "a1-plus-u02-australia",
+                  "english": "Australia",
+                  "spanish": "Australia"
+                }
+              ]
+            },
+            {
+              "category": "Nationalities",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u02-spanish",
+                  "english": "Spanish",
+                  "spanish": "español/a"
+                },
+                {
+                  "term_id": "a1-plus-u02-american",
+                  "english": "American",
+                  "spanish": "estadounidense"
+                },
+                {
+                  "term_id": "a1-plus-u02-australian",
+                  "english": "Australian",
+                  "spanish": "australiano/a"
+                },
+                {
+                  "term_id": "a1-plus-u02-german",
+                  "english": "German",
+                  "spanish": "alemán/alemana"
+                }
+              ]
+            },
+            {
+              "category": "The family",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u02-aunt",
+                  "english": "aunt",
+                  "spanish": "tía"
+                },
+                {
+                  "term_id": "a1-plus-u02-daughter",
+                  "english": "daughter",
+                  "spanish": "hija"
+                },
+                {
+                  "term_id": "a1-plus-u02-grandchildren",
+                  "english": "grandchildren",
+                  "spanish": "nietos"
+                },
+                {
+                  "term_id": "a1-plus-u02-parents",
+                  "english": "parents",
+                  "spanish": "padres"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-plus-u02-spanish",
+            "a1-plus-u02-egypt",
+            "a1-plus-u02-daughter",
+            "a1-plus-u02-parents",
+            "a1-plus-u02-aunt",
+            "a1-plus-u01-january",
+            "a1-plus-u01-december",
+            "a1-plus-u02-grandchildren",
+            "a1-plus-u02-german",
+            "a1-plus-u02-mexico",
+            "a1-plus-u01-may",
+            "a1-plus-u02-australian",
+            "a1-plus-u02-american",
+            "a1-plus-u02-germany",
+            "a1-plus-u01-july",
+            "a1-plus-u02-australia"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-plus-b1-s07",
+          "block": 1,
+          "progression_units": [
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "gateway-a1plus-unit-01",
+            "gateway-a1plus-unit-02"
+          ],
+          "groups": [
+            {
+              "category": "Countries",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u02-turkey",
+                  "english": "Turkey",
+                  "spanish": "Turquía"
+                },
+                {
+                  "term_id": "a1-plus-u02-the-us",
+                  "english": "the US",
+                  "spanish": "Estados Unidos"
+                },
+                {
+                  "term_id": "a1-plus-u02-argentina",
+                  "english": "Argentina",
+                  "spanish": "Argentina"
+                },
+                {
+                  "term_id": "a1-plus-u02-germany",
+                  "english": "Germany",
+                  "spanish": "Alemania"
+                }
+              ]
+            },
+            {
+              "category": "Nationalities",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u02-british",
+                  "english": "British",
+                  "spanish": "británico/a"
+                },
+                {
+                  "term_id": "a1-plus-u02-german",
+                  "english": "German",
+                  "spanish": "alemán/alemana"
+                },
+                {
+                  "term_id": "a1-plus-u02-turkish",
+                  "english": "Turkish",
+                  "spanish": "turco/a"
+                },
+                {
+                  "term_id": "a1-plus-u02-mexican",
+                  "english": "Mexican",
+                  "spanish": "mexicano/a"
+                }
+              ]
+            },
+            {
+              "category": "The family",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u02-nephew",
+                  "english": "nephew",
+                  "spanish": "sobrino"
+                },
+                {
+                  "term_id": "a1-plus-u02-niece",
+                  "english": "niece",
+                  "spanish": "sobrina"
+                },
+                {
+                  "term_id": "a1-plus-u02-aunt",
+                  "english": "aunt",
+                  "spanish": "tía"
+                },
+                {
+                  "term_id": "a1-plus-u02-cousin",
+                  "english": "cousin",
+                  "spanish": "primo/a"
+                }
+              ]
+            },
+            {
+              "category": "School subjects",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u03-english",
+                  "english": "English",
+                  "spanish": "inglés"
+                },
+                {
+                  "term_id": "a1-plus-u03-computer-science",
+                  "english": "computer science",
+                  "spanish": "ciencias de la computación"
+                },
+                {
+                  "term_id": "a1-plus-u03-music",
+                  "english": "music",
+                  "spanish": "música"
+                },
+                {
+                  "term_id": "a1-plus-u03-art",
+                  "english": "art",
+                  "spanish": "arte"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-plus-u02-cousin",
+            "a1-plus-u03-music",
+            "a1-plus-u02-german",
+            "a1-plus-u02-germany",
+            "a1-plus-u03-computer-science",
+            "a1-plus-u02-aunt",
+            "a1-plus-u02-mexican",
+            "a1-plus-u02-turkey",
+            "a1-plus-u02-nephew",
+            "a1-plus-u02-british",
+            "a1-plus-u02-turkish",
+            "a1-plus-u02-the-us",
+            "a1-plus-u03-art",
+            "a1-plus-u02-niece",
+            "a1-plus-u03-english",
+            "a1-plus-u02-argentina"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-plus-b1-s08",
+          "block": 1,
+          "progression_units": [
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "gateway-a1plus-unit-01",
+            "gateway-a1plus-unit-02"
+          ],
+          "groups": [
+            {
+              "category": "Nationalities",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u02-japanese",
+                  "english": "Japanese",
+                  "spanish": "japonés/japonesa"
+                },
+                {
+                  "term_id": "a1-plus-u02-british",
+                  "english": "British",
+                  "spanish": "británico/a"
+                },
+                {
+                  "term_id": "a1-plus-u02-turkish",
+                  "english": "Turkish",
+                  "spanish": "turco/a"
+                },
+                {
+                  "term_id": "a1-plus-u02-argentinian",
+                  "english": "Argentinian",
+                  "spanish": "argentino/a"
+                }
+              ]
+            },
+            {
+              "category": "The family",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u02-parents",
+                  "english": "parents",
+                  "spanish": "padres"
+                },
+                {
+                  "term_id": "a1-plus-u02-uncle",
+                  "english": "uncle",
+                  "spanish": "tío"
+                },
+                {
+                  "term_id": "a1-plus-u02-grandparents",
+                  "english": "grandparents",
+                  "spanish": "abuelos"
+                },
+                {
+                  "term_id": "a1-plus-u02-grandfather",
+                  "english": "grandfather",
+                  "spanish": "abuelo"
+                }
+              ]
+            },
+            {
+              "category": "School subjects",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u03-dt-design-and-technology",
+                  "english": "DT (design and technology)",
+                  "spanish": "diseño y tecnología"
+                },
+                {
+                  "term_id": "a1-plus-u03-history",
+                  "english": "history",
+                  "spanish": "historia"
+                },
+                {
+                  "term_id": "a1-plus-u03-music",
+                  "english": "music",
+                  "spanish": "música"
+                },
+                {
+                  "term_id": "a1-plus-u03-drama",
+                  "english": "drama",
+                  "spanish": "teatro"
+                }
+              ]
+            },
+            {
+              "category": "Everyday objects",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u03-laptop",
+                  "english": "laptop",
+                  "spanish": "computadora portátil"
+                },
+                {
+                  "term_id": "a1-plus-u03-glasses",
+                  "english": "glasses",
+                  "spanish": "gafas"
+                },
+                {
+                  "term_id": "a1-plus-u03-marker-pens",
+                  "english": "marker pens",
+                  "spanish": "rotuladores"
+                },
+                {
+                  "term_id": "a1-plus-u03-water-bottle",
+                  "english": "water bottle",
+                  "spanish": "botella de agua"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-plus-u02-british",
+            "a1-plus-u02-grandparents",
+            "a1-plus-u02-turkish",
+            "a1-plus-u03-dt-design-and-technology",
+            "a1-plus-u02-argentinian",
+            "a1-plus-u03-glasses",
+            "a1-plus-u02-uncle",
+            "a1-plus-u03-marker-pens",
+            "a1-plus-u02-parents",
+            "a1-plus-u03-water-bottle",
+            "a1-plus-u03-history",
+            "a1-plus-u03-laptop",
+            "a1-plus-u03-drama",
+            "a1-plus-u02-japanese",
+            "a1-plus-u02-grandfather",
+            "a1-plus-u03-music"
+          ],
+          "shuffle_on_each_play": true
+        }
+      ]
+    },
+    {
+      "block": 2,
+      "progression_units": [
+        4,
+        5,
+        6
+      ],
+      "unmapped_progression_units": [],
+      "sets": [
+        {
+          "set_id": "connections-a1-plus-b2-s01",
+          "block": 2,
+          "progression_units": [
+            4,
+            5
+          ],
+          "source_unit_ids": [
+            "gateway-a1plus-unit-03",
+            "gateway-a1plus-unit-04"
+          ],
+          "groups": [
+            {
+              "category": "Everyday activities",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u04-go-to-bed",
+                  "english": "go to bed",
+                  "spanish": "irse a la cama"
+                },
+                {
+                  "term_id": "a1-plus-u04-have-dinner",
+                  "english": "have dinner",
+                  "spanish": "cenar"
+                },
+                {
+                  "term_id": "a1-plus-u04-go-home",
+                  "english": "go home",
+                  "spanish": "ir a casa"
+                },
+                {
+                  "term_id": "a1-plus-u04-have-a-shower",
+                  "english": "have a shower",
+                  "spanish": "ducharse"
+                }
+              ]
+            },
+            {
+              "category": "Free-time activities",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u04-play-online-games",
+                  "english": "play online games",
+                  "spanish": "jugar juegos en línea"
+                },
+                {
+                  "term_id": "a1-plus-u04-chat-with-friends",
+                  "english": "chat with friends",
+                  "spanish": "chatear con amigos"
+                },
+                {
+                  "term_id": "a1-plus-u04-draw-a-picture",
+                  "english": "draw a picture",
+                  "spanish": "hacer un dibujo"
+                },
+                {
+                  "term_id": "a1-plus-u04-meet-up-with-friends",
+                  "english": "meet up with friends",
+                  "spanish": "reunirse con amigos"
+                }
+              ]
+            },
+            {
+              "category": "Places in a town",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u04-train-station",
+                  "english": "train station",
+                  "spanish": "estación de tren"
+                },
+                {
+                  "term_id": "a1-plus-u04-sports-centre",
+                  "english": "sports centre",
+                  "spanish": "centro deportivo"
+                },
+                {
+                  "term_id": "a1-plus-u04-park",
+                  "english": "park",
+                  "spanish": "parque"
+                },
+                {
+                  "term_id": "a1-plus-u04-shopping-centre",
+                  "english": "shopping centre",
+                  "spanish": "centro comercial"
+                }
+              ]
+            },
+            {
+              "category": "Rooms",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u05-garage",
+                  "english": "garage",
+                  "spanish": "garaje"
+                },
+                {
+                  "term_id": "a1-plus-u05-hall",
+                  "english": "hall",
+                  "spanish": "vestíbulo"
+                },
+                {
+                  "term_id": "a1-plus-u05-kitchen",
+                  "english": "kitchen",
+                  "spanish": "cocina"
+                },
+                {
+                  "term_id": "a1-plus-u05-garden",
+                  "english": "garden",
+                  "spanish": "jardín"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-plus-u04-draw-a-picture",
+            "a1-plus-u04-shopping-centre",
+            "a1-plus-u05-hall",
+            "a1-plus-u04-meet-up-with-friends",
+            "a1-plus-u05-kitchen",
+            "a1-plus-u04-play-online-games",
+            "a1-plus-u04-train-station",
+            "a1-plus-u04-have-dinner",
+            "a1-plus-u05-garage",
+            "a1-plus-u05-garden",
+            "a1-plus-u04-chat-with-friends",
+            "a1-plus-u04-go-to-bed",
+            "a1-plus-u04-sports-centre",
+            "a1-plus-u04-have-a-shower",
+            "a1-plus-u04-go-home",
+            "a1-plus-u04-park"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-plus-b2-s02",
+          "block": 2,
+          "progression_units": [
+            4,
+            5
+          ],
+          "source_unit_ids": [
+            "gateway-a1plus-unit-03",
+            "gateway-a1plus-unit-04"
+          ],
+          "groups": [
+            {
+              "category": "Free-time activities",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u04-clean-my-room",
+                  "english": "clean my room",
+                  "spanish": "limpiar la habitación"
+                },
+                {
+                  "term_id": "a1-plus-u04-do-sport",
+                  "english": "do sport",
+                  "spanish": "hacer deporte"
+                },
+                {
+                  "term_id": "a1-plus-u04-draw-a-picture",
+                  "english": "draw a picture",
+                  "spanish": "hacer un dibujo"
+                },
+                {
+                  "term_id": "a1-plus-u04-watch-films-tv",
+                  "english": "watch films/TV",
+                  "spanish": "ver películas o televisión"
+                }
+              ]
+            },
+            {
+              "category": "Places in a town",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u04-park",
+                  "english": "park",
+                  "spanish": "parque"
+                },
+                {
+                  "term_id": "a1-plus-u04-cinema",
+                  "english": "cinema",
+                  "spanish": "cine"
+                },
+                {
+                  "term_id": "a1-plus-u04-library",
+                  "english": "library",
+                  "spanish": "biblioteca"
+                },
+                {
+                  "term_id": "a1-plus-u04-medical-centre",
+                  "english": "medical centre",
+                  "spanish": "centro médico"
+                }
+              ]
+            },
+            {
+              "category": "Rooms",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u05-garden",
+                  "english": "garden",
+                  "spanish": "jardín"
+                },
+                {
+                  "term_id": "a1-plus-u05-bedroom",
+                  "english": "bedroom",
+                  "spanish": "dormitorio"
+                },
+                {
+                  "term_id": "a1-plus-u05-hall",
+                  "english": "hall",
+                  "spanish": "vestíbulo"
+                },
+                {
+                  "term_id": "a1-plus-u05-study",
+                  "english": "study",
+                  "spanish": "estudio"
+                }
+              ]
+            },
+            {
+              "category": "Furniture",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u05-chair",
+                  "english": "chair",
+                  "spanish": "silla"
+                },
+                {
+                  "term_id": "a1-plus-u05-wardrobe",
+                  "english": "wardrobe",
+                  "spanish": "armario"
+                },
+                {
+                  "term_id": "a1-plus-u05-bed",
+                  "english": "bed",
+                  "spanish": "cama"
+                },
+                {
+                  "term_id": "a1-plus-u05-shelf",
+                  "english": "shelf",
+                  "spanish": "estante"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-plus-u05-shelf",
+            "a1-plus-u04-watch-films-tv",
+            "a1-plus-u04-clean-my-room",
+            "a1-plus-u05-garden",
+            "a1-plus-u04-do-sport",
+            "a1-plus-u05-bedroom",
+            "a1-plus-u05-chair",
+            "a1-plus-u04-park",
+            "a1-plus-u04-cinema",
+            "a1-plus-u05-wardrobe",
+            "a1-plus-u04-medical-centre",
+            "a1-plus-u05-bed",
+            "a1-plus-u04-draw-a-picture",
+            "a1-plus-u05-study",
+            "a1-plus-u05-hall",
+            "a1-plus-u04-library"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-plus-b2-s03",
+          "block": 2,
+          "progression_units": [
+            4,
+            5
+          ],
+          "source_unit_ids": [
+            "gateway-a1plus-unit-03",
+            "gateway-a1plus-unit-04"
+          ],
+          "groups": [
+            {
+              "category": "Places in a town",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u04-sports-centre",
+                  "english": "sports centre",
+                  "spanish": "centro deportivo"
+                },
+                {
+                  "term_id": "a1-plus-u04-swimming-pool",
+                  "english": "swimming pool",
+                  "spanish": "piscina"
+                },
+                {
+                  "term_id": "a1-plus-u04-medical-centre",
+                  "english": "medical centre",
+                  "spanish": "centro médico"
+                },
+                {
+                  "term_id": "a1-plus-u04-caf",
+                  "english": "café",
+                  "spanish": "café"
+                }
+              ]
+            },
+            {
+              "category": "Rooms",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u05-garden",
+                  "english": "garden",
+                  "spanish": "jardín"
+                },
+                {
+                  "term_id": "a1-plus-u05-garage",
+                  "english": "garage",
+                  "spanish": "garaje"
+                },
+                {
+                  "term_id": "a1-plus-u05-bathroom",
+                  "english": "bathroom",
+                  "spanish": "baño"
+                },
+                {
+                  "term_id": "a1-plus-u05-study",
+                  "english": "study",
+                  "spanish": "estudio"
+                }
+              ]
+            },
+            {
+              "category": "Furniture",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u05-shelf",
+                  "english": "shelf",
+                  "spanish": "estante"
+                },
+                {
+                  "term_id": "a1-plus-u05-armchair",
+                  "english": "armchair",
+                  "spanish": "sillón"
+                },
+                {
+                  "term_id": "a1-plus-u05-toilet",
+                  "english": "toilet",
+                  "spanish": "inodoro"
+                },
+                {
+                  "term_id": "a1-plus-u05-shower",
+                  "english": "shower",
+                  "spanish": "ducha"
+                }
+              ]
+            },
+            {
+              "category": "Food and drink",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u05-salad",
+                  "english": "salad",
+                  "spanish": "ensalada"
+                },
+                {
+                  "term_id": "a1-plus-u05-lemonade",
+                  "english": "lemonade",
+                  "spanish": "limonada"
+                },
+                {
+                  "term_id": "a1-plus-u05-pizza",
+                  "english": "pizza",
+                  "spanish": "pizza"
+                },
+                {
+                  "term_id": "a1-plus-u05-fish",
+                  "english": "fish",
+                  "spanish": "pescado"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-plus-u05-garden",
+            "a1-plus-u05-garage",
+            "a1-plus-u05-shower",
+            "a1-plus-u04-swimming-pool",
+            "a1-plus-u05-pizza",
+            "a1-plus-u04-sports-centre",
+            "a1-plus-u05-lemonade",
+            "a1-plus-u05-shelf",
+            "a1-plus-u05-study",
+            "a1-plus-u04-caf",
+            "a1-plus-u05-toilet",
+            "a1-plus-u04-medical-centre",
+            "a1-plus-u05-salad",
+            "a1-plus-u05-fish",
+            "a1-plus-u05-armchair",
+            "a1-plus-u05-bathroom"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-plus-b2-s04",
+          "block": 2,
+          "progression_units": [
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-a1plus-unit-04",
+            "gateway-a1plus-unit-05"
+          ],
+          "groups": [
+            {
+              "category": "Rooms",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u05-garden",
+                  "english": "garden",
+                  "spanish": "jardín"
+                },
+                {
+                  "term_id": "a1-plus-u05-bedroom",
+                  "english": "bedroom",
+                  "spanish": "dormitorio"
+                },
+                {
+                  "term_id": "a1-plus-u05-kitchen",
+                  "english": "kitchen",
+                  "spanish": "cocina"
+                },
+                {
+                  "term_id": "a1-plus-u05-living-room",
+                  "english": "living room",
+                  "spanish": "sala de estar"
+                }
+              ]
+            },
+            {
+              "category": "Furniture",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u05-cooker",
+                  "english": "cooker",
+                  "spanish": "estufa"
+                },
+                {
+                  "term_id": "a1-plus-u05-shelf",
+                  "english": "shelf",
+                  "spanish": "estante"
+                },
+                {
+                  "term_id": "a1-plus-u05-toilet",
+                  "english": "toilet",
+                  "spanish": "inodoro"
+                },
+                {
+                  "term_id": "a1-plus-u05-radiator",
+                  "english": "radiator",
+                  "spanish": "radiador"
+                }
+              ]
+            },
+            {
+              "category": "Food and drink",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u05-apple",
+                  "english": "apple",
+                  "spanish": "manzana"
+                },
+                {
+                  "term_id": "a1-plus-u05-salad",
+                  "english": "salad",
+                  "spanish": "ensalada"
+                },
+                {
+                  "term_id": "a1-plus-u05-sugar",
+                  "english": "sugar",
+                  "spanish": "azúcar"
+                },
+                {
+                  "term_id": "a1-plus-u05-flour",
+                  "english": "flour",
+                  "spanish": "harina"
+                }
+              ]
+            },
+            {
+              "category": "Computers and mobile devices",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u06-touchpad",
+                  "english": "touchpad",
+                  "spanish": "panel táctil"
+                },
+                {
+                  "term_id": "a1-plus-u06-touch-screen",
+                  "english": "touch screen",
+                  "spanish": "pantalla táctil"
+                },
+                {
+                  "term_id": "a1-plus-u06-mouse",
+                  "english": "mouse",
+                  "spanish": "ratón"
+                },
+                {
+                  "term_id": "a1-plus-u06-volume-key",
+                  "english": "volume key",
+                  "spanish": "tecla de volumen"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-plus-u05-sugar",
+            "a1-plus-u05-shelf",
+            "a1-plus-u05-flour",
+            "a1-plus-u06-volume-key",
+            "a1-plus-u06-mouse",
+            "a1-plus-u05-apple",
+            "a1-plus-u05-kitchen",
+            "a1-plus-u05-cooker",
+            "a1-plus-u05-radiator",
+            "a1-plus-u05-garden",
+            "a1-plus-u06-touchpad",
+            "a1-plus-u05-living-room",
+            "a1-plus-u06-touch-screen",
+            "a1-plus-u05-salad",
+            "a1-plus-u05-toilet",
+            "a1-plus-u05-bedroom"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-plus-b2-s05",
+          "block": 2,
+          "progression_units": [
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-a1plus-unit-04",
+            "gateway-a1plus-unit-05"
+          ],
+          "groups": [
+            {
+              "category": "Furniture",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u05-radiator",
+                  "english": "radiator",
+                  "spanish": "radiador"
+                },
+                {
+                  "term_id": "a1-plus-u05-toilet",
+                  "english": "toilet",
+                  "spanish": "inodoro"
+                },
+                {
+                  "term_id": "a1-plus-u05-cupboard",
+                  "english": "cupboard",
+                  "spanish": "armario"
+                },
+                {
+                  "term_id": "a1-plus-u05-table",
+                  "english": "table",
+                  "spanish": "mesa"
+                }
+              ]
+            },
+            {
+              "category": "Food and drink",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u05-smoothie",
+                  "english": "smoothie",
+                  "spanish": "batido"
+                },
+                {
+                  "term_id": "a1-plus-u05-orange-juice",
+                  "english": "orange juice",
+                  "spanish": "jugo de naranja"
+                },
+                {
+                  "term_id": "a1-plus-u05-salt",
+                  "english": "salt",
+                  "spanish": "sal"
+                },
+                {
+                  "term_id": "a1-plus-u05-cake",
+                  "english": "cake",
+                  "spanish": "pastel"
+                }
+              ]
+            },
+            {
+              "category": "Computers and mobile devices",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u06-desktop",
+                  "english": "desktop",
+                  "spanish": "computadora de escritorio"
+                },
+                {
+                  "term_id": "a1-plus-u06-touchpad",
+                  "english": "touchpad",
+                  "spanish": "panel táctil"
+                },
+                {
+                  "term_id": "a1-plus-u06-mouse",
+                  "english": "mouse",
+                  "spanish": "ratón"
+                },
+                {
+                  "term_id": "a1-plus-u06-keyboard",
+                  "english": "keyboard",
+                  "spanish": "teclado"
+                }
+              ]
+            },
+            {
+              "category": "Using computers and mobile devices",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u06-log-on",
+                  "english": "log on",
+                  "spanish": "iniciar sesión"
+                },
+                {
+                  "term_id": "a1-plus-u06-log-off",
+                  "english": "log off",
+                  "spanish": "cerrar sesión"
+                },
+                {
+                  "term_id": "a1-plus-u06-copy",
+                  "english": "copy",
+                  "spanish": "copiar"
+                },
+                {
+                  "term_id": "a1-plus-u06-download",
+                  "english": "download",
+                  "spanish": "descargar"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-plus-u05-orange-juice",
+            "a1-plus-u06-desktop",
+            "a1-plus-u06-mouse",
+            "a1-plus-u05-cake",
+            "a1-plus-u06-copy",
+            "a1-plus-u05-smoothie",
+            "a1-plus-u05-table",
+            "a1-plus-u05-toilet",
+            "a1-plus-u06-log-on",
+            "a1-plus-u06-download",
+            "a1-plus-u05-cupboard",
+            "a1-plus-u05-radiator",
+            "a1-plus-u06-log-off",
+            "a1-plus-u06-touchpad",
+            "a1-plus-u05-salt",
+            "a1-plus-u06-keyboard"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-plus-b2-s06",
+          "block": 2,
+          "progression_units": [
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-a1plus-unit-04",
+            "gateway-a1plus-unit-05"
+          ],
+          "groups": [
+            {
+              "category": "Food and drink",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u05-jam",
+                  "english": "jam",
+                  "spanish": "mermelada"
+                },
+                {
+                  "term_id": "a1-plus-u05-sushi",
+                  "english": "sushi",
+                  "spanish": "sushi"
+                },
+                {
+                  "term_id": "a1-plus-u05-onion",
+                  "english": "onion",
+                  "spanish": "cebolla"
+                },
+                {
+                  "term_id": "a1-plus-u05-ice-cream",
+                  "english": "ice cream",
+                  "spanish": "helado"
+                }
+              ]
+            },
+            {
+              "category": "Computers and mobile devices",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u06-webcam",
+                  "english": "webcam",
+                  "spanish": "cámara web"
+                },
+                {
+                  "term_id": "a1-plus-u06-touchpad",
+                  "english": "touchpad",
+                  "spanish": "panel táctil"
+                },
+                {
+                  "term_id": "a1-plus-u06-speaker",
+                  "english": "speaker",
+                  "spanish": "altavoz"
+                },
+                {
+                  "term_id": "a1-plus-u06-monitor",
+                  "english": "monitor",
+                  "spanish": "monitor"
+                }
+              ]
+            },
+            {
+              "category": "Using computers and mobile devices",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u06-log-on",
+                  "english": "log on",
+                  "spanish": "iniciar sesión"
+                },
+                {
+                  "term_id": "a1-plus-u06-delete",
+                  "english": "delete",
+                  "spanish": "borrar"
+                },
+                {
+                  "term_id": "a1-plus-u06-print",
+                  "english": "print",
+                  "spanish": "imprimir"
+                },
+                {
+                  "term_id": "a1-plus-u06-send-an-email",
+                  "english": "send an email",
+                  "spanish": "enviar un correo electrónico"
+                }
+              ]
+            },
+            {
+              "category": "The Internet",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u06-password",
+                  "english": "password",
+                  "spanish": "contraseña"
+                },
+                {
+                  "term_id": "a1-plus-u06-blog",
+                  "english": "blog",
+                  "spanish": "blog"
+                },
+                {
+                  "term_id": "a1-plus-u06-search-engine",
+                  "english": "search engine",
+                  "spanish": "motor de búsqueda"
+                },
+                {
+                  "term_id": "a1-plus-u06-visitor",
+                  "english": "visitor",
+                  "spanish": "visitante"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-plus-u06-password",
+            "a1-plus-u05-onion",
+            "a1-plus-u06-log-on",
+            "a1-plus-u06-touchpad",
+            "a1-plus-u06-search-engine",
+            "a1-plus-u06-visitor",
+            "a1-plus-u05-sushi",
+            "a1-plus-u05-ice-cream",
+            "a1-plus-u06-webcam",
+            "a1-plus-u06-blog",
+            "a1-plus-u06-monitor",
+            "a1-plus-u06-send-an-email",
+            "a1-plus-u06-delete",
+            "a1-plus-u06-speaker",
+            "a1-plus-u06-print",
+            "a1-plus-u05-jam"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-plus-b2-s07",
+          "block": 2,
+          "progression_units": [
+            4,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-a1plus-unit-03",
+            "gateway-a1plus-unit-05"
+          ],
+          "groups": [
+            {
+              "category": "Computers and mobile devices",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u06-speaker",
+                  "english": "speaker",
+                  "spanish": "altavoz"
+                },
+                {
+                  "term_id": "a1-plus-u06-touchpad",
+                  "english": "touchpad",
+                  "spanish": "panel táctil"
+                },
+                {
+                  "term_id": "a1-plus-u06-webcam",
+                  "english": "webcam",
+                  "spanish": "cámara web"
+                },
+                {
+                  "term_id": "a1-plus-u06-monitor",
+                  "english": "monitor",
+                  "spanish": "monitor"
+                }
+              ]
+            },
+            {
+              "category": "Using computers and mobile devices",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u06-click-on",
+                  "english": "click on",
+                  "spanish": "hacer clic en"
+                },
+                {
+                  "term_id": "a1-plus-u06-copy",
+                  "english": "copy",
+                  "spanish": "copiar"
+                },
+                {
+                  "term_id": "a1-plus-u06-charge",
+                  "english": "charge",
+                  "spanish": "cargar"
+                },
+                {
+                  "term_id": "a1-plus-u06-delete",
+                  "english": "delete",
+                  "spanish": "borrar"
+                }
+              ]
+            },
+            {
+              "category": "The Internet",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u06-website",
+                  "english": "website",
+                  "spanish": "sitio web"
+                },
+                {
+                  "term_id": "a1-plus-u06-visitor",
+                  "english": "visitor",
+                  "spanish": "visitante"
+                },
+                {
+                  "term_id": "a1-plus-u06-virus",
+                  "english": "virus",
+                  "spanish": "virus"
+                },
+                {
+                  "term_id": "a1-plus-u06-link",
+                  "english": "link",
+                  "spanish": "enlace"
+                }
+              ]
+            },
+            {
+              "category": "Everyday activities",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u04-start-school",
+                  "english": "start school",
+                  "spanish": "comenzar la escuela"
+                },
+                {
+                  "term_id": "a1-plus-u04-have-a-shower",
+                  "english": "have a shower",
+                  "spanish": "ducharse"
+                },
+                {
+                  "term_id": "a1-plus-u04-finish-school",
+                  "english": "finish school",
+                  "spanish": "terminar la escuela"
+                },
+                {
+                  "term_id": "a1-plus-u04-get-up",
+                  "english": "get up",
+                  "spanish": "levantarse"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-plus-u06-webcam",
+            "a1-plus-u06-speaker",
+            "a1-plus-u06-delete",
+            "a1-plus-u06-virus",
+            "a1-plus-u06-click-on",
+            "a1-plus-u04-finish-school",
+            "a1-plus-u06-copy",
+            "a1-plus-u06-monitor",
+            "a1-plus-u06-touchpad",
+            "a1-plus-u06-charge",
+            "a1-plus-u06-website",
+            "a1-plus-u06-visitor",
+            "a1-plus-u04-start-school",
+            "a1-plus-u04-have-a-shower",
+            "a1-plus-u04-get-up",
+            "a1-plus-u06-link"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-plus-b2-s08",
+          "block": 2,
+          "progression_units": [
+            4,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-a1plus-unit-03",
+            "gateway-a1plus-unit-05"
+          ],
+          "groups": [
+            {
+              "category": "Using computers and mobile devices",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u06-send-an-email",
+                  "english": "send an email",
+                  "spanish": "enviar un correo electrónico"
+                },
+                {
+                  "term_id": "a1-plus-u06-delete",
+                  "english": "delete",
+                  "spanish": "borrar"
+                },
+                {
+                  "term_id": "a1-plus-u06-log-on",
+                  "english": "log on",
+                  "spanish": "iniciar sesión"
+                },
+                {
+                  "term_id": "a1-plus-u06-click-on",
+                  "english": "click on",
+                  "spanish": "hacer clic en"
+                }
+              ]
+            },
+            {
+              "category": "The Internet",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u06-password",
+                  "english": "password",
+                  "spanish": "contraseña"
+                },
+                {
+                  "term_id": "a1-plus-u06-website",
+                  "english": "website",
+                  "spanish": "sitio web"
+                },
+                {
+                  "term_id": "a1-plus-u06-podcast",
+                  "english": "podcast",
+                  "spanish": "podcast"
+                },
+                {
+                  "term_id": "a1-plus-u06-link",
+                  "english": "link",
+                  "spanish": "enlace"
+                }
+              ]
+            },
+            {
+              "category": "Everyday activities",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u04-do-homework",
+                  "english": "do homework",
+                  "spanish": "hacer los deberes"
+                },
+                {
+                  "term_id": "a1-plus-u04-get-up",
+                  "english": "get up",
+                  "spanish": "levantarse"
+                },
+                {
+                  "term_id": "a1-plus-u04-go-to-bed",
+                  "english": "go to bed",
+                  "spanish": "irse a la cama"
+                },
+                {
+                  "term_id": "a1-plus-u04-brush-teeth",
+                  "english": "brush teeth",
+                  "spanish": "cepillarse los dientes"
+                }
+              ]
+            },
+            {
+              "category": "Free-time activities",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u04-clean-my-room",
+                  "english": "clean my room",
+                  "spanish": "limpiar la habitación"
+                },
+                {
+                  "term_id": "a1-plus-u04-make-videos",
+                  "english": "make videos",
+                  "spanish": "hacer vídeos"
+                },
+                {
+                  "term_id": "a1-plus-u04-meet-up-with-friends",
+                  "english": "meet up with friends",
+                  "spanish": "reunirse con amigos"
+                },
+                {
+                  "term_id": "a1-plus-u04-chat-with-friends",
+                  "english": "chat with friends",
+                  "spanish": "chatear con amigos"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-plus-u06-website",
+            "a1-plus-u06-password",
+            "a1-plus-u06-podcast",
+            "a1-plus-u04-meet-up-with-friends",
+            "a1-plus-u06-delete",
+            "a1-plus-u04-do-homework",
+            "a1-plus-u06-log-on",
+            "a1-plus-u06-click-on",
+            "a1-plus-u04-make-videos",
+            "a1-plus-u04-brush-teeth",
+            "a1-plus-u04-go-to-bed",
+            "a1-plus-u04-get-up",
+            "a1-plus-u04-chat-with-friends",
+            "a1-plus-u06-link",
+            "a1-plus-u06-send-an-email",
+            "a1-plus-u04-clean-my-room"
+          ],
+          "shuffle_on_each_play": true
+        }
+      ]
+    },
+    {
+      "block": 3,
+      "progression_units": [
+        7,
+        8,
+        9
+      ],
+      "unmapped_progression_units": [],
+      "sets": [
+        {
+          "set_id": "connections-a1-plus-b3-s01",
+          "block": 3,
+          "progression_units": [
+            7,
+            8
+          ],
+          "source_unit_ids": [
+            "gateway-a1plus-unit-06",
+            "gateway-a1plus-unit-07"
+          ],
+          "groups": [
+            {
+              "category": "Shops",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u07-bookshop",
+                  "english": "bookshop",
+                  "spanish": "librería"
+                },
+                {
+                  "term_id": "a1-plus-u07-chemist-s",
+                  "english": "chemist's",
+                  "spanish": "farmacia"
+                },
+                {
+                  "term_id": "a1-plus-u07-bakery",
+                  "english": "bakery",
+                  "spanish": "panadería"
+                },
+                {
+                  "term_id": "a1-plus-u07-butcher-s",
+                  "english": "butcher's",
+                  "spanish": "carnicería"
+                }
+              ]
+            },
+            {
+              "category": "Shopping",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u07-size",
+                  "english": "size",
+                  "spanish": "talla"
+                },
+                {
+                  "term_id": "a1-plus-u07-price",
+                  "english": "price",
+                  "spanish": "precio"
+                },
+                {
+                  "term_id": "a1-plus-u07-sale",
+                  "english": "sale",
+                  "spanish": "rebajas"
+                },
+                {
+                  "term_id": "a1-plus-u07-receipt",
+                  "english": "receipt",
+                  "spanish": "recibo"
+                }
+              ]
+            },
+            {
+              "category": "Clothes",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u07-sandals",
+                  "english": "sandals",
+                  "spanish": "sandalias"
+                },
+                {
+                  "term_id": "a1-plus-u07-skirt",
+                  "english": "skirt",
+                  "spanish": "falda"
+                },
+                {
+                  "term_id": "a1-plus-u07-top",
+                  "english": "top",
+                  "spanish": "prenda superior"
+                },
+                {
+                  "term_id": "a1-plus-u07-hoodie",
+                  "english": "hoodie",
+                  "spanish": "sudadera con capucha"
+                }
+              ]
+            },
+            {
+              "category": "Sports",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u08-swimming",
+                  "english": "swimming",
+                  "spanish": "natación"
+                },
+                {
+                  "term_id": "a1-plus-u08-cycling",
+                  "english": "cycling",
+                  "spanish": "ciclismo"
+                },
+                {
+                  "term_id": "a1-plus-u08-baseball",
+                  "english": "baseball",
+                  "spanish": "béisbol"
+                },
+                {
+                  "term_id": "a1-plus-u08-rugby",
+                  "english": "rugby",
+                  "spanish": "rugby"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-plus-u08-baseball",
+            "a1-plus-u07-butcher-s",
+            "a1-plus-u07-bakery",
+            "a1-plus-u08-rugby",
+            "a1-plus-u07-price",
+            "a1-plus-u08-swimming",
+            "a1-plus-u07-skirt",
+            "a1-plus-u07-top",
+            "a1-plus-u07-hoodie",
+            "a1-plus-u07-receipt",
+            "a1-plus-u07-bookshop",
+            "a1-plus-u07-chemist-s",
+            "a1-plus-u07-sandals",
+            "a1-plus-u07-sale",
+            "a1-plus-u07-size",
+            "a1-plus-u08-cycling"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-plus-b3-s02",
+          "block": 3,
+          "progression_units": [
+            7,
+            8
+          ],
+          "source_unit_ids": [
+            "gateway-a1plus-unit-06",
+            "gateway-a1plus-unit-07"
+          ],
+          "groups": [
+            {
+              "category": "Shopping",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u07-receipt",
+                  "english": "receipt",
+                  "spanish": "recibo"
+                },
+                {
+                  "term_id": "a1-plus-u07-cash",
+                  "english": "cash",
+                  "spanish": "efectivo"
+                },
+                {
+                  "term_id": "a1-plus-u07-size",
+                  "english": "size",
+                  "spanish": "talla"
+                },
+                {
+                  "term_id": "a1-plus-u07-purse-wallet",
+                  "english": "purse/wallet",
+                  "spanish": "monedero o cartera"
+                }
+              ]
+            },
+            {
+              "category": "Clothes",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u07-socks",
+                  "english": "socks",
+                  "spanish": "calcetines"
+                },
+                {
+                  "term_id": "a1-plus-u07-jumper",
+                  "english": "jumper",
+                  "spanish": "jersey"
+                },
+                {
+                  "term_id": "a1-plus-u07-dress",
+                  "english": "dress",
+                  "spanish": "vestido"
+                },
+                {
+                  "term_id": "a1-plus-u07-t-shirt",
+                  "english": "T-shirt",
+                  "spanish": "camiseta"
+                }
+              ]
+            },
+            {
+              "category": "Sports",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u08-cycling",
+                  "english": "cycling",
+                  "spanish": "ciclismo"
+                },
+                {
+                  "term_id": "a1-plus-u08-rugby",
+                  "english": "rugby",
+                  "spanish": "rugby"
+                },
+                {
+                  "term_id": "a1-plus-u08-skiing",
+                  "english": "skiing",
+                  "spanish": "esquí"
+                },
+                {
+                  "term_id": "a1-plus-u08-judo",
+                  "english": "judo",
+                  "spanish": "judo"
+                }
+              ]
+            },
+            {
+              "category": "Sports competitions",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u08-spectator",
+                  "english": "spectator",
+                  "spanish": "espectador"
+                },
+                {
+                  "term_id": "a1-plus-u08-league",
+                  "english": "league",
+                  "spanish": "liga"
+                },
+                {
+                  "term_id": "a1-plus-u08-medal",
+                  "english": "medal",
+                  "spanish": "medalla"
+                },
+                {
+                  "term_id": "a1-plus-u08-referee",
+                  "english": "referee",
+                  "spanish": "árbitro"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-plus-u07-socks",
+            "a1-plus-u07-dress",
+            "a1-plus-u07-purse-wallet",
+            "a1-plus-u07-jumper",
+            "a1-plus-u07-receipt",
+            "a1-plus-u07-cash",
+            "a1-plus-u07-size",
+            "a1-plus-u08-medal",
+            "a1-plus-u07-t-shirt",
+            "a1-plus-u08-referee",
+            "a1-plus-u08-spectator",
+            "a1-plus-u08-cycling",
+            "a1-plus-u08-skiing",
+            "a1-plus-u08-rugby",
+            "a1-plus-u08-league",
+            "a1-plus-u08-judo"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-plus-b3-s03",
+          "block": 3,
+          "progression_units": [
+            7,
+            8
+          ],
+          "source_unit_ids": [
+            "gateway-a1plus-unit-06",
+            "gateway-a1plus-unit-07"
+          ],
+          "groups": [
+            {
+              "category": "Clothes",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u07-shorts",
+                  "english": "shorts",
+                  "spanish": "pantalones cortos"
+                },
+                {
+                  "term_id": "a1-plus-u07-shirt",
+                  "english": "shirt",
+                  "spanish": "camisa"
+                },
+                {
+                  "term_id": "a1-plus-u07-dress",
+                  "english": "dress",
+                  "spanish": "vestido"
+                },
+                {
+                  "term_id": "a1-plus-u07-t-shirt",
+                  "english": "T-shirt",
+                  "spanish": "camiseta"
+                }
+              ]
+            },
+            {
+              "category": "Sports",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u08-golf",
+                  "english": "golf",
+                  "spanish": "golf"
+                },
+                {
+                  "term_id": "a1-plus-u08-volleyball",
+                  "english": "volleyball",
+                  "spanish": "voleibol"
+                },
+                {
+                  "term_id": "a1-plus-u08-judo",
+                  "english": "judo",
+                  "spanish": "judo"
+                },
+                {
+                  "term_id": "a1-plus-u08-basketball",
+                  "english": "basketball",
+                  "spanish": "baloncesto"
+                }
+              ]
+            },
+            {
+              "category": "Sports competitions",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u08-referee",
+                  "english": "referee",
+                  "spanish": "árbitro"
+                },
+                {
+                  "term_id": "a1-plus-u08-cup",
+                  "english": "cup",
+                  "spanish": "copa"
+                },
+                {
+                  "term_id": "a1-plus-u08-score",
+                  "english": "score",
+                  "spanish": "marcador"
+                },
+                {
+                  "term_id": "a1-plus-u08-match",
+                  "english": "match",
+                  "spanish": "partido"
+                }
+              ]
+            },
+            {
+              "category": "Sports people",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u08-skater",
+                  "english": "skater",
+                  "spanish": "patinador o patinadora"
+                },
+                {
+                  "term_id": "a1-plus-u08-sailor",
+                  "english": "sailor",
+                  "spanish": "marinero"
+                },
+                {
+                  "term_id": "a1-plus-u08-runner",
+                  "english": "runner",
+                  "spanish": "corredor"
+                },
+                {
+                  "term_id": "a1-plus-u08-gymnast",
+                  "english": "gymnast",
+                  "spanish": "gimnasta"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-plus-u08-golf",
+            "a1-plus-u08-runner",
+            "a1-plus-u08-judo",
+            "a1-plus-u08-cup",
+            "a1-plus-u07-t-shirt",
+            "a1-plus-u08-gymnast",
+            "a1-plus-u07-dress",
+            "a1-plus-u07-shorts",
+            "a1-plus-u08-skater",
+            "a1-plus-u08-referee",
+            "a1-plus-u08-score",
+            "a1-plus-u08-sailor",
+            "a1-plus-u08-match",
+            "a1-plus-u08-basketball",
+            "a1-plus-u08-volleyball",
+            "a1-plus-u07-shirt"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-plus-b3-s04",
+          "block": 3,
+          "progression_units": [
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-a1plus-unit-07",
+            "gateway-a1plus-unit-08"
+          ],
+          "groups": [
+            {
+              "category": "Sports",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u08-judo",
+                  "english": "judo",
+                  "spanish": "judo"
+                },
+                {
+                  "term_id": "a1-plus-u08-horse-riding",
+                  "english": "horse-riding",
+                  "spanish": "montar a caballo"
+                },
+                {
+                  "term_id": "a1-plus-u08-swimming",
+                  "english": "swimming",
+                  "spanish": "natación"
+                },
+                {
+                  "term_id": "a1-plus-u08-football",
+                  "english": "football",
+                  "spanish": "fútbol"
+                }
+              ]
+            },
+            {
+              "category": "Sports competitions",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u08-referee",
+                  "english": "referee",
+                  "spanish": "árbitro"
+                },
+                {
+                  "term_id": "a1-plus-u08-score",
+                  "english": "score",
+                  "spanish": "marcador"
+                },
+                {
+                  "term_id": "a1-plus-u08-champion",
+                  "english": "champion",
+                  "spanish": "campeón"
+                },
+                {
+                  "term_id": "a1-plus-u08-cup",
+                  "english": "cup",
+                  "spanish": "copa"
+                }
+              ]
+            },
+            {
+              "category": "Sports people",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u08-sailor",
+                  "english": "sailor",
+                  "spanish": "marinero"
+                },
+                {
+                  "term_id": "a1-plus-u08-skater",
+                  "english": "skater",
+                  "spanish": "patinador o patinadora"
+                },
+                {
+                  "term_id": "a1-plus-u08-athlete",
+                  "english": "athlete",
+                  "spanish": "atleta"
+                },
+                {
+                  "term_id": "a1-plus-u08-cyclist",
+                  "english": "cyclist",
+                  "spanish": "ciclista"
+                }
+              ]
+            },
+            {
+              "category": "Jobs",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u09-dentist",
+                  "english": "dentist",
+                  "spanish": "odontólogo"
+                },
+                {
+                  "term_id": "a1-plus-u09-mechanic",
+                  "english": "mechanic",
+                  "spanish": "mecánico"
+                },
+                {
+                  "term_id": "a1-plus-u09-businessman-woman",
+                  "english": "businessman/woman",
+                  "spanish": "empresario o empresaria"
+                },
+                {
+                  "term_id": "a1-plus-u09-vet",
+                  "english": "vet",
+                  "spanish": "veterinario"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-plus-u09-dentist",
+            "a1-plus-u08-swimming",
+            "a1-plus-u08-score",
+            "a1-plus-u08-football",
+            "a1-plus-u08-athlete",
+            "a1-plus-u08-cyclist",
+            "a1-plus-u08-champion",
+            "a1-plus-u09-vet",
+            "a1-plus-u08-judo",
+            "a1-plus-u08-referee",
+            "a1-plus-u08-skater",
+            "a1-plus-u09-mechanic",
+            "a1-plus-u08-cup",
+            "a1-plus-u09-businessman-woman",
+            "a1-plus-u08-horse-riding",
+            "a1-plus-u08-sailor"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-plus-b3-s05",
+          "block": 3,
+          "progression_units": [
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-a1plus-unit-07",
+            "gateway-a1plus-unit-08"
+          ],
+          "groups": [
+            {
+              "category": "Sports competitions",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u08-match",
+                  "english": "match",
+                  "spanish": "partido"
+                },
+                {
+                  "term_id": "a1-plus-u08-winner",
+                  "english": "winner",
+                  "spanish": "ganador"
+                },
+                {
+                  "term_id": "a1-plus-u08-champion",
+                  "english": "champion",
+                  "spanish": "campeón"
+                },
+                {
+                  "term_id": "a1-plus-u08-final",
+                  "english": "final",
+                  "spanish": "final"
+                }
+              ]
+            },
+            {
+              "category": "Sports people",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u08-skier",
+                  "english": "skier",
+                  "spanish": "esquiador"
+                },
+                {
+                  "term_id": "a1-plus-u08-gymnast",
+                  "english": "gymnast",
+                  "spanish": "gimnasta"
+                },
+                {
+                  "term_id": "a1-plus-u08-tennis-player",
+                  "english": "tennis player",
+                  "spanish": "tenista"
+                },
+                {
+                  "term_id": "a1-plus-u08-football-player",
+                  "english": "football player",
+                  "spanish": "futbolista"
+                }
+              ]
+            },
+            {
+              "category": "Jobs",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u09-teacher",
+                  "english": "teacher",
+                  "spanish": "profesor"
+                },
+                {
+                  "term_id": "a1-plus-u09-builder",
+                  "english": "builder",
+                  "spanish": "constructor"
+                },
+                {
+                  "term_id": "a1-plus-u09-mechanic",
+                  "english": "mechanic",
+                  "spanish": "mecánico"
+                },
+                {
+                  "term_id": "a1-plus-u09-dentist",
+                  "english": "dentist",
+                  "spanish": "odontólogo"
+                }
+              ]
+            },
+            {
+              "category": "Personal qualities",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u09-shy",
+                  "english": "shy",
+                  "spanish": "tímido/a"
+                },
+                {
+                  "term_id": "a1-plus-u09-intelligent",
+                  "english": "intelligent",
+                  "spanish": "inteligente"
+                },
+                {
+                  "term_id": "a1-plus-u09-hard-working",
+                  "english": "hard-working",
+                  "spanish": "trabajador/a"
+                },
+                {
+                  "term_id": "a1-plus-u09-responsible",
+                  "english": "responsible",
+                  "spanish": "responsable"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-plus-u09-responsible",
+            "a1-plus-u08-tennis-player",
+            "a1-plus-u09-builder",
+            "a1-plus-u08-skier",
+            "a1-plus-u08-match",
+            "a1-plus-u09-teacher",
+            "a1-plus-u08-football-player",
+            "a1-plus-u08-winner",
+            "a1-plus-u09-shy",
+            "a1-plus-u08-gymnast",
+            "a1-plus-u09-intelligent",
+            "a1-plus-u09-mechanic",
+            "a1-plus-u08-final",
+            "a1-plus-u08-champion",
+            "a1-plus-u09-hard-working",
+            "a1-plus-u09-dentist"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-plus-b3-s06",
+          "block": 3,
+          "progression_units": [
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-a1plus-unit-07",
+            "gateway-a1plus-unit-08"
+          ],
+          "groups": [
+            {
+              "category": "Sports people",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u08-gymnast",
+                  "english": "gymnast",
+                  "spanish": "gimnasta"
+                },
+                {
+                  "term_id": "a1-plus-u08-football-player",
+                  "english": "football player",
+                  "spanish": "futbolista"
+                },
+                {
+                  "term_id": "a1-plus-u08-ice-hockey-player",
+                  "english": "ice hockey player",
+                  "spanish": "jugador de hockey sobre hielo"
+                },
+                {
+                  "term_id": "a1-plus-u08-motorbike-rider",
+                  "english": "motorbike rider",
+                  "spanish": "motociclista"
+                }
+              ]
+            },
+            {
+              "category": "Jobs",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u09-mechanic",
+                  "english": "mechanic",
+                  "spanish": "mecánico"
+                },
+                {
+                  "term_id": "a1-plus-u09-designer",
+                  "english": "designer",
+                  "spanish": "diseñador"
+                },
+                {
+                  "term_id": "a1-plus-u09-businessman-woman",
+                  "english": "businessman/woman",
+                  "spanish": "empresario o empresaria"
+                },
+                {
+                  "term_id": "a1-plus-u09-hairdresser",
+                  "english": "hairdresser",
+                  "spanish": "peluquero"
+                }
+              ]
+            },
+            {
+              "category": "Personal qualities",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u09-responsible",
+                  "english": "responsible",
+                  "spanish": "responsable"
+                },
+                {
+                  "term_id": "a1-plus-u09-creative",
+                  "english": "creative",
+                  "spanish": "creativo/a"
+                },
+                {
+                  "term_id": "a1-plus-u09-friendly",
+                  "english": "friendly",
+                  "spanish": "amable"
+                },
+                {
+                  "term_id": "a1-plus-u09-cheerful",
+                  "english": "cheerful",
+                  "spanish": "alegre"
+                }
+              ]
+            },
+            {
+              "category": "Adjectives to describe jobs",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u09-outdoor",
+                  "english": "outdoor",
+                  "spanish": "al aire libre"
+                },
+                {
+                  "term_id": "a1-plus-u09-well-paid",
+                  "english": "well-paid",
+                  "spanish": "bien pagado/a"
+                },
+                {
+                  "term_id": "a1-plus-u09-stimulating",
+                  "english": "stimulating",
+                  "spanish": "estimulante"
+                },
+                {
+                  "term_id": "a1-plus-u09-indoor",
+                  "english": "indoor",
+                  "spanish": "interior"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-plus-u09-businessman-woman",
+            "a1-plus-u09-creative",
+            "a1-plus-u09-responsible",
+            "a1-plus-u09-stimulating",
+            "a1-plus-u09-hairdresser",
+            "a1-plus-u08-football-player",
+            "a1-plus-u09-designer",
+            "a1-plus-u08-gymnast",
+            "a1-plus-u09-mechanic",
+            "a1-plus-u09-friendly",
+            "a1-plus-u08-ice-hockey-player",
+            "a1-plus-u08-motorbike-rider",
+            "a1-plus-u09-cheerful",
+            "a1-plus-u09-outdoor",
+            "a1-plus-u09-well-paid",
+            "a1-plus-u09-indoor"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-plus-b3-s07",
+          "block": 3,
+          "progression_units": [
+            7,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-a1plus-unit-06",
+            "gateway-a1plus-unit-08"
+          ],
+          "groups": [
+            {
+              "category": "Jobs",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u09-engineer",
+                  "english": "engineer",
+                  "spanish": "ingeniero"
+                },
+                {
+                  "term_id": "a1-plus-u09-waiter-waitress",
+                  "english": "waiter/waitress",
+                  "spanish": "camarero o camarera"
+                },
+                {
+                  "term_id": "a1-plus-u09-hairdresser",
+                  "english": "hairdresser",
+                  "spanish": "peluquero"
+                },
+                {
+                  "term_id": "a1-plus-u09-designer",
+                  "english": "designer",
+                  "spanish": "diseñador"
+                }
+              ]
+            },
+            {
+              "category": "Personal qualities",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u09-lazy",
+                  "english": "lazy",
+                  "spanish": "perezoso/a"
+                },
+                {
+                  "term_id": "a1-plus-u09-friendly",
+                  "english": "friendly",
+                  "spanish": "amable"
+                },
+                {
+                  "term_id": "a1-plus-u09-intelligent",
+                  "english": "intelligent",
+                  "spanish": "inteligente"
+                },
+                {
+                  "term_id": "a1-plus-u09-kind",
+                  "english": "kind",
+                  "spanish": "amable"
+                }
+              ]
+            },
+            {
+              "category": "Adjectives to describe jobs",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u09-unskilled",
+                  "english": "unskilled",
+                  "spanish": "no calificado/a"
+                },
+                {
+                  "term_id": "a1-plus-u09-well-paid",
+                  "english": "well-paid",
+                  "spanish": "bien pagado/a"
+                },
+                {
+                  "term_id": "a1-plus-u09-indoor",
+                  "english": "indoor",
+                  "spanish": "interior"
+                },
+                {
+                  "term_id": "a1-plus-u09-part-time",
+                  "english": "part-time",
+                  "spanish": "a tiempo parcial"
+                }
+              ]
+            },
+            {
+              "category": "Shops",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u07-chemist-s",
+                  "english": "chemist's",
+                  "spanish": "farmacia"
+                },
+                {
+                  "term_id": "a1-plus-u07-shoe-shop",
+                  "english": "shoe shop",
+                  "spanish": "zapatería"
+                },
+                {
+                  "term_id": "a1-plus-u07-newsagent-s",
+                  "english": "newsagent's",
+                  "spanish": "quiosco de prensa"
+                },
+                {
+                  "term_id": "a1-plus-u07-bank",
+                  "english": "bank",
+                  "spanish": "banco"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-plus-u09-well-paid",
+            "a1-plus-u07-bank",
+            "a1-plus-u09-designer",
+            "a1-plus-u09-friendly",
+            "a1-plus-u09-part-time",
+            "a1-plus-u09-indoor",
+            "a1-plus-u09-hairdresser",
+            "a1-plus-u07-newsagent-s",
+            "a1-plus-u09-lazy",
+            "a1-plus-u07-chemist-s",
+            "a1-plus-u09-intelligent",
+            "a1-plus-u09-unskilled",
+            "a1-plus-u09-kind",
+            "a1-plus-u07-shoe-shop",
+            "a1-plus-u09-waiter-waitress",
+            "a1-plus-u09-engineer"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-plus-b3-s08",
+          "block": 3,
+          "progression_units": [
+            7,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-a1plus-unit-06",
+            "gateway-a1plus-unit-08"
+          ],
+          "groups": [
+            {
+              "category": "Personal qualities",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u09-lazy",
+                  "english": "lazy",
+                  "spanish": "perezoso/a"
+                },
+                {
+                  "term_id": "a1-plus-u09-cheerful",
+                  "english": "cheerful",
+                  "spanish": "alegre"
+                },
+                {
+                  "term_id": "a1-plus-u09-hard-working",
+                  "english": "hard-working",
+                  "spanish": "trabajador/a"
+                },
+                {
+                  "term_id": "a1-plus-u09-friendly",
+                  "english": "friendly",
+                  "spanish": "amable"
+                }
+              ]
+            },
+            {
+              "category": "Adjectives to describe jobs",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u09-skilled",
+                  "english": "skilled",
+                  "spanish": "calificado/a"
+                },
+                {
+                  "term_id": "a1-plus-u09-stimulating",
+                  "english": "stimulating",
+                  "spanish": "estimulante"
+                },
+                {
+                  "term_id": "a1-plus-u09-badly-paid",
+                  "english": "badly-paid",
+                  "spanish": "mal pagado/a"
+                },
+                {
+                  "term_id": "a1-plus-u09-outdoor",
+                  "english": "outdoor",
+                  "spanish": "al aire libre"
+                }
+              ]
+            },
+            {
+              "category": "Shops",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u07-post-office",
+                  "english": "post office",
+                  "spanish": "oficina de correos"
+                },
+                {
+                  "term_id": "a1-plus-u07-sports-shop",
+                  "english": "sports shop",
+                  "spanish": "tienda de deportes"
+                },
+                {
+                  "term_id": "a1-plus-u07-shoe-shop",
+                  "english": "shoe shop",
+                  "spanish": "zapatería"
+                },
+                {
+                  "term_id": "a1-plus-u07-bank",
+                  "english": "bank",
+                  "spanish": "banco"
+                }
+              ]
+            },
+            {
+              "category": "Shopping",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u07-credit-card",
+                  "english": "credit card",
+                  "spanish": "tarjeta de crédito"
+                },
+                {
+                  "term_id": "a1-plus-u07-price",
+                  "english": "price",
+                  "spanish": "precio"
+                },
+                {
+                  "term_id": "a1-plus-u07-receipt",
+                  "english": "receipt",
+                  "spanish": "recibo"
+                },
+                {
+                  "term_id": "a1-plus-u07-purse-wallet",
+                  "english": "purse/wallet",
+                  "spanish": "monedero o cartera"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-plus-u09-lazy",
+            "a1-plus-u07-sports-shop",
+            "a1-plus-u07-price",
+            "a1-plus-u09-hard-working",
+            "a1-plus-u07-purse-wallet",
+            "a1-plus-u09-skilled",
+            "a1-plus-u07-shoe-shop",
+            "a1-plus-u09-cheerful",
+            "a1-plus-u07-credit-card",
+            "a1-plus-u07-receipt",
+            "a1-plus-u07-bank",
+            "a1-plus-u09-friendly",
+            "a1-plus-u09-badly-paid",
+            "a1-plus-u07-post-office",
+            "a1-plus-u09-stimulating",
+            "a1-plus-u09-outdoor"
+          ],
+          "shuffle_on_each_play": true
+        }
+      ]
+    },
+    {
+      "block": 4,
+      "progression_units": [
+        10,
+        11
+      ],
+      "unmapped_progression_units": [
+        12
+      ],
+      "sets": [
+        {
+          "set_id": "connections-a1-plus-b4-s01",
+          "block": 4,
+          "progression_units": [
+            10,
+            11
+          ],
+          "source_unit_ids": [
+            "gateway-a1plus-unit-09",
+            "gateway-a1plus-unit-10"
+          ],
+          "groups": [
+            {
+              "category": "Animals and insects",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u10-beetle",
+                  "english": "beetle",
+                  "spanish": "escarabajo"
+                },
+                {
+                  "term_id": "a1-plus-u10-rhinoceros-rhino",
+                  "english": "rhinoceros/rhino",
+                  "spanish": "rinoceronte"
+                },
+                {
+                  "term_id": "a1-plus-u10-kangaroo",
+                  "english": "kangaroo",
+                  "spanish": "canguro"
+                },
+                {
+                  "term_id": "a1-plus-u10-monkey",
+                  "english": "monkey",
+                  "spanish": "mono"
+                }
+              ]
+            },
+            {
+              "category": "Parts of the body",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u10-fur",
+                  "english": "fur",
+                  "spanish": "pelaje"
+                },
+                {
+                  "term_id": "a1-plus-u10-head",
+                  "english": "head",
+                  "spanish": "cabeza"
+                },
+                {
+                  "term_id": "a1-plus-u10-neck",
+                  "english": "neck",
+                  "spanish": "cuello"
+                },
+                {
+                  "term_id": "a1-plus-u10-hand",
+                  "english": "hand",
+                  "spanish": "mano"
+                }
+              ]
+            },
+            {
+              "category": "Geographical features",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u10-cliff",
+                  "english": "cliff",
+                  "spanish": "acantilado"
+                },
+                {
+                  "term_id": "a1-plus-u10-beach",
+                  "english": "beach",
+                  "spanish": "playa"
+                },
+                {
+                  "term_id": "a1-plus-u10-mountain",
+                  "english": "mountain",
+                  "spanish": "montaña"
+                },
+                {
+                  "term_id": "a1-plus-u10-valley",
+                  "english": "valley",
+                  "spanish": "valle"
+                }
+              ]
+            },
+            {
+              "category": "The weather",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u11-it-s-snowing",
+                  "english": "it's snowing",
+                  "spanish": "está nevando"
+                },
+                {
+                  "term_id": "a1-plus-u11-it-s-raining",
+                  "english": "it's raining",
+                  "spanish": "está lloviendo"
+                },
+                {
+                  "term_id": "a1-plus-u11-it-s-warm",
+                  "english": "it's warm",
+                  "spanish": "está templado"
+                },
+                {
+                  "term_id": "a1-plus-u11-it-s-stormy",
+                  "english": "it's stormy",
+                  "spanish": "hay tormenta"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-plus-u10-rhinoceros-rhino",
+            "a1-plus-u10-fur",
+            "a1-plus-u10-cliff",
+            "a1-plus-u11-it-s-snowing",
+            "a1-plus-u11-it-s-warm",
+            "a1-plus-u11-it-s-stormy",
+            "a1-plus-u10-monkey",
+            "a1-plus-u10-beetle",
+            "a1-plus-u10-neck",
+            "a1-plus-u10-mountain",
+            "a1-plus-u11-it-s-raining",
+            "a1-plus-u10-valley",
+            "a1-plus-u10-kangaroo",
+            "a1-plus-u10-beach",
+            "a1-plus-u10-hand",
+            "a1-plus-u10-head"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-plus-b4-s02",
+          "block": 4,
+          "progression_units": [
+            10,
+            11
+          ],
+          "source_unit_ids": [
+            "gateway-a1plus-unit-09",
+            "gateway-a1plus-unit-10"
+          ],
+          "groups": [
+            {
+              "category": "Parts of the body",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u10-wing",
+                  "english": "wing",
+                  "spanish": "ala"
+                },
+                {
+                  "term_id": "a1-plus-u10-fur",
+                  "english": "fur",
+                  "spanish": "pelaje"
+                },
+                {
+                  "term_id": "a1-plus-u10-head",
+                  "english": "head",
+                  "spanish": "cabeza"
+                },
+                {
+                  "term_id": "a1-plus-u10-chin",
+                  "english": "chin",
+                  "spanish": "barbilla"
+                }
+              ]
+            },
+            {
+              "category": "Geographical features",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u10-island",
+                  "english": "island",
+                  "spanish": "isla"
+                },
+                {
+                  "term_id": "a1-plus-u10-waterfall",
+                  "english": "waterfall",
+                  "spanish": "cascada"
+                },
+                {
+                  "term_id": "a1-plus-u10-desert",
+                  "english": "desert",
+                  "spanish": "desierto"
+                },
+                {
+                  "term_id": "a1-plus-u10-valley",
+                  "english": "valley",
+                  "spanish": "valle"
+                }
+              ]
+            },
+            {
+              "category": "The weather",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u11-it-s-cloudy",
+                  "english": "it's cloudy",
+                  "spanish": "está nublado"
+                },
+                {
+                  "term_id": "a1-plus-u11-it-s-cold",
+                  "english": "it's cold",
+                  "spanish": "hace frío"
+                },
+                {
+                  "term_id": "a1-plus-u11-it-s-hot",
+                  "english": "it's hot",
+                  "spanish": "hace calor"
+                },
+                {
+                  "term_id": "a1-plus-u11-it-s-sunny",
+                  "english": "it's sunny",
+                  "spanish": "hace sol"
+                }
+              ]
+            },
+            {
+              "category": "Things to take on holiday",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u11-umbrella",
+                  "english": "umbrella",
+                  "spanish": "paraguas"
+                },
+                {
+                  "term_id": "a1-plus-u11-sunglasses",
+                  "english": "sunglasses",
+                  "spanish": "gafas de sol"
+                },
+                {
+                  "term_id": "a1-plus-u11-suitcase",
+                  "english": "suitcase",
+                  "spanish": "maleta"
+                },
+                {
+                  "term_id": "a1-plus-u11-guidebook",
+                  "english": "guidebook",
+                  "spanish": "guía"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-plus-u11-it-s-sunny",
+            "a1-plus-u11-it-s-cloudy",
+            "a1-plus-u10-head",
+            "a1-plus-u11-sunglasses",
+            "a1-plus-u10-chin",
+            "a1-plus-u11-it-s-hot",
+            "a1-plus-u10-waterfall",
+            "a1-plus-u10-fur",
+            "a1-plus-u11-umbrella",
+            "a1-plus-u11-it-s-cold",
+            "a1-plus-u10-valley",
+            "a1-plus-u10-desert",
+            "a1-plus-u10-island",
+            "a1-plus-u11-guidebook",
+            "a1-plus-u10-wing",
+            "a1-plus-u11-suitcase"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-plus-b4-s03",
+          "block": 4,
+          "progression_units": [
+            10,
+            11
+          ],
+          "source_unit_ids": [
+            "gateway-a1plus-unit-09",
+            "gateway-a1plus-unit-10"
+          ],
+          "groups": [
+            {
+              "category": "Geographical features",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u10-ocean",
+                  "english": "ocean",
+                  "spanish": "océano"
+                },
+                {
+                  "term_id": "a1-plus-u10-mountain",
+                  "english": "mountain",
+                  "spanish": "montaña"
+                },
+                {
+                  "term_id": "a1-plus-u10-cave",
+                  "english": "cave",
+                  "spanish": "cueva"
+                },
+                {
+                  "term_id": "a1-plus-u10-valley",
+                  "english": "valley",
+                  "spanish": "valle"
+                }
+              ]
+            },
+            {
+              "category": "The weather",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u11-it-s-cloudy",
+                  "english": "it's cloudy",
+                  "spanish": "está nublado"
+                },
+                {
+                  "term_id": "a1-plus-u11-it-s-cold",
+                  "english": "it's cold",
+                  "spanish": "hace frío"
+                },
+                {
+                  "term_id": "a1-plus-u11-it-s-warm",
+                  "english": "it's warm",
+                  "spanish": "está templado"
+                },
+                {
+                  "term_id": "a1-plus-u11-it-s-boiling",
+                  "english": "it's boiling",
+                  "spanish": "hace muchísimo calor"
+                }
+              ]
+            },
+            {
+              "category": "Things to take on holiday",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u11-gloves",
+                  "english": "gloves",
+                  "spanish": "guantes"
+                },
+                {
+                  "term_id": "a1-plus-u11-passport",
+                  "english": "passport",
+                  "spanish": "pasaporte"
+                },
+                {
+                  "term_id": "a1-plus-u11-hat",
+                  "english": "hat",
+                  "spanish": "sombrero"
+                },
+                {
+                  "term_id": "a1-plus-u11-sunscreen",
+                  "english": "sunscreen",
+                  "spanish": "protector solar"
+                }
+              ]
+            },
+            {
+              "category": "Types of transport",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u11-plane",
+                  "english": "plane",
+                  "spanish": "avión"
+                },
+                {
+                  "term_id": "a1-plus-u11-train",
+                  "english": "train",
+                  "spanish": "tren"
+                },
+                {
+                  "term_id": "a1-plus-u11-tram",
+                  "english": "tram",
+                  "spanish": "tranvía"
+                },
+                {
+                  "term_id": "a1-plus-u11-lorry-truck",
+                  "english": "lorry/truck",
+                  "spanish": "camión"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-plus-u11-hat",
+            "a1-plus-u11-tram",
+            "a1-plus-u11-it-s-warm",
+            "a1-plus-u11-passport",
+            "a1-plus-u11-it-s-cold",
+            "a1-plus-u11-it-s-boiling",
+            "a1-plus-u10-ocean",
+            "a1-plus-u11-sunscreen",
+            "a1-plus-u11-plane",
+            "a1-plus-u10-mountain",
+            "a1-plus-u10-cave",
+            "a1-plus-u11-gloves",
+            "a1-plus-u11-train",
+            "a1-plus-u10-valley",
+            "a1-plus-u11-lorry-truck",
+            "a1-plus-u11-it-s-cloudy"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-plus-b4-s04",
+          "block": 4,
+          "progression_units": [
+            10,
+            11
+          ],
+          "source_unit_ids": [
+            "gateway-a1plus-unit-09",
+            "gateway-a1plus-unit-10"
+          ],
+          "groups": [
+            {
+              "category": "The weather",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u11-it-s-cold",
+                  "english": "it's cold",
+                  "spanish": "hace frío"
+                },
+                {
+                  "term_id": "a1-plus-u11-it-s-boiling",
+                  "english": "it's boiling",
+                  "spanish": "hace muchísimo calor"
+                },
+                {
+                  "term_id": "a1-plus-u11-it-s-snowing",
+                  "english": "it's snowing",
+                  "spanish": "está nevando"
+                },
+                {
+                  "term_id": "a1-plus-u11-it-s-windy",
+                  "english": "it's windy",
+                  "spanish": "hace viento"
+                }
+              ]
+            },
+            {
+              "category": "Things to take on holiday",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u11-earphones",
+                  "english": "earphones",
+                  "spanish": "auriculares"
+                },
+                {
+                  "term_id": "a1-plus-u11-hat",
+                  "english": "hat",
+                  "spanish": "sombrero"
+                },
+                {
+                  "term_id": "a1-plus-u11-towel",
+                  "english": "towel",
+                  "spanish": "toalla"
+                },
+                {
+                  "term_id": "a1-plus-u11-gloves",
+                  "english": "gloves",
+                  "spanish": "guantes"
+                }
+              ]
+            },
+            {
+              "category": "Types of transport",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u11-underground",
+                  "english": "underground",
+                  "spanish": "metro"
+                },
+                {
+                  "term_id": "a1-plus-u11-train",
+                  "english": "train",
+                  "spanish": "tren"
+                },
+                {
+                  "term_id": "a1-plus-u11-boat",
+                  "english": "boat",
+                  "spanish": "barco"
+                },
+                {
+                  "term_id": "a1-plus-u11-bus",
+                  "english": "bus",
+                  "spanish": "autobús"
+                }
+              ]
+            },
+            {
+              "category": "Animals and insects",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u10-penguin",
+                  "english": "penguin",
+                  "spanish": "pingüino"
+                },
+                {
+                  "term_id": "a1-plus-u10-bee",
+                  "english": "bee",
+                  "spanish": "abeja"
+                },
+                {
+                  "term_id": "a1-plus-u10-whale",
+                  "english": "whale",
+                  "spanish": "ballena"
+                },
+                {
+                  "term_id": "a1-plus-u10-rhinoceros-rhino",
+                  "english": "rhinoceros/rhino",
+                  "spanish": "rinoceronte"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-plus-u11-towel",
+            "a1-plus-u11-underground",
+            "a1-plus-u11-it-s-windy",
+            "a1-plus-u10-whale",
+            "a1-plus-u11-bus",
+            "a1-plus-u11-earphones",
+            "a1-plus-u10-bee",
+            "a1-plus-u11-hat",
+            "a1-plus-u10-rhinoceros-rhino",
+            "a1-plus-u11-train",
+            "a1-plus-u11-gloves",
+            "a1-plus-u11-it-s-cold",
+            "a1-plus-u10-penguin",
+            "a1-plus-u11-boat",
+            "a1-plus-u11-it-s-snowing",
+            "a1-plus-u11-it-s-boiling"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-plus-b4-s05",
+          "block": 4,
+          "progression_units": [
+            10,
+            11
+          ],
+          "source_unit_ids": [
+            "gateway-a1plus-unit-09",
+            "gateway-a1plus-unit-10"
+          ],
+          "groups": [
+            {
+              "category": "Things to take on holiday",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u11-swimsuit-swimming-trunks",
+                  "english": "swimsuit/swimming trunks",
+                  "spanish": "traje de baño"
+                },
+                {
+                  "term_id": "a1-plus-u11-hat",
+                  "english": "hat",
+                  "spanish": "sombrero"
+                },
+                {
+                  "term_id": "a1-plus-u11-backpack",
+                  "english": "backpack",
+                  "spanish": "mochila"
+                },
+                {
+                  "term_id": "a1-plus-u11-umbrella",
+                  "english": "umbrella",
+                  "spanish": "paraguas"
+                }
+              ]
+            },
+            {
+              "category": "Types of transport",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u11-plane",
+                  "english": "plane",
+                  "spanish": "avión"
+                },
+                {
+                  "term_id": "a1-plus-u11-motorbike",
+                  "english": "motorbike",
+                  "spanish": "moto"
+                },
+                {
+                  "term_id": "a1-plus-u11-lorry-truck",
+                  "english": "lorry/truck",
+                  "spanish": "camión"
+                },
+                {
+                  "term_id": "a1-plus-u11-hot-air-balloon",
+                  "english": "hot-air balloon",
+                  "spanish": "globo aerostático"
+                }
+              ]
+            },
+            {
+              "category": "Animals and insects",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u10-lizard",
+                  "english": "lizard",
+                  "spanish": "lagarto"
+                },
+                {
+                  "term_id": "a1-plus-u10-turtle",
+                  "english": "turtle",
+                  "spanish": "tortuga"
+                },
+                {
+                  "term_id": "a1-plus-u10-shark",
+                  "english": "shark",
+                  "spanish": "tiburón"
+                },
+                {
+                  "term_id": "a1-plus-u10-bee",
+                  "english": "bee",
+                  "spanish": "abeja"
+                }
+              ]
+            },
+            {
+              "category": "Parts of the body",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u10-head",
+                  "english": "head",
+                  "spanish": "cabeza"
+                },
+                {
+                  "term_id": "a1-plus-u10-chin",
+                  "english": "chin",
+                  "spanish": "barbilla"
+                },
+                {
+                  "term_id": "a1-plus-u10-hand",
+                  "english": "hand",
+                  "spanish": "mano"
+                },
+                {
+                  "term_id": "a1-plus-u10-stomach",
+                  "english": "stomach",
+                  "spanish": "estómago"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-plus-u10-turtle",
+            "a1-plus-u10-bee",
+            "a1-plus-u10-chin",
+            "a1-plus-u11-umbrella",
+            "a1-plus-u10-hand",
+            "a1-plus-u10-lizard",
+            "a1-plus-u11-plane",
+            "a1-plus-u10-stomach",
+            "a1-plus-u11-hat",
+            "a1-plus-u11-hot-air-balloon",
+            "a1-plus-u11-backpack",
+            "a1-plus-u11-motorbike",
+            "a1-plus-u10-shark",
+            "a1-plus-u11-swimsuit-swimming-trunks",
+            "a1-plus-u11-lorry-truck",
+            "a1-plus-u10-head"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-plus-b4-s06",
+          "block": 4,
+          "progression_units": [
+            10,
+            11
+          ],
+          "source_unit_ids": [
+            "gateway-a1plus-unit-09",
+            "gateway-a1plus-unit-10"
+          ],
+          "groups": [
+            {
+              "category": "Types of transport",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u11-underground",
+                  "english": "underground",
+                  "spanish": "metro"
+                },
+                {
+                  "term_id": "a1-plus-u11-motorbike",
+                  "english": "motorbike",
+                  "spanish": "moto"
+                },
+                {
+                  "term_id": "a1-plus-u11-plane",
+                  "english": "plane",
+                  "spanish": "avión"
+                },
+                {
+                  "term_id": "a1-plus-u11-bus",
+                  "english": "bus",
+                  "spanish": "autobús"
+                }
+              ]
+            },
+            {
+              "category": "Animals and insects",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u10-antelope",
+                  "english": "antelope",
+                  "spanish": "antílope"
+                },
+                {
+                  "term_id": "a1-plus-u10-rhinoceros-rhino",
+                  "english": "rhinoceros/rhino",
+                  "spanish": "rinoceronte"
+                },
+                {
+                  "term_id": "a1-plus-u10-lizard",
+                  "english": "lizard",
+                  "spanish": "lagarto"
+                },
+                {
+                  "term_id": "a1-plus-u10-cheetah",
+                  "english": "cheetah",
+                  "spanish": "guepardo"
+                }
+              ]
+            },
+            {
+              "category": "Parts of the body",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u10-arm",
+                  "english": "arm",
+                  "spanish": "brazo"
+                },
+                {
+                  "term_id": "a1-plus-u10-chest",
+                  "english": "chest",
+                  "spanish": "pecho"
+                },
+                {
+                  "term_id": "a1-plus-u10-hoof",
+                  "english": "hoof",
+                  "spanish": "pezuña"
+                },
+                {
+                  "term_id": "a1-plus-u10-stomach",
+                  "english": "stomach",
+                  "spanish": "estómago"
+                }
+              ]
+            },
+            {
+              "category": "Geographical features",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u10-mountain",
+                  "english": "mountain",
+                  "spanish": "montaña"
+                },
+                {
+                  "term_id": "a1-plus-u10-river",
+                  "english": "river",
+                  "spanish": "río"
+                },
+                {
+                  "term_id": "a1-plus-u10-desert",
+                  "english": "desert",
+                  "spanish": "desierto"
+                },
+                {
+                  "term_id": "a1-plus-u10-beach",
+                  "english": "beach",
+                  "spanish": "playa"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-plus-u11-underground",
+            "a1-plus-u11-bus",
+            "a1-plus-u10-beach",
+            "a1-plus-u10-antelope",
+            "a1-plus-u10-rhinoceros-rhino",
+            "a1-plus-u10-arm",
+            "a1-plus-u10-river",
+            "a1-plus-u11-motorbike",
+            "a1-plus-u10-stomach",
+            "a1-plus-u10-lizard",
+            "a1-plus-u10-hoof",
+            "a1-plus-u10-chest",
+            "a1-plus-u10-cheetah",
+            "a1-plus-u10-mountain",
+            "a1-plus-u11-plane",
+            "a1-plus-u10-desert"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-plus-b4-s07",
+          "block": 4,
+          "progression_units": [
+            10,
+            11
+          ],
+          "source_unit_ids": [
+            "gateway-a1plus-unit-09",
+            "gateway-a1plus-unit-10"
+          ],
+          "groups": [
+            {
+              "category": "Animals and insects",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u10-frog",
+                  "english": "frog",
+                  "spanish": "rana"
+                },
+                {
+                  "term_id": "a1-plus-u10-penguin",
+                  "english": "penguin",
+                  "spanish": "pingüino"
+                },
+                {
+                  "term_id": "a1-plus-u10-cheetah",
+                  "english": "cheetah",
+                  "spanish": "guepardo"
+                },
+                {
+                  "term_id": "a1-plus-u10-lizard",
+                  "english": "lizard",
+                  "spanish": "lagarto"
+                }
+              ]
+            },
+            {
+              "category": "Parts of the body",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u10-hoof",
+                  "english": "hoof",
+                  "spanish": "pezuña"
+                },
+                {
+                  "term_id": "a1-plus-u10-fur",
+                  "english": "fur",
+                  "spanish": "pelaje"
+                },
+                {
+                  "term_id": "a1-plus-u10-wing",
+                  "english": "wing",
+                  "spanish": "ala"
+                },
+                {
+                  "term_id": "a1-plus-u10-chest",
+                  "english": "chest",
+                  "spanish": "pecho"
+                }
+              ]
+            },
+            {
+              "category": "Geographical features",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u10-mountain",
+                  "english": "mountain",
+                  "spanish": "montaña"
+                },
+                {
+                  "term_id": "a1-plus-u10-forest",
+                  "english": "forest",
+                  "spanish": "bosque"
+                },
+                {
+                  "term_id": "a1-plus-u10-desert",
+                  "english": "desert",
+                  "spanish": "desierto"
+                },
+                {
+                  "term_id": "a1-plus-u10-valley",
+                  "english": "valley",
+                  "spanish": "valle"
+                }
+              ]
+            },
+            {
+              "category": "The weather",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u11-it-s-snowing",
+                  "english": "it's snowing",
+                  "spanish": "está nevando"
+                },
+                {
+                  "term_id": "a1-plus-u11-it-s-cold",
+                  "english": "it's cold",
+                  "spanish": "hace frío"
+                },
+                {
+                  "term_id": "a1-plus-u11-it-s-raining",
+                  "english": "it's raining",
+                  "spanish": "está lloviendo"
+                },
+                {
+                  "term_id": "a1-plus-u11-it-s-boiling",
+                  "english": "it's boiling",
+                  "spanish": "hace muchísimo calor"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-plus-u10-cheetah",
+            "a1-plus-u10-forest",
+            "a1-plus-u10-chest",
+            "a1-plus-u10-desert",
+            "a1-plus-u10-hoof",
+            "a1-plus-u11-it-s-cold",
+            "a1-plus-u10-fur",
+            "a1-plus-u10-wing",
+            "a1-plus-u10-mountain",
+            "a1-plus-u10-lizard",
+            "a1-plus-u10-valley",
+            "a1-plus-u10-frog",
+            "a1-plus-u10-penguin",
+            "a1-plus-u11-it-s-raining",
+            "a1-plus-u11-it-s-boiling",
+            "a1-plus-u11-it-s-snowing"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a1-plus-b4-s08",
+          "block": 4,
+          "progression_units": [
+            10,
+            11
+          ],
+          "source_unit_ids": [
+            "gateway-a1plus-unit-09",
+            "gateway-a1plus-unit-10"
+          ],
+          "groups": [
+            {
+              "category": "Parts of the body",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u10-tail",
+                  "english": "tail",
+                  "spanish": "cola"
+                },
+                {
+                  "term_id": "a1-plus-u10-foot-feet",
+                  "english": "foot/feet",
+                  "spanish": "pie o pies"
+                },
+                {
+                  "term_id": "a1-plus-u10-back",
+                  "english": "back",
+                  "spanish": "espalda"
+                },
+                {
+                  "term_id": "a1-plus-u10-leg",
+                  "english": "leg",
+                  "spanish": "pierna"
+                }
+              ]
+            },
+            {
+              "category": "Geographical features",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u10-lake",
+                  "english": "lake",
+                  "spanish": "lago"
+                },
+                {
+                  "term_id": "a1-plus-u10-waterfall",
+                  "english": "waterfall",
+                  "spanish": "cascada"
+                },
+                {
+                  "term_id": "a1-plus-u10-island",
+                  "english": "island",
+                  "spanish": "isla"
+                },
+                {
+                  "term_id": "a1-plus-u10-valley",
+                  "english": "valley",
+                  "spanish": "valle"
+                }
+              ]
+            },
+            {
+              "category": "The weather",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u11-it-s-cold",
+                  "english": "it's cold",
+                  "spanish": "hace frío"
+                },
+                {
+                  "term_id": "a1-plus-u11-it-s-windy",
+                  "english": "it's windy",
+                  "spanish": "hace viento"
+                },
+                {
+                  "term_id": "a1-plus-u11-it-s-raining",
+                  "english": "it's raining",
+                  "spanish": "está lloviendo"
+                },
+                {
+                  "term_id": "a1-plus-u11-it-s-warm",
+                  "english": "it's warm",
+                  "spanish": "está templado"
+                }
+              ]
+            },
+            {
+              "category": "Things to take on holiday",
+              "terms": [
+                {
+                  "term_id": "a1-plus-u11-suitcase",
+                  "english": "suitcase",
+                  "spanish": "maleta"
+                },
+                {
+                  "term_id": "a1-plus-u11-sunglasses",
+                  "english": "sunglasses",
+                  "spanish": "gafas de sol"
+                },
+                {
+                  "term_id": "a1-plus-u11-guidebook",
+                  "english": "guidebook",
+                  "spanish": "guía"
+                },
+                {
+                  "term_id": "a1-plus-u11-passport",
+                  "english": "passport",
+                  "spanish": "pasaporte"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a1-plus-u11-sunglasses",
+            "a1-plus-u10-island",
+            "a1-plus-u11-guidebook",
+            "a1-plus-u11-passport",
+            "a1-plus-u10-lake",
+            "a1-plus-u10-leg",
+            "a1-plus-u10-back",
+            "a1-plus-u11-it-s-windy",
+            "a1-plus-u10-tail",
+            "a1-plus-u11-it-s-warm",
+            "a1-plus-u10-foot-feet",
+            "a1-plus-u10-waterfall",
+            "a1-plus-u11-suitcase",
+            "a1-plus-u11-it-s-raining",
+            "a1-plus-u11-it-s-cold",
+            "a1-plus-u10-valley"
+          ],
+          "shuffle_on_each_play": true
+        }
+      ]
+    }
+  ]
+}

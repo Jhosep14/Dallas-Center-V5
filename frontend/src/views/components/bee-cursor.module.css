@@ -1,0 +1,34 @@
+@reference "../../styles/globals.css";
+
+.overlay {
+  @apply pointer-events-none fixed inset-0 z-[1000] overflow-hidden [--bee-size:30px];
+  clip-path: inset(
+    var(--clip-top, 0px) var(--clip-right, 0px) var(--clip-bottom, 0px)
+      var(--clip-left, 0px)
+  );
+}
+
+.bee {
+  @apply absolute top-0 left-0 w-max opacity-0 will-change-transform;
+  transform: translate3d(var(--pointer-x, 0px), var(--pointer-y, 0px), 0)
+    translate(-50%, -50%);
+}
+
+.bee img {
+  @apply block h-auto w-[calc(var(--bee-size)*var(--bee-scale,1))] max-w-none [transform:scaleX(var(--bee-direction,1))];
+}
+
+@media (max-width: 767px) {
+  .overlay {
+    @apply [--bee-scale:0.5];
+  }
+}
+
+.bee[data-visible="true"] {
+  @apply opacity-100;
+}
+
+.trailSegment {
+  @apply fill-none stroke-[#fff7dc] stroke-1 [stroke-dasharray:3_8] [stroke-linecap:round];
+  opacity: calc(var(--trail-progress, 0) * 0.7);
+}

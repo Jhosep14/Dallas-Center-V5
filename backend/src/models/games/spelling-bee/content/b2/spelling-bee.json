@@ -1,0 +1,3963 @@
+{
+  "schema_version": "3.0",
+  "review_status": "generated_from_cefr_aligned_reference",
+  "game": "Spelling Bee",
+  "game_key": "spelling-bee",
+  "level": "B2",
+  "base_cefr_level": "B2",
+  "source_book_id": "",
+  "source_book_title": "",
+  "source_vocabulary_id": "oxford-3000-5000",
+  "source_vocabulary_title": "The Oxford 3000 and 5000",
+  "source_vocabulary_url": "https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000",
+  "hint_source_id": "princeton-wordnet-3.0",
+  "hint_source_title": "Princeton WordNet 3.0",
+  "hint_source_license_url": "https://wordnet.princeton.edu/license-and-commercial-use",
+  "printed_cefr": "B2",
+  "mapping_status": "Exact base CEFR vocabulary; plus bands assigned after set construction by combined lexical-frequency and spelling-complexity score.",
+  "sets_per_block": 15,
+  "word_policy": "Exactly three same-base-CEFR single-token words per seven-letter board. No word is used more than twice across a displayed level, and each set may contain at most one reused word.",
+  "blocks": [
+    {
+      "block": 1,
+      "progression_units": [
+        1,
+        2,
+        3
+      ],
+      "sets": [
+        {
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "S",
+          "letter_bank": [
+            "A",
+            "E",
+            "F",
+            "H",
+            "L",
+            "P",
+            "S"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::flash",
+              "english": "flash",
+              "hint": "A sudden intense burst of radiant energy. Example: \u201cThe ___ belongs to the category \u2018happening\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::phase",
+              "english": "phase",
+              "hint": "Any distinct time period in a sequence of events. Synonym: stage.",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::self",
+              "english": "self",
+              "hint": "A person considered as a unique individual. Example: \u201cOne's own ___.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 7.429,
+          "set_id": "spelling-bee-b2-b1-s01",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "O",
+          "letter_bank": [
+            "G",
+            "I",
+            "M",
+            "N",
+            "O",
+            "R",
+            "V"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::minor",
+              "english": "minor",
+              "hint": "Of lesser importance or stature or rank. Example: \u201cA ___ poet.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::moving",
+              "english": "moving",
+              "hint": "In motion. Example: \u201cA constantly ___ crowd.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::origin",
+              "english": "origin",
+              "hint": "The place where something begins, where it springs into being. Synonym: beginning.",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 7.682,
+          "set_id": "spelling-bee-b2-b1-s02",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "A",
+          "letter_bank": [
+            "A",
+            "D",
+            "I",
+            "L",
+            "N",
+            "O",
+            "T"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::additional",
+              "english": "additional",
+              "hint": "Further or added. Example: \u201cCalled for ___ troops.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::initial",
+              "english": "initial",
+              "hint": "Occurring at the beginning. Example: \u201cTook the ___ step toward reconciliation.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::loan",
+              "english": "loan",
+              "hint": "The temporary provision of money. Example: \u201cThe ___ belongs to the category \u2018debt\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 7.747,
+          "set_id": "spelling-bee-b2-b1-s03",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "N",
+          "letter_bank": [
+            "D",
+            "E",
+            "F",
+            "G",
+            "I",
+            "N",
+            "U"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::defend",
+              "english": "defend",
+              "hint": "Protect against a challenge or attack. Synonym: guard.",
+              "part_of_speech": "verb",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::finding",
+              "english": "finding",
+              "hint": "The act of determining the properties of something, usually by research or calculation. Synonym: determination.",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::funding",
+              "english": "funding",
+              "hint": "Financial resources provided to make some project possible. Example: \u201cThe ___ belongs to the category \u2018resource\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 7.772,
+          "set_id": "spelling-bee-b2-b1-s04",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "H",
+          "letter_bank": [
+            "A",
+            "C",
+            "H",
+            "I",
+            "M",
+            "N",
+            "R"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::chairman",
+              "english": "chairman",
+              "hint": "The officer who presides at the meetings of an organization. Synonym: president.",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::harm",
+              "english": "harm",
+              "hint": "Any physical damage to the body caused by violence or accident or fracture etc. Synonym: injury.",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::inch",
+              "english": "inch",
+              "hint": "A unit of length equal to one twelfth of a foot. Example: \u201cThe ___ belongs to the category \u2018linear unit\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 7.996,
+          "set_id": "spelling-bee-b2-b1-s05",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "E",
+          "letter_bank": [
+            "A",
+            "B",
+            "D",
+            "E",
+            "G",
+            "T",
+            "U"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::budget",
+              "english": "budget",
+              "hint": "A sum of money allocated for a particular purpose. Example: \u201cThe ___ belongs to the category \u2018fund\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::debate",
+              "english": "debate",
+              "hint": "A discussion in which reasons are advanced for and against some proposition or proposal. Synonym: argument.",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::debt",
+              "english": "debt",
+              "hint": "The state of owing something. Example: \u201cHe is badly in ___.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 8.156,
+          "set_id": "spelling-bee-b2-b1-s06",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "E",
+          "letter_bank": [
+            "A",
+            "E",
+            "H",
+            "P",
+            "R",
+            "T",
+            "Y"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::tear",
+              "english": "tear",
+              "hint": "An opening made forcibly as by pulling apart. Synonym: rent.",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::therapy",
+              "english": "therapy",
+              "hint": "The act of caring for someone. Example: \u201cHeat ___ gave the best relief.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::threat",
+              "english": "threat",
+              "hint": "Declaration of an intention or a determination to inflict harm on another. Example: \u201cThe ___ belongs to the category \u2018declaration\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 8.311,
+          "set_id": "spelling-bee-b2-b1-s07",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "I",
+          "letter_bank": [
+            "G",
+            "H",
+            "I",
+            "L",
+            "P",
+            "S",
+            "T"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::slight",
+              "english": "slight",
+              "hint": "Small in quantity or degree. Synonym: little.",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::slip",
+              "english": "slip",
+              "hint": "Cause to move with a smooth or sliding motion. Example: \u201cHe ___ the bolt into place.\u201d",
+              "part_of_speech": "verb",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::split",
+              "english": "split",
+              "hint": "Extending the legs at right angles to the trunk. Example: \u201cThe ___ belongs to the category \u2018acrobatic stunt\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 8.355,
+          "set_id": "spelling-bee-b2-b1-s08",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "O",
+          "letter_bank": [
+            "B",
+            "C",
+            "H",
+            "K",
+            "O",
+            "S",
+            "T"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::boost",
+              "english": "boost",
+              "hint": "The act of giving hope or support to someone. Synonym: encouragement.",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::shock",
+              "english": "shock",
+              "hint": "The feeling of distress and disbelief that you have when something bad happens accidentally. Example: \u201cHe was numb with ___.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::stock",
+              "english": "stock",
+              "hint": "A supply of something available for future use. Synonym: fund.",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 8.413,
+          "set_id": "spelling-bee-b2-b1-s09",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "E",
+          "letter_bank": [
+            "C",
+            "D",
+            "E",
+            "F",
+            "H",
+            "I",
+            "N"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::chief",
+              "english": "chief",
+              "hint": "Most important element. Synonym: main.",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::defence",
+              "english": "defence",
+              "hint": "The act of defending someone or something against attack or injury. Example: \u201cA good boxer needs a good ___.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::hidden",
+              "english": "hidden",
+              "hint": "Not accessible to view. Synonym: concealed.",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 8.42,
+          "set_id": "spelling-bee-b2-b1-s10",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "E",
+          "letter_bank": [
+            "E",
+            "G",
+            "P",
+            "R",
+            "S",
+            "U",
+            "Y"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::pure",
+              "english": "pure",
+              "hint": "Free of extraneous elements of any kind. Example: \u201c___ air and water.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::super",
+              "english": "super",
+              "hint": "Extremely large. Example: \u201cAnother ___ skyscraper.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::surgery",
+              "english": "surgery",
+              "hint": "The branch of medical science that treats disease or injury by operative procedures. Example: \u201cThe ___ belongs to the category \u2018medical science\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 8.426,
+          "set_id": "spelling-bee-b2-b1-s11",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "T",
+          "letter_bank": [
+            "A",
+            "I",
+            "L",
+            "R",
+            "T",
+            "U",
+            "V"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::trial",
+              "english": "trial",
+              "hint": "The act of testing something. Synonym: test.",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::virtual",
+              "english": "virtual",
+              "hint": "Existing in essence or effect though not in actual fact. Example: \u201cA ___ dependence on charity.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::vital",
+              "english": "vital",
+              "hint": "Urgently needed. Synonym: critical.",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 8.448,
+          "set_id": "spelling-bee-b2-b1-s12",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "T",
+          "letter_bank": [
+            "A",
+            "C",
+            "F",
+            "L",
+            "O",
+            "T",
+            "U"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::actual",
+              "english": "actual",
+              "hint": "Presently existing in fact and not merely potential or possible. Example: \u201cThe predicted temperature and the ___ temperature were markedly different.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::fault",
+              "english": "fault",
+              "hint": "A wrong action attributable to bad judgment or ignorance or inattention. Synonym: mistake.",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::float",
+              "english": "float",
+              "hint": "Be in motion due to some air or water current. Synonym: drift.",
+              "part_of_speech": "verb",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 8.517,
+          "set_id": "spelling-bee-b2-b1-s13",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "O",
+          "letter_bank": [
+            "D",
+            "E",
+            "F",
+            "M",
+            "O",
+            "R",
+            "U"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::former",
+              "english": "former",
+              "hint": "Referring to the first of two things or persons mentioned. Example: \u201cThe result seemed ___.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::forum",
+              "english": "forum",
+              "hint": "A public meeting or assembly for open discussion. Example: \u201cThe ___ belongs to the category \u2018meeting\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::freedom",
+              "english": "freedom",
+              "hint": "The condition of being free. Example: \u201cThe ___ belongs to the category \u2018state\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 8.519,
+          "set_id": "spelling-bee-b2-b1-s14",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "E",
+          "letter_bank": [
+            "E",
+            "I",
+            "N",
+            "R",
+            "S",
+            "U",
+            "V"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::revenue",
+              "english": "revenue",
+              "hint": "Government income due to taxation. Example: \u201cThe ___ belongs to the category \u2018government income\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::universe",
+              "english": "universe",
+              "hint": "Everything that exists anywhere. Synonym: existence.",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::venue",
+              "english": "venue",
+              "hint": "The scene of any event or action. Example: \u201cThe ___ belongs to the category \u2018scene\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 8.579,
+          "set_id": "spelling-bee-b2-b1-s15",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "block": 2,
+      "progression_units": [
+        4,
+        5,
+        6
+      ],
+      "sets": [
+        {
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "I",
+          "letter_bank": [
+            "A",
+            "C",
+            "D",
+            "I",
+            "J",
+            "L",
+            "V"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::civil",
+              "english": "civil",
+              "hint": "Applying to ordinary citizens as contrasted with the military. Example: \u201c___ authorities.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::jail",
+              "english": "jail",
+              "hint": "A correctional institution used to detain persons who are in the lawful custody of the government. Example: \u201cThe ___ belongs to the category \u2018correctional institution\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::valid",
+              "english": "valid",
+              "hint": "Still legally acceptable. Example: \u201cThe license is still ___.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 8.579,
+          "set_id": "spelling-bee-b2-b2-s01",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "K",
+          "letter_bank": [
+            "C",
+            "D",
+            "E",
+            "H",
+            "K",
+            "O",
+            "S"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::hook",
+              "english": "hook",
+              "hint": "A catch for locking a door. Example: \u201cThe ___ belongs to the category \u2018catch\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::seek",
+              "english": "seek",
+              "hint": "Try to get or reach. Example: \u201c___ a position.\u201d",
+              "part_of_speech": "verb",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::shocked",
+              "english": "shocked",
+              "hint": "Struck with fear, dread, or consternation. Example: \u201cThe result seemed ___.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 8.59,
+          "set_id": "spelling-bee-b2-b2-s02",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "E",
+          "letter_bank": [
+            "A",
+            "E",
+            "M",
+            "N",
+            "P",
+            "R",
+            "T"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::apparent",
+              "english": "apparent",
+              "hint": "Clearly revealed to the mind or the senses or judgment. Synonym: evident.",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::attempt",
+              "english": "attempt",
+              "hint": "Earnest and conscientious activity intended to do or accomplish something. Synonym: effort.",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::permanent",
+              "english": "permanent",
+              "hint": "Continuing or enduring without marked change in status or condition or place. Synonym: lasting.",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 8.621,
+          "set_id": "spelling-bee-b2-b2-s03",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "O",
+          "letter_bank": [
+            "E",
+            "F",
+            "I",
+            "N",
+            "O",
+            "S",
+            "V"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::offensive",
+              "english": "offensive",
+              "hint": "Causing anger or annoyance. Example: \u201c___ remarks.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::session",
+              "english": "session",
+              "hint": "A meeting devoted to a particular activity. Example: \u201cA filming ___.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::vision",
+              "english": "vision",
+              "hint": "The ability to see. Synonym: sight.",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 8.672,
+          "set_id": "spelling-bee-b2-b2-s04",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "E",
+          "letter_bank": [
+            "A",
+            "E",
+            "I",
+            "M",
+            "S",
+            "T",
+            "V"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::estimate",
+              "english": "estimate",
+              "hint": "A judgment of the qualities of something or somebody. Example: \u201cMany factors are involved in any ___ of human life.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::massive",
+              "english": "massive",
+              "hint": "Imposing in size or bulk or solidity. Example: \u201c___ oak doors.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::steam",
+              "english": "steam",
+              "hint": "Water at boiling temperature diffused in the atmosphere. Example: \u201cThe ___ belongs to the category \u2018vapor\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 8.707,
+          "set_id": "spelling-bee-b2-b2-s05",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "E",
+          "letter_bank": [
+            "A",
+            "E",
+            "I",
+            "L",
+            "N",
+            "R",
+            "T"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::internal",
+              "english": "internal",
+              "hint": "Inside the country. Synonym: national.",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::retail",
+              "english": "retail",
+              "hint": "The selling of goods to consumers. Example: \u201cThe ___ belongs to the category \u2018selling\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::retain",
+              "english": "retain",
+              "hint": "Secure and keep for possible future use or application. Synonym: hold.",
+              "part_of_speech": "verb",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 8.73,
+          "set_id": "spelling-bee-b2-b2-s06",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "A",
+          "letter_bank": [
+            "A",
+            "B",
+            "C",
+            "I",
+            "L",
+            "S",
+            "Y"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::basically",
+              "english": "basically",
+              "hint": "In essence. Synonym: fundamentally.",
+              "part_of_speech": "adverb",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::bias",
+              "english": "bias",
+              "hint": "A line or cut across a fabric that is not at right angles to a side of the fabric. Example: \u201cThe ___ belongs to the category \u2018straight line\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::classic",
+              "english": "classic",
+              "hint": "Of or relating to the most highly developed stage of an earlier civilisation and its culture. Example: \u201cThe result seemed ___.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 8.732,
+          "set_id": "spelling-bee-b2-b2-s07",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "A",
+          "letter_bank": [
+            "A",
+            "D",
+            "F",
+            "P",
+            "R",
+            "T",
+            "U"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::adapt",
+              "english": "adapt",
+              "hint": "Make fit for, or change to suit a new purpose. Synonym: accommodate.",
+              "part_of_speech": "verb",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::draft",
+              "english": "draft",
+              "hint": "Any of the various versions in the development of a written work. Example: \u201cA preliminary ___.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::fraud",
+              "english": "fraud",
+              "hint": "Intentional deception resulting in injury to another person. Example: \u201cThe ___ belongs to the category \u2018crime\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 8.75,
+          "set_id": "spelling-bee-b2-b2-s08",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "E",
+          "letter_bank": [
+            "C",
+            "E",
+            "H",
+            "O",
+            "R",
+            "S",
+            "T"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::sector",
+              "english": "sector",
+              "hint": "A social group that forms part of the society or the economy. Example: \u201cThe public ___.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::shore",
+              "english": "shore",
+              "hint": "The land along the edge of a body of water. Example: \u201cThe ___ belongs to the category \u2018geological formation\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::stretch",
+              "english": "stretch",
+              "hint": "A large and unbroken expanse or distance. Example: \u201cA ___ of highway.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 8.767,
+          "set_id": "spelling-bee-b2-b2-s09",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "A",
+          "letter_bank": [
+            "A",
+            "G",
+            "H",
+            "I",
+            "N",
+            "W",
+            "Y"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::gain",
+              "english": "gain",
+              "hint": "The amount of increase in signal power or voltage or current expressed as the ratio of output to input. Example: \u201cThe ___ belongs to the category \u2018increase\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::gang",
+              "english": "gang",
+              "hint": "An organized group of workmen. Synonym: crew.",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::highway",
+              "english": "highway",
+              "hint": "A major road for any form of motor transport. Example: \u201cThe ___ belongs to the category \u2018road\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 8.825,
+          "set_id": "spelling-bee-b2-b2-s10",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "S",
+          "letter_bank": [
+            "B",
+            "H",
+            "I",
+            "M",
+            "S",
+            "T",
+            "U"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::bush",
+              "english": "bush",
+              "hint": "A low woody perennial plant usually having several major stems. Example: \u201cThe ___ belongs to the category \u2018woody plant\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::submit",
+              "english": "submit",
+              "hint": "Refer for judgment or consideration. Example: \u201cThe lawyers ___ the material to the court.\u201d",
+              "part_of_speech": "verb",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::thus",
+              "english": "thus",
+              "hint": "From that fact or reason or as a result. Synonym: therefore.",
+              "part_of_speech": "adverb",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 8.844,
+          "set_id": "spelling-bee-b2-b2-s11",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "T",
+          "letter_bank": [
+            "C",
+            "D",
+            "E",
+            "N",
+            "O",
+            "T",
+            "U"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::conduct",
+              "english": "conduct",
+              "hint": "The way a person behaves toward other people. Synonym: behavior.",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::decent",
+              "english": "decent",
+              "hint": "Socially or conventionally correct. Synonym: nice.",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::detect",
+              "english": "detect",
+              "hint": "Discover or determine the existence, presence, or fact of. Synonym: observe.",
+              "part_of_speech": "verb",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 8.847,
+          "set_id": "spelling-bee-b2-b2-s12",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "E",
+          "letter_bank": [
+            "A",
+            "B",
+            "E",
+            "L",
+            "N",
+            "R",
+            "Y"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::barely",
+              "english": "barely",
+              "hint": "Only a very short time before. Synonym: just.",
+              "part_of_speech": "adverb",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::enable",
+              "english": "enable",
+              "hint": "Render capable or able for some task. Example: \u201cThey decided to ___ before continuing.\u201d",
+              "part_of_speech": "verb",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::nearby",
+              "english": "nearby",
+              "hint": "Close at hand. Example: \u201cThe ___ towns.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 8.858,
+          "set_id": "spelling-bee-b2-b2-s13",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "E",
+          "letter_bank": [
+            "D",
+            "E",
+            "I",
+            "L",
+            "V",
+            "W",
+            "Y"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::evil",
+              "english": "evil",
+              "hint": "Morally bad or wrong. Example: \u201c___ purposes.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::lively",
+              "english": "lively",
+              "hint": "Full of life and energy. Example: \u201cA ___ discussion.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::widely",
+              "english": "widely",
+              "hint": "To a great degree. Example: \u201cHer work is ___ known.\u201d",
+              "part_of_speech": "adverb",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 8.878,
+          "set_id": "spelling-bee-b2-b2-s14",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "O",
+          "letter_bank": [
+            "H",
+            "L",
+            "O",
+            "R",
+            "S",
+            "T",
+            "Y"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::holy",
+              "english": "holy",
+              "hint": "Belonging to or derived from or associated with a divine power. Example: \u201cThe result seemed ___.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::root",
+              "english": "root",
+              "hint": "The usually underground organ that lacks buds or leaves or nodes. Example: \u201cThe ___ belongs to the category \u2018plant organ\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::shortly",
+              "english": "shortly",
+              "hint": "For a short time. Example: \u201cThey completed the task ___.\u201d",
+              "part_of_speech": "adverb",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 8.916,
+          "set_id": "spelling-bee-b2-b2-s15",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "block": 3,
+      "progression_units": [
+        7,
+        8,
+        9
+      ],
+      "sets": [
+        {
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "O",
+          "letter_bank": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "M",
+            "N",
+            "O"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::abandon",
+              "english": "abandon",
+              "hint": "Forsake, leave behind. Example: \u201cWe ___ the old car in the empty parking lot.\u201d",
+              "part_of_speech": "verb",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::bond",
+              "english": "bond",
+              "hint": "A connection based on kinship or marriage or common interest. Example: \u201cTheir friendship constitutes a powerful ___ between them.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::command",
+              "english": "command",
+              "hint": "An authoritative direction or instruction to do something. Synonym: bidding.",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 8.926,
+          "set_id": "spelling-bee-b2-b3-s01",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "E",
+          "letter_bank": [
+            "A",
+            "C",
+            "E",
+            "L",
+            "O",
+            "P",
+            "S"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::collapse",
+              "english": "collapse",
+              "hint": "A sudden large decline of business or the prices of stocks. Synonym: crash.",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::pace",
+              "english": "pace",
+              "hint": "The rate of moving. Example: \u201cThe ___ belongs to the category \u2018rate\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::scale",
+              "english": "scale",
+              "hint": "The ratio between the size of something and a representation of it. Example: \u201cThe ___ of the map.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 8.95,
+          "set_id": "spelling-bee-b2-b3-s02",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "U",
+          "letter_bank": [
+            "K",
+            "L",
+            "N",
+            "O",
+            "S",
+            "U",
+            "W"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::skull",
+              "english": "skull",
+              "hint": "The bony skeleton of the head of vertebrates. Example: \u201cThe ___ belongs to the category \u2018bone\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::soul",
+              "english": "soul",
+              "hint": "The immaterial part of a person. Example: \u201cThe ___ belongs to the category \u2018spirit\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::unknown",
+              "english": "unknown",
+              "hint": "Not known. Example: \u201cAn ___ amount.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 8.961,
+          "set_id": "spelling-bee-b2-b3-s03",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "E",
+          "letter_bank": [
+            "C",
+            "E",
+            "L",
+            "N",
+            "Q",
+            "S",
+            "U"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::cell",
+              "english": "cell",
+              "hint": "The basic structural and functional unit of all organisms. Example: \u201cThe ___ belongs to the category \u2018living thing\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::lens",
+              "english": "lens",
+              "hint": "A transparent optical device used to converge or diverge transmitted light and to form images. Example: \u201cThe ___ belongs to the category \u2018optical device\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::sequence",
+              "english": "sequence",
+              "hint": "The action of following in order. Synonym: succession.",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 9.007,
+          "set_id": "spelling-bee-b2-b3-s04",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "E",
+          "letter_bank": [
+            "A",
+            "E",
+            "H",
+            "L",
+            "T",
+            "W",
+            "Y"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::heal",
+              "english": "heal",
+              "hint": "Provide a cure for, make healthy again. Synonym: cure.",
+              "part_of_speech": "verb",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::lately",
+              "english": "lately",
+              "hint": "In the recent past. Synonym: recently.",
+              "part_of_speech": "adverb",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::wealthy",
+              "english": "wealthy",
+              "hint": "Having an abundant supply of money or possessions of value. Example: \u201c___ corporations.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 9.01,
+          "set_id": "spelling-bee-b2-b3-s05",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "E",
+          "letter_bank": [
+            "A",
+            "D",
+            "E",
+            "F",
+            "I",
+            "S",
+            "T"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::aside",
+              "english": "aside",
+              "hint": "On or to one side. Example: \u201cStep ___.\u201d",
+              "part_of_speech": "adverb",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::defeat",
+              "english": "defeat",
+              "hint": "An unsuccessful ending to a struggle or contest. Synonym: licking.",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::satisfied",
+              "english": "satisfied",
+              "hint": "Filled with satisfaction. Example: \u201cA ___ customer.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 9.032,
+          "set_id": "spelling-bee-b2-b3-s06",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "E",
+          "letter_bank": [
+            "A",
+            "C",
+            "D",
+            "E",
+            "H",
+            "M",
+            "S"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::ashamed",
+              "english": "ashamed",
+              "hint": "Feeling shame or guilt or embarrassment or remorse. Example: \u201cAre you ___ for having lied?\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::scheme",
+              "english": "scheme",
+              "hint": "An elaborate and systematic plan of action. Synonym: strategy.",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::shade",
+              "english": "shade",
+              "hint": "Relative darkness caused by light rays being intercepted by an opaque body. Example: \u201cIt is much cooler in the ___.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 9.109,
+          "set_id": "spelling-bee-b2-b3-s07",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "E",
+          "letter_bank": [
+            "A",
+            "E",
+            "I",
+            "L",
+            "M",
+            "N",
+            "R"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::lane",
+              "english": "lane",
+              "hint": "A narrow way or road. Example: \u201cThe ___ belongs to the category \u2018way\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::lean",
+              "english": "lean",
+              "hint": "To incline or bend from a vertical position. Synonym: tilt.",
+              "part_of_speech": "verb",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::mineral",
+              "english": "mineral",
+              "hint": "Solid homogeneous inorganic substances occurring in nature having a definite chemical composition. Example: \u201cThe ___ belongs to the category \u2018material\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 9.119,
+          "set_id": "spelling-bee-b2-b3-s08",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "O",
+          "letter_bank": [
+            "A",
+            "D",
+            "H",
+            "L",
+            "O",
+            "S",
+            "W"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::hollow",
+              "english": "hollow",
+              "hint": "Not solid. Example: \u201cA ___ wall.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::shadow",
+              "english": "shadow",
+              "hint": "Something existing in perception only. Synonym: phantom.",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::shallow",
+              "english": "shallow",
+              "hint": "Lacking physical depth. Example: \u201c___ water.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 9.127,
+          "set_id": "spelling-bee-b2-b3-s09",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "T",
+          "letter_bank": [
+            "A",
+            "C",
+            "I",
+            "N",
+            "O",
+            "S",
+            "T"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::association",
+              "english": "association",
+              "hint": "A formal organization of people or groups of people. Example: \u201cThe ___ belongs to the category \u2018organization\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::constant",
+              "english": "constant",
+              "hint": "Uninterrupted in time and indefinitely long continuing. Example: \u201cIn ___ pain.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::instant",
+              "english": "instant",
+              "hint": "Occurring with no delay. Example: \u201c___ gratification.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 9.149,
+          "set_id": "spelling-bee-b2-b3-s10",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "E",
+          "letter_bank": [
+            "A",
+            "D",
+            "E",
+            "L",
+            "N",
+            "P",
+            "Y"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::deadly",
+              "english": "deadly",
+              "hint": "Causing or capable of causing death. Example: \u201cA ___ enemy.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::deeply",
+              "english": "deeply",
+              "hint": "To a great depth psychologically. Synonym: profoundly.",
+              "part_of_speech": "adverb",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::panel",
+              "english": "panel",
+              "hint": "Sheet that forms a distinct section or component of something. Example: \u201cThe ___ belongs to the category \u2018sheet\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 9.219,
+          "set_id": "spelling-bee-b2-b3-s11",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "O",
+          "letter_bank": [
+            "B",
+            "D",
+            "E",
+            "N",
+            "O",
+            "U",
+            "Y"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::beyond",
+              "english": "beyond",
+              "hint": "On the farther side from the observer. Example: \u201cThey completed the task ___.\u201d",
+              "part_of_speech": "adverb",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::bound",
+              "english": "bound",
+              "hint": "Headed or intending to head in a certain direction. Example: \u201cChildren ___ for school.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::obey",
+              "english": "obey",
+              "hint": "Be obedient to. Example: \u201cThey decided to ___ before continuing.\u201d",
+              "part_of_speech": "verb",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 9.241,
+          "set_id": "spelling-bee-b2-b3-s12",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "N",
+          "letter_bank": [
+            "D",
+            "F",
+            "N",
+            "O",
+            "R",
+            "S",
+            "U"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::found",
+              "english": "found",
+              "hint": "Come upon after searching. Example: \u201cThey decided to ___ before continuing.\u201d",
+              "part_of_speech": "verb",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::fund",
+              "english": "fund",
+              "hint": "A reserve of money set aside for some purpose. Example: \u201cThe ___ belongs to the category \u2018money\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::surround",
+              "english": "surround",
+              "hint": "Extend on all sides of simultaneously. Synonym: border.",
+              "part_of_speech": "verb",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 9.249,
+          "set_id": "spelling-bee-b2-b3-s13",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "E",
+          "letter_bank": [
+            "D",
+            "E",
+            "H",
+            "L",
+            "O",
+            "S",
+            "U"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::household",
+              "english": "household",
+              "hint": "A social unit living together. Synonym: family.",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::loose",
+              "english": "loose",
+              "hint": "Not compact or dense in structure or arrangement. Example: \u201c___ gravel.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::useless",
+              "english": "useless",
+              "hint": "Having no beneficial use or incapable of functioning usefully. Example: \u201cA kitchen full of ___ gadgets.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 9.252,
+          "set_id": "spelling-bee-b2-b3-s14",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "E",
+          "letter_bank": [
+            "A",
+            "E",
+            "F",
+            "N",
+            "R",
+            "S",
+            "T"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::fare",
+              "english": "fare",
+              "hint": "A paying passenger. Example: \u201cThe ___ belongs to the category \u2018passenger\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::stare",
+              "english": "stare",
+              "hint": "Look at with fixed eyes. Synonym: gaze.",
+              "part_of_speech": "verb",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::transfer",
+              "english": "transfer",
+              "hint": "The act of moving something from one location to another. Synonym: transportation.",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 9.264,
+          "set_id": "spelling-bee-b2-b3-s15",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "block": 4,
+      "progression_units": [
+        10,
+        11,
+        12
+      ],
+      "sets": [
+        {
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "E",
+          "letter_bank": [
+            "A",
+            "E",
+            "I",
+            "L",
+            "M",
+            "T",
+            "U"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::melt",
+              "english": "melt",
+              "hint": "Reduce or cause to be reduced from a solid to a liquid state, usually by heating. Example: \u201c___ butter.\u201d",
+              "part_of_speech": "verb",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::tale",
+              "english": "tale",
+              "hint": "A message that tells the particulars of an act or occurrence or course of events. Synonym: narrative.",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::ultimate",
+              "english": "ultimate",
+              "hint": "Furthest or highest in degree or order. Example: \u201cThe ___ achievement.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 9.273,
+          "set_id": "spelling-bee-b2-b4-s01",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "E",
+          "letter_bank": [
+            "A",
+            "B",
+            "C",
+            "E",
+            "L",
+            "P",
+            "T"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::acceptable",
+              "english": "acceptable",
+              "hint": "Judged to be in conformity with approved usage. Example: \u201cThe result seemed ___.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::cable",
+              "english": "cable",
+              "hint": "A conductor for transmitting electrical or optical signals or electric power. Synonym: line.",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::elect",
+              "english": "elect",
+              "hint": "Select by a vote for an office or membership. Example: \u201cThey decided to ___ before continuing.\u201d",
+              "part_of_speech": "verb",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 9.298,
+          "set_id": "spelling-bee-b2-b4-s02",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "T",
+          "letter_bank": [
+            "A",
+            "C",
+            "E",
+            "I",
+            "O",
+            "S",
+            "T"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::associate",
+              "english": "associate",
+              "hint": "Make a logical or causal connection. Synonym: relate.",
+              "part_of_speech": "verb",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::cast",
+              "english": "cast",
+              "hint": "The actors in a play. Example: \u201cThe ___ belongs to the category \u2018gathering\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::estate",
+              "english": "estate",
+              "hint": "Extensive landed property retained by the owner for his own use. Synonym: land.",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 9.324,
+          "set_id": "spelling-bee-b2-b4-s03",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "E",
+          "letter_bank": [
+            "C",
+            "E",
+            "K",
+            "L",
+            "R",
+            "W",
+            "Y"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::clerk",
+              "english": "clerk",
+              "hint": "An employee who performs clerical work. Example: \u201cThe ___ belongs to the category \u2018employee\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::crew",
+              "english": "crew",
+              "hint": "The men and women who man a vehicle. Example: \u201cThe ___ belongs to the category \u2018unit\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::weekly",
+              "english": "weekly",
+              "hint": "Of or occurring every seven days. Example: \u201cA ___ visit.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 9.331,
+          "set_id": "spelling-bee-b2-b4-s04",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "S",
+          "letter_bank": [
+            "C",
+            "E",
+            "I",
+            "O",
+            "R",
+            "S",
+            "U"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::cruise",
+              "english": "cruise",
+              "hint": "An ocean trip taken for pleasure. Synonym: sail.",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::curious",
+              "english": "curious",
+              "hint": "Wanting to know or learn something. Example: \u201cThe child was ___ about how it worked.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::secure",
+              "english": "secure",
+              "hint": "Not likely to fail or give way. Example: \u201cThe lock was ___.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 9.342,
+          "set_id": "spelling-bee-b2-b4-s05",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "O",
+          "letter_bank": [
+            "D",
+            "N",
+            "O",
+            "P",
+            "T",
+            "U",
+            "W"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::downtown",
+              "english": "downtown",
+              "hint": "Of or located in the lower part of a town, or in the business center. Example: \u201cDelinquents roaming the ___ streets.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::output",
+              "english": "output",
+              "hint": "Final product. Example: \u201cThe ___ belongs to the category \u2018product\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::wound",
+              "english": "wound",
+              "hint": "An injury to living tissue. Example: \u201cThe ___ belongs to the category \u2018injury\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 9.347,
+          "set_id": "spelling-bee-b2-b4-s06",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "E",
+          "letter_bank": [
+            "A",
+            "E",
+            "M",
+            "N",
+            "R",
+            "S",
+            "T"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::assessment",
+              "english": "assessment",
+              "hint": "The classification of someone or something with respect to its worth. Example: \u201cThe ___ belongs to the category \u2018classification\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::master",
+              "english": "master",
+              "hint": "Directs the work of others. Example: \u201cThe ___ belongs to the category \u2018employer\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::stream",
+              "english": "stream",
+              "hint": "A natural body of running water flowing on or under the earth. Example: \u201cThe ___ belongs to the category \u2018body of water\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 9.356,
+          "set_id": "spelling-bee-b2-b4-s07",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "E",
+          "letter_bank": [
+            "C",
+            "E",
+            "N",
+            "O",
+            "R",
+            "T",
+            "U"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::concrete",
+              "english": "concrete",
+              "hint": "Capable of being perceived by the senses. Example: \u201c___ objects such as trees.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::encounter",
+              "english": "encounter",
+              "hint": "A casual or unexpected convergence. Synonym: meeting.",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::outer",
+              "english": "outer",
+              "hint": "Being on the outside or further from a center. Example: \u201cSpent hours adorning the ___ man.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 9.361,
+          "set_id": "spelling-bee-b2-b4-s08",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "E",
+          "letter_bank": [
+            "D",
+            "E",
+            "I",
+            "M",
+            "P",
+            "R",
+            "S"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::depressed",
+              "english": "depressed",
+              "hint": "Lower than previously. Example: \u201cThe market is ___.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::impressed",
+              "english": "impressed",
+              "hint": "Deeply or markedly affected or influenced. Example: \u201cThe result seemed ___.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::pride",
+              "english": "pride",
+              "hint": "A feeling of self-respect and personal worth. Example: \u201cThe ___ belongs to the category \u2018feeling\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 9.382,
+          "set_id": "spelling-bee-b2-b4-s09",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "A",
+          "letter_bank": [
+            "A",
+            "E",
+            "G",
+            "N",
+            "R",
+            "T",
+            "U"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::anger",
+              "english": "anger",
+              "hint": "A strong emotion. Example: \u201cThe ___ belongs to the category \u2018emotion\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::grant",
+              "english": "grant",
+              "hint": "Any monetary aid. Example: \u201cThe ___ belongs to the category \u2018aid\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::guarantee",
+              "english": "guarantee",
+              "hint": "An unconditional commitment that something will happen or that something is true. Example: \u201cThere is no ___ that they are not lying.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 9.424,
+          "set_id": "spelling-bee-b2-b4-s10",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "E",
+          "letter_bank": [
+            "A",
+            "D",
+            "E",
+            "P",
+            "R",
+            "S",
+            "T"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::desperate",
+              "english": "desperate",
+              "hint": "Arising from or marked by despair or loss of hope. Example: \u201cA ___ cry for help.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::parade",
+              "english": "parade",
+              "hint": "A ceremonial procession including people marching. Example: \u201cThe ___ belongs to the category \u2018procession\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::spare",
+              "english": "spare",
+              "hint": "Thin and fit. Synonym: trim.",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 9.457,
+          "set_id": "spelling-bee-b2-b4-s11",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "E",
+          "letter_bank": [
+            "D",
+            "E",
+            "G",
+            "H",
+            "I",
+            "L",
+            "T"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::delete",
+              "english": "delete",
+              "hint": "Remove or make invisible. Example: \u201cPlease ___ my name from your list.\u201d",
+              "part_of_speech": "verb",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::delighted",
+              "english": "delighted",
+              "hint": "Greatly pleased. Example: \u201cThe result seemed ___.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::edit",
+              "english": "edit",
+              "hint": "Prepare for publication or presentation by correcting, revising, or adapting. Example: \u201c___ a book on lexical semantics.\u201d",
+              "part_of_speech": "verb",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 9.457,
+          "set_id": "spelling-bee-b2-b4-s12",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "O",
+          "letter_bank": [
+            "D",
+            "F",
+            "I",
+            "M",
+            "N",
+            "O",
+            "Y"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::fond",
+              "english": "fond",
+              "hint": "Extravagantly or foolishly loving and indulgent. Example: \u201cHopelessly spoiled by a ___ mother.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::info",
+              "english": "info",
+              "hint": "A message received and understood. Synonym: information.",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::modify",
+              "english": "modify",
+              "hint": "Cause to change. Synonym: change.",
+              "part_of_speech": "verb",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 9.479,
+          "set_id": "spelling-bee-b2-b4-s13",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "R",
+          "letter_bank": [
+            "A",
+            "E",
+            "G",
+            "M",
+            "O",
+            "R",
+            "T"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::emerge",
+              "english": "emerge",
+              "hint": "Become known or apparent. Example: \u201cSome nice results ___ from the study.\u201d",
+              "part_of_speech": "verb",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::mortgage",
+              "english": "mortgage",
+              "hint": "A conditional conveyance of property as security for the repayment of a loan. Example: \u201cThe ___ belongs to the category \u2018security interest\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::motor",
+              "english": "motor",
+              "hint": "Conveying information to the muscles from the CNS. Example: \u201c___ nerves.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 9.49,
+          "set_id": "spelling-bee-b2-b4-s14",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        },
+        {
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "oxford-cefr-b2"
+          ],
+          "central_letter": "I",
+          "letter_bank": [
+            "G",
+            "H",
+            "I",
+            "N",
+            "O",
+            "S",
+            "T"
+          ],
+          "board_mode": "seven-letter-honeycomb",
+          "minimum_word_length": 4,
+          "targets": [
+            {
+              "term_id": "oxford-b2::insight",
+              "english": "insight",
+              "hint": "A feeling of understanding. Example: \u201cThe ___ belongs to the category \u2018sensibility\u2019.\u201d",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::ongoing",
+              "english": "ongoing",
+              "hint": "Currently happening. Example: \u201cAn ___ economic crisis.\u201d",
+              "part_of_speech": "adjective",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            },
+            {
+              "term_id": "oxford-b2::shooting",
+              "english": "shooting",
+              "hint": "The act of firing a projectile. Synonym: shot.",
+              "part_of_speech": "noun",
+              "origin": "oxford-3000-5000",
+              "source_level": "B2",
+              "cefr_level": "B2",
+              "difficulty_band": "B2"
+            }
+          ],
+          "complexity_score": 9.512,
+          "set_id": "spelling-bee-b2-b4-s15",
+          "time_limit_seconds": 120,
+          "completion_dialog": {
+            "trigger": "see-missing-words-button",
+            "actions": [
+              "play-again",
+              "leave"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "hint_policy": "Each definition includes either a safe synonym or a short example. Examples replace the answer with a blank."
+}

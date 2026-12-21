@@ -1,0 +1,3858 @@
+{
+  "schema_version": "1.0",
+  "review_status": "pending_user_review_not_playable",
+  "game": "Connections",
+  "game_key": "connections",
+  "level": "A2",
+  "source_book_id": "voices-elementary-a2",
+  "source_book_title": "Voices Elementary Student's Book",
+  "printed_cefr": "A2",
+  "mapping_status": "direct",
+  "sets_per_block": 8,
+  "blocks": [
+    {
+      "block": 1,
+      "progression_units": [
+        1,
+        2,
+        3
+      ],
+      "unmapped_progression_units": [],
+      "sets": [
+        {
+          "set_id": "connections-a2-b1-s01",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-01",
+            "voices-elementary-a2-unit-02",
+            "voices-elementary-a2-unit-03"
+          ],
+          "groups": [
+            {
+              "category": "Countries",
+              "terms": [
+                {
+                  "term_id": "a2-u01-china",
+                  "english": "China"
+                },
+                {
+                  "term_id": "a2-u01-oman",
+                  "english": "Oman"
+                },
+                {
+                  "term_id": "a2-u01-mexico",
+                  "english": "Mexico"
+                },
+                {
+                  "term_id": "a2-u01-brazil",
+                  "english": "Brazil"
+                }
+              ]
+            },
+            {
+              "category": "Nationalities",
+              "terms": [
+                {
+                  "term_id": "a2-u01-spanish",
+                  "english": "Spanish"
+                },
+                {
+                  "term_id": "a2-u01-omani",
+                  "english": "Omani"
+                },
+                {
+                  "term_id": "a2-u01-mexican",
+                  "english": "Mexican"
+                },
+                {
+                  "term_id": "a2-u01-japanese",
+                  "english": "Japanese"
+                }
+              ]
+            },
+            {
+              "category": "Clothing and accessories",
+              "terms": [
+                {
+                  "term_id": "a2-u02-necklace",
+                  "english": "necklace"
+                },
+                {
+                  "term_id": "a2-u02-socks",
+                  "english": "socks"
+                },
+                {
+                  "term_id": "a2-u02-jumper",
+                  "english": "jumper"
+                },
+                {
+                  "term_id": "a2-u02-cap",
+                  "english": "cap"
+                }
+              ]
+            },
+            {
+              "category": "Free-time and fitness activities",
+              "terms": [
+                {
+                  "term_id": "a2-u03-learn-a-musical-instrument",
+                  "english": "learn a musical instrument"
+                },
+                {
+                  "term_id": "a2-u03-play-team-sports",
+                  "english": "play team sports"
+                },
+                {
+                  "term_id": "a2-u03-listen-to-a-podcast",
+                  "english": "listen to a podcast"
+                },
+                {
+                  "term_id": "a2-u03-go-for-a-run",
+                  "english": "go for a run"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-u01-mexico",
+            "a2-u01-japanese",
+            "a2-u02-socks",
+            "a2-u01-omani",
+            "a2-u03-listen-to-a-podcast",
+            "a2-u01-mexican",
+            "a2-u01-oman",
+            "a2-u02-cap",
+            "a2-u03-go-for-a-run",
+            "a2-u02-jumper",
+            "a2-u01-brazil",
+            "a2-u03-play-team-sports",
+            "a2-u01-spanish",
+            "a2-u02-necklace",
+            "a2-u01-china",
+            "a2-u03-learn-a-musical-instrument"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-b1-s02",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-01",
+            "voices-elementary-a2-unit-02",
+            "voices-elementary-a2-unit-03"
+          ],
+          "groups": [
+            {
+              "category": "Nationalities",
+              "terms": [
+                {
+                  "term_id": "a2-u01-italian",
+                  "english": "Italian"
+                },
+                {
+                  "term_id": "a2-u01-omani",
+                  "english": "Omani"
+                },
+                {
+                  "term_id": "a2-u01-chinese",
+                  "english": "Chinese"
+                },
+                {
+                  "term_id": "a2-u01-mexican",
+                  "english": "Mexican"
+                }
+              ]
+            },
+            {
+              "category": "Clothing and accessories",
+              "terms": [
+                {
+                  "term_id": "a2-u02-socks",
+                  "english": "socks"
+                },
+                {
+                  "term_id": "a2-u02-glasses",
+                  "english": "glasses"
+                },
+                {
+                  "term_id": "a2-u02-cap",
+                  "english": "cap"
+                },
+                {
+                  "term_id": "a2-u02-jumper",
+                  "english": "jumper"
+                }
+              ]
+            },
+            {
+              "category": "Free-time and fitness activities",
+              "terms": [
+                {
+                  "term_id": "a2-u03-learn-a-musical-instrument",
+                  "english": "learn a musical instrument"
+                },
+                {
+                  "term_id": "a2-u03-take-photographs",
+                  "english": "take photographs"
+                },
+                {
+                  "term_id": "a2-u03-listen-to-a-podcast",
+                  "english": "listen to a podcast"
+                },
+                {
+                  "term_id": "a2-u03-go-to-the-gym",
+                  "english": "go to the gym"
+                }
+              ]
+            },
+            {
+              "category": "Countries",
+              "terms": [
+                {
+                  "term_id": "a2-u01-spain",
+                  "english": "Spain"
+                },
+                {
+                  "term_id": "a2-u01-oman",
+                  "english": "Oman"
+                },
+                {
+                  "term_id": "a2-u01-turkey",
+                  "english": "Turkey"
+                },
+                {
+                  "term_id": "a2-u01-russia",
+                  "english": "Russia"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-u02-jumper",
+            "a2-u01-russia",
+            "a2-u02-glasses",
+            "a2-u01-turkey",
+            "a2-u03-go-to-the-gym",
+            "a2-u03-learn-a-musical-instrument",
+            "a2-u03-listen-to-a-podcast",
+            "a2-u01-omani",
+            "a2-u02-cap",
+            "a2-u01-mexican",
+            "a2-u01-oman",
+            "a2-u01-italian",
+            "a2-u01-spain",
+            "a2-u02-socks",
+            "a2-u01-chinese",
+            "a2-u03-take-photographs"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-b1-s03",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-01",
+            "voices-elementary-a2-unit-02",
+            "voices-elementary-a2-unit-03"
+          ],
+          "groups": [
+            {
+              "category": "Clothing and accessories",
+              "terms": [
+                {
+                  "term_id": "a2-u02-glasses",
+                  "english": "glasses"
+                },
+                {
+                  "term_id": "a2-u02-jumper",
+                  "english": "jumper"
+                },
+                {
+                  "term_id": "a2-u02-scarf",
+                  "english": "scarf"
+                },
+                {
+                  "term_id": "a2-u02-tights",
+                  "english": "tights"
+                }
+              ]
+            },
+            {
+              "category": "Free-time and fitness activities",
+              "terms": [
+                {
+                  "term_id": "a2-u03-take-photographs",
+                  "english": "take photographs"
+                },
+                {
+                  "term_id": "a2-u03-go-for-a-run",
+                  "english": "go for a run"
+                },
+                {
+                  "term_id": "a2-u03-play-team-sports",
+                  "english": "play team sports"
+                },
+                {
+                  "term_id": "a2-u03-listen-to-a-podcast",
+                  "english": "listen to a podcast"
+                }
+              ]
+            },
+            {
+              "category": "Countries",
+              "terms": [
+                {
+                  "term_id": "a2-u01-japan",
+                  "english": "Japan"
+                },
+                {
+                  "term_id": "a2-u01-brazil",
+                  "english": "Brazil"
+                },
+                {
+                  "term_id": "a2-u01-turkey",
+                  "english": "Turkey"
+                },
+                {
+                  "term_id": "a2-u01-oman",
+                  "english": "Oman"
+                }
+              ]
+            },
+            {
+              "category": "Nationalities",
+              "terms": [
+                {
+                  "term_id": "a2-u01-mexican",
+                  "english": "Mexican"
+                },
+                {
+                  "term_id": "a2-u01-omani",
+                  "english": "Omani"
+                },
+                {
+                  "term_id": "a2-u01-turkish",
+                  "english": "Turkish"
+                },
+                {
+                  "term_id": "a2-u01-spanish",
+                  "english": "Spanish"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-u01-mexican",
+            "a2-u01-turkey",
+            "a2-u01-turkish",
+            "a2-u03-listen-to-a-podcast",
+            "a2-u03-play-team-sports",
+            "a2-u01-japan",
+            "a2-u02-scarf",
+            "a2-u01-omani",
+            "a2-u01-brazil",
+            "a2-u01-spanish",
+            "a2-u01-oman",
+            "a2-u02-jumper",
+            "a2-u02-glasses",
+            "a2-u03-take-photographs",
+            "a2-u03-go-for-a-run",
+            "a2-u02-tights"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-b1-s04",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-01",
+            "voices-elementary-a2-unit-02",
+            "voices-elementary-a2-unit-03"
+          ],
+          "groups": [
+            {
+              "category": "Free-time and fitness activities",
+              "terms": [
+                {
+                  "term_id": "a2-u03-listen-to-a-podcast",
+                  "english": "listen to a podcast"
+                },
+                {
+                  "term_id": "a2-u03-learn-a-musical-instrument",
+                  "english": "learn a musical instrument"
+                },
+                {
+                  "term_id": "a2-u03-go-to-the-gym",
+                  "english": "go to the gym"
+                },
+                {
+                  "term_id": "a2-u03-take-photographs",
+                  "english": "take photographs"
+                }
+              ]
+            },
+            {
+              "category": "Countries",
+              "terms": [
+                {
+                  "term_id": "a2-u01-mexico",
+                  "english": "Mexico"
+                },
+                {
+                  "term_id": "a2-u01-brazil",
+                  "english": "Brazil"
+                },
+                {
+                  "term_id": "a2-u01-china",
+                  "english": "China"
+                },
+                {
+                  "term_id": "a2-u01-oman",
+                  "english": "Oman"
+                }
+              ]
+            },
+            {
+              "category": "Nationalities",
+              "terms": [
+                {
+                  "term_id": "a2-u01-italian",
+                  "english": "Italian"
+                },
+                {
+                  "term_id": "a2-u01-japanese",
+                  "english": "Japanese"
+                },
+                {
+                  "term_id": "a2-u01-russian",
+                  "english": "Russian"
+                },
+                {
+                  "term_id": "a2-u01-mexican",
+                  "english": "Mexican"
+                }
+              ]
+            },
+            {
+              "category": "Clothing and accessories",
+              "terms": [
+                {
+                  "term_id": "a2-u02-gloves",
+                  "english": "gloves"
+                },
+                {
+                  "term_id": "a2-u02-socks",
+                  "english": "socks"
+                },
+                {
+                  "term_id": "a2-u02-cap",
+                  "english": "cap"
+                },
+                {
+                  "term_id": "a2-u02-jumper",
+                  "english": "jumper"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-u01-oman",
+            "a2-u02-socks",
+            "a2-u03-listen-to-a-podcast",
+            "a2-u02-jumper",
+            "a2-u01-italian",
+            "a2-u01-brazil",
+            "a2-u01-china",
+            "a2-u02-cap",
+            "a2-u03-go-to-the-gym",
+            "a2-u01-japanese",
+            "a2-u01-mexico",
+            "a2-u01-russian",
+            "a2-u03-take-photographs",
+            "a2-u02-gloves",
+            "a2-u03-learn-a-musical-instrument",
+            "a2-u01-mexican"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-b1-s05",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-01",
+            "voices-elementary-a2-unit-02",
+            "voices-elementary-a2-unit-03"
+          ],
+          "groups": [
+            {
+              "category": "Countries",
+              "terms": [
+                {
+                  "term_id": "a2-u01-turkey",
+                  "english": "Turkey"
+                },
+                {
+                  "term_id": "a2-u01-brazil",
+                  "english": "Brazil"
+                },
+                {
+                  "term_id": "a2-u01-mexico",
+                  "english": "Mexico"
+                },
+                {
+                  "term_id": "a2-u01-oman",
+                  "english": "Oman"
+                }
+              ]
+            },
+            {
+              "category": "Nationalities",
+              "terms": [
+                {
+                  "term_id": "a2-u01-italian",
+                  "english": "Italian"
+                },
+                {
+                  "term_id": "a2-u01-mexican",
+                  "english": "Mexican"
+                },
+                {
+                  "term_id": "a2-u01-brazilian",
+                  "english": "Brazilian"
+                },
+                {
+                  "term_id": "a2-u01-russian",
+                  "english": "Russian"
+                }
+              ]
+            },
+            {
+              "category": "Clothing and accessories",
+              "terms": [
+                {
+                  "term_id": "a2-u02-cap",
+                  "english": "cap"
+                },
+                {
+                  "term_id": "a2-u02-glasses",
+                  "english": "glasses"
+                },
+                {
+                  "term_id": "a2-u02-scarf",
+                  "english": "scarf"
+                },
+                {
+                  "term_id": "a2-u02-necklace",
+                  "english": "necklace"
+                }
+              ]
+            },
+            {
+              "category": "Free-time and fitness activities",
+              "terms": [
+                {
+                  "term_id": "a2-u03-take-photographs",
+                  "english": "take photographs"
+                },
+                {
+                  "term_id": "a2-u03-listen-to-a-podcast",
+                  "english": "listen to a podcast"
+                },
+                {
+                  "term_id": "a2-u03-go-for-a-run",
+                  "english": "go for a run"
+                },
+                {
+                  "term_id": "a2-u03-play-team-sports",
+                  "english": "play team sports"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-u01-brazil",
+            "a2-u01-oman",
+            "a2-u03-take-photographs",
+            "a2-u01-russian",
+            "a2-u01-turkey",
+            "a2-u03-listen-to-a-podcast",
+            "a2-u02-necklace",
+            "a2-u02-cap",
+            "a2-u03-go-for-a-run",
+            "a2-u03-play-team-sports",
+            "a2-u01-mexican",
+            "a2-u02-scarf",
+            "a2-u01-mexico",
+            "a2-u01-italian",
+            "a2-u01-brazilian",
+            "a2-u02-glasses"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-b1-s06",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-01",
+            "voices-elementary-a2-unit-02",
+            "voices-elementary-a2-unit-03"
+          ],
+          "groups": [
+            {
+              "category": "Nationalities",
+              "terms": [
+                {
+                  "term_id": "a2-u01-chinese",
+                  "english": "Chinese"
+                },
+                {
+                  "term_id": "a2-u01-italian",
+                  "english": "Italian"
+                },
+                {
+                  "term_id": "a2-u01-mexican",
+                  "english": "Mexican"
+                },
+                {
+                  "term_id": "a2-u01-omani",
+                  "english": "Omani"
+                }
+              ]
+            },
+            {
+              "category": "Clothing and accessories",
+              "terms": [
+                {
+                  "term_id": "a2-u02-socks",
+                  "english": "socks"
+                },
+                {
+                  "term_id": "a2-u02-tights",
+                  "english": "tights"
+                },
+                {
+                  "term_id": "a2-u02-gloves",
+                  "english": "gloves"
+                },
+                {
+                  "term_id": "a2-u02-cap",
+                  "english": "cap"
+                }
+              ]
+            },
+            {
+              "category": "Free-time and fitness activities",
+              "terms": [
+                {
+                  "term_id": "a2-u03-learn-a-musical-instrument",
+                  "english": "learn a musical instrument"
+                },
+                {
+                  "term_id": "a2-u03-go-to-the-gym",
+                  "english": "go to the gym"
+                },
+                {
+                  "term_id": "a2-u03-take-photographs",
+                  "english": "take photographs"
+                },
+                {
+                  "term_id": "a2-u03-listen-to-a-podcast",
+                  "english": "listen to a podcast"
+                }
+              ]
+            },
+            {
+              "category": "Countries",
+              "terms": [
+                {
+                  "term_id": "a2-u01-turkey",
+                  "english": "Turkey"
+                },
+                {
+                  "term_id": "a2-u01-russia",
+                  "english": "Russia"
+                },
+                {
+                  "term_id": "a2-u01-italy",
+                  "english": "Italy"
+                },
+                {
+                  "term_id": "a2-u01-spain",
+                  "english": "Spain"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-u01-russia",
+            "a2-u03-take-photographs",
+            "a2-u03-listen-to-a-podcast",
+            "a2-u03-learn-a-musical-instrument",
+            "a2-u01-omani",
+            "a2-u02-gloves",
+            "a2-u01-chinese",
+            "a2-u01-turkey",
+            "a2-u03-go-to-the-gym",
+            "a2-u01-italy",
+            "a2-u01-italian",
+            "a2-u02-socks",
+            "a2-u01-mexican",
+            "a2-u02-tights",
+            "a2-u01-spain",
+            "a2-u02-cap"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-b1-s07",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-01",
+            "voices-elementary-a2-unit-02",
+            "voices-elementary-a2-unit-03"
+          ],
+          "groups": [
+            {
+              "category": "Clothing and accessories",
+              "terms": [
+                {
+                  "term_id": "a2-u02-tights",
+                  "english": "tights"
+                },
+                {
+                  "term_id": "a2-u02-scarf",
+                  "english": "scarf"
+                },
+                {
+                  "term_id": "a2-u02-necklace",
+                  "english": "necklace"
+                },
+                {
+                  "term_id": "a2-u02-gloves",
+                  "english": "gloves"
+                }
+              ]
+            },
+            {
+              "category": "Free-time and fitness activities",
+              "terms": [
+                {
+                  "term_id": "a2-u03-go-for-a-run",
+                  "english": "go for a run"
+                },
+                {
+                  "term_id": "a2-u03-take-photographs",
+                  "english": "take photographs"
+                },
+                {
+                  "term_id": "a2-u03-play-team-sports",
+                  "english": "play team sports"
+                },
+                {
+                  "term_id": "a2-u03-listen-to-a-podcast",
+                  "english": "listen to a podcast"
+                }
+              ]
+            },
+            {
+              "category": "Countries",
+              "terms": [
+                {
+                  "term_id": "a2-u01-japan",
+                  "english": "Japan"
+                },
+                {
+                  "term_id": "a2-u01-russia",
+                  "english": "Russia"
+                },
+                {
+                  "term_id": "a2-u01-spain",
+                  "english": "Spain"
+                },
+                {
+                  "term_id": "a2-u01-china",
+                  "english": "China"
+                }
+              ]
+            },
+            {
+              "category": "Nationalities",
+              "terms": [
+                {
+                  "term_id": "a2-u01-spanish",
+                  "english": "Spanish"
+                },
+                {
+                  "term_id": "a2-u01-mexican",
+                  "english": "Mexican"
+                },
+                {
+                  "term_id": "a2-u01-omani",
+                  "english": "Omani"
+                },
+                {
+                  "term_id": "a2-u01-italian",
+                  "english": "Italian"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-u02-tights",
+            "a2-u01-japan",
+            "a2-u01-spanish",
+            "a2-u03-listen-to-a-podcast",
+            "a2-u02-gloves",
+            "a2-u02-necklace",
+            "a2-u03-take-photographs",
+            "a2-u01-italian",
+            "a2-u02-scarf",
+            "a2-u01-omani",
+            "a2-u03-go-for-a-run",
+            "a2-u01-china",
+            "a2-u03-play-team-sports",
+            "a2-u01-spain",
+            "a2-u01-russia",
+            "a2-u01-mexican"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-b1-s08",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-01",
+            "voices-elementary-a2-unit-02",
+            "voices-elementary-a2-unit-03"
+          ],
+          "groups": [
+            {
+              "category": "Free-time and fitness activities",
+              "terms": [
+                {
+                  "term_id": "a2-u03-go-to-the-gym",
+                  "english": "go to the gym"
+                },
+                {
+                  "term_id": "a2-u03-go-for-a-run",
+                  "english": "go for a run"
+                },
+                {
+                  "term_id": "a2-u03-take-photographs",
+                  "english": "take photographs"
+                },
+                {
+                  "term_id": "a2-u03-learn-a-musical-instrument",
+                  "english": "learn a musical instrument"
+                }
+              ]
+            },
+            {
+              "category": "Countries",
+              "terms": [
+                {
+                  "term_id": "a2-u01-turkey",
+                  "english": "Turkey"
+                },
+                {
+                  "term_id": "a2-u01-russia",
+                  "english": "Russia"
+                },
+                {
+                  "term_id": "a2-u01-mexico",
+                  "english": "Mexico"
+                },
+                {
+                  "term_id": "a2-u01-brazil",
+                  "english": "Brazil"
+                }
+              ]
+            },
+            {
+              "category": "Nationalities",
+              "terms": [
+                {
+                  "term_id": "a2-u01-turkish",
+                  "english": "Turkish"
+                },
+                {
+                  "term_id": "a2-u01-omani",
+                  "english": "Omani"
+                },
+                {
+                  "term_id": "a2-u01-russian",
+                  "english": "Russian"
+                },
+                {
+                  "term_id": "a2-u01-italian",
+                  "english": "Italian"
+                }
+              ]
+            },
+            {
+              "category": "Clothing and accessories",
+              "terms": [
+                {
+                  "term_id": "a2-u02-jumper",
+                  "english": "jumper"
+                },
+                {
+                  "term_id": "a2-u02-scarf",
+                  "english": "scarf"
+                },
+                {
+                  "term_id": "a2-u02-glasses",
+                  "english": "glasses"
+                },
+                {
+                  "term_id": "a2-u02-cap",
+                  "english": "cap"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-u03-go-to-the-gym",
+            "a2-u01-russian",
+            "a2-u01-turkey",
+            "a2-u03-go-for-a-run",
+            "a2-u01-brazil",
+            "a2-u02-cap",
+            "a2-u01-omani",
+            "a2-u01-mexico",
+            "a2-u03-take-photographs",
+            "a2-u01-italian",
+            "a2-u01-turkish",
+            "a2-u02-glasses",
+            "a2-u03-learn-a-musical-instrument",
+            "a2-u02-jumper",
+            "a2-u02-scarf",
+            "a2-u01-russia"
+          ],
+          "shuffle_on_each_play": true
+        }
+      ]
+    },
+    {
+      "block": 2,
+      "progression_units": [
+        4,
+        5,
+        6
+      ],
+      "unmapped_progression_units": [],
+      "sets": [
+        {
+          "set_id": "connections-a2-b2-s01",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-04",
+            "voices-elementary-a2-unit-05",
+            "voices-elementary-a2-unit-06"
+          ],
+          "groups": [
+            {
+              "category": "Home features",
+              "terms": [
+                {
+                  "term_id": "a2-u04-lamp",
+                  "english": "lamp"
+                },
+                {
+                  "term_id": "a2-u04-ceiling",
+                  "english": "ceiling"
+                },
+                {
+                  "term_id": "a2-u04-garage",
+                  "english": "garage"
+                },
+                {
+                  "term_id": "a2-u04-mirror",
+                  "english": "mirror"
+                }
+              ]
+            },
+            {
+              "category": "Positive or neutral place descriptions",
+              "terms": [
+                {
+                  "term_id": "a2-u05-empty",
+                  "english": "empty"
+                },
+                {
+                  "term_id": "a2-u05-clear",
+                  "english": "clear"
+                },
+                {
+                  "term_id": "a2-u05-modern",
+                  "english": "modern"
+                },
+                {
+                  "term_id": "a2-u05-pleasant",
+                  "english": "pleasant"
+                }
+              ]
+            },
+            {
+              "category": "Negative or busy place descriptions",
+              "terms": [
+                {
+                  "term_id": "a2-u05-crowded",
+                  "english": "crowded"
+                },
+                {
+                  "term_id": "a2-u05-dirty",
+                  "english": "dirty"
+                },
+                {
+                  "term_id": "a2-u05-noisy",
+                  "english": "noisy"
+                },
+                {
+                  "term_id": "a2-u05-old-fashioned",
+                  "english": "old-fashioned"
+                }
+              ]
+            },
+            {
+              "category": "Holiday planning and arrival",
+              "terms": [
+                {
+                  "term_id": "a2-u06-check-into-a-hotel",
+                  "english": "check into a hotel"
+                },
+                {
+                  "term_id": "a2-u06-pay-by-card",
+                  "english": "pay by card"
+                },
+                {
+                  "term_id": "a2-u06-pack-your-bags",
+                  "english": "pack your bags"
+                },
+                {
+                  "term_id": "a2-u06-pay-in-cash",
+                  "english": "pay in cash"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-u05-old-fashioned",
+            "a2-u05-noisy",
+            "a2-u05-clear",
+            "a2-u04-lamp",
+            "a2-u06-pay-by-card",
+            "a2-u04-ceiling",
+            "a2-u05-crowded",
+            "a2-u06-check-into-a-hotel",
+            "a2-u06-pay-in-cash",
+            "a2-u06-pack-your-bags",
+            "a2-u04-garage",
+            "a2-u05-dirty",
+            "a2-u04-mirror",
+            "a2-u05-pleasant",
+            "a2-u05-empty",
+            "a2-u05-modern"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-b2-s02",
+          "block": 2,
+          "progression_units": [
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-05",
+            "voices-elementary-a2-unit-06"
+          ],
+          "groups": [
+            {
+              "category": "Positive or neutral place descriptions",
+              "terms": [
+                {
+                  "term_id": "a2-u05-quiet",
+                  "english": "quiet"
+                },
+                {
+                  "term_id": "a2-u05-pleasant",
+                  "english": "pleasant"
+                },
+                {
+                  "term_id": "a2-u05-clear",
+                  "english": "clear"
+                },
+                {
+                  "term_id": "a2-u05-empty",
+                  "english": "empty"
+                }
+              ]
+            },
+            {
+              "category": "Negative or busy place descriptions",
+              "terms": [
+                {
+                  "term_id": "a2-u05-busy",
+                  "english": "busy"
+                },
+                {
+                  "term_id": "a2-u05-crowded",
+                  "english": "crowded"
+                },
+                {
+                  "term_id": "a2-u05-noisy",
+                  "english": "noisy"
+                },
+                {
+                  "term_id": "a2-u05-old-fashioned",
+                  "english": "old-fashioned"
+                }
+              ]
+            },
+            {
+              "category": "Holiday planning and arrival",
+              "terms": [
+                {
+                  "term_id": "a2-u06-check-into-a-hotel",
+                  "english": "check into a hotel"
+                },
+                {
+                  "term_id": "a2-u06-pack-your-bags",
+                  "english": "pack your bags"
+                },
+                {
+                  "term_id": "a2-u06-book-tickets-in-advance",
+                  "english": "book tickets in advance"
+                },
+                {
+                  "term_id": "a2-u06-pay-in-cash",
+                  "english": "pay in cash"
+                }
+              ]
+            },
+            {
+              "category": "Holiday experiences",
+              "terms": [
+                {
+                  "term_id": "a2-u06-go-sightseeing",
+                  "english": "go sightseeing"
+                },
+                {
+                  "term_id": "a2-u06-join-a-tour-group",
+                  "english": "join a tour group"
+                },
+                {
+                  "term_id": "a2-u06-see-a-show",
+                  "english": "see a show"
+                },
+                {
+                  "term_id": "a2-u06-spend-time-doing-something",
+                  "english": "spend time doing something"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-u05-old-fashioned",
+            "a2-u06-see-a-show",
+            "a2-u05-empty",
+            "a2-u06-pack-your-bags",
+            "a2-u05-busy",
+            "a2-u05-crowded",
+            "a2-u06-pay-in-cash",
+            "a2-u05-quiet",
+            "a2-u06-go-sightseeing",
+            "a2-u05-clear",
+            "a2-u05-noisy",
+            "a2-u06-check-into-a-hotel",
+            "a2-u06-join-a-tour-group",
+            "a2-u06-book-tickets-in-advance",
+            "a2-u05-pleasant",
+            "a2-u06-spend-time-doing-something"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-b2-s03",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-04",
+            "voices-elementary-a2-unit-05",
+            "voices-elementary-a2-unit-06"
+          ],
+          "groups": [
+            {
+              "category": "Negative or busy place descriptions",
+              "terms": [
+                {
+                  "term_id": "a2-u05-horrible",
+                  "english": "horrible"
+                },
+                {
+                  "term_id": "a2-u05-busy",
+                  "english": "busy"
+                },
+                {
+                  "term_id": "a2-u05-old-fashioned",
+                  "english": "old-fashioned"
+                },
+                {
+                  "term_id": "a2-u05-noisy",
+                  "english": "noisy"
+                }
+              ]
+            },
+            {
+              "category": "Holiday planning and arrival",
+              "terms": [
+                {
+                  "term_id": "a2-u06-pay-in-cash",
+                  "english": "pay in cash"
+                },
+                {
+                  "term_id": "a2-u06-pay-by-card",
+                  "english": "pay by card"
+                },
+                {
+                  "term_id": "a2-u06-book-tickets-in-advance",
+                  "english": "book tickets in advance"
+                },
+                {
+                  "term_id": "a2-u06-pack-your-bags",
+                  "english": "pack your bags"
+                }
+              ]
+            },
+            {
+              "category": "Holiday experiences",
+              "terms": [
+                {
+                  "term_id": "a2-u06-go-sightseeing",
+                  "english": "go sightseeing"
+                },
+                {
+                  "term_id": "a2-u06-join-a-tour-group",
+                  "english": "join a tour group"
+                },
+                {
+                  "term_id": "a2-u06-spend-time-doing-something",
+                  "english": "spend time doing something"
+                },
+                {
+                  "term_id": "a2-u06-see-a-show",
+                  "english": "see a show"
+                }
+              ]
+            },
+            {
+              "category": "Home features",
+              "terms": [
+                {
+                  "term_id": "a2-u04-shelf",
+                  "english": "shelf"
+                },
+                {
+                  "term_id": "a2-u04-lamp",
+                  "english": "lamp"
+                },
+                {
+                  "term_id": "a2-u04-garage",
+                  "english": "garage"
+                },
+                {
+                  "term_id": "a2-u04-hall",
+                  "english": "hall"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-u06-pay-in-cash",
+            "a2-u06-book-tickets-in-advance",
+            "a2-u05-busy",
+            "a2-u06-go-sightseeing",
+            "a2-u05-horrible",
+            "a2-u06-see-a-show",
+            "a2-u06-pay-by-card",
+            "a2-u06-spend-time-doing-something",
+            "a2-u05-noisy",
+            "a2-u05-old-fashioned",
+            "a2-u04-garage",
+            "a2-u06-pack-your-bags",
+            "a2-u04-lamp",
+            "a2-u04-hall",
+            "a2-u06-join-a-tour-group",
+            "a2-u04-shelf"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-b2-s04",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-04",
+            "voices-elementary-a2-unit-05",
+            "voices-elementary-a2-unit-06"
+          ],
+          "groups": [
+            {
+              "category": "Holiday planning and arrival",
+              "terms": [
+                {
+                  "term_id": "a2-u06-check-into-a-hotel",
+                  "english": "check into a hotel"
+                },
+                {
+                  "term_id": "a2-u06-pack-your-bags",
+                  "english": "pack your bags"
+                },
+                {
+                  "term_id": "a2-u06-pay-by-card",
+                  "english": "pay by card"
+                },
+                {
+                  "term_id": "a2-u06-pay-in-cash",
+                  "english": "pay in cash"
+                }
+              ]
+            },
+            {
+              "category": "Holiday experiences",
+              "terms": [
+                {
+                  "term_id": "a2-u06-see-a-show",
+                  "english": "see a show"
+                },
+                {
+                  "term_id": "a2-u06-go-sightseeing",
+                  "english": "go sightseeing"
+                },
+                {
+                  "term_id": "a2-u06-join-a-tour-group",
+                  "english": "join a tour group"
+                },
+                {
+                  "term_id": "a2-u06-spend-time-doing-something",
+                  "english": "spend time doing something"
+                }
+              ]
+            },
+            {
+              "category": "Home features",
+              "terms": [
+                {
+                  "term_id": "a2-u04-garage",
+                  "english": "garage"
+                },
+                {
+                  "term_id": "a2-u04-hall",
+                  "english": "hall"
+                },
+                {
+                  "term_id": "a2-u04-stairs",
+                  "english": "stairs"
+                },
+                {
+                  "term_id": "a2-u04-ceiling",
+                  "english": "ceiling"
+                }
+              ]
+            },
+            {
+              "category": "Positive or neutral place descriptions",
+              "terms": [
+                {
+                  "term_id": "a2-u05-clear",
+                  "english": "clear"
+                },
+                {
+                  "term_id": "a2-u05-modern",
+                  "english": "modern"
+                },
+                {
+                  "term_id": "a2-u05-quiet",
+                  "english": "quiet"
+                },
+                {
+                  "term_id": "a2-u05-empty",
+                  "english": "empty"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-u05-quiet",
+            "a2-u06-see-a-show",
+            "a2-u06-pay-in-cash",
+            "a2-u06-pay-by-card",
+            "a2-u04-hall",
+            "a2-u06-join-a-tour-group",
+            "a2-u04-stairs",
+            "a2-u06-spend-time-doing-something",
+            "a2-u05-empty",
+            "a2-u06-pack-your-bags",
+            "a2-u05-modern",
+            "a2-u04-ceiling",
+            "a2-u06-check-into-a-hotel",
+            "a2-u06-go-sightseeing",
+            "a2-u04-garage",
+            "a2-u05-clear"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-b2-s05",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-04",
+            "voices-elementary-a2-unit-05",
+            "voices-elementary-a2-unit-06"
+          ],
+          "groups": [
+            {
+              "category": "Holiday experiences",
+              "terms": [
+                {
+                  "term_id": "a2-u06-see-a-show",
+                  "english": "see a show"
+                },
+                {
+                  "term_id": "a2-u06-spend-time-doing-something",
+                  "english": "spend time doing something"
+                },
+                {
+                  "term_id": "a2-u06-go-sightseeing",
+                  "english": "go sightseeing"
+                },
+                {
+                  "term_id": "a2-u06-join-a-tour-group",
+                  "english": "join a tour group"
+                }
+              ]
+            },
+            {
+              "category": "Home features",
+              "terms": [
+                {
+                  "term_id": "a2-u04-carpet",
+                  "english": "carpet"
+                },
+                {
+                  "term_id": "a2-u04-stairs",
+                  "english": "stairs"
+                },
+                {
+                  "term_id": "a2-u04-mirror",
+                  "english": "mirror"
+                },
+                {
+                  "term_id": "a2-u04-lamp",
+                  "english": "lamp"
+                }
+              ]
+            },
+            {
+              "category": "Positive or neutral place descriptions",
+              "terms": [
+                {
+                  "term_id": "a2-u05-modern",
+                  "english": "modern"
+                },
+                {
+                  "term_id": "a2-u05-clear",
+                  "english": "clear"
+                },
+                {
+                  "term_id": "a2-u05-empty",
+                  "english": "empty"
+                },
+                {
+                  "term_id": "a2-u05-quiet",
+                  "english": "quiet"
+                }
+              ]
+            },
+            {
+              "category": "Negative or busy place descriptions",
+              "terms": [
+                {
+                  "term_id": "a2-u05-noisy",
+                  "english": "noisy"
+                },
+                {
+                  "term_id": "a2-u05-horrible",
+                  "english": "horrible"
+                },
+                {
+                  "term_id": "a2-u05-crowded",
+                  "english": "crowded"
+                },
+                {
+                  "term_id": "a2-u05-busy",
+                  "english": "busy"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-u05-modern",
+            "a2-u05-busy",
+            "a2-u05-horrible",
+            "a2-u06-go-sightseeing",
+            "a2-u06-join-a-tour-group",
+            "a2-u04-stairs",
+            "a2-u06-see-a-show",
+            "a2-u04-mirror",
+            "a2-u04-lamp",
+            "a2-u05-quiet",
+            "a2-u05-noisy",
+            "a2-u06-spend-time-doing-something",
+            "a2-u04-carpet",
+            "a2-u05-crowded",
+            "a2-u05-empty",
+            "a2-u05-clear"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-b2-s06",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-04",
+            "voices-elementary-a2-unit-05",
+            "voices-elementary-a2-unit-06"
+          ],
+          "groups": [
+            {
+              "category": "Home features",
+              "terms": [
+                {
+                  "term_id": "a2-u04-mirror",
+                  "english": "mirror"
+                },
+                {
+                  "term_id": "a2-u04-carpet",
+                  "english": "carpet"
+                },
+                {
+                  "term_id": "a2-u04-shelf",
+                  "english": "shelf"
+                },
+                {
+                  "term_id": "a2-u04-ceiling",
+                  "english": "ceiling"
+                }
+              ]
+            },
+            {
+              "category": "Positive or neutral place descriptions",
+              "terms": [
+                {
+                  "term_id": "a2-u05-modern",
+                  "english": "modern"
+                },
+                {
+                  "term_id": "a2-u05-quiet",
+                  "english": "quiet"
+                },
+                {
+                  "term_id": "a2-u05-clear",
+                  "english": "clear"
+                },
+                {
+                  "term_id": "a2-u05-empty",
+                  "english": "empty"
+                }
+              ]
+            },
+            {
+              "category": "Negative or busy place descriptions",
+              "terms": [
+                {
+                  "term_id": "a2-u05-dirty",
+                  "english": "dirty"
+                },
+                {
+                  "term_id": "a2-u05-horrible",
+                  "english": "horrible"
+                },
+                {
+                  "term_id": "a2-u05-old-fashioned",
+                  "english": "old-fashioned"
+                },
+                {
+                  "term_id": "a2-u05-noisy",
+                  "english": "noisy"
+                }
+              ]
+            },
+            {
+              "category": "Holiday planning and arrival",
+              "terms": [
+                {
+                  "term_id": "a2-u06-pay-in-cash",
+                  "english": "pay in cash"
+                },
+                {
+                  "term_id": "a2-u06-book-tickets-in-advance",
+                  "english": "book tickets in advance"
+                },
+                {
+                  "term_id": "a2-u06-pay-by-card",
+                  "english": "pay by card"
+                },
+                {
+                  "term_id": "a2-u06-check-into-a-hotel",
+                  "english": "check into a hotel"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-u05-clear",
+            "a2-u05-old-fashioned",
+            "a2-u06-check-into-a-hotel",
+            "a2-u06-pay-in-cash",
+            "a2-u05-modern",
+            "a2-u05-noisy",
+            "a2-u06-book-tickets-in-advance",
+            "a2-u04-shelf",
+            "a2-u04-carpet",
+            "a2-u05-quiet",
+            "a2-u05-dirty",
+            "a2-u05-horrible",
+            "a2-u04-mirror",
+            "a2-u06-pay-by-card",
+            "a2-u05-empty",
+            "a2-u04-ceiling"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-b2-s07",
+          "block": 2,
+          "progression_units": [
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-05",
+            "voices-elementary-a2-unit-06"
+          ],
+          "groups": [
+            {
+              "category": "Positive or neutral place descriptions",
+              "terms": [
+                {
+                  "term_id": "a2-u05-empty",
+                  "english": "empty"
+                },
+                {
+                  "term_id": "a2-u05-modern",
+                  "english": "modern"
+                },
+                {
+                  "term_id": "a2-u05-quiet",
+                  "english": "quiet"
+                },
+                {
+                  "term_id": "a2-u05-clear",
+                  "english": "clear"
+                }
+              ]
+            },
+            {
+              "category": "Negative or busy place descriptions",
+              "terms": [
+                {
+                  "term_id": "a2-u05-dirty",
+                  "english": "dirty"
+                },
+                {
+                  "term_id": "a2-u05-busy",
+                  "english": "busy"
+                },
+                {
+                  "term_id": "a2-u05-horrible",
+                  "english": "horrible"
+                },
+                {
+                  "term_id": "a2-u05-noisy",
+                  "english": "noisy"
+                }
+              ]
+            },
+            {
+              "category": "Holiday planning and arrival",
+              "terms": [
+                {
+                  "term_id": "a2-u06-pay-by-card",
+                  "english": "pay by card"
+                },
+                {
+                  "term_id": "a2-u06-pay-in-cash",
+                  "english": "pay in cash"
+                },
+                {
+                  "term_id": "a2-u06-book-tickets-in-advance",
+                  "english": "book tickets in advance"
+                },
+                {
+                  "term_id": "a2-u06-pack-your-bags",
+                  "english": "pack your bags"
+                }
+              ]
+            },
+            {
+              "category": "Holiday experiences",
+              "terms": [
+                {
+                  "term_id": "a2-u06-spend-time-doing-something",
+                  "english": "spend time doing something"
+                },
+                {
+                  "term_id": "a2-u06-go-sightseeing",
+                  "english": "go sightseeing"
+                },
+                {
+                  "term_id": "a2-u06-see-a-show",
+                  "english": "see a show"
+                },
+                {
+                  "term_id": "a2-u06-join-a-tour-group",
+                  "english": "join a tour group"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-u06-pay-by-card",
+            "a2-u05-empty",
+            "a2-u06-go-sightseeing",
+            "a2-u05-dirty",
+            "a2-u05-busy",
+            "a2-u05-horrible",
+            "a2-u06-spend-time-doing-something",
+            "a2-u06-pack-your-bags",
+            "a2-u05-clear",
+            "a2-u05-noisy",
+            "a2-u06-see-a-show",
+            "a2-u06-pay-in-cash",
+            "a2-u06-join-a-tour-group",
+            "a2-u05-quiet",
+            "a2-u06-book-tickets-in-advance",
+            "a2-u05-modern"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-b2-s08",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-04",
+            "voices-elementary-a2-unit-05",
+            "voices-elementary-a2-unit-06"
+          ],
+          "groups": [
+            {
+              "category": "Negative or busy place descriptions",
+              "terms": [
+                {
+                  "term_id": "a2-u05-noisy",
+                  "english": "noisy"
+                },
+                {
+                  "term_id": "a2-u05-crowded",
+                  "english": "crowded"
+                },
+                {
+                  "term_id": "a2-u05-busy",
+                  "english": "busy"
+                },
+                {
+                  "term_id": "a2-u05-horrible",
+                  "english": "horrible"
+                }
+              ]
+            },
+            {
+              "category": "Holiday planning and arrival",
+              "terms": [
+                {
+                  "term_id": "a2-u06-pay-by-card",
+                  "english": "pay by card"
+                },
+                {
+                  "term_id": "a2-u06-check-into-a-hotel",
+                  "english": "check into a hotel"
+                },
+                {
+                  "term_id": "a2-u06-pay-in-cash",
+                  "english": "pay in cash"
+                },
+                {
+                  "term_id": "a2-u06-book-tickets-in-advance",
+                  "english": "book tickets in advance"
+                }
+              ]
+            },
+            {
+              "category": "Holiday experiences",
+              "terms": [
+                {
+                  "term_id": "a2-u06-join-a-tour-group",
+                  "english": "join a tour group"
+                },
+                {
+                  "term_id": "a2-u06-see-a-show",
+                  "english": "see a show"
+                },
+                {
+                  "term_id": "a2-u06-spend-time-doing-something",
+                  "english": "spend time doing something"
+                },
+                {
+                  "term_id": "a2-u06-go-sightseeing",
+                  "english": "go sightseeing"
+                }
+              ]
+            },
+            {
+              "category": "Home features",
+              "terms": [
+                {
+                  "term_id": "a2-u04-lamp",
+                  "english": "lamp"
+                },
+                {
+                  "term_id": "a2-u04-carpet",
+                  "english": "carpet"
+                },
+                {
+                  "term_id": "a2-u04-ceiling",
+                  "english": "ceiling"
+                },
+                {
+                  "term_id": "a2-u04-mirror",
+                  "english": "mirror"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-u06-pay-in-cash",
+            "a2-u04-carpet",
+            "a2-u06-see-a-show",
+            "a2-u05-crowded",
+            "a2-u05-noisy",
+            "a2-u06-book-tickets-in-advance",
+            "a2-u04-ceiling",
+            "a2-u05-busy",
+            "a2-u05-horrible",
+            "a2-u06-go-sightseeing",
+            "a2-u06-join-a-tour-group",
+            "a2-u04-mirror",
+            "a2-u04-lamp",
+            "a2-u06-check-into-a-hotel",
+            "a2-u06-pay-by-card",
+            "a2-u06-spend-time-doing-something"
+          ],
+          "shuffle_on_each_play": true
+        }
+      ]
+    },
+    {
+      "block": 3,
+      "progression_units": [
+        7,
+        8,
+        9
+      ],
+      "unmapped_progression_units": [],
+      "sets": [
+        {
+          "set_id": "connections-a2-b3-s01",
+          "block": 3,
+          "progression_units": [
+            7,
+            9
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-07",
+            "voices-elementary-a2-unit-09"
+          ],
+          "groups": [
+            {
+              "category": "Personal travel objects",
+              "terms": [
+                {
+                  "term_id": "a2-u07-snack",
+                  "english": "snack"
+                },
+                {
+                  "term_id": "a2-u07-umbrella",
+                  "english": "umbrella"
+                },
+                {
+                  "term_id": "a2-u07-wallet",
+                  "english": "wallet"
+                },
+                {
+                  "term_id": "a2-u07-id-card",
+                  "english": "ID card"
+                }
+              ]
+            },
+            {
+              "category": "Things worn or used near the face",
+              "terms": [
+                {
+                  "term_id": "a2-u07-pair-of-earphones",
+                  "english": "pair of earphones"
+                },
+                {
+                  "term_id": "a2-u07-pair-of-sunglasses",
+                  "english": "pair of sunglasses"
+                },
+                {
+                  "term_id": "a2-u07-make-up",
+                  "english": "make-up"
+                },
+                {
+                  "term_id": "a2-u07-pair-of-glasses",
+                  "english": "pair of glasses"
+                }
+              ]
+            },
+            {
+              "category": "Train status or ticket class",
+              "terms": [
+                {
+                  "term_id": "a2-u09-second-class",
+                  "english": "second-class"
+                },
+                {
+                  "term_id": "a2-u09-cancelled",
+                  "english": "cancelled"
+                },
+                {
+                  "term_id": "a2-u09-first-class",
+                  "english": "first-class"
+                },
+                {
+                  "term_id": "a2-u09-delayed",
+                  "english": "delayed"
+                }
+              ]
+            },
+            {
+              "category": "At a railway station",
+              "terms": [
+                {
+                  "term_id": "a2-u09-ticket-machine",
+                  "english": "ticket machine"
+                },
+                {
+                  "term_id": "a2-u09-platform",
+                  "english": "platform"
+                },
+                {
+                  "term_id": "a2-u09-coach",
+                  "english": "coach"
+                },
+                {
+                  "term_id": "a2-u09-passenger",
+                  "english": "passenger"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-u09-ticket-machine",
+            "a2-u09-first-class",
+            "a2-u07-make-up",
+            "a2-u09-platform",
+            "a2-u07-pair-of-earphones",
+            "a2-u07-pair-of-glasses",
+            "a2-u09-passenger",
+            "a2-u07-snack",
+            "a2-u07-umbrella",
+            "a2-u09-cancelled",
+            "a2-u07-pair-of-sunglasses",
+            "a2-u07-wallet",
+            "a2-u09-second-class",
+            "a2-u07-id-card",
+            "a2-u09-delayed",
+            "a2-u09-coach"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-b3-s02",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-07",
+            "voices-elementary-a2-unit-08",
+            "voices-elementary-a2-unit-09"
+          ],
+          "groups": [
+            {
+              "category": "Things worn or used near the face",
+              "terms": [
+                {
+                  "term_id": "a2-u07-pair-of-glasses",
+                  "english": "pair of glasses"
+                },
+                {
+                  "term_id": "a2-u07-pair-of-sunglasses",
+                  "english": "pair of sunglasses"
+                },
+                {
+                  "term_id": "a2-u07-pair-of-earphones",
+                  "english": "pair of earphones"
+                },
+                {
+                  "term_id": "a2-u07-make-up",
+                  "english": "make-up"
+                }
+              ]
+            },
+            {
+              "category": "Train status or ticket class",
+              "terms": [
+                {
+                  "term_id": "a2-u09-cancelled",
+                  "english": "cancelled"
+                },
+                {
+                  "term_id": "a2-u09-first-class",
+                  "english": "first-class"
+                },
+                {
+                  "term_id": "a2-u09-second-class",
+                  "english": "second-class"
+                },
+                {
+                  "term_id": "a2-u09-delayed",
+                  "english": "delayed"
+                }
+              ]
+            },
+            {
+              "category": "At a railway station",
+              "terms": [
+                {
+                  "term_id": "a2-u09-ticket-machine",
+                  "english": "ticket machine"
+                },
+                {
+                  "term_id": "a2-u09-coach",
+                  "english": "coach"
+                },
+                {
+                  "term_id": "a2-u09-platform",
+                  "english": "platform"
+                },
+                {
+                  "term_id": "a2-u09-passenger",
+                  "english": "passenger"
+                }
+              ]
+            },
+            {
+              "category": "Recent past expressions",
+              "terms": [
+                {
+                  "term_id": "a2-u08-the-day-before-yesterday",
+                  "english": "the day before yesterday"
+                },
+                {
+                  "term_id": "a2-u08-a-while-ago",
+                  "english": "a while ago"
+                },
+                {
+                  "term_id": "a2-u08-last-night",
+                  "english": "last night"
+                },
+                {
+                  "term_id": "a2-u08-last-winter",
+                  "english": "last winter"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-u07-pair-of-glasses",
+            "a2-u09-passenger",
+            "a2-u09-platform",
+            "a2-u08-the-day-before-yesterday",
+            "a2-u09-second-class",
+            "a2-u08-a-while-ago",
+            "a2-u09-first-class",
+            "a2-u07-pair-of-earphones",
+            "a2-u07-pair-of-sunglasses",
+            "a2-u09-coach",
+            "a2-u09-cancelled",
+            "a2-u09-delayed",
+            "a2-u08-last-winter",
+            "a2-u07-make-up",
+            "a2-u08-last-night",
+            "a2-u09-ticket-machine"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-b3-s03",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-07",
+            "voices-elementary-a2-unit-08",
+            "voices-elementary-a2-unit-09"
+          ],
+          "groups": [
+            {
+              "category": "Train status or ticket class",
+              "terms": [
+                {
+                  "term_id": "a2-u09-second-class",
+                  "english": "second-class"
+                },
+                {
+                  "term_id": "a2-u09-cancelled",
+                  "english": "cancelled"
+                },
+                {
+                  "term_id": "a2-u09-delayed",
+                  "english": "delayed"
+                },
+                {
+                  "term_id": "a2-u09-first-class",
+                  "english": "first-class"
+                }
+              ]
+            },
+            {
+              "category": "At a railway station",
+              "terms": [
+                {
+                  "term_id": "a2-u09-ticket-machine",
+                  "english": "ticket machine"
+                },
+                {
+                  "term_id": "a2-u09-coach",
+                  "english": "coach"
+                },
+                {
+                  "term_id": "a2-u09-platform",
+                  "english": "platform"
+                },
+                {
+                  "term_id": "a2-u09-passenger",
+                  "english": "passenger"
+                }
+              ]
+            },
+            {
+              "category": "Recent past expressions",
+              "terms": [
+                {
+                  "term_id": "a2-u08-last-winter",
+                  "english": "last winter"
+                },
+                {
+                  "term_id": "a2-u08-two-minutes-ago",
+                  "english": "two minutes ago"
+                },
+                {
+                  "term_id": "a2-u08-last-night",
+                  "english": "last night"
+                },
+                {
+                  "term_id": "a2-u08-three-years-ago",
+                  "english": "three years ago"
+                }
+              ]
+            },
+            {
+              "category": "Personal travel objects",
+              "terms": [
+                {
+                  "term_id": "a2-u07-bottle-of-water",
+                  "english": "bottle of water"
+                },
+                {
+                  "term_id": "a2-u07-wallet",
+                  "english": "wallet"
+                },
+                {
+                  "term_id": "a2-u07-snack",
+                  "english": "snack"
+                },
+                {
+                  "term_id": "a2-u07-charger",
+                  "english": "charger"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-u09-coach",
+            "a2-u09-platform",
+            "a2-u08-two-minutes-ago",
+            "a2-u08-last-winter",
+            "a2-u07-charger",
+            "a2-u09-passenger",
+            "a2-u09-first-class",
+            "a2-u09-second-class",
+            "a2-u08-last-night",
+            "a2-u09-cancelled",
+            "a2-u07-wallet",
+            "a2-u07-snack",
+            "a2-u09-ticket-machine",
+            "a2-u07-bottle-of-water",
+            "a2-u09-delayed",
+            "a2-u08-three-years-ago"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-b3-s04",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-07",
+            "voices-elementary-a2-unit-08",
+            "voices-elementary-a2-unit-09"
+          ],
+          "groups": [
+            {
+              "category": "At a railway station",
+              "terms": [
+                {
+                  "term_id": "a2-u09-platform",
+                  "english": "platform"
+                },
+                {
+                  "term_id": "a2-u09-ticket-machine",
+                  "english": "ticket machine"
+                },
+                {
+                  "term_id": "a2-u09-passenger",
+                  "english": "passenger"
+                },
+                {
+                  "term_id": "a2-u09-coach",
+                  "english": "coach"
+                }
+              ]
+            },
+            {
+              "category": "Recent past expressions",
+              "terms": [
+                {
+                  "term_id": "a2-u08-yesterday",
+                  "english": "yesterday"
+                },
+                {
+                  "term_id": "a2-u08-two-minutes-ago",
+                  "english": "two minutes ago"
+                },
+                {
+                  "term_id": "a2-u08-last-night",
+                  "english": "last night"
+                },
+                {
+                  "term_id": "a2-u08-the-day-before-yesterday",
+                  "english": "the day before yesterday"
+                }
+              ]
+            },
+            {
+              "category": "Personal travel objects",
+              "terms": [
+                {
+                  "term_id": "a2-u07-bottle-of-water",
+                  "english": "bottle of water"
+                },
+                {
+                  "term_id": "a2-u07-laptop",
+                  "english": "laptop"
+                },
+                {
+                  "term_id": "a2-u07-id-card",
+                  "english": "ID card"
+                },
+                {
+                  "term_id": "a2-u07-charger",
+                  "english": "charger"
+                }
+              ]
+            },
+            {
+              "category": "Things worn or used near the face",
+              "terms": [
+                {
+                  "term_id": "a2-u07-pair-of-earphones",
+                  "english": "pair of earphones"
+                },
+                {
+                  "term_id": "a2-u07-pair-of-sunglasses",
+                  "english": "pair of sunglasses"
+                },
+                {
+                  "term_id": "a2-u07-pair-of-glasses",
+                  "english": "pair of glasses"
+                },
+                {
+                  "term_id": "a2-u07-make-up",
+                  "english": "make-up"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-u09-passenger",
+            "a2-u07-pair-of-glasses",
+            "a2-u07-charger",
+            "a2-u08-two-minutes-ago",
+            "a2-u07-pair-of-earphones",
+            "a2-u09-ticket-machine",
+            "a2-u07-id-card",
+            "a2-u08-last-night",
+            "a2-u08-the-day-before-yesterday",
+            "a2-u07-pair-of-sunglasses",
+            "a2-u08-yesterday",
+            "a2-u07-make-up",
+            "a2-u09-coach",
+            "a2-u07-bottle-of-water",
+            "a2-u07-laptop",
+            "a2-u09-platform"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-b3-s05",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-07",
+            "voices-elementary-a2-unit-08",
+            "voices-elementary-a2-unit-09"
+          ],
+          "groups": [
+            {
+              "category": "Recent past expressions",
+              "terms": [
+                {
+                  "term_id": "a2-u08-last-winter",
+                  "english": "last winter"
+                },
+                {
+                  "term_id": "a2-u08-the-day-before-yesterday",
+                  "english": "the day before yesterday"
+                },
+                {
+                  "term_id": "a2-u08-three-years-ago",
+                  "english": "three years ago"
+                },
+                {
+                  "term_id": "a2-u08-a-while-ago",
+                  "english": "a while ago"
+                }
+              ]
+            },
+            {
+              "category": "Personal travel objects",
+              "terms": [
+                {
+                  "term_id": "a2-u07-umbrella",
+                  "english": "umbrella"
+                },
+                {
+                  "term_id": "a2-u07-snack",
+                  "english": "snack"
+                },
+                {
+                  "term_id": "a2-u07-id-card",
+                  "english": "ID card"
+                },
+                {
+                  "term_id": "a2-u07-bottle-of-water",
+                  "english": "bottle of water"
+                }
+              ]
+            },
+            {
+              "category": "Things worn or used near the face",
+              "terms": [
+                {
+                  "term_id": "a2-u07-pair-of-earphones",
+                  "english": "pair of earphones"
+                },
+                {
+                  "term_id": "a2-u07-make-up",
+                  "english": "make-up"
+                },
+                {
+                  "term_id": "a2-u07-pair-of-glasses",
+                  "english": "pair of glasses"
+                },
+                {
+                  "term_id": "a2-u07-pair-of-sunglasses",
+                  "english": "pair of sunglasses"
+                }
+              ]
+            },
+            {
+              "category": "Train status or ticket class",
+              "terms": [
+                {
+                  "term_id": "a2-u09-second-class",
+                  "english": "second-class"
+                },
+                {
+                  "term_id": "a2-u09-delayed",
+                  "english": "delayed"
+                },
+                {
+                  "term_id": "a2-u09-first-class",
+                  "english": "first-class"
+                },
+                {
+                  "term_id": "a2-u09-cancelled",
+                  "english": "cancelled"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-u08-three-years-ago",
+            "a2-u09-second-class",
+            "a2-u07-make-up",
+            "a2-u09-delayed",
+            "a2-u07-pair-of-sunglasses",
+            "a2-u07-umbrella",
+            "a2-u07-snack",
+            "a2-u08-last-winter",
+            "a2-u07-bottle-of-water",
+            "a2-u09-cancelled",
+            "a2-u07-pair-of-glasses",
+            "a2-u08-the-day-before-yesterday",
+            "a2-u09-first-class",
+            "a2-u08-a-while-ago",
+            "a2-u07-id-card",
+            "a2-u07-pair-of-earphones"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-b3-s06",
+          "block": 3,
+          "progression_units": [
+            7,
+            9
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-07",
+            "voices-elementary-a2-unit-09"
+          ],
+          "groups": [
+            {
+              "category": "Personal travel objects",
+              "terms": [
+                {
+                  "term_id": "a2-u07-bottle-of-water",
+                  "english": "bottle of water"
+                },
+                {
+                  "term_id": "a2-u07-id-card",
+                  "english": "ID card"
+                },
+                {
+                  "term_id": "a2-u07-wallet",
+                  "english": "wallet"
+                },
+                {
+                  "term_id": "a2-u07-snack",
+                  "english": "snack"
+                }
+              ]
+            },
+            {
+              "category": "Things worn or used near the face",
+              "terms": [
+                {
+                  "term_id": "a2-u07-pair-of-glasses",
+                  "english": "pair of glasses"
+                },
+                {
+                  "term_id": "a2-u07-pair-of-earphones",
+                  "english": "pair of earphones"
+                },
+                {
+                  "term_id": "a2-u07-make-up",
+                  "english": "make-up"
+                },
+                {
+                  "term_id": "a2-u07-pair-of-sunglasses",
+                  "english": "pair of sunglasses"
+                }
+              ]
+            },
+            {
+              "category": "Train status or ticket class",
+              "terms": [
+                {
+                  "term_id": "a2-u09-cancelled",
+                  "english": "cancelled"
+                },
+                {
+                  "term_id": "a2-u09-first-class",
+                  "english": "first-class"
+                },
+                {
+                  "term_id": "a2-u09-second-class",
+                  "english": "second-class"
+                },
+                {
+                  "term_id": "a2-u09-delayed",
+                  "english": "delayed"
+                }
+              ]
+            },
+            {
+              "category": "At a railway station",
+              "terms": [
+                {
+                  "term_id": "a2-u09-coach",
+                  "english": "coach"
+                },
+                {
+                  "term_id": "a2-u09-ticket-machine",
+                  "english": "ticket machine"
+                },
+                {
+                  "term_id": "a2-u09-passenger",
+                  "english": "passenger"
+                },
+                {
+                  "term_id": "a2-u09-platform",
+                  "english": "platform"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-u07-id-card",
+            "a2-u09-coach",
+            "a2-u07-pair-of-sunglasses",
+            "a2-u07-make-up",
+            "a2-u07-wallet",
+            "a2-u09-cancelled",
+            "a2-u09-delayed",
+            "a2-u09-platform",
+            "a2-u09-ticket-machine",
+            "a2-u07-pair-of-earphones",
+            "a2-u09-first-class",
+            "a2-u09-passenger",
+            "a2-u07-bottle-of-water",
+            "a2-u07-pair-of-glasses",
+            "a2-u09-second-class",
+            "a2-u07-snack"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-b3-s07",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-07",
+            "voices-elementary-a2-unit-08",
+            "voices-elementary-a2-unit-09"
+          ],
+          "groups": [
+            {
+              "category": "Things worn or used near the face",
+              "terms": [
+                {
+                  "term_id": "a2-u07-pair-of-earphones",
+                  "english": "pair of earphones"
+                },
+                {
+                  "term_id": "a2-u07-make-up",
+                  "english": "make-up"
+                },
+                {
+                  "term_id": "a2-u07-pair-of-sunglasses",
+                  "english": "pair of sunglasses"
+                },
+                {
+                  "term_id": "a2-u07-pair-of-glasses",
+                  "english": "pair of glasses"
+                }
+              ]
+            },
+            {
+              "category": "Train status or ticket class",
+              "terms": [
+                {
+                  "term_id": "a2-u09-second-class",
+                  "english": "second-class"
+                },
+                {
+                  "term_id": "a2-u09-cancelled",
+                  "english": "cancelled"
+                },
+                {
+                  "term_id": "a2-u09-delayed",
+                  "english": "delayed"
+                },
+                {
+                  "term_id": "a2-u09-first-class",
+                  "english": "first-class"
+                }
+              ]
+            },
+            {
+              "category": "At a railway station",
+              "terms": [
+                {
+                  "term_id": "a2-u09-passenger",
+                  "english": "passenger"
+                },
+                {
+                  "term_id": "a2-u09-coach",
+                  "english": "coach"
+                },
+                {
+                  "term_id": "a2-u09-ticket-machine",
+                  "english": "ticket machine"
+                },
+                {
+                  "term_id": "a2-u09-platform",
+                  "english": "platform"
+                }
+              ]
+            },
+            {
+              "category": "Recent past expressions",
+              "terms": [
+                {
+                  "term_id": "a2-u08-last-winter",
+                  "english": "last winter"
+                },
+                {
+                  "term_id": "a2-u08-a-while-ago",
+                  "english": "a while ago"
+                },
+                {
+                  "term_id": "a2-u08-the-day-before-yesterday",
+                  "english": "the day before yesterday"
+                },
+                {
+                  "term_id": "a2-u08-two-minutes-ago",
+                  "english": "two minutes ago"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-u09-ticket-machine",
+            "a2-u07-make-up",
+            "a2-u08-a-while-ago",
+            "a2-u09-first-class",
+            "a2-u09-coach",
+            "a2-u09-second-class",
+            "a2-u08-last-winter",
+            "a2-u08-two-minutes-ago",
+            "a2-u07-pair-of-earphones",
+            "a2-u09-platform",
+            "a2-u09-cancelled",
+            "a2-u09-passenger",
+            "a2-u07-pair-of-sunglasses",
+            "a2-u09-delayed",
+            "a2-u08-the-day-before-yesterday",
+            "a2-u07-pair-of-glasses"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-b3-s08",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-07",
+            "voices-elementary-a2-unit-08",
+            "voices-elementary-a2-unit-09"
+          ],
+          "groups": [
+            {
+              "category": "Train status or ticket class",
+              "terms": [
+                {
+                  "term_id": "a2-u09-first-class",
+                  "english": "first-class"
+                },
+                {
+                  "term_id": "a2-u09-second-class",
+                  "english": "second-class"
+                },
+                {
+                  "term_id": "a2-u09-delayed",
+                  "english": "delayed"
+                },
+                {
+                  "term_id": "a2-u09-cancelled",
+                  "english": "cancelled"
+                }
+              ]
+            },
+            {
+              "category": "At a railway station",
+              "terms": [
+                {
+                  "term_id": "a2-u09-platform",
+                  "english": "platform"
+                },
+                {
+                  "term_id": "a2-u09-passenger",
+                  "english": "passenger"
+                },
+                {
+                  "term_id": "a2-u09-ticket-machine",
+                  "english": "ticket machine"
+                },
+                {
+                  "term_id": "a2-u09-coach",
+                  "english": "coach"
+                }
+              ]
+            },
+            {
+              "category": "Recent past expressions",
+              "terms": [
+                {
+                  "term_id": "a2-u08-a-while-ago",
+                  "english": "a while ago"
+                },
+                {
+                  "term_id": "a2-u08-three-years-ago",
+                  "english": "three years ago"
+                },
+                {
+                  "term_id": "a2-u08-last-winter",
+                  "english": "last winter"
+                },
+                {
+                  "term_id": "a2-u08-the-day-before-yesterday",
+                  "english": "the day before yesterday"
+                }
+              ]
+            },
+            {
+              "category": "Personal travel objects",
+              "terms": [
+                {
+                  "term_id": "a2-u07-bottle-of-water",
+                  "english": "bottle of water"
+                },
+                {
+                  "term_id": "a2-u07-wallet",
+                  "english": "wallet"
+                },
+                {
+                  "term_id": "a2-u07-umbrella",
+                  "english": "umbrella"
+                },
+                {
+                  "term_id": "a2-u07-id-card",
+                  "english": "ID card"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-u08-the-day-before-yesterday",
+            "a2-u09-cancelled",
+            "a2-u08-last-winter",
+            "a2-u09-coach",
+            "a2-u09-ticket-machine",
+            "a2-u07-bottle-of-water",
+            "a2-u08-three-years-ago",
+            "a2-u07-umbrella",
+            "a2-u07-id-card",
+            "a2-u09-delayed",
+            "a2-u09-second-class",
+            "a2-u07-wallet",
+            "a2-u08-a-while-ago",
+            "a2-u09-passenger",
+            "a2-u09-platform",
+            "a2-u09-first-class"
+          ],
+          "shuffle_on_each_play": true
+        }
+      ]
+    },
+    {
+      "block": 4,
+      "progression_units": [
+        10,
+        11,
+        12
+      ],
+      "unmapped_progression_units": [],
+      "sets": [
+        {
+          "set_id": "connections-a2-b4-s01",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-10",
+            "voices-elementary-a2-unit-11",
+            "voices-elementary-a2-unit-12"
+          ],
+          "groups": [
+            {
+              "category": "Life skills",
+              "terms": [
+                {
+                  "term_id": "a2-u10-make-decisions",
+                  "english": "make decisions"
+                },
+                {
+                  "term_id": "a2-u10-listen-actively",
+                  "english": "listen actively"
+                },
+                {
+                  "term_id": "a2-u10-do-research",
+                  "english": "do research"
+                },
+                {
+                  "term_id": "a2-u10-know-yourself",
+                  "english": "know yourself"
+                }
+              ]
+            },
+            {
+              "category": "Weather descriptions",
+              "terms": [
+                {
+                  "term_id": "a2-u11-snowing",
+                  "english": "snowing"
+                },
+                {
+                  "term_id": "a2-u11-cloudy",
+                  "english": "cloudy"
+                },
+                {
+                  "term_id": "a2-u11-sunny",
+                  "english": "sunny"
+                },
+                {
+                  "term_id": "a2-u11-windy",
+                  "english": "windy"
+                }
+              ]
+            },
+            {
+              "category": "Temperature words",
+              "terms": [
+                {
+                  "term_id": "a2-u11-cold",
+                  "english": "cold"
+                },
+                {
+                  "term_id": "a2-u11-hot",
+                  "english": "hot"
+                },
+                {
+                  "term_id": "a2-u11-cool",
+                  "english": "cool"
+                },
+                {
+                  "term_id": "a2-u11-warm",
+                  "english": "warm"
+                }
+              ]
+            },
+            {
+              "category": "Future time expressions",
+              "terms": [
+                {
+                  "term_id": "a2-u12-soon",
+                  "english": "soon"
+                },
+                {
+                  "term_id": "a2-u12-until-i-m-60",
+                  "english": "until I'm 60"
+                },
+                {
+                  "term_id": "a2-u12-after-i-m-60",
+                  "english": "after I'm 60"
+                },
+                {
+                  "term_id": "a2-u12-in-60-years",
+                  "english": "in 60 years"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-u10-listen-actively",
+            "a2-u12-until-i-m-60",
+            "a2-u10-know-yourself",
+            "a2-u12-soon",
+            "a2-u10-make-decisions",
+            "a2-u11-hot",
+            "a2-u11-cloudy",
+            "a2-u11-snowing",
+            "a2-u10-do-research",
+            "a2-u11-cool",
+            "a2-u12-after-i-m-60",
+            "a2-u11-cold",
+            "a2-u11-warm",
+            "a2-u12-in-60-years",
+            "a2-u11-sunny",
+            "a2-u11-windy"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-b4-s02",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-10",
+            "voices-elementary-a2-unit-11",
+            "voices-elementary-a2-unit-12"
+          ],
+          "groups": [
+            {
+              "category": "Weather descriptions",
+              "terms": [
+                {
+                  "term_id": "a2-u11-snowing",
+                  "english": "snowing"
+                },
+                {
+                  "term_id": "a2-u11-cloudy",
+                  "english": "cloudy"
+                },
+                {
+                  "term_id": "a2-u11-windy",
+                  "english": "windy"
+                },
+                {
+                  "term_id": "a2-u11-raining",
+                  "english": "raining"
+                }
+              ]
+            },
+            {
+              "category": "Temperature words",
+              "terms": [
+                {
+                  "term_id": "a2-u11-warm",
+                  "english": "warm"
+                },
+                {
+                  "term_id": "a2-u11-hot",
+                  "english": "hot"
+                },
+                {
+                  "term_id": "a2-u11-cold",
+                  "english": "cold"
+                },
+                {
+                  "term_id": "a2-u11-cool",
+                  "english": "cool"
+                }
+              ]
+            },
+            {
+              "category": "Future time expressions",
+              "terms": [
+                {
+                  "term_id": "a2-u12-soon",
+                  "english": "soon"
+                },
+                {
+                  "term_id": "a2-u12-the-day-after-tomorrow",
+                  "english": "the day after tomorrow"
+                },
+                {
+                  "term_id": "a2-u12-next-year",
+                  "english": "next year"
+                },
+                {
+                  "term_id": "a2-u12-in-30-minutes",
+                  "english": "in 30 minutes"
+                }
+              ]
+            },
+            {
+              "category": "Life skills",
+              "terms": [
+                {
+                  "term_id": "a2-u10-think-creatively",
+                  "english": "think creatively"
+                },
+                {
+                  "term_id": "a2-u10-work-in-a-team",
+                  "english": "work in a team"
+                },
+                {
+                  "term_id": "a2-u10-solve-problems",
+                  "english": "solve problems"
+                },
+                {
+                  "term_id": "a2-u10-know-yourself",
+                  "english": "know yourself"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-u11-cool",
+            "a2-u10-work-in-a-team",
+            "a2-u11-raining",
+            "a2-u12-the-day-after-tomorrow",
+            "a2-u10-know-yourself",
+            "a2-u11-windy",
+            "a2-u11-cold",
+            "a2-u11-hot",
+            "a2-u11-warm",
+            "a2-u12-soon",
+            "a2-u11-snowing",
+            "a2-u11-cloudy",
+            "a2-u10-solve-problems",
+            "a2-u10-think-creatively",
+            "a2-u12-next-year",
+            "a2-u12-in-30-minutes"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-b4-s03",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-10",
+            "voices-elementary-a2-unit-11",
+            "voices-elementary-a2-unit-12"
+          ],
+          "groups": [
+            {
+              "category": "Temperature words",
+              "terms": [
+                {
+                  "term_id": "a2-u11-cool",
+                  "english": "cool"
+                },
+                {
+                  "term_id": "a2-u11-warm",
+                  "english": "warm"
+                },
+                {
+                  "term_id": "a2-u11-hot",
+                  "english": "hot"
+                },
+                {
+                  "term_id": "a2-u11-cold",
+                  "english": "cold"
+                }
+              ]
+            },
+            {
+              "category": "Future time expressions",
+              "terms": [
+                {
+                  "term_id": "a2-u12-until-i-m-60",
+                  "english": "until I'm 60"
+                },
+                {
+                  "term_id": "a2-u12-in-60-years",
+                  "english": "in 60 years"
+                },
+                {
+                  "term_id": "a2-u12-soon",
+                  "english": "soon"
+                },
+                {
+                  "term_id": "a2-u12-next-year",
+                  "english": "next year"
+                }
+              ]
+            },
+            {
+              "category": "Life skills",
+              "terms": [
+                {
+                  "term_id": "a2-u10-think-creatively",
+                  "english": "think creatively"
+                },
+                {
+                  "term_id": "a2-u10-ask-for-help",
+                  "english": "ask for help"
+                },
+                {
+                  "term_id": "a2-u10-know-yourself",
+                  "english": "know yourself"
+                },
+                {
+                  "term_id": "a2-u10-do-research",
+                  "english": "do research"
+                }
+              ]
+            },
+            {
+              "category": "Weather descriptions",
+              "terms": [
+                {
+                  "term_id": "a2-u11-foggy",
+                  "english": "foggy"
+                },
+                {
+                  "term_id": "a2-u11-snowing",
+                  "english": "snowing"
+                },
+                {
+                  "term_id": "a2-u11-cloudy",
+                  "english": "cloudy"
+                },
+                {
+                  "term_id": "a2-u11-windy",
+                  "english": "windy"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-u12-soon",
+            "a2-u10-think-creatively",
+            "a2-u11-cool",
+            "a2-u10-know-yourself",
+            "a2-u11-snowing",
+            "a2-u11-cloudy",
+            "a2-u11-hot",
+            "a2-u12-next-year",
+            "a2-u10-do-research",
+            "a2-u12-until-i-m-60",
+            "a2-u11-foggy",
+            "a2-u11-warm",
+            "a2-u12-in-60-years",
+            "a2-u10-ask-for-help",
+            "a2-u11-cold",
+            "a2-u11-windy"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-b4-s04",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-10",
+            "voices-elementary-a2-unit-11",
+            "voices-elementary-a2-unit-12"
+          ],
+          "groups": [
+            {
+              "category": "Future time expressions",
+              "terms": [
+                {
+                  "term_id": "a2-u12-soon",
+                  "english": "soon"
+                },
+                {
+                  "term_id": "a2-u12-when-i-m-60",
+                  "english": "when I'm 60"
+                },
+                {
+                  "term_id": "a2-u12-in-30-minutes",
+                  "english": "in 30 minutes"
+                },
+                {
+                  "term_id": "a2-u12-after-i-m-60",
+                  "english": "after I'm 60"
+                }
+              ]
+            },
+            {
+              "category": "Life skills",
+              "terms": [
+                {
+                  "term_id": "a2-u10-think-creatively",
+                  "english": "think creatively"
+                },
+                {
+                  "term_id": "a2-u10-ask-for-help",
+                  "english": "ask for help"
+                },
+                {
+                  "term_id": "a2-u10-work-in-a-team",
+                  "english": "work in a team"
+                },
+                {
+                  "term_id": "a2-u10-know-yourself",
+                  "english": "know yourself"
+                }
+              ]
+            },
+            {
+              "category": "Weather descriptions",
+              "terms": [
+                {
+                  "term_id": "a2-u11-foggy",
+                  "english": "foggy"
+                },
+                {
+                  "term_id": "a2-u11-cloudy",
+                  "english": "cloudy"
+                },
+                {
+                  "term_id": "a2-u11-windy",
+                  "english": "windy"
+                },
+                {
+                  "term_id": "a2-u11-sunny",
+                  "english": "sunny"
+                }
+              ]
+            },
+            {
+              "category": "Temperature words",
+              "terms": [
+                {
+                  "term_id": "a2-u11-cold",
+                  "english": "cold"
+                },
+                {
+                  "term_id": "a2-u11-warm",
+                  "english": "warm"
+                },
+                {
+                  "term_id": "a2-u11-cool",
+                  "english": "cool"
+                },
+                {
+                  "term_id": "a2-u11-hot",
+                  "english": "hot"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-u10-think-creatively",
+            "a2-u11-sunny",
+            "a2-u12-when-i-m-60",
+            "a2-u11-cloudy",
+            "a2-u11-hot",
+            "a2-u11-cool",
+            "a2-u11-warm",
+            "a2-u11-windy",
+            "a2-u10-know-yourself",
+            "a2-u12-soon",
+            "a2-u11-foggy",
+            "a2-u12-in-30-minutes",
+            "a2-u10-ask-for-help",
+            "a2-u12-after-i-m-60",
+            "a2-u10-work-in-a-team",
+            "a2-u11-cold"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-b4-s05",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-10",
+            "voices-elementary-a2-unit-11",
+            "voices-elementary-a2-unit-12"
+          ],
+          "groups": [
+            {
+              "category": "Life skills",
+              "terms": [
+                {
+                  "term_id": "a2-u10-solve-problems",
+                  "english": "solve problems"
+                },
+                {
+                  "term_id": "a2-u10-think-creatively",
+                  "english": "think creatively"
+                },
+                {
+                  "term_id": "a2-u10-work-in-a-team",
+                  "english": "work in a team"
+                },
+                {
+                  "term_id": "a2-u10-make-decisions",
+                  "english": "make decisions"
+                }
+              ]
+            },
+            {
+              "category": "Weather descriptions",
+              "terms": [
+                {
+                  "term_id": "a2-u11-raining",
+                  "english": "raining"
+                },
+                {
+                  "term_id": "a2-u11-cloudy",
+                  "english": "cloudy"
+                },
+                {
+                  "term_id": "a2-u11-windy",
+                  "english": "windy"
+                },
+                {
+                  "term_id": "a2-u11-snowing",
+                  "english": "snowing"
+                }
+              ]
+            },
+            {
+              "category": "Temperature words",
+              "terms": [
+                {
+                  "term_id": "a2-u11-cool",
+                  "english": "cool"
+                },
+                {
+                  "term_id": "a2-u11-hot",
+                  "english": "hot"
+                },
+                {
+                  "term_id": "a2-u11-cold",
+                  "english": "cold"
+                },
+                {
+                  "term_id": "a2-u11-warm",
+                  "english": "warm"
+                }
+              ]
+            },
+            {
+              "category": "Future time expressions",
+              "terms": [
+                {
+                  "term_id": "a2-u12-until-i-m-60",
+                  "english": "until I'm 60"
+                },
+                {
+                  "term_id": "a2-u12-the-day-after-tomorrow",
+                  "english": "the day after tomorrow"
+                },
+                {
+                  "term_id": "a2-u12-in-30-minutes",
+                  "english": "in 30 minutes"
+                },
+                {
+                  "term_id": "a2-u12-in-60-years",
+                  "english": "in 60 years"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-u11-raining",
+            "a2-u10-work-in-a-team",
+            "a2-u11-windy",
+            "a2-u11-cloudy",
+            "a2-u11-snowing",
+            "a2-u12-the-day-after-tomorrow",
+            "a2-u11-hot",
+            "a2-u12-in-60-years",
+            "a2-u11-cold",
+            "a2-u11-cool",
+            "a2-u12-until-i-m-60",
+            "a2-u10-solve-problems",
+            "a2-u10-make-decisions",
+            "a2-u12-in-30-minutes",
+            "a2-u10-think-creatively",
+            "a2-u11-warm"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-b4-s06",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-10",
+            "voices-elementary-a2-unit-11",
+            "voices-elementary-a2-unit-12"
+          ],
+          "groups": [
+            {
+              "category": "Weather descriptions",
+              "terms": [
+                {
+                  "term_id": "a2-u11-raining",
+                  "english": "raining"
+                },
+                {
+                  "term_id": "a2-u11-snowing",
+                  "english": "snowing"
+                },
+                {
+                  "term_id": "a2-u11-sunny",
+                  "english": "sunny"
+                },
+                {
+                  "term_id": "a2-u11-cloudy",
+                  "english": "cloudy"
+                }
+              ]
+            },
+            {
+              "category": "Temperature words",
+              "terms": [
+                {
+                  "term_id": "a2-u11-cool",
+                  "english": "cool"
+                },
+                {
+                  "term_id": "a2-u11-hot",
+                  "english": "hot"
+                },
+                {
+                  "term_id": "a2-u11-warm",
+                  "english": "warm"
+                },
+                {
+                  "term_id": "a2-u11-cold",
+                  "english": "cold"
+                }
+              ]
+            },
+            {
+              "category": "Future time expressions",
+              "terms": [
+                {
+                  "term_id": "a2-u12-soon",
+                  "english": "soon"
+                },
+                {
+                  "term_id": "a2-u12-until-i-m-60",
+                  "english": "until I'm 60"
+                },
+                {
+                  "term_id": "a2-u12-in-30-minutes",
+                  "english": "in 30 minutes"
+                },
+                {
+                  "term_id": "a2-u12-in-60-years",
+                  "english": "in 60 years"
+                }
+              ]
+            },
+            {
+              "category": "Life skills",
+              "terms": [
+                {
+                  "term_id": "a2-u10-stay-strong",
+                  "english": "stay strong"
+                },
+                {
+                  "term_id": "a2-u10-work-in-a-team",
+                  "english": "work in a team"
+                },
+                {
+                  "term_id": "a2-u10-listen-actively",
+                  "english": "listen actively"
+                },
+                {
+                  "term_id": "a2-u10-do-research",
+                  "english": "do research"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-u12-soon",
+            "a2-u12-in-30-minutes",
+            "a2-u11-cool",
+            "a2-u12-until-i-m-60",
+            "a2-u11-cold",
+            "a2-u10-stay-strong",
+            "a2-u10-work-in-a-team",
+            "a2-u11-snowing",
+            "a2-u11-hot",
+            "a2-u10-do-research",
+            "a2-u11-sunny",
+            "a2-u11-raining",
+            "a2-u11-warm",
+            "a2-u10-listen-actively",
+            "a2-u12-in-60-years",
+            "a2-u11-cloudy"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-b4-s07",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-10",
+            "voices-elementary-a2-unit-11",
+            "voices-elementary-a2-unit-12"
+          ],
+          "groups": [
+            {
+              "category": "Temperature words",
+              "terms": [
+                {
+                  "term_id": "a2-u11-cold",
+                  "english": "cold"
+                },
+                {
+                  "term_id": "a2-u11-cool",
+                  "english": "cool"
+                },
+                {
+                  "term_id": "a2-u11-warm",
+                  "english": "warm"
+                },
+                {
+                  "term_id": "a2-u11-hot",
+                  "english": "hot"
+                }
+              ]
+            },
+            {
+              "category": "Future time expressions",
+              "terms": [
+                {
+                  "term_id": "a2-u12-in-60-years",
+                  "english": "in 60 years"
+                },
+                {
+                  "term_id": "a2-u12-until-i-m-60",
+                  "english": "until I'm 60"
+                },
+                {
+                  "term_id": "a2-u12-in-30-minutes",
+                  "english": "in 30 minutes"
+                },
+                {
+                  "term_id": "a2-u12-the-day-after-tomorrow",
+                  "english": "the day after tomorrow"
+                }
+              ]
+            },
+            {
+              "category": "Life skills",
+              "terms": [
+                {
+                  "term_id": "a2-u10-stay-strong",
+                  "english": "stay strong"
+                },
+                {
+                  "term_id": "a2-u10-think-creatively",
+                  "english": "think creatively"
+                },
+                {
+                  "term_id": "a2-u10-know-yourself",
+                  "english": "know yourself"
+                },
+                {
+                  "term_id": "a2-u10-solve-problems",
+                  "english": "solve problems"
+                }
+              ]
+            },
+            {
+              "category": "Weather descriptions",
+              "terms": [
+                {
+                  "term_id": "a2-u11-foggy",
+                  "english": "foggy"
+                },
+                {
+                  "term_id": "a2-u11-snowing",
+                  "english": "snowing"
+                },
+                {
+                  "term_id": "a2-u11-raining",
+                  "english": "raining"
+                },
+                {
+                  "term_id": "a2-u11-sunny",
+                  "english": "sunny"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-u12-until-i-m-60",
+            "a2-u11-warm",
+            "a2-u10-think-creatively",
+            "a2-u10-stay-strong",
+            "a2-u11-raining",
+            "a2-u11-sunny",
+            "a2-u11-snowing",
+            "a2-u11-cold",
+            "a2-u10-know-yourself",
+            "a2-u12-the-day-after-tomorrow",
+            "a2-u11-foggy",
+            "a2-u12-in-30-minutes",
+            "a2-u11-cool",
+            "a2-u10-solve-problems",
+            "a2-u11-hot",
+            "a2-u12-in-60-years"
+          ],
+          "shuffle_on_each_play": true
+        },
+        {
+          "set_id": "connections-a2-b4-s08",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "voices-elementary-a2-unit-10",
+            "voices-elementary-a2-unit-11",
+            "voices-elementary-a2-unit-12"
+          ],
+          "groups": [
+            {
+              "category": "Future time expressions",
+              "terms": [
+                {
+                  "term_id": "a2-u12-after-i-m-60",
+                  "english": "after I'm 60"
+                },
+                {
+                  "term_id": "a2-u12-until-i-m-60",
+                  "english": "until I'm 60"
+                },
+                {
+                  "term_id": "a2-u12-in-60-years",
+                  "english": "in 60 years"
+                },
+                {
+                  "term_id": "a2-u12-in-30-minutes",
+                  "english": "in 30 minutes"
+                }
+              ]
+            },
+            {
+              "category": "Life skills",
+              "terms": [
+                {
+                  "term_id": "a2-u10-make-decisions",
+                  "english": "make decisions"
+                },
+                {
+                  "term_id": "a2-u10-solve-problems",
+                  "english": "solve problems"
+                },
+                {
+                  "term_id": "a2-u10-work-in-a-team",
+                  "english": "work in a team"
+                },
+                {
+                  "term_id": "a2-u10-know-yourself",
+                  "english": "know yourself"
+                }
+              ]
+            },
+            {
+              "category": "Weather descriptions",
+              "terms": [
+                {
+                  "term_id": "a2-u11-cloudy",
+                  "english": "cloudy"
+                },
+                {
+                  "term_id": "a2-u11-raining",
+                  "english": "raining"
+                },
+                {
+                  "term_id": "a2-u11-windy",
+                  "english": "windy"
+                },
+                {
+                  "term_id": "a2-u11-sunny",
+                  "english": "sunny"
+                }
+              ]
+            },
+            {
+              "category": "Temperature words",
+              "terms": [
+                {
+                  "term_id": "a2-u11-cold",
+                  "english": "cold"
+                },
+                {
+                  "term_id": "a2-u11-cool",
+                  "english": "cool"
+                },
+                {
+                  "term_id": "a2-u11-warm",
+                  "english": "warm"
+                },
+                {
+                  "term_id": "a2-u11-hot",
+                  "english": "hot"
+                }
+              ]
+            }
+          ],
+          "presentation_order": [
+            "a2-u12-until-i-m-60",
+            "a2-u11-windy",
+            "a2-u12-in-60-years",
+            "a2-u11-hot",
+            "a2-u11-sunny",
+            "a2-u11-cloudy",
+            "a2-u11-cold",
+            "a2-u11-warm",
+            "a2-u11-cool",
+            "a2-u10-work-in-a-team",
+            "a2-u10-make-decisions",
+            "a2-u10-solve-problems",
+            "a2-u10-know-yourself",
+            "a2-u12-in-30-minutes",
+            "a2-u12-after-i-m-60",
+            "a2-u11-raining"
+          ],
+          "shuffle_on_each_play": true
+        }
+      ]
+    }
+  ]
+}

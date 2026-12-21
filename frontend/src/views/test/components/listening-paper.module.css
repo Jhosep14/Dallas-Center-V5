@@ -1,0 +1,117 @@
+.paper {
+  padding: clamp(1rem, 2.5vw, 2rem);
+  background: #fff;
+  color: #142f3a;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.heading {
+  border-bottom: 2px solid #649540;
+  padding-bottom: 0.35rem;
+  margin-bottom: 1rem;
+}
+
+.heading h2 {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.heading span {
+  color: #4d762d;
+  font-size: 1.3rem;
+  margin-right: 0.65rem;
+}
+
+.instructions {
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.matching {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 10rem;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.choices {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.choices li {
+  display: grid;
+  grid-template-columns: 1.4rem minmax(0, 1fr);
+  gap: 0.25rem;
+  margin-block: 0.4rem;
+}
+
+.speakers {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.speaker {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  white-space: nowrap;
+}
+
+.answerBox {
+  display: inline-flex;
+  align-items: stretch;
+}
+
+.answerBox select {
+  min-height: 44px;
+  width: 3.3rem;
+  padding: 0.3rem;
+  border: 1px solid #71878c;
+  border-radius: 0;
+  background: #fff;
+  color: #142f3a;
+  font: inherit;
+  font-weight: 700;
+  scroll-margin-block: 5rem;
+}
+
+.answerBox select:hover {
+  background: #f0f5ec;
+}
+
+.answerBox select:focus-visible {
+  outline: 2px solid #9c620b;
+  outline-offset: 2px;
+}
+
+.number {
+  display: grid;
+  place-items: center;
+  min-width: 1.6rem;
+  border: 1px solid #71878c;
+  border-left: 0;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.paper ::selection {
+  background: #e0eed3;
+  color: #142f3a;
+}
+
+@media (max-width: 620px) {
+  .matching {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.25rem;
+  }
+
+  .speakers {
+    max-width: 15rem;
+    width: 100%;
+  }
+}

@@ -1,0 +1,36 @@
+.paper {
+  padding: clamp(1rem, 2.5vw, 2rem);
+  background: #fff;
+  color: #243b34;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.instructions p + p {
+  margin-top: 1rem;
+}
+
+.notes {
+  border: 1px solid #c4cec9;
+  margin-top: 1.5rem;
+}
+
+.notes h2 {
+  padding: 1.4rem 1.2rem;
+  font-size: 1rem;
+  text-align: center;
+}
+
+.notes > div {
+  padding: 0.7rem 1.2rem;
+  border-block: 1px solid #c4cec9;
+}
+
+.notes h3 {
+  font-weight: 700;
+}
+
+.notes ol {
+  list-style: decimal;
+  padding: 1.5rem 1.5rem 2.5rem 3.5rem;
+}

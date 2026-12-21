@@ -1,0 +1,84 @@
+{
+  "results": [
+    {
+      "route": "/courses",
+      "label": "courses-desktop-dark",
+      "status": 200,
+      "overflow": false,
+      "missingImages": []
+    },
+    {
+      "route": "/about",
+      "label": "about-desktop-dark",
+      "status": 200,
+      "overflow": false,
+      "missingImages": []
+    },
+    {
+      "route": "/design/typography",
+      "label": "typography-desktop-dark",
+      "status": 200,
+      "overflow": false,
+      "missingImages": []
+    },
+    {
+      "route": "/classroom",
+      "label": "classroom-desktop-dark",
+      "status": 200,
+      "overflow": false,
+      "missingImages": []
+    },
+    {
+      "route": "/classroom/a2-basic/activities",
+      "label": "classwork-desktop-dark",
+      "status": 200,
+      "overflow": false,
+      "missingImages": []
+    },
+    {
+      "fixturePublishing": true,
+      "size": "desktop"
+    },
+    {
+      "route": "/courses",
+      "label": "courses-mobile-light",
+      "status": 200,
+      "overflow": false,
+      "missingImages": []
+    },
+    {
+      "route": "/about",
+      "label": "about-mobile-light",
+      "status": 200,
+      "overflow": false,
+      "missingImages": []
+    },
+    {
+      "route": "/design/typography",
+      "label": "typography-mobile-light",
+      "status": 200,
+      "overflow": false,
+      "missingImages": []
+    },
+    {
+      "route": "/classroom",
+      "label": "classroom-mobile-light",
+      "status": 200,
+      "overflow": false,
+      "missingImages": []
+    },
+    {
+      "route": "/classroom/a2-basic/activities",
+      "label": "classwork-mobile-light",
+      "status": 200,
+      "overflow": false,
+      "missingImages": []
+    },
+    {
+      "fixturePublishing": true,
+      "size": "mobile"
+    }
+  ],
+  "errors": [],
+  "liveMutationRequests": 0
+}

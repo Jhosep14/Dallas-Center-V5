@@ -1,0 +1,1802 @@
+{
+  "schema_version": "3.0",
+  "game": "Words Per Minute",
+  "game_key": "processing-information",
+  "level": "B2",
+  "source_level": "B1+",
+  "source_book_id": "uploaded-wpm-b1plus",
+  "source_book_title": "User-provided B1+ WPM reading database",
+  "source_file": "b1_plus_20_readings_diverse.json",
+  "mapping_status": "B1+ source language mapped to B2 playable level",
+  "review_status": "approved_for_runtime",
+  "sets_per_block": 5,
+  "total_sets": 20,
+  "sections_per_set": 5,
+  "pace_policy": {
+    "starting_wpm": 180,
+    "correct_answer_increase_wpm": 30,
+    "incorrect_answer_increase_wpm": 0
+  },
+  "source_dataset": {
+    "reading_count": 20,
+    "sections_per_reading": 5,
+    "words_per_section": {
+      "min": 30,
+      "max": 35
+    },
+    "question_type": "3-option multiple choice",
+    "validation": {
+      "all_sections_within_word_range": true,
+      "maximum_sentence_length_words": 22,
+      "answer_position_counts": {
+        "C": 33,
+        "A": 34,
+        "B": 33
+      },
+      "duplicate_five_answer_patterns": 0,
+      "total_sections": 100
+    }
+  },
+  "blocks": [
+    {
+      "block": 1,
+      "progression_units": [
+        1,
+        2,
+        3
+      ],
+      "sets": [
+        {
+          "set_id": "processing-information-b2-r01",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b1plus-reading-01"
+          ],
+          "source_reading_id": 1,
+          "source_level": "B1+",
+          "title": "The Flexible Workday",
+          "domain": "Work and routines",
+          "text_type": "workplace narrative",
+          "communicative_function": "evaluate a flexible schedule",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Lena's company recently allowed employees to choose their starting time between seven and ten. She decided to begin earlier because traffic was lighter and the office was quieter. She wanted a calmer start.",
+              "word_count": 33,
+              "reported_word_count": 33,
+              "question": "Why did Lena choose an earlier start?",
+              "options": [
+                "She wanted a shorter workday",
+                "Her manager required everyone to start early",
+                "Traffic was lighter and the office quieter"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s02",
+              "passage": "After two weeks, Lena noticed that she was finishing important tasks before most meetings began. However, getting up earlier meant she had to change her evening routine. The change affected her evenings.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "What disadvantage did Lena notice?",
+              "options": [
+                "She needed to change her evenings",
+                "She had fewer tasks to complete",
+                "Her meetings started earlier every day"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s03",
+              "passage": "She started preparing lunch and clothes the night before, which made mornings easier. She also stopped staying up late on weekdays unless she had something important planned. The preparation saved time.",
+              "word_count": 31,
+              "reported_word_count": 31,
+              "question": "What helped Lena manage the new routine?",
+              "options": [
+                "Skipping lunch",
+                "Preparing things the night before",
+                "Working from home every morning"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s04",
+              "passage": "Some coworkers preferred starting later because they had school-age children or long morning commutes. Lena realized the same schedule would not suit everyone equally well. Their needs were different.",
+              "word_count": 29,
+              "reported_word_count": 30,
+              "question": "What did Lena understand about flexible schedules?",
+              "options": [
+                "Different people benefit from different hours",
+                "Late starts are always better",
+                "Parents should work fewer hours"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s05",
+              "passage": "Lena has kept the early schedule because it fits her needs. She says the main benefit is having a choice rather than forcing everyone to follow one timetable. Choice made the system useful.",
+              "word_count": 33,
+              "reported_word_count": 33,
+              "question": "What does Lena value most?",
+              "options": [
+                "Starting earlier than coworkers",
+                "Avoiding all meetings",
+                "Having a choice of working hours"
+              ],
+              "correct_index": 2
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-b2-r02",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b1plus-reading-02"
+          ],
+          "source_reading_id": 2,
+          "source_level": "B1+",
+          "title": "The Repair Café",
+          "domain": "Community and sustainability",
+          "text_type": "informational narrative",
+          "communicative_function": "understand the value of repair and shared skills",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "A community center began holding a monthly repair café where people could bring broken household items. Volunteers with practical skills helped visitors check whether the items could be fixed. Many people brought small appliances too.",
+              "word_count": 35,
+              "reported_word_count": 35,
+              "question": "What happens at the repair café?",
+              "options": [
+                "People sell new household products",
+                "Volunteers help people examine broken items",
+                "Visitors leave broken items for recycling only"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s02",
+              "passage": "Sam brought an old desk lamp that had stopped working. He expected to replace it, but a volunteer found that only a small wire had become loose. The lamp was otherwise fine.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "What did the volunteer discover?",
+              "options": [
+                "A loose wire caused the problem",
+                "The lamp needed a new bulb only",
+                "The whole lamp was damaged"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s03",
+              "passage": "The repair took fifteen minutes and cost nothing. Sam was surprised because he had almost bought a new lamp without checking whether the old one could be repaired. The result changed his decision.",
+              "word_count": 33,
+              "reported_word_count": 33,
+              "question": "Why was Sam surprised?",
+              "options": [
+                "The volunteer repaired the wrong lamp",
+                "The problem was simple and cheap to solve",
+                "A new lamp was cheaper"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s04",
+              "passage": "While waiting, Sam watched another volunteer explain a toaster repair to its owner. The event was not only fixing objects; it was also teaching people basic repair skills. Visitors could learn while waiting.",
+              "word_count": 33,
+              "reported_word_count": 33,
+              "question": "What additional purpose did the event have?",
+              "options": [
+                "Training professional engineers",
+                "Selling replacement parts",
+                "Teaching people simple repair skills"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s05",
+              "passage": "Sam has returned once since then with a broken fan. He now says repairing an item first can save money and reduce unnecessary waste. He now checks before replacing things.",
+              "word_count": 30,
+              "reported_word_count": 30,
+              "question": "How has Sam's attitude changed?",
+              "options": [
+                "He avoids using old objects",
+                "He thinks repairs are usually too difficult",
+                "He considers repair before replacement"
+              ],
+              "correct_index": 2
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-b2-r03",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b1plus-reading-03"
+          ],
+          "source_reading_id": 3,
+          "source_level": "B1+",
+          "title": "The Shared Presentation",
+          "domain": "Education and teamwork",
+          "text_type": "project narrative",
+          "communicative_function": "manage uneven group participation",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Five students were preparing a science presentation, but two members were doing most of the work. The group began to worry that the project was becoming unfair. The deadline was getting closer.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "What problem had developed in the group?",
+              "options": [
+                "The work was not being shared equally",
+                "The topic was too easy",
+                "Two students wanted to leave school"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s02",
+              "passage": "Instead of complaining to the teacher immediately, they held a short meeting. Each person explained what they had completed and what still needed to be done. They wanted to understand the situation first.",
+              "word_count": 33,
+              "reported_word_count": 33,
+              "question": "Why did the group hold a meeting?",
+              "options": [
+                "To change the presentation topic",
+                "To clarify everyone's work and remaining tasks",
+                "To ask for a later deadline"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s03",
+              "passage": "They discovered that one student had misunderstood her task, while another had been working extra hours at a part-time job. The reasons were different from what the group had assumed.",
+              "word_count": 30,
+              "reported_word_count": 31,
+              "question": "What did the meeting reveal?",
+              "options": [
+                "Nobody wanted to finish the project",
+                "The teacher had given unclear instructions",
+                "The lack of work had different causes"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s04",
+              "passage": "The group divided the remaining work again and chose smaller tasks for the busiest student. This allowed everyone to contribute without giving one person too much responsibility. Everyone accepted the new plan.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "How did the group solve the problem?",
+              "options": [
+                "They removed one student",
+                "They asked two people to do everything",
+                "They redistributed tasks more fairly"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s05",
+              "passage": "The final presentation went well, and the group agreed that discussing problems early had helped. They said assumptions had made the situation seem worse than it really was. The meeting had prevented further conflict.",
+              "word_count": 34,
+              "reported_word_count": 34,
+              "question": "What lesson did the group learn?",
+              "options": [
+                "Group work should be avoided",
+                "Early communication can prevent misunderstandings",
+                "Busy students should not join projects"
+              ],
+              "correct_index": 1
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-b2-r04",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b1plus-reading-04"
+          ],
+          "source_reading_id": 4,
+          "source_level": "B1+",
+          "title": "A Different Way to Commute",
+          "domain": "Transport and daily life",
+          "text_type": "comparison narrative",
+          "communicative_function": "compare travel options over time",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Martin had always driven to work, although the journey was only six kilometers. When parking prices increased, he decided to test cycling for two weeks. He wanted a cheaper routine.",
+              "word_count": 30,
+              "reported_word_count": 30,
+              "question": "Why did Martin decide to try cycling?",
+              "options": [
+                "His car was being repaired",
+                "His office moved farther away",
+                "Parking had become more expensive"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s02",
+              "passage": "The first few rides were tiring because Martin was not used to cycling in the morning. He also needed extra time to change clothes after arriving. The change required some planning.",
+              "word_count": 31,
+              "reported_word_count": 31,
+              "question": "What difficulty did Martin face at first?",
+              "options": [
+                "The route was impossible to follow",
+                "He was not used to the physical effort",
+                "He had nowhere to leave his bicycle"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s03",
+              "passage": "After a week, the journey felt easier, and Martin began arriving with more energy. He also realized that cycling took nearly the same time as driving during traffic. Traffic often slowed cars down.",
+              "word_count": 33,
+              "reported_word_count": 33,
+              "question": "What surprised Martin about cycling?",
+              "options": [
+                "It was much slower every day",
+                "It made him more tired at work",
+                "It took almost the same time as driving"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s04",
+              "passage": "Rainy days were still a problem, so Martin decided not to cycle in bad weather. Instead, he used the bus when he did not want to drive. This gave him another choice.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "How did Martin handle bad weather?",
+              "options": [
+                "He cycled anyway",
+                "He stayed home from work",
+                "He chose another transport option"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s05",
+              "passage": "Martin now cycles several days a week instead of every day. He says the experiment worked because he treated cycling as an option, not a strict rule. The flexible approach felt realistic.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "Why has the new habit lasted?",
+              "options": [
+                "He sold his car immediately",
+                "He keeps the routine flexible",
+                "He cycles regardless of conditions"
+              ],
+              "correct_index": 1
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-b2-r05",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b1plus-reading-05"
+          ],
+          "source_reading_id": 5,
+          "source_level": "B1+",
+          "title": "The Quiet Hour",
+          "domain": "Technology and concentration",
+          "text_type": "self-management narrative",
+          "communicative_function": "evaluate a strategy for reducing distractions",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Nora often lost focus while studying because messages appeared on her phone. She decided to create one 'quiet hour' each evening when notifications would be turned off. The messages broke her concentration.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "What was Nora trying to reduce?",
+              "options": [
+                "The amount of homework",
+                "Phone distractions while studying",
+                "Noise from other people"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s02",
+              "passage": "At first, Nora worried she might miss an important message. She told close friends about the quiet hour and said they should call if something was urgent. This made the plan feel safer.",
+              "word_count": 33,
+              "reported_word_count": 33,
+              "question": "How did Nora deal with her concern?",
+              "options": [
+                "She gave friends another way to reach her",
+                "She stopped using her phone completely",
+                "She studied only in the morning"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s03",
+              "passage": "During the first week, Nora finished reading tasks faster and checked her phone less often. She was surprised by how frequently she had been interrupting herself before. The pattern had been stronger than expected.",
+              "word_count": 34,
+              "reported_word_count": 34,
+              "question": "What did Nora realize?",
+              "options": [
+                "Her reading tasks were too easy",
+                "She had been checking her phone very often",
+                "Her friends sent too many urgent messages"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s04",
+              "passage": "The quiet hour did not work every evening because some homework required online research. On those days, Nora kept the internet on but blocked social media apps. The change kept research possible.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "How did Nora adapt the strategy?",
+              "options": [
+                "She stopped doing online homework",
+                "She changed what was blocked when necessary",
+                "She extended the quiet hour to three hours"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s05",
+              "passage": "Nora has continued using the idea because it is simple and flexible. She believes managing distractions is easier than expecting herself to ignore them completely. The method feels easier to maintain.",
+              "word_count": 31,
+              "reported_word_count": 31,
+              "question": "What is Nora's main conclusion?",
+              "options": [
+                "Controlling distractions is more realistic than relying on willpower",
+                "Phones should never be used for study",
+                "Social media always causes poor grades"
+              ],
+              "correct_index": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": 2,
+      "progression_units": [
+        4,
+        5,
+        6
+      ],
+      "sets": [
+        {
+          "set_id": "processing-information-b2-r06",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b1plus-reading-06"
+          ],
+          "source_reading_id": 6,
+          "source_level": "B1+",
+          "title": "The Weekend Language Exchange",
+          "domain": "Language learning and social life",
+          "text_type": "event narrative",
+          "communicative_function": "understand mutual learning in a social activity",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "A café in the city started hosting a Saturday language exchange. People could practice another language for free while helping someone else practice their own. No formal teacher was needed.",
+              "word_count": 30,
+              "reported_word_count": 30,
+              "question": "How did the exchange work?",
+              "options": [
+                "Teachers gave formal lessons",
+                "People helped each other practice languages",
+                "Participants paid for private classes"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s02",
+              "passage": "Diego joined because he wanted more speaking practice in German. He had studied grammar for months but rarely had opportunities to use the language in conversation. He wanted real conversation practice.",
+              "word_count": 31,
+              "reported_word_count": 31,
+              "question": "Why did Diego join?",
+              "options": [
+                "He needed more speaking practice",
+                "He wanted to stop studying grammar",
+                "He was looking for a job"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s03",
+              "passage": "His first partner spoke German and was learning Spanish. They agreed to spend twenty minutes in each language, correcting only mistakes that caused confusion. The rule kept both people involved.",
+              "word_count": 30,
+              "reported_word_count": 30,
+              "question": "What rule did the partners use?",
+              "options": [
+                "They divided time between both languages",
+                "They corrected every small mistake",
+                "They spoke only German"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s04",
+              "passage": "Diego found the first conversation difficult, especially when he needed to explain unfamiliar ideas. However, his partner was patient and helped him continue instead of switching languages. That support reduced his anxiety.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "What helped Diego continue speaking?",
+              "options": [
+                "Using a translation app constantly",
+                "Changing to Spanish",
+                "His partner's patience and support"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s05",
+              "passage": "After four meetings, Diego feels less nervous when speaking. He still makes mistakes, but he now sees conversation as practice rather than a test. The experience now feels more natural.",
+              "word_count": 30,
+              "reported_word_count": 30,
+              "question": "How has Diego's attitude changed?",
+              "options": [
+                "He feels less pressure when speaking",
+                "He avoids difficult conversations",
+                "He believes mistakes should never happen"
+              ],
+              "correct_index": 0
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-b2-r07",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b1plus-reading-07"
+          ],
+          "source_reading_id": 7,
+          "source_level": "B1+",
+          "title": "The Small Business Website",
+          "domain": "Work and digital skills",
+          "text_type": "problem-solution narrative",
+          "communicative_function": "improve information for customers",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "A family bakery had a simple website, but customers often called to ask about opening hours and cake prices. The owners realized important information was difficult to find. This was creating extra work.",
+              "word_count": 33,
+              "reported_word_count": 33,
+              "question": "What problem did the bakery notice?",
+              "options": [
+                "The website was too expensive",
+                "Customers disliked the cakes",
+                "Customers could not easily find basic information"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s02",
+              "passage": "Their daughter Ana offered to reorganize the website. She placed opening hours on the first page and added a clear menu with common cake sizes and prices. Customers could see answers immediately.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "What change did Ana make?",
+              "options": [
+                "She removed the cake prices",
+                "She made key information easier to see",
+                "She replaced the website with social media"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s03",
+              "passage": "Ana also added a short order form so customers could send basic requests online. More complicated orders still needed to be discussed by phone. This kept difficult requests easier to manage.",
+              "word_count": 31,
+              "reported_word_count": 31,
+              "question": "Why was the order form limited?",
+              "options": [
+                "The bakery stopped taking special orders",
+                "Some orders still required a conversation",
+                "Customers could not type messages"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s04",
+              "passage": "During the following month, the bakery received fewer simple phone questions. Staff had more time to prepare orders, although they still answered customers who preferred calling. The staff noticed the difference quickly.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "What result followed the website changes?",
+              "options": [
+                "Staff spent less time answering basic questions",
+                "Phone calls increased",
+                "Online orders replaced all phone contact"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s05",
+              "passage": "The owners decided the website did not need to be complex; it simply needed to answer common questions clearly. Ana plans to review it again in six months. The owners preferred usefulness over complexity.",
+              "word_count": 34,
+              "reported_word_count": 34,
+              "question": "What did the owners learn?",
+              "options": [
+                "Every business needs advanced technology",
+                "A simple website can be useful if information is clear",
+                "Customers prefer complicated websites"
+              ],
+              "correct_index": 1
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-b2-r08",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b1plus-reading-08"
+          ],
+          "source_reading_id": 8,
+          "source_level": "B1+",
+          "title": "The Hiking Group",
+          "domain": "Leisure and outdoor activity",
+          "text_type": "group narrative",
+          "communicative_function": "balance different ability levels",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "A group of friends planned a weekend hike in the hills. Two people were experienced walkers, while the others had only done short local walks. They wanted everyone to enjoy the day.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "What difference existed in the group?",
+              "options": [
+                "They wanted different destinations",
+                "Only two people had walking shoes",
+                "They had different hiking experience"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s02",
+              "passage": "The experienced walkers first suggested a long route, but the group discussed whether everyone would enjoy it. They eventually chose a shorter trail with several rest areas. The group wanted a fair challenge.",
+              "word_count": 33,
+              "reported_word_count": 33,
+              "question": "Why did they choose the shorter trail?",
+              "options": [
+                "It suited the whole group better",
+                "The long trail was closed",
+                "Nobody wanted to see the hills"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s03",
+              "passage": "During the hike, the faster walkers sometimes moved ahead, then waited at planned points. This allowed people to walk at a comfortable speed without separating completely. Nobody felt forced to hurry.",
+              "word_count": 31,
+              "reported_word_count": 31,
+              "question": "How did the group manage different walking speeds?",
+              "options": [
+                "Everyone had to walk at the same speed",
+                "The slower walkers returned home",
+                "They used meeting points along the route"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s04",
+              "passage": "One new walker became tired near the end, so another friend carried part of her bag. The group reached the final viewpoint later than expected. The support helped her continue.",
+              "word_count": 30,
+              "reported_word_count": 30,
+              "question": "What helped the tired walker?",
+              "options": [
+                "The group called a taxi",
+                "A friend carried some of her bag",
+                "She left the trail"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s05",
+              "passage": "Everyone enjoyed the day despite arriving late. The group agreed that choosing a suitable route had been more important than completing the hardest possible walk. Enjoyment mattered more than difficulty.",
+              "word_count": 30,
+              "reported_word_count": 30,
+              "question": "What did the group value most?",
+              "options": [
+                "Finishing as quickly as possible",
+                "A route everyone could enjoy",
+                "Choosing the most difficult trail"
+              ],
+              "correct_index": 1
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-b2-r09",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b1plus-reading-09"
+          ],
+          "source_reading_id": 9,
+          "source_level": "B1+",
+          "title": "The Returned Jacket",
+          "domain": "Shopping and consumer choices",
+          "text_type": "problem-solution narrative",
+          "communicative_function": "evaluate a purchase and request a return",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Sophie bought a jacket online because the photos looked good and the price was reduced. When it arrived, however, the color was darker than expected. She had expected a lighter shade.",
+              "word_count": 31,
+              "reported_word_count": 31,
+              "question": "What disappointed Sophie?",
+              "options": [
+                "The jacket was damaged",
+                "The price had increased",
+                "The color looked different from the photos"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s02",
+              "passage": "She tried the jacket on and found that the sleeves were also slightly too long. Although she could have kept it, she was not fully satisfied. The fit also felt uncomfortable.",
+              "word_count": 31,
+              "reported_word_count": 31,
+              "question": "Why did Sophie consider returning the jacket?",
+              "options": [
+                "The color and fit were not right",
+                "She had ordered two jackets",
+                "The website had closed"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s03",
+              "passage": "The store allowed free returns within thirty days, so Sophie printed a return label and packed the jacket in the original box. The process was simple and easy to follow.",
+              "word_count": 30,
+              "reported_word_count": 30,
+              "question": "What made returning the jacket easier?",
+              "options": [
+                "A friend collected it",
+                "The store offered free returns",
+                "The store gave her a larger jacket immediately"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s04",
+              "passage": "Before choosing another jacket, Sophie read more customer photos and comments. She wanted to see how the color and size looked on different people. She wanted better information before buying again.",
+              "word_count": 31,
+              "reported_word_count": 31,
+              "question": "Why did Sophie check customer photos?",
+              "options": [
+                "To find a discount code",
+                "To contact the seller",
+                "To get a more realistic idea of the product"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s05",
+              "passage": "Sophie eventually ordered a different jacket and was happier with it. She says online photos are useful, but customer reviews can provide extra information. The second choice matched her better.",
+              "word_count": 30,
+              "reported_word_count": 30,
+              "question": "What has Sophie learned about online shopping?",
+              "options": [
+                "Reviews can add useful information",
+                "Product photos should never be trusted",
+                "Buying clothes online is always a mistake"
+              ],
+              "correct_index": 0
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-b2-r10",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b1plus-reading-10"
+          ],
+          "source_reading_id": 10,
+          "source_level": "B1+",
+          "title": "The New Library Space",
+          "domain": "Public spaces and learning",
+          "text_type": "informational narrative",
+          "communicative_function": "understand different uses of a shared space",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "A city library changed part of its second floor into a shared study space. The area included individual desks, group tables, and two small rooms for meetings. The change followed months of planning.",
+              "word_count": 33,
+              "reported_word_count": 33,
+              "question": "What was added to the library?",
+              "options": [
+                "A new bookshop",
+                "A large restaurant",
+                "Different types of study spaces"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s02",
+              "passage": "Some regular visitors were worried that group tables would make the floor noisy. The library therefore placed the group area farther from the individual desks. This reduced conflict between users.",
+              "word_count": 30,
+              "reported_word_count": 30,
+              "question": "How did the library address noise concerns?",
+              "options": [
+                "It banned group study",
+                "It separated group and individual areas",
+                "It removed the individual desks"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s03",
+              "passage": "After opening, students began using the rooms for project meetings, while other visitors used the quiet desks for reading. The different areas were usually busy at different times. The design supported different study needs.",
+              "word_count": 34,
+              "reported_word_count": 34,
+              "question": "What does this show about the new space?",
+              "options": [
+                "Only students use it",
+                "The meeting rooms are rarely used",
+                "It supports several kinds of activities"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s04",
+              "passage": "Library staff collected feedback after one month. Most comments were positive, although some visitors asked for clearer signs showing which areas should stay quiet. Overall, the feedback was quite encouraging.",
+              "word_count": 30,
+              "reported_word_count": 30,
+              "question": "What improvement did some visitors request?",
+              "options": [
+                "Clearer signs about noise levels",
+                "More computers",
+                "Longer opening hours"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s05",
+              "passage": "The library plans to add the signs and continue watching how people use the space. Staff say the goal is to balance quiet study with group work. Staff will keep reviewing the balance.",
+              "word_count": 33,
+              "reported_word_count": 33,
+              "question": "What is the library trying to balance?",
+              "options": [
+                "Books and computers",
+                "Students and staff",
+                "Different ways people need to study"
+              ],
+              "correct_index": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": 3,
+      "progression_units": [
+        7,
+        8,
+        9
+      ],
+      "sets": [
+        {
+          "set_id": "processing-information-b2-r11",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b1plus-reading-11"
+          ],
+          "source_reading_id": 11,
+          "source_level": "B1+",
+          "title": "The Shorter Email",
+          "domain": "Workplace communication",
+          "text_type": "workplace narrative",
+          "communicative_function": "improve clarity in written communication",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Hugo often wrote long emails because he wanted to include every detail. Coworkers sometimes replied with questions that had already been answered somewhere in the message. Readers sometimes missed the main request.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "What problem did Hugo's emails cause?",
+              "options": [
+                "They contained too little detail",
+                "Coworkers never read email",
+                "Important information was hard to find"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s02",
+              "passage": "His manager suggested putting the main request in the first two lines and moving background information below it. Hugo tried the method for one week. The structure became easier to scan.",
+              "word_count": 31,
+              "reported_word_count": 31,
+              "question": "What change did Hugo make?",
+              "options": [
+                "He stopped giving background information",
+                "He placed the main point at the beginning",
+                "He used only one sentence"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s03",
+              "passage": "During that week, coworkers responded more quickly and asked fewer repeated questions. Hugo realized that shorter did not mean less useful if the message was organized clearly. The results were clear within days.",
+              "word_count": 33,
+              "reported_word_count": 33,
+              "question": "What did Hugo discover?",
+              "options": [
+                "Clear organization can improve short messages",
+                "Long emails are always more professional",
+                "Coworkers preferred phone calls"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s04",
+              "passage": "For complex topics, Hugo still writes longer messages, but he now uses headings and bullet points. This makes it easier for readers to find the section they need. The same idea works for complex messages.",
+              "word_count": 35,
+              "reported_word_count": 35,
+              "question": "How does Hugo handle longer emails now?",
+              "options": [
+                "He organizes them more clearly",
+                "He avoids writing them",
+                "He sends several separate messages"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s05",
+              "passage": "Hugo says the biggest change is thinking about the reader before writing. He now asks what information the person needs first instead of what he wants to explain first. This has changed how he communicates.",
+              "word_count": 35,
+              "reported_word_count": 35,
+              "question": "What principle now guides Hugo's writing?",
+              "options": [
+                "He removes all details",
+                "He writes as quickly as possible",
+                "He considers the reader's needs"
+              ],
+              "correct_index": 2
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-b2-r12",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b1plus-reading-12"
+          ],
+          "source_reading_id": 12,
+          "source_level": "B1+",
+          "title": "The Community Cooking Class",
+          "domain": "Community and learning",
+          "text_type": "class narrative",
+          "communicative_function": "understand learning through practical participation",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "A community center offered a low-cost cooking class for adults who wanted to prepare simple meals. Each session focused on one dish and one practical kitchen skill. The course was designed for beginners.",
+              "word_count": 33,
+              "reported_word_count": 34,
+              "question": "What was the class designed to teach?",
+              "options": [
+                "Simple meals and practical skills",
+                "Professional restaurant cooking",
+                "Only food safety rules"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s02",
+              "passage": "On the first evening, the teacher showed how to make vegetable soup and cut ingredients safely. Participants then worked in pairs instead of only watching. Practice was an important part.",
+              "word_count": 30,
+              "reported_word_count": 30,
+              "question": "Why did participants work in pairs?",
+              "options": [
+                "Because there were no enough ingredients",
+                "To practice the skills themselves",
+                "To finish the class earlier"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s03",
+              "passage": "Marta had rarely cooked before and moved slowly at first. Her partner had more experience but was careful not to take over the whole task. Her partner encouraged her to try.",
+              "word_count": 31,
+              "reported_word_count": 31,
+              "question": "How did Marta's partner help appropriately?",
+              "options": [
+                "He completed the dish alone",
+                "He asked to change partners",
+                "He supported her without doing everything"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s04",
+              "passage": "By the end, Marta had prepared most of the soup herself. She said doing the work helped her remember the steps better than simply reading a recipe. The experience increased her confidence.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "Why did Marta find the class useful?",
+              "options": [
+                "Practical work helped her remember",
+                "The teacher gave her free food",
+                "The recipe was very short"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s05",
+              "passage": "Marta has signed up for the next session, which will focus on pasta. She says gaining confidence in small steps has made cooking feel less difficult. She wants to keep building that confidence.",
+              "word_count": 33,
+              "reported_word_count": 33,
+              "question": "How has Marta's confidence changed?",
+              "options": [
+                "She no longer wants to practice",
+                "She thinks cooking requires expert training",
+                "She feels more able to cook"
+              ],
+              "correct_index": 2
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-b2-r13",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b1plus-reading-13"
+          ],
+          "source_reading_id": 13,
+          "source_level": "B1+",
+          "title": "The Neighborhood Survey",
+          "domain": "Community and public planning",
+          "text_type": "informational narrative",
+          "communicative_function": "understand how feedback influences a local decision",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "The town council planned to improve a busy street and asked residents to complete a short survey. Questions focused on traffic, walking, cycling, and public transport. The street was used in many ways.",
+              "word_count": 33,
+              "reported_word_count": 33,
+              "question": "Why did the council use a survey?",
+              "options": [
+                "To collect money for construction",
+                "To learn what residents thought about the street",
+                "To choose a new street name"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s02",
+              "passage": "Many drivers wanted better parking, while people who walked there asked for safer crossings. Cyclists said they needed a clearer route through the area. No single group had the same needs.",
+              "word_count": 31,
+              "reported_word_count": 31,
+              "question": "What did the survey show?",
+              "options": [
+                "Different groups had different priorities",
+                "Everyone wanted more parking",
+                "Most residents wanted the street closed"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s03",
+              "passage": "The council could not include every request, so planners looked for changes that might help several groups. One proposal added safer crossings and reorganized some parking spaces. The planners looked for compromise.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "How did planners respond to competing requests?",
+              "options": [
+                "They ignored the survey",
+                "They looked for changes with wider benefits",
+                "They chose only drivers' ideas"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s04",
+              "passage": "A second survey was sent after the proposal was published. Some residents still disagreed, but more people supported the plan once they could see specific details. Specific details made discussion easier.",
+              "word_count": 31,
+              "reported_word_count": 31,
+              "question": "Why did support increase?",
+              "options": [
+                "People could judge a clearer proposal",
+                "The project became free",
+                "The street had already been rebuilt"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s05",
+              "passage": "The final plan will be tested for six months before becoming permanent. The council says temporary trials can reveal problems that are difficult to predict on paper. The trial will provide real evidence.",
+              "word_count": 33,
+              "reported_word_count": 33,
+              "question": "Why will the plan be tested first?",
+              "options": [
+                "To discover problems before making it permanent",
+                "To delay the project without reason",
+                "To avoid asking residents again"
+              ],
+              "correct_index": 0
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-b2-r14",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b1plus-reading-14"
+          ],
+          "source_reading_id": 14,
+          "source_level": "B1+",
+          "title": "The Evening Course",
+          "domain": "Professional learning",
+          "text_type": "reflection narrative",
+          "communicative_function": "balance learning with work and personal time",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Jamal enrolled in an evening accounting course while working full time. He wanted new skills, but he soon found that studying after long workdays was tiring. He hoped the course would help his career.",
+              "word_count": 34,
+              "reported_word_count": 34,
+              "question": "What challenge did Jamal face?",
+              "options": [
+                "Understanding basic math",
+                "Combining work and evening study",
+                "Finding a place to work"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s02",
+              "passage": "At first, Jamal tried to study every night after class. This left little time for rest, and by Thursday he often felt unable to concentrate. The routine quickly became exhausting.",
+              "word_count": 30,
+              "reported_word_count": 30,
+              "question": "What was wrong with Jamal's first routine?",
+              "options": [
+                "It did not include enough rest",
+                "He studied too little",
+                "He missed every class"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s03",
+              "passage": "He changed the plan by studying only three evenings and using Saturday morning for longer tasks. The new routine gave him more energy during the week. The change made studying more sustainable.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "How did Jamal improve his schedule?",
+              "options": [
+                "He stopped studying on weekends",
+                "He reduced the course hours",
+                "He spread study across fewer evenings and Saturday"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s04",
+              "passage": "Jamal has completed half the course and says the slower routine has helped him continue. He still has busy weeks, but he no longer expects every day to be perfect.",
+              "word_count": 30,
+              "reported_word_count": 30,
+              "question": "What has helped Jamal stay on the course?",
+              "options": [
+                "Studying every free minute",
+                "Avoiding difficult assignments",
+                "Using a more realistic routine"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s05",
+              "passage": "He now believes planning should include rest as well as work. If he takes another course later, he will organize his time more carefully from the beginning. He would avoid repeating the same mistake.",
+              "word_count": 34,
+              "reported_word_count": 34,
+              "question": "What would Jamal do differently next time?",
+              "options": [
+                "Choose a harder course",
+                "Plan rest and study together from the start",
+                "Study only at night"
+              ],
+              "correct_index": 1
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-b2-r15",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b1plus-reading-15"
+          ],
+          "source_reading_id": 15,
+          "source_level": "B1+",
+          "title": "The Restaurant Review",
+          "domain": "Food and online information",
+          "text_type": "comparison narrative",
+          "communicative_function": "evaluate online reviews critically",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Clara wanted to try a new restaurant and read several online reviews first. Most were positive, but a few customers complained about slow service. She wanted to choose the place carefully.",
+              "word_count": 31,
+              "reported_word_count": 31,
+              "question": "What did the reviews show?",
+              "options": [
+                "Most people liked the restaurant, though some mentioned slow service",
+                "Everyone disliked the food",
+                "The restaurant had recently closed"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s02",
+              "passage": "Clara noticed that the negative reviews were mostly from busy Saturday evenings. Reviews from weekdays described faster service and a quieter atmosphere. The timing of the visits seemed especially important.",
+              "word_count": 30,
+              "reported_word_count": 30,
+              "question": "What pattern did Clara notice?",
+              "options": [
+                "Weekday food was cheaper",
+                "Service problems were more common on busy nights",
+                "Saturday customers ordered different meals"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s03",
+              "passage": "She decided to visit on Wednesday instead of Saturday. The restaurant was not crowded, and her meal arrived within fifteen minutes. Her own experience matched the weekday reviews quite closely.",
+              "word_count": 30,
+              "reported_word_count": 30,
+              "question": "Why did Clara choose Wednesday?",
+              "options": [
+                "Wednesday offered a discount",
+                "She could not eat on weekends",
+                "She expected the restaurant to be less busy"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s04",
+              "passage": "Clara enjoyed the food and thought the service was good. She realized the negative reviews had been useful, but they needed to be understood in context. Context changed how she read the complaints.",
+              "word_count": 33,
+              "reported_word_count": 33,
+              "question": "What did Clara learn about reviews?",
+              "options": [
+                "They are more useful when the situation is considered",
+                "Negative reviews should be ignored",
+                "Only recent reviews matter"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s05",
+              "passage": "Later, Clara wrote her own review and mentioned that she had visited on a quiet weekday. She wanted future readers to understand when her experience happened. She wanted her review to be fair.",
+              "word_count": 33,
+              "reported_word_count": 33,
+              "question": "Why did Clara mention the day of her visit?",
+              "options": [
+                "To give useful context to her review",
+                "To complain about weekday opening hours",
+                "To recommend only Wednesday visits"
+              ],
+              "correct_index": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": 4,
+      "progression_units": [
+        10,
+        11,
+        12
+      ],
+      "sets": [
+        {
+          "set_id": "processing-information-b2-r16",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b1plus-reading-16"
+          ],
+          "source_reading_id": 16,
+          "source_level": "B1+",
+          "title": "The Shared Study Notes",
+          "domain": "Education and collaboration",
+          "text_type": "problem-solution narrative",
+          "communicative_function": "organize shared resources fairly",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "A group of college students shared notes through an online folder. Over time, files became difficult to find because everyone used different names and formats. The problem grew as more files appeared.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "What problem developed in the shared folder?",
+              "options": [
+                "Students stopped taking notes",
+                "The folder had too little storage",
+                "The files became poorly organized"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s02",
+              "passage": "One student suggested using the same file names for every subject and adding dates. The group also created separate folders for lectures, readings, and assignments. Everyone agreed to follow the system.",
+              "word_count": 31,
+              "reported_word_count": 31,
+              "question": "What solution did the group introduce?",
+              "options": [
+                "One large file for everything",
+                "A common naming and folder system",
+                "A rule against sharing notes"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s03",
+              "passage": "At first, two students forgot the new system and uploaded files in the old way. Instead of deleting them, the group renamed the files and reminded everyone. The response kept the group cooperative.",
+              "word_count": 33,
+              "reported_word_count": 33,
+              "question": "How did the group respond to mistakes?",
+              "options": [
+                "They corrected them and reminded each other",
+                "They removed the students",
+                "They stopped using the system"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s04",
+              "passage": "After several weeks, finding notes became much faster. Students also noticed that they were sharing more useful material because they could see what was already available. The shared folder became more useful.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "What additional benefit appeared?",
+              "options": [
+                "They attended fewer lectures",
+                "They created fewer notes",
+                "Students shared resources more effectively"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s05",
+              "passage": "The system still depends on everyone following the same rules. The group has agreed to review the folder at the end of each month. Regular checks should prevent new problems.",
+              "word_count": 30,
+              "reported_word_count": 30,
+              "question": "Why will the group review the folder regularly?",
+              "options": [
+                "To delete all old notes",
+                "To change subjects",
+                "To keep the organization working"
+              ],
+              "correct_index": 2
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-b2-r17",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b1plus-reading-17"
+          ],
+          "source_reading_id": 17,
+          "source_level": "B1+",
+          "title": "The New Park Rules",
+          "domain": "Community and public space",
+          "text_type": "informational narrative",
+          "communicative_function": "understand reasons behind a local rule change",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "A popular city park introduced new rules after residents complained about loud music and litter during weekend evenings. The rules limited large speakers and increased the number of rubbish bins.",
+              "word_count": 30,
+              "reported_word_count": 30,
+              "question": "Why were new park rules introduced?",
+              "options": [
+                "The park was becoming too empty",
+                "Residents had complained about noise and litter",
+                "The city wanted more events"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s02",
+              "passage": "Some visitors felt the speaker rule was too strict because most people used music responsibly. Others said the park had become difficult to enjoy on busy nights. Both sides had reasonable concerns.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "What disagreement existed?",
+              "options": [
+                "Nobody wanted music in the park",
+                "People had different views about how strict the rule should be",
+                "Visitors disagreed about bin colors"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s03",
+              "passage": "For the first month, park staff mainly explained the rules instead of giving fines. The city wanted visitors to understand the changes before stronger action was taken. Education came before punishment.",
+              "word_count": 31,
+              "reported_word_count": 31,
+              "question": "Why were fines not used immediately?",
+              "options": [
+                "The city wanted people to understand the rules first",
+                "Staff were not allowed to speak",
+                "The rules were not official"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s04",
+              "passage": "Reports of litter fell after more bins were added, while noise complaints also decreased. However, some visitors still argued that the speaker limit was unnecessary. The results were positive but not complete.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "What happened after the changes?",
+              "options": [
+                "Some problems decreased, though not everyone supported the rules",
+                "Noise became worse",
+                "The park closed on weekends"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s05",
+              "passage": "The city plans to review the rules after summer. Officials say they may adjust them if evidence shows that some limits are not needed. The review may lead to changes.",
+              "word_count": 30,
+              "reported_word_count": 30,
+              "question": "What does the city's plan suggest?",
+              "options": [
+                "The rules will never change",
+                "The rules can be changed if results support it",
+                "Residents will decide individually"
+              ],
+              "correct_index": 1
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-b2-r18",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b1plus-reading-18"
+          ],
+          "source_reading_id": 18,
+          "source_level": "B1+",
+          "title": "The First Mentoring Meeting",
+          "domain": "Work and professional development",
+          "text_type": "reflection narrative",
+          "communicative_function": "understand the purpose of mentoring",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "A junior employee named Ravi joined a mentoring program at work. He was matched with a senior colleague from another department who had more management experience. The program was designed for career growth.",
+              "word_count": 33,
+              "reported_word_count": 33,
+              "question": "Why was Ravi paired with the senior colleague?",
+              "options": [
+                "They worked at the same desk",
+                "Ravi needed technical support",
+                "The colleague had experience Ravi could learn from"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s02",
+              "passage": "Before the first meeting, Ravi prepared a long list of questions. His mentor suggested choosing only two or three important topics so they could discuss them properly. The mentor wanted deeper discussion.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "What advice did the mentor give?",
+              "options": [
+                "Focus on a few important questions",
+                "Avoid asking questions",
+                "Prepare a written report"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s03",
+              "passage": "They spent most of the meeting discussing communication with managers and planning future career steps. Ravi received suggestions, but the mentor did not tell him exactly what to do. Ravi remained responsible for his choices.",
+              "word_count": 35,
+              "reported_word_count": 35,
+              "question": "How did the mentor help Ravi?",
+              "options": [
+                "By making decisions for him",
+                "By arranging a promotion",
+                "By offering guidance rather than giving orders"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s04",
+              "passage": "Ravi had expected mentoring to provide clear answers. Instead, he found the questions useful because they helped him think more carefully about his own choices. The approach was different from his expectation.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "What surprised Ravi about mentoring?",
+              "options": [
+                "It helped him think rather than simply giving answers",
+                "It focused only on technical skills",
+                "It required weekly tests"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s05",
+              "passage": "They agreed to meet once a month for six months. Ravi plans to try some ideas between meetings and discuss what worked when they meet again. The meetings will focus on progress.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "How will Ravi use the mentoring sessions?",
+              "options": [
+                "He will wait for the mentor to solve problems",
+                "He will change departments immediately",
+                "He will test ideas and review the results"
+              ],
+              "correct_index": 2
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-b2-r19",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b1plus-reading-19"
+          ],
+          "source_reading_id": 19,
+          "source_level": "B1+",
+          "title": "The Local News Newsletter",
+          "domain": "Media and community",
+          "text_type": "informational narrative",
+          "communicative_function": "evaluate a new way of sharing local information",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "A neighborhood group created a weekly email newsletter because residents often missed local announcements on social media. The newsletter included events, road changes, and community notices. The group wanted one reliable source.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "Why was the newsletter created?",
+              "options": [
+                "Residents were missing local information online",
+                "The neighborhood had no internet",
+                "People wanted fewer community events"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s02",
+              "passage": "At first, the newsletter contained too many small updates and became difficult to scan. Readers asked the group to separate urgent information from general news. Readers needed a clearer structure.",
+              "word_count": 30,
+              "reported_word_count": 30,
+              "question": "What problem did readers identify?",
+              "options": [
+                "The emails were too short",
+                "Important information was hard to find quickly",
+                "The newsletter had no local news"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s03",
+              "passage": "The editors changed the format by adding clear sections and putting urgent notices at the top. They also shortened repeated information from previous weeks. The new layout made scanning easier.",
+              "word_count": 30,
+              "reported_word_count": 30,
+              "question": "How did the editors improve the newsletter?",
+              "options": [
+                "They removed urgent notices",
+                "They organized and shortened the information",
+                "They stopped sending it weekly"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s04",
+              "passage": "After the changes, more residents opened the email each week. The group could not prove that the new design caused the increase, but feedback became more positive. The change appeared to help.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "What can we infer about the new format?",
+              "options": [
+                "It probably made the newsletter easier to use",
+                "It reduced interest in local events",
+                "It made the emails longer"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s05",
+              "passage": "The group now asks readers for feedback every few months. They want the newsletter to stay useful instead of becoming another message people automatically ignore. The group wants to avoid losing attention.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "Why does the group keep asking for feedback?",
+              "options": [
+                "To increase the number of ads",
+                "To replace local meetings",
+                "To keep the newsletter relevant"
+              ],
+              "correct_index": 2
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-b2-r20",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b1plus-reading-20"
+          ],
+          "source_reading_id": 20,
+          "source_level": "B1+",
+          "title": "The Changed Training Plan",
+          "domain": "Fitness and self-management",
+          "text_type": "reflection narrative",
+          "communicative_function": "adjust a goal after evaluating progress",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Mila started training for a ten-kilometer race and planned to run five days each week. After two weeks, her legs were often tired and her overall progress had slowed.",
+              "word_count": 29,
+              "reported_word_count": 30,
+              "question": "What problem did Mila notice?",
+              "options": [
+                "Her training plan was too demanding",
+                "She was running too slowly",
+                "The race date changed"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s02",
+              "passage": "A friend who had completed several races suggested adding more rest days. Mila was unsure because she thought training less would make her progress slower. She worried that rest meant losing time.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "Why was Mila unsure about resting more?",
+              "options": [
+                "She disliked rest days",
+                "She thought less training might reduce progress",
+                "Her friend had never raced"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s03",
+              "passage": "Mila tried the new plan and ran only four days the following week. Her legs felt better, and she completed her longest run without needing extra breaks. The result challenged her old idea.",
+              "word_count": 33,
+              "reported_word_count": 33,
+              "question": "What happened after Mila changed the plan?",
+              "options": [
+                "She felt better and completed a longer run",
+                "She became more tired",
+                "She stopped training"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s04",
+              "passage": "The experience changed how Mila viewed rest. She began to see recovery as part of training rather than time when she was doing nothing. Recovery now feels useful and productive.",
+              "word_count": 30,
+              "reported_word_count": 30,
+              "question": "How did Mila's view of rest change?",
+              "options": [
+                "She decided rest was unnecessary",
+                "She only rested after races",
+                "She began to see it as useful training support"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s05",
+              "passage": "Mila has continued using the adjusted plan and feels more confident about the race. She says progress sometimes improves when people stop trying to do too much. The adjusted plan feels more sustainable.",
+              "word_count": 33,
+              "reported_word_count": 33,
+              "question": "What has Mila learned?",
+              "options": [
+                "Training every day is necessary",
+                "Doing less can sometimes improve progress",
+                "Confidence matters more than preparation"
+              ],
+              "correct_index": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

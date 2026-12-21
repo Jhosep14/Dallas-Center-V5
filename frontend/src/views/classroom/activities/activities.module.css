@@ -1,0 +1,23 @@
+@reference "../../../styles/globals.css";
+
+.page :global(.mvc-classwork-editor)[open] {
+  display: block;
+}
+.page :global(.mvc-classwork-create-options) {
+  list-style: none;
+  margin-bottom: 0;
+}
+.page :global(.mvc-create-error) {
+  margin-top: 1rem;
+  color: #ffc5b9;
+}
+.page :global(.mvc-classwork-panel-error) {
+  margin-top: 1.25rem;
+}
+.page :global(.mvc-embed-empty) {
+  margin-top: 1rem;
+}
+:global(body:not(.dark)) .page :global(.mvc-classwork-hero) {
+  --color-text: #f9f7f3;
+  --color-muted: #b4b2b4;
+}

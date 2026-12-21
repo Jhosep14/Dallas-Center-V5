@@ -1,0 +1,1802 @@
+{
+  "schema_version": "3.0",
+  "game": "Words Per Minute",
+  "game_key": "processing-information",
+  "level": "B2+",
+  "source_level": "B2",
+  "source_book_id": "uploaded-wpm-b2",
+  "source_book_title": "User-provided B2 WPM reading database",
+  "source_file": "b2_20_readings_diverse.json",
+  "mapping_status": "B2 source language mapped to B2+ playable level",
+  "review_status": "approved_for_runtime",
+  "sets_per_block": 5,
+  "total_sets": 20,
+  "sections_per_set": 5,
+  "pace_policy": {
+    "starting_wpm": 180,
+    "correct_answer_increase_wpm": 30,
+    "incorrect_answer_increase_wpm": 0
+  },
+  "source_dataset": {
+    "reading_count": 20,
+    "sections_per_reading": 5,
+    "words_per_section": {
+      "min": 32,
+      "max": 36
+    },
+    "question_type": "3-option multiple choice",
+    "validation": {
+      "all_sections_within_word_range": true,
+      "maximum_sentence_length_words": 24,
+      "answer_position_counts": {
+        "C": 33,
+        "B": 33,
+        "A": 34
+      },
+      "duplicate_five_answer_patterns": 0,
+      "total_sections": 100
+    }
+  },
+  "blocks": [
+    {
+      "block": 1,
+      "progression_units": [
+        1,
+        2,
+        3
+      ],
+      "sets": [
+        {
+          "set_id": "processing-information-b2plus-r01",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b2-reading-01"
+          ],
+          "source_reading_id": 1,
+          "source_level": "B2",
+          "title": "Choosing Office Days",
+          "domain": "Work and hybrid routines",
+          "text_type": "analytical narrative",
+          "communicative_function": "distinguish between task needs and personal preferences",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "A software company allowed teams to choose two office days each week. Some employees wanted fixed days for everyone, while others preferred each team to decide according to the work they were doing.",
+              "word_count": 33,
+              "reported_word_count": 33,
+              "question": "What disagreement is described?",
+              "options": [
+                "Whether employees should work fewer hours",
+                "Whether the office should close",
+                "Whether office days should be fixed or flexible"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s02",
+              "passage": "Managers noticed that planning meetings often worked better in person, whereas individual writing tasks were usually completed more efficiently at home. This made a single rule difficult to justify for every activity.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "Why was one rule difficult to justify?",
+              "options": [
+                "Employees refused to attend meetings",
+                "Home internet was unreliable",
+                "Different tasks benefited from different settings"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s03",
+              "passage": "The company therefore asked teams to explain why they needed particular office days. The aim was not to reduce freedom, but to make sure face-to-face time had a clear purpose.",
+              "word_count": 30,
+              "reported_word_count": 32,
+              "question": "What was the purpose of asking teams to explain their choices?",
+              "options": [
+                "To remove flexible work",
+                "To make office attendance more purposeful",
+                "To monitor how long employees worked"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s04",
+              "passage": "Some employees still disliked travelling in on quieter days, especially when they spent most of the time working alone. Their complaints suggested that simply being present did not always improve collaboration. This weakened the policy.",
+              "word_count": 35,
+              "reported_word_count": 35,
+              "question": "What do the complaints imply?",
+              "options": [
+                "Office attendance is not automatically useful",
+                "Employees dislike all teamwork",
+                "Managers should cancel office work"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s05",
+              "passage": "After three months, the company kept the flexible system but reviewed it team by team. Its approach suggests that workplace policies may work better when they respond to actual tasks rather than habit.",
+              "word_count": 33,
+              "reported_word_count": 33,
+              "question": "What view does the final section support?",
+              "options": [
+                "All teams should follow identical rules",
+                "Office work is always more productive",
+                "Policies should reflect real work needs"
+              ],
+              "correct_index": 2
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-b2plus-r02",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b2-reading-02"
+          ],
+          "source_reading_id": 2,
+          "source_level": "B2",
+          "title": "The Almost-New Laptop",
+          "domain": "Consumer decisions and technology",
+          "text_type": "comparison narrative",
+          "communicative_function": "evaluate value, risk, and condition",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Rina needed a laptop for university but could not afford the newest model. She found a one-year-old device online that cost much less and still included several months of warranty.",
+              "word_count": 30,
+              "reported_word_count": 32,
+              "question": "Why was the used laptop attractive to Rina?",
+              "options": [
+                "It offered a lower price with some warranty",
+                "It was the newest model",
+                "It included free university software"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s02",
+              "passage": "The seller said the laptop had only been used lightly, although there were small marks on the case. Rina asked for battery information and proof that the warranty was still valid. She wanted more certainty.",
+              "word_count": 35,
+              "reported_word_count": 35,
+              "question": "Why did Rina request extra information?",
+              "options": [
+                "She disliked the laptop color",
+                "She wanted to reduce the risk of buying used technology",
+                "She wanted the seller to lower the price"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s03",
+              "passage": "The battery had lost some capacity, but it still lasted several hours. Rina decided this was acceptable because she would usually use the laptop near a power point on campus. That seemed acceptable to her.",
+              "word_count": 35,
+              "reported_word_count": 35,
+              "question": "What trade-off did Rina accept?",
+              "options": [
+                "A broken screen for better speed",
+                "Less storage for a longer warranty",
+                "Shorter battery life for a lower price"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s04",
+              "passage": "Before paying, Rina met the seller in a public place and tested the keyboard, screen, and charging port. Nothing seemed wrong, so she completed the purchase. Testing reduced the risk of a bad purchase.",
+              "word_count": 34,
+              "reported_word_count": 34,
+              "question": "What was the purpose of testing the laptop?",
+              "options": [
+                "To compare it with a new model",
+                "To check that the main features worked properly",
+                "To install new software"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s05",
+              "passage": "After several weeks, Rina remained satisfied. Her experience does not prove that used devices are always a good choice, but it shows that careful checking can reduce uncertainty. Her conclusion remains cautious rather than absolute.",
+              "word_count": 35,
+              "reported_word_count": 35,
+              "question": "What is the writer's main point?",
+              "options": [
+                "Careful checks can make second-hand purchases less risky",
+                "Used devices are always better than new ones",
+                "Warranty is unnecessary when buying technology"
+              ],
+              "correct_index": 0
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-b2plus-r03",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b2-reading-03"
+          ],
+          "source_reading_id": 3,
+          "source_level": "B2",
+          "title": "A Trial Bus Lane",
+          "domain": "Transport and public policy",
+          "text_type": "informational analysis",
+          "communicative_function": "interpret mixed results from a public trial",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "The city introduced a temporary bus lane on one busy road for six months. Supporters expected faster buses, while some drivers worried that removing a traffic lane would increase delays. Both effects mattered.",
+              "word_count": 33,
+              "reported_word_count": 33,
+              "question": "What two concerns are being compared?",
+              "options": [
+                "Faster buses versus possible extra traffic delays",
+                "Lower ticket prices versus higher fuel prices",
+                "Bus safety versus road quality"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s02",
+              "passage": "During the first month, bus journey times improved, but car traffic became slower during the evening rush. Officials said early results should be treated carefully because drivers were still adjusting. More time was needed.",
+              "word_count": 34,
+              "reported_word_count": 34,
+              "question": "Why did officials avoid firm conclusions?",
+              "options": [
+                "The data had been lost",
+                "People were still adapting to the change",
+                "The bus lane was rarely used"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s03",
+              "passage": "By the third month, car delays had fallen slightly as some drivers changed routes or travel times. Bus journeys remained faster than before, although the improvement varied by day. The pattern suggested people were adapting.",
+              "word_count": 35,
+              "reported_word_count": 35,
+              "question": "What changed after several months?",
+              "options": [
+                "Bus journeys became slower than before",
+                "Drivers stopped using cars completely",
+                "Traffic patterns began to adjust"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s04",
+              "passage": "Local businesses reported mixed experiences. Some said deliveries were harder, while cafés near bus stops noticed more customers. These responses showed that the project affected different groups in different ways. The examples complicated any simple conclusion.",
+              "word_count": 36,
+              "reported_word_count": 36,
+              "question": "Why are the business examples included?",
+              "options": [
+                "To show that the effects were not the same for everyone",
+                "To prove the bus lane harmed all businesses",
+                "To explain how ticket prices changed"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s05",
+              "passage": "The city has not made the lane permanent yet. Officials want to compare travel data, business feedback, and public opinion before deciding whether the benefits are strong enough. They wanted several kinds of evidence.",
+              "word_count": 34,
+              "reported_word_count": 34,
+              "question": "What is the city's approach?",
+              "options": [
+                "It is waiting for broader evidence before deciding",
+                "It has already decided to remove the lane",
+                "It is ignoring public feedback"
+              ],
+              "correct_index": 0
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-b2plus-r04",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b2-reading-04"
+          ],
+          "source_reading_id": 4,
+          "source_level": "B2",
+          "title": "The Student Debate",
+          "domain": "Education and discussion",
+          "text_type": "classroom narrative",
+          "communicative_function": "distinguish persuasion from evidence",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "A class held a debate about whether school uniforms should be required. Students were asked to prepare arguments, but they also had to support their opinions with examples or evidence. Reasoning therefore mattered.",
+              "word_count": 33,
+              "reported_word_count": 33,
+              "question": "What extra requirement did students have?",
+              "options": [
+                "They had to agree with the teacher",
+                "They had to support opinions with evidence",
+                "They had to speak without notes"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s02",
+              "passage": "At first, several students focused mainly on strong opinions. The teacher reminded them that confidence alone would not make an argument convincing if the reasons were weak. Students had to explain why they believed something.",
+              "word_count": 35,
+              "reported_word_count": 35,
+              "question": "What distinction did the teacher make?",
+              "options": [
+                "Long speeches are better than short ones",
+                "Speaking confidently is different from giving strong reasons",
+                "Personal opinions should be avoided"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s03",
+              "passage": "One group argued that uniforms could reduce pressure about clothing, while another said they might limit personal expression. Both sides used examples from student surveys. This gave both sides evidence to discuss.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "Why were the surveys useful?",
+              "options": [
+                "They proved one side was completely correct",
+                "They replaced the need for discussion",
+                "They gave evidence for different viewpoints"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s04",
+              "passage": "During the debate, students began responding directly to opposing points instead of simply reading prepared speeches. The teacher said this showed they were listening and thinking more carefully. The exchange became more like a real debate.",
+              "word_count": 36,
+              "reported_word_count": 36,
+              "question": "What did the teacher value about the debate?",
+              "options": [
+                "Students spoke for longer",
+                "Students reacted to each other's ideas",
+                "Students used more difficult vocabulary"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s05",
+              "passage": "Afterward, some students said their own opinions had become less certain. The activity was successful not because everyone agreed, but because they understood the issue in greater detail. Changing minds was not treated as failure.",
+              "word_count": 35,
+              "reported_word_count": 35,
+              "question": "What was the main purpose of the debate?",
+              "options": [
+                "To deepen understanding rather than force agreement",
+                "To choose one official class opinion",
+                "To test public speaking speed"
+              ],
+              "correct_index": 0
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-b2plus-r05",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b2-reading-05"
+          ],
+          "source_reading_id": 5,
+          "source_level": "B2",
+          "title": "Too Many Subscriptions",
+          "domain": "Digital services and personal finance",
+          "text_type": "reflective narrative",
+          "communicative_function": "evaluate small recurring costs",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Marcus noticed that his monthly bank statement included several small subscription payments. None seemed expensive alone, but together they were costing more than he had expected. He had never added them together before.",
+              "word_count": 33,
+              "reported_word_count": 33,
+              "question": "What surprised Marcus?",
+              "options": [
+                "A large one-time payment",
+                "A new bank fee",
+                "The combined cost of small subscriptions"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s02",
+              "passage": "He listed every service and marked how often he actually used it. Two streaming services had not been opened for weeks, while one learning app was used almost daily. The pattern became clearer.",
+              "word_count": 33,
+              "reported_word_count": 33,
+              "question": "What did Marcus compare?",
+              "options": [
+                "How often he used each service",
+                "The age of each app",
+                "The number of passwords he had"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s03",
+              "passage": "Marcus cancelled the services he rarely used but kept the learning app and one streaming service. His goal was not to remove all entertainment, but to stop paying automatically. He kept only useful services.",
+              "word_count": 34,
+              "reported_word_count": 34,
+              "question": "What was Marcus trying to avoid?",
+              "options": [
+                "Using any entertainment service",
+                "Spending money on education",
+                "Paying for services without thinking about their value"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s04",
+              "passage": "A month later, he had saved enough to notice the difference in his budget. More importantly, he had become more aware of new subscriptions before accepting free trials. The change affected his future choices too.",
+              "word_count": 35,
+              "reported_word_count": 35,
+              "question": "What change was more important than the money saved?",
+              "options": [
+                "He stopped using free trials completely",
+                "He changed banks",
+                "He became more careful about future subscriptions"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s05",
+              "passage": "Marcus now reviews recurring payments every few months. His experience suggests that small automatic costs can be easy to ignore precisely because none of them appears serious alone. That is why regular review now feels useful.",
+              "word_count": 36,
+              "reported_word_count": 36,
+              "question": "What idea does the final sentence emphasize?",
+              "options": [
+                "Automatic payments are always harmful",
+                "Small costs can become significant when combined",
+                "Bank statements are difficult to understand"
+              ],
+              "correct_index": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": 2,
+      "progression_units": [
+        4,
+        5,
+        6
+      ],
+      "sets": [
+        {
+          "set_id": "processing-information-b2plus-r06",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b2-reading-06"
+          ],
+          "source_reading_id": 6,
+          "source_level": "B2",
+          "title": "More Trees, Less Parking",
+          "domain": "Urban planning and environment",
+          "text_type": "balanced report",
+          "communicative_function": "interpret competing local priorities",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "A neighborhood council proposed replacing several parking spaces with trees and wider pavements. Supporters said the street would become cooler and more pleasant, especially during hot summer months. The proposal changed the street's purpose.",
+              "word_count": 34,
+              "reported_word_count": 34,
+              "question": "What benefit did supporters expect?",
+              "options": [
+                "More parking for visitors",
+                "A cooler and more pleasant street",
+                "Faster car traffic"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s02",
+              "passage": "Some shop owners worried that fewer parking spaces might discourage customers. Others pointed out that many people already arrived on foot or by public transport. The issue was not equally important to everyone.",
+              "word_count": 33,
+              "reported_word_count": 33,
+              "question": "What disagreement is shown?",
+              "options": [
+                "Whether trees need water",
+                "Whether public transport should be free",
+                "Whether parking is essential for local business"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s03",
+              "passage": "The council presented data showing that most short visits to the street were made without cars. However, it also accepted that deliveries needed enough space to stop safely. This prevented the argument from becoming too simple.",
+              "word_count": 36,
+              "reported_word_count": 36,
+              "question": "What distinction did the council make?",
+              "options": [
+                "Cars were unnecessary for everyone",
+                "Customer access and delivery needs were not the same",
+                "Deliveries should be banned"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s04",
+              "passage": "The final proposal kept two loading areas for deliveries while reducing ordinary parking. It also added benches beneath the new trees, partly to encourage people to stay longer. The plan tried to protect both uses.",
+              "word_count": 35,
+              "reported_word_count": 35,
+              "question": "What compromise was made?",
+              "options": [
+                "All parking was removed",
+                "Delivery space was kept while some parking was removed",
+                "No trees were added"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s05",
+              "passage": "The plan was approved for a one-year trial. The council argued that measuring how people actually use the redesigned street would be more useful than relying only on predictions. The trial would test that.",
+              "word_count": 34,
+              "reported_word_count": 35,
+              "question": "What attitude does the council show?",
+              "options": [
+                "It is certain the plan cannot fail",
+                "It does not care about public opinion",
+                "It prefers testing ideas with real evidence"
+              ],
+              "correct_index": 2
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-b2plus-r07",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b2-reading-07"
+          ],
+          "source_reading_id": 7,
+          "source_level": "B2",
+          "title": "The Mentoring Question",
+          "domain": "Work and professional development",
+          "text_type": "reflection narrative",
+          "communicative_function": "understand guidance without direct instruction",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Aisha joined a mentoring program because she was considering applying for a management role. She expected her mentor to tell her whether she was ready. She wanted guidance before making a decision.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "What did Aisha initially expect from mentoring?",
+              "options": [
+                "A guaranteed promotion",
+                "A direct judgment about her readiness",
+                "Technical training"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s02",
+              "passage": "Instead of answering directly, the mentor asked Aisha to describe situations where she had led projects or handled difficult decisions. At first, Aisha found this frustrating. She had expected the mentor to be more direct.",
+              "word_count": 35,
+              "reported_word_count": 35,
+              "question": "Why was Aisha frustrated?",
+              "options": [
+                "She had no leadership experience",
+                "The mentor cancelled the meeting",
+                "She wanted a clearer answer"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s03",
+              "passage": "As the conversation continued, Aisha noticed that some examples showed strong skills, while others revealed areas she had not developed yet. The questions helped her judge herself more realistically. The conversation revealed both strengths and weaknesses.",
+              "word_count": 36,
+              "reported_word_count": 36,
+              "question": "What did the mentor's questions help Aisha do?",
+              "options": [
+                "Assess both strengths and gaps",
+                "Avoid applying for the role",
+                "Compare salaries"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s04",
+              "passage": "The mentor suggested choosing one weak area and finding a small project where Aisha could practice it. He said experience would give her better evidence than reassurance alone. The mentor wanted her to learn through experience.",
+              "word_count": 36,
+              "reported_word_count": 36,
+              "question": "Why did the mentor recommend a small project?",
+              "options": [
+                "To delay her application forever",
+                "To prove she was already ready",
+                "To let Aisha test and build a weaker skill"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s05",
+              "passage": "Aisha left without the simple answer she had wanted, but she felt more confident about what to do next. She realized useful advice does not always remove uncertainty immediately. She now had a next step.",
+              "word_count": 35,
+              "reported_word_count": 35,
+              "question": "What has Aisha learned about advice?",
+              "options": [
+                "Mentors should always make decisions for others",
+                "Uncertainty means the meeting failed",
+                "Good advice can guide action without giving certainty"
+              ],
+              "correct_index": 2
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-b2plus-r08",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b2-reading-08"
+          ],
+          "source_reading_id": 8,
+          "source_level": "B2",
+          "title": "Packaging with a Cost",
+          "domain": "Food delivery and sustainability",
+          "text_type": "analytical narrative",
+          "communicative_function": "distinguish convenience from environmental cost",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "A popular food-delivery service introduced stronger packaging after customers complained about leaking containers. The new boxes reduced spills, but they also used more plastic than the previous design. The improvement therefore created a new concern.",
+              "word_count": 35,
+              "reported_word_count": 36,
+              "question": "What trade-off did the new packaging create?",
+              "options": [
+                "Lower prices but slower delivery",
+                "Fewer leaks but more plastic use",
+                "Better food but smaller portions"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s02",
+              "passage": "The company first defended the change by pointing to fewer complaints. Environmental groups responded that solving one problem should not create another that remained hidden from customers. They wanted the company to consider the wider impact.",
+              "word_count": 36,
+              "reported_word_count": 36,
+              "question": "What criticism did environmental groups make?",
+              "options": [
+                "The packaging did not stop leaks",
+                "The company was ignoring another consequence",
+                "Customers disliked stronger boxes"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s03",
+              "passage": "In response, the company tested a lighter container made from different materials. It cost slightly more, but early trials showed that it protected food almost as well. The company saw it as a possible compromise.",
+              "word_count": 35,
+              "reported_word_count": 35,
+              "question": "Why was the new container considered promising?",
+              "options": [
+                "It reduced material use without losing much performance",
+                "It was much cheaper",
+                "It removed the need for delivery bags"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s04",
+              "passage": "The company has not changed all packaging yet because some meals still require stronger containers. It says different foods may need different solutions rather than one design. A single solution would not suit every meal.",
+              "word_count": 35,
+              "reported_word_count": 35,
+              "question": "What position is the company taking?",
+              "options": [
+                "One container should be used for everything",
+                "Plastic should be increased for all meals",
+                "Packaging should depend on the type of food"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s05",
+              "passage": "The debate shows why simple measures can be misleading. Fewer customer complaints may indicate improvement, but they do not reveal every environmental or financial effect of a decision. Several measures were needed.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "What is the writer's broader point?",
+              "options": [
+                "A single measure may not show the full impact",
+                "Customer complaints are never useful",
+                "Environmental costs are impossible to measure"
+              ],
+              "correct_index": 0
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-b2plus-r09",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b2-reading-09"
+          ],
+          "source_reading_id": 9,
+          "source_level": "B2",
+          "title": "The Fitness Tracker",
+          "domain": "Health technology and habits",
+          "text_type": "reflective analysis",
+          "communicative_function": "evaluate when data helps or harms motivation",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Jon bought a fitness tracker because he wanted to walk more. At first, the daily step target encouraged him to take short walks instead of sitting all evening. The number made progress easy to notice.",
+              "word_count": 35,
+              "reported_word_count": 35,
+              "question": "How did the tracker initially help Jon?",
+              "options": [
+                "It made him exercise at a gym",
+                "It reduced his work hours",
+                "It encouraged him to move more"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s02",
+              "passage": "After several weeks, however, Jon became annoyed when he missed the target, even on days when he had exercised in other ways. The number began to feel too important. His motivation had started turning into pressure.",
+              "word_count": 36,
+              "reported_word_count": 36,
+              "question": "What problem developed?",
+              "options": [
+                "Jon became too focused on one number",
+                "The tracker stopped counting steps",
+                "He stopped exercising completely"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s03",
+              "passage": "Jon changed the goal from a daily target to a weekly average. This meant one quiet day mattered less if he remained active across the whole week. The new target gave him more room to adjust.",
+              "word_count": 36,
+              "reported_word_count": 36,
+              "question": "Why did the weekly average help?",
+              "options": [
+                "It required more exercise every day",
+                "It gave a more flexible view of activity",
+                "It ignored all walking"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s04",
+              "passage": "He also stopped checking the app late at night because it sometimes pushed him to walk simply to complete the number. He preferred exercise that fitted naturally into his day. He wanted more control.",
+              "word_count": 34,
+              "reported_word_count": 34,
+              "question": "Why did Jon stop checking the app at night?",
+              "options": [
+                "The app used too much battery",
+                "Night walking was forbidden",
+                "He did not want the target to control his behavior"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s05",
+              "passage": "Jon still uses the tracker, but as a guide rather than a judge. His experience suggests that data is useful when it supports decisions instead of controlling them. The distinction is central to his experience.",
+              "word_count": 35,
+              "reported_word_count": 35,
+              "question": "What is the writer's attitude toward tracking data?",
+              "options": [
+                "Useful when it supports flexible decisions",
+                "Always harmful",
+                "Only valuable for athletes"
+              ],
+              "correct_index": 0
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-b2plus-r10",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b2-reading-10"
+          ],
+          "source_reading_id": 10,
+          "source_level": "B2",
+          "title": "The Market Renovation",
+          "domain": "Community and local business",
+          "text_type": "public project report",
+          "communicative_function": "interpret temporary disruption and long-term goals",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "An old indoor market was renovated after years of complaints about poor lighting and damaged floors. The project was expected to improve safety and attract more visitors. The building had clearly needed investment.",
+              "word_count": 33,
+              "reported_word_count": 33,
+              "question": "Why was the market renovated?",
+              "options": [
+                "To reduce the number of sellers",
+                "To improve conditions and attract visitors",
+                "To turn it into offices"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s02",
+              "passage": "During construction, many sellers moved to temporary outdoor stalls. Some lost customers because regular visitors were unsure where to find them. The temporary move made their usual customers much harder to reach.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "What difficulty did sellers face?",
+              "options": [
+                "They had no products to sell",
+                "Customers had trouble finding them",
+                "Outdoor stalls were forbidden"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s03",
+              "passage": "The council offered signs and online maps to help customers locate each stall, but not every seller felt this support was enough. Several asked for reduced fees during construction. They wanted financial support.",
+              "word_count": 33,
+              "reported_word_count": 33,
+              "question": "Why did some sellers remain unhappy?",
+              "options": [
+                "They still faced financial and practical difficulties",
+                "They disliked online maps",
+                "They wanted the renovation cancelled immediately"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s04",
+              "passage": "When the market reopened, visitor numbers increased during the first month. However, officials said this could partly reflect curiosity, so longer-term data would be needed. The first month might not represent normal demand.",
+              "word_count": 33,
+              "reported_word_count": 34,
+              "question": "Why were officials cautious about the early increase?",
+              "options": [
+                "The visitor numbers were incorrect",
+                "Initial interest may not continue",
+                "The market was still closed"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s05",
+              "passage": "The renovation may eventually benefit both sellers and customers. However, the project also shows that long-term improvements can create real short-term costs for people who are directly affected during construction.",
+              "word_count": 30,
+              "reported_word_count": 32,
+              "question": "What distinction does the writer make?",
+              "options": [
+                "Long-term benefits can come with short-term difficulties",
+                "Renovations always harm businesses",
+                "Temporary problems are never important"
+              ],
+              "correct_index": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": 3,
+      "progression_units": [
+        7,
+        8,
+        9
+      ],
+      "sets": [
+        {
+          "set_id": "processing-information-b2plus-r11",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b2-reading-11"
+          ],
+          "source_reading_id": 11,
+          "source_level": "B2",
+          "title": "When Reviews Disagree",
+          "domain": "Online information and consumer judgment",
+          "text_type": "comparison analysis",
+          "communicative_function": "interpret conflicting reviews",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Before booking a hotel, Mei read dozens of online reviews. Some praised the quiet rooms, while others complained about noise from a nearby road. The mixed reports made the choice harder overall.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "What confused Mei?",
+              "options": [
+                "The hotel had no reviews",
+                "Reviews gave different descriptions of the noise",
+                "Prices changed every day"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s02",
+              "passage": "Mei noticed that rooms facing the garden were usually described as quiet, while road-facing rooms received most of the complaints. The disagreement was partly about location within the hotel. Location explained much of it.",
+              "word_count": 34,
+              "reported_word_count": 35,
+              "question": "What explained the different reviews?",
+              "options": [
+                "Some guests had never visited",
+                "The road had recently closed",
+                "Guests had stayed in different parts of the hotel"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s03",
+              "passage": "She contacted the hotel and asked whether a garden-facing room was available. The hotel could not guarantee one, but staff added the request to her booking. She hoped to avoid road noise.",
+              "word_count": 32,
+              "reported_word_count": 33,
+              "question": "Why did Mei contact the hotel?",
+              "options": [
+                "To reduce the chance of getting a noisy room",
+                "To cancel the booking",
+                "To ask for a lower price"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s04",
+              "passage": "When Mei arrived, she received a room facing the garden and found it quiet. She understood that the negative reviews had not been wrong; they described a different experience. Both reports could be true.",
+              "word_count": 34,
+              "reported_word_count": 34,
+              "question": "What did Mei conclude about the negative reviews?",
+              "options": [
+                "They had been written dishonestly",
+                "They were too old to matter",
+                "They were valid for different rooms"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s05",
+              "passage": "Mei now pays more attention to the details behind ratings instead of focusing only on the average score. She believes context often explains why reasonable people report different experiences. She now reads beyond the score.",
+              "word_count": 35,
+              "reported_word_count": 35,
+              "question": "What is Mei's approach to reviews now?",
+              "options": [
+                "She looks for the reasons behind different opinions",
+                "She ignores negative reviews",
+                "She trusts only average scores"
+              ],
+              "correct_index": 0
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-b2plus-r12",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b2-reading-12"
+          ],
+          "source_reading_id": 12,
+          "source_level": "B2",
+          "title": "Volunteering for One Day",
+          "domain": "Community and volunteering",
+          "text_type": "reflection narrative",
+          "communicative_function": "interpret motivation after a short experience",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Priya joined a one-day food collection for a local charity. She had wanted to volunteer before but was unsure whether she could commit to something every week. A short event felt easier to try.",
+              "word_count": 34,
+              "reported_word_count": 35,
+              "question": "Why did the one-day event suit Priya?",
+              "options": [
+                "It offered paid work",
+                "It required limited commitment",
+                "It was part of her job"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s02",
+              "passage": "Her group stood outside a supermarket and asked shoppers to donate basic food. Priya expected most people to ignore them, but many stopped to ask what was needed. Their response was more positive than she expected.",
+              "word_count": 36,
+              "reported_word_count": 36,
+              "question": "What surprised Priya?",
+              "options": [
+                "Nobody donated food",
+                "The supermarket was empty",
+                "Many shoppers showed interest"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s03",
+              "passage": "By lunchtime, the group had collected more than expected. Priya noticed that clear requests worked better than simply asking people to 'help' without giving details. Specific information made the request more practical.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "What did Priya learn about asking for donations?",
+              "options": [
+                "Specific requests were more effective",
+                "Long explanations were necessary",
+                "People preferred giving money"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s04",
+              "passage": "The event was tiring because volunteers were standing for several hours. Even so, Priya said the visible result made the effort feel worthwhile. The collected food made the result easy to see.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "Why did Priya feel the effort was worthwhile?",
+              "options": [
+                "The work was easy",
+                "She received a gift",
+                "She could see what the group had achieved"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s05",
+              "passage": "Priya has not promised to volunteer every week, but she has signed up for another one-day event. She realized that occasional participation can still make a useful contribution. That made volunteering feel manageable.",
+              "word_count": 33,
+              "reported_word_count": 34,
+              "question": "What idea does Priya now accept?",
+              "options": [
+                "Volunteering should be done every week",
+                "Helping does not always require a large commitment",
+                "Short events have little value"
+              ],
+              "correct_index": 1
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-b2plus-r13",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b2-reading-13"
+          ],
+          "source_reading_id": 13,
+          "source_level": "B2",
+          "title": "Flying or Taking the Train",
+          "domain": "Travel and decision-making",
+          "text_type": "comparison analysis",
+          "communicative_function": "compare travel time beyond headline duration",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "For a business trip, Alex compared a one-hour flight with a four-hour train journey. At first, flying seemed obviously faster, but he looked at the full trip. He wanted a fair comparison.",
+              "word_count": 32,
+              "reported_word_count": 34,
+              "question": "Why did Alex question the simple time comparison?",
+              "options": [
+                "A flight includes more than time in the air",
+                "The train was always faster",
+                "He disliked airports"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s02",
+              "passage": "The airport was far from the city and required early arrival for security. The train left from the center and allowed passengers to arrive shortly before departure. Those extra stages reduced the flight's advantage.",
+              "word_count": 34,
+              "reported_word_count": 34,
+              "question": "What advantage did the train have?",
+              "options": [
+                "It had a shorter journey time",
+                "It was free",
+                "It involved less extra travel and waiting"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s03",
+              "passage": "Alex also considered working during the journey. On the train, he could use his laptop for most of the trip, while airport procedures would interrupt him. That changed how he valued the four-hour journey.",
+              "word_count": 34,
+              "reported_word_count": 35,
+              "question": "Why did working time matter to Alex?",
+              "options": [
+                "Travel time could still be productive",
+                "He wanted to avoid using a laptop",
+                "The flight had no seats"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s04",
+              "passage": "The flight remained slightly faster overall, but the difference was smaller than Alex had expected. The train was also cheaper, so he chose it for this trip. For this particular trip, the balance favored rail.",
+              "word_count": 35,
+              "reported_word_count": 35,
+              "question": "Why did Alex choose the train?",
+              "options": [
+                "It was much faster",
+                "His company banned flights",
+                "Its overall value was better for this situation"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s05",
+              "passage": "Alex did not conclude that trains are always better. His decision depended on distance, price, location, and how useful the travel time could be. He is comparing situations, not defending one form of transport.",
+              "word_count": 34,
+              "reported_word_count": 34,
+              "question": "What is the writer emphasizing?",
+              "options": [
+                "Trains should replace flights",
+                "Travel choices depend on several factors",
+                "Price is the only important factor"
+              ],
+              "correct_index": 1
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-b2plus-r14",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b2-reading-14"
+          ],
+          "source_reading_id": 14,
+          "source_level": "B2",
+          "title": "The Team Feedback Rule",
+          "domain": "Workplace communication",
+          "text_type": "workplace analysis",
+          "communicative_function": "distinguish useful feedback from vague criticism",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "A design team noticed that project reviews sometimes became personal. Comments such as 'I don't like it' gave little guidance and occasionally made discussions uncomfortable. The comments often created frustration without solving anything.",
+              "word_count": 33,
+              "reported_word_count": 33,
+              "question": "What problem did the team identify?",
+              "options": [
+                "Feedback was sometimes vague and personal",
+                "Projects had no review process",
+                "Designers refused to share work"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s02",
+              "passage": "The manager introduced a rule: reviewers should explain what problem they saw and, when possible, suggest an alternative. Personal preferences could still be mentioned, but clearly labeled. The aim was better reasoning, not less disagreement.",
+              "word_count": 35,
+              "reported_word_count": 35,
+              "question": "What was the purpose of the new rule?",
+              "options": [
+                "To stop people disagreeing",
+                "To let managers make every decision",
+                "To make feedback more specific and useful"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s03",
+              "passage": "At first, reviews took slightly longer because people had to explain their reasoning. However, designers said the comments were easier to act on and less frustrating. The team accepted extra time in exchange for clarity.",
+              "word_count": 35,
+              "reported_word_count": 35,
+              "question": "What trade-off did the team accept?",
+              "options": [
+                "Longer discussions for more useful feedback",
+                "Fewer ideas for shorter meetings",
+                "More criticism for faster decisions"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s04",
+              "passage": "The rule did not remove disagreement, nor was that the intention. Instead, it helped the team separate criticism of an idea from criticism of the person presenting it. That distinction made difficult conversations easier to manage.",
+              "word_count": 36,
+              "reported_word_count": 36,
+              "question": "What distinction did the rule encourage?",
+              "options": [
+                "All criticism should be positive",
+                "Ideas could be challenged without attacking people",
+                "People should avoid strong opinions"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s05",
+              "passage": "After two months, the team kept the rule but applied it less formally. Once the habit was established, members no longer needed to mention the rule during every review. The structure had gradually become a habit.",
+              "word_count": 36,
+              "reported_word_count": 36,
+              "question": "What does the final section suggest?",
+              "options": [
+                "The team stopped giving feedback",
+                "The rule failed after two months",
+                "The rule became part of normal team behavior"
+              ],
+              "correct_index": 2
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-b2plus-r15",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b2-reading-15"
+          ],
+          "source_reading_id": 15,
+          "source_level": "B2",
+          "title": "Longer Library Hours",
+          "domain": "Public services and education",
+          "text_type": "public service report",
+          "communicative_function": "evaluate demand using trial data",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "A university library tested staying open until midnight during exam season. Students had requested longer hours, arguing that evening study space was difficult to find elsewhere. The trial was meant to test actual demand.",
+              "word_count": 34,
+              "reported_word_count": 34,
+              "question": "Why did the library test longer hours?",
+              "options": [
+                "Staff wanted longer shifts",
+                "The university closed other buildings",
+                "Students said they needed more evening study space"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s02",
+              "passage": "During the first week, the library remained busy until about eleven, then usage fell sharply. Staff questioned whether keeping the whole building open until midnight was efficient. The final hour seemed less useful.",
+              "word_count": 33,
+              "reported_word_count": 33,
+              "question": "What concern did staff raise?",
+              "options": [
+                "Students were making too much noise",
+                "Late-night use might not justify full opening",
+                "The library had too few books"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s03",
+              "passage": "For the second week, only the ground floor remained open after eleven. This reduced staffing and electricity costs while still providing desks for the students who stayed late. The main service remained available.",
+              "word_count": 33,
+              "reported_word_count": 33,
+              "question": "Why did the library change its approach?",
+              "options": [
+                "To force students to leave earlier",
+                "To keep the service while reducing costs",
+                "To create more group rooms"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s04",
+              "passage": "Student feedback was mostly positive, although some wanted access to books on other floors. The library responded by allowing students to request needed books before eleven. This solution tried to protect access without reopening every floor.",
+              "word_count": 36,
+              "reported_word_count": 36,
+              "question": "How did the library address the remaining problem?",
+              "options": [
+                "Students could request books earlier",
+                "All floors reopened at midnight",
+                "Books were moved permanently"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s05",
+              "passage": "The trial suggests that extending a service does not always mean offering the full service for longer. A more limited version may meet most needs at lower cost. A limited service may be enough.",
+              "word_count": 34,
+              "reported_word_count": 34,
+              "question": "What is the writer's main point?",
+              "options": [
+                "A partial service can sometimes be enough",
+                "Libraries should always close early",
+                "Cost matters more than student needs"
+              ],
+              "correct_index": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": 4,
+      "progression_units": [
+        10,
+        11,
+        12
+      ],
+      "sets": [
+        {
+          "set_id": "processing-information-b2plus-r16",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b2-reading-16"
+          ],
+          "source_reading_id": 16,
+          "source_level": "B2",
+          "title": "The Remote Course Discussion",
+          "domain": "Online learning",
+          "text_type": "learning analysis",
+          "communicative_function": "compare participation in online and face-to-face formats",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "An online course required students to join a weekly video discussion. Some participants liked speaking from home, while others said the conversation felt less natural than in person. The course therefore faced two different preferences.",
+              "word_count": 35,
+              "reported_word_count": 35,
+              "question": "What difference in experience is described?",
+              "options": [
+                "Everyone preferred online learning",
+                "Nobody wanted weekly discussions",
+                "Students reacted differently to online discussion"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s02",
+              "passage": "The teacher noticed that a few confident students often answered first, leaving less time for quieter participants. She began using smaller discussion rooms before the main conversation. The teacher wanted participation to be distributed more evenly.",
+              "word_count": 36,
+              "reported_word_count": 36,
+              "question": "Why did the teacher introduce smaller groups?",
+              "options": [
+                "To give quieter students more chances to speak",
+                "To shorten the course",
+                "To separate strong and weak students"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s03",
+              "passage": "In smaller groups, more students contributed, although some still kept their cameras off. The teacher decided participation should be measured by ideas shared, not by camera use alone. She was trying to measure involvement more fairly.",
+              "word_count": 36,
+              "reported_word_count": 36,
+              "question": "What principle did the teacher adopt?",
+              "options": [
+                "Cameras should always be required",
+                "Participation should focus on contribution, not appearance",
+                "Only spoken answers count"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s04",
+              "passage": "Several students later said they felt more comfortable speaking after first discussing ideas with three or four people. The smaller setting seemed to reduce pressure. They could test ideas before speaking to everyone.",
+              "word_count": 33,
+              "reported_word_count": 33,
+              "question": "Why did smaller groups help some students?",
+              "options": [
+                "They made speaking feel less intimidating",
+                "They required less preparation",
+                "Students could avoid the topic"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s05",
+              "passage": "The teacher kept the mixed format rather than choosing one discussion style. Her decision suggests that different stages of a lesson may require different types of interaction. The mixed structure preserved the strengths of both formats.",
+              "word_count": 36,
+              "reported_word_count": 36,
+              "question": "What does the teacher's decision imply?",
+              "options": [
+                "Small groups are always better",
+                "Whole-class discussion is unnecessary",
+                "Different formats can serve different purposes"
+              ],
+              "correct_index": 2
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-b2plus-r17",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b2-reading-17"
+          ],
+          "source_reading_id": 17,
+          "source_level": "B2",
+          "title": "The Noise Map",
+          "domain": "Neighborhood and data",
+          "text_type": "community analysis",
+          "communicative_function": "use evidence to understand a local complaint",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Residents near a busy road complained about traffic noise, especially at night. The city installed temporary sensors to measure when noise levels were highest. Officials wanted evidence before choosing a response carefully.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "Why were sensors installed?",
+              "options": [
+                "To measure the timing and level of noise",
+                "To reduce traffic automatically",
+                "To count pedestrians"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s02",
+              "passage": "The data showed that average noise was not extremely high, but there were short periods of very loud sound when large vehicles passed. The average hid the most disturbing moments from view.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "What did the data reveal?",
+              "options": [
+                "Noise was constant all night",
+                "Short loud events were more important than the average",
+                "Residents had exaggerated every complaint"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s03",
+              "passage": "Officials first considered adding a sound barrier, but engineers said it might have limited effect because several buildings had entrances directly facing the road. The physical layout made the solution less straightforward.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "Why was the barrier not an obvious solution?",
+              "options": [
+                "It was illegal",
+                "The street layout reduced how useful it might be",
+                "Residents opposed all barriers"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s04",
+              "passage": "The city instead tested lower night-time speed limits for large vehicles. Early results suggested fewer very loud events, although the trial had only lasted several weeks. More time is needed before judging the trial confidently.",
+              "word_count": 35,
+              "reported_word_count": 36,
+              "question": "Why should the early results be treated carefully?",
+              "options": [
+                "The trial has been short",
+                "The sensors stopped working",
+                "Traffic disappeared"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s05",
+              "passage": "The project shows that averages can hide the type of problem people actually experience. Understanding when and how noise occurs may lead to more suitable solutions. The method matters because different patterns suggest different solutions.",
+              "word_count": 35,
+              "reported_word_count": 35,
+              "question": "What is the writer emphasizing?",
+              "options": [
+                "Detailed patterns can matter more than a single average",
+                "Average data should never be used",
+                "Noise problems cannot be measured"
+              ],
+              "correct_index": 0
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-b2plus-r18",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b2-reading-18"
+          ],
+          "source_reading_id": 18,
+          "source_level": "B2",
+          "title": "Buying a Refurbished Phone",
+          "domain": "Technology and consumer choices",
+          "text_type": "comparison narrative",
+          "communicative_function": "distinguish lower price from acceptable risk",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Eli wanted a newer phone but was unwilling to pay full price. He considered a refurbished model that had been checked by a company and included a one-year warranty. Basic protection still mattered.",
+              "word_count": 33,
+              "reported_word_count": 34,
+              "question": "Why did the refurbished phone interest Eli?",
+              "options": [
+                "It had never been used",
+                "It was cheaper but still checked and protected",
+                "It included free mobile service"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s02",
+              "passage": "The phone had a few small marks, which did not bother Eli. He was more concerned about battery condition because replacing a weak battery would add cost. Cosmetic damage mattered less than future performance.",
+              "word_count": 34,
+              "reported_word_count": 34,
+              "question": "What mattered most to Eli?",
+              "options": [
+                "The phone color",
+                "The small marks",
+                "The battery condition"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s03",
+              "passage": "The seller guaranteed that the battery held at least eighty-five percent of its original capacity. Eli compared this with his normal daily use and decided it was enough. His routine made the figure meaningful.",
+              "word_count": 34,
+              "reported_word_count": 35,
+              "question": "How did Eli judge the battery information?",
+              "options": [
+                "He ignored the percentage",
+                "He compared it with his own needs",
+                "He asked for a larger screen"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s04",
+              "passage": "After buying the phone, Eli noticed that the battery lasted slightly less than his old phone when it was new. However, it still lasted through his normal day. The difference was noticeable but still acceptable.",
+              "word_count": 35,
+              "reported_word_count": 35,
+              "question": "What does this show about Eli's expectations?",
+              "options": [
+                "He accepted some reduction because performance was still sufficient",
+                "He expected a perfect new battery",
+                "He regretted the purchase immediately"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s05",
+              "passage": "Eli says refurbished products can offer good value, but only if buyers understand what has been checked and what guarantees are included. Clear standards help buyers judge what risk they are accepting.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "What is Eli's overall position?",
+              "options": [
+                "Refurbished products are always equal to new ones",
+                "Warranty does not matter",
+                "Used technology can be worthwhile with clear information and protection"
+              ],
+              "correct_index": 2
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-b2plus-r19",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b2-reading-19"
+          ],
+          "source_reading_id": 19,
+          "source_level": "B2",
+          "title": "The Interactive Museum Exhibit",
+          "domain": "Culture and learning",
+          "text_type": "informational analysis",
+          "communicative_function": "evaluate engagement versus distraction",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "A science museum replaced several traditional displays with interactive screens and simple experiments. The goal was to help visitors explore ideas rather than only read information. The museum wanted visitors to participate more actively.",
+              "word_count": 34,
+              "reported_word_count": 34,
+              "question": "What was the purpose of the new exhibits?",
+              "options": [
+                "To remove scientific information",
+                "To encourage active learning",
+                "To make visits shorter"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s02",
+              "passage": "Families responded positively, but some teachers said students sometimes focused more on pressing buttons than understanding the explanation behind the activity. The activity could sometimes distract students from the main scientific idea.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "What concern did some teachers express?",
+              "options": [
+                "The screens were too difficult to use",
+                "Families disliked experiments",
+                "Interaction could distract from the main idea"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s03",
+              "passage": "The museum changed several activities by adding short questions before visitors could continue. Staff hoped these pauses would encourage people to think about what they had just observed. The pause encouraged reflection.",
+              "word_count": 32,
+              "reported_word_count": 32,
+              "question": "Why were questions added?",
+              "options": [
+                "To encourage reflection during the activity",
+                "To make the exhibits harder to access",
+                "To test visitors formally"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s04",
+              "passage": "After the change, visitors spent slightly longer at each exhibit, but surveys suggested they remembered more of the main ideas. Staff considered the extra time worthwhile. The extra time appeared to produce a learning benefit.",
+              "word_count": 35,
+              "reported_word_count": 35,
+              "question": "Why did staff accept longer visit times?",
+              "options": [
+                "The museum wanted larger crowds",
+                "Visitors seemed to learn more",
+                "The screens worked more slowly"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s05",
+              "passage": "The museum has kept both interactive and traditional displays. Its approach suggests that engagement is valuable, but it works best when activity is connected clearly to understanding. The museum is trying to combine attention with understanding.",
+              "word_count": 36,
+              "reported_word_count": 36,
+              "question": "What attitude does the museum's approach reflect?",
+              "options": [
+                "Engagement should support learning rather than replace it",
+                "Interactive displays should replace all text",
+                "Traditional displays are more effective"
+              ],
+              "correct_index": 0
+            }
+          ]
+        },
+        {
+          "set_id": "processing-information-b2plus-r20",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "uploaded-wpm-b2-reading-20"
+          ],
+          "source_reading_id": 20,
+          "source_level": "B2",
+          "title": "Studying Less, Remembering More",
+          "domain": "Learning and self-management",
+          "text_type": "reflection analysis",
+          "communicative_function": "evaluate an inefficient study habit",
+          "starting_wpm": 180,
+          "sections": [
+            {
+              "section_id": "s01",
+              "passage": "Nina used to reread the same notes for hours before tests because the material felt familiar. However, she often discovered during exams that she could not recall details clearly. Familiarity had been misleading.",
+              "word_count": 33,
+              "reported_word_count": 33,
+              "question": "What problem did Nina's study method have?",
+              "options": [
+                "She never read her notes",
+                "Her exams were too short",
+                "Familiarity did not always mean real recall"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s02",
+              "passage": "A teacher suggested closing the notes and trying to write down what she remembered. Nina found this harder than rereading, which initially made the method feel less effective. The difficulty exposed weaknesses that rereading had hidden.",
+              "word_count": 36,
+              "reported_word_count": 36,
+              "question": "Why did the new method feel worse at first?",
+              "options": [
+                "It required fewer notes",
+                "It took less time",
+                "It revealed what Nina could not remember"
+              ],
+              "correct_index": 2
+            },
+            {
+              "section_id": "s03",
+              "passage": "After several sessions, Nina noticed that the effort helped her identify weak areas. She spent less time reviewing information she already knew and more time on gaps. This made her revision more targeted.",
+              "word_count": 33,
+              "reported_word_count": 33,
+              "question": "How did the new method change Nina's studying?",
+              "options": [
+                "It made her reread everything",
+                "It made her study more selectively",
+                "It reduced all revision time"
+              ],
+              "correct_index": 1
+            },
+            {
+              "section_id": "s04",
+              "passage": "Her next test score improved, although Nina knew one result was not enough to prove the method caused the change. Still, she felt better prepared during the exam. She wanted stronger evidence first.",
+              "word_count": 33,
+              "reported_word_count": 33,
+              "question": "Why is Nina cautious about the improved score?",
+              "options": [
+                "One result does not prove a cause",
+                "She thinks the score was incorrect",
+                "The test was easier for everyone"
+              ],
+              "correct_index": 0
+            },
+            {
+              "section_id": "s05",
+              "passage": "Nina now combines recall practice with shorter periods of rereading. She has learned that a study method can feel difficult precisely because it is showing what she still needs to learn. The difficulty now seemed useful.",
+              "word_count": 36,
+              "reported_word_count": 36,
+              "question": "What is the key idea in the final section?",
+              "options": [
+                "Difficulty can reveal useful learning gaps",
+                "Easy study methods are always better",
+                "Rereading should be avoided completely"
+              ],
+              "correct_index": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

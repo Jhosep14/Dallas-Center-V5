@@ -1,0 +1,7 @@
+@reference "../../styles/globals.css";
+
+@media (max-width: 560px) {
+  .page :global(.mvc-classroom-grid) {
+    grid-template-columns: 1fr;
+  }
+}

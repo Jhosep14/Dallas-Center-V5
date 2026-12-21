@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Dallas Exam Monitor",
+  "version": "1.0.0",
+  "description": "Shares the active tab title and website with your teacher during an active Dallas exam.",
+  "minimum_chrome_version": "120",
+  "homepage_url": "https://games.dallascenter.cc/test/extension",
+  "icons": { "16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "permissions": ["tabs", "storage", "alarms"],
+  "host_permissions": [
+    "https://games.dallascenter.cc/*",
+    "http://localhost/*",
+    "http://127.0.0.1/*"
+  ],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "content_scripts": [{
+    "matches": [
+      "https://games.dallascenter.cc/test*",
+      "http://localhost/test*",
+      "http://127.0.0.1/test*"
+    ],
+    "js": ["content.js"],
+    "run_at": "document_start",
+    "all_frames": false
+  }],
+  "action": {
+    "default_title": "Dallas Exam Monitor — waiting for an exam",
+    "default_icon": { "16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png", "128": "icons/icon128.png" }
+  },
+  "incognito": "split"
+}

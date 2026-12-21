@@ -1,0 +1,1614 @@
+{
+  "schema_version": "2.0",
+  "review_status": "assistant_reviewed_pending_user_approval",
+  "game": "Wordle",
+  "game_key": "wordle",
+  "level": "B2",
+  "source_book_id": "ready-b2-first",
+  "source_book_title": "Ready for B2 First Student's Book",
+  "printed_cefr": "B2",
+  "mapping_status": "direct",
+  "sets_per_block": 15,
+  "blocks": [
+    {
+      "block": 1,
+      "progression_units": [
+        1,
+        2,
+        3
+      ],
+      "sets": [
+        {
+          "set_id": "wordle-b2-b1-s01",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-01"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-01-baggy-r1094",
+            "english": "baggy"
+          },
+          "hints": [
+            "Topic: Clothes and descriptions",
+            "First letter: B",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b1-s02",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-01"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-01-loose-r1103",
+            "english": "loose"
+          },
+          "hints": [
+            "Topic: Clothes and descriptions",
+            "First letter: L",
+            "Vowel pattern: _VV_V"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b1-s03",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-01"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-01-smart-r1106",
+            "english": "smart"
+          },
+          "hints": [
+            "Topic: Clothes and descriptions",
+            "First letter: S",
+            "Vowel pattern: __V__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b1-s04",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-01"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-01-plain-r1107",
+            "english": "plain"
+          },
+          "hints": [
+            "Topic: Clothes and descriptions",
+            "First letter: P",
+            "Vowel pattern: __VV_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b1-s05",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-02"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-02-court-r1156",
+            "english": "court"
+          },
+          "hints": [
+            "Topic: Sport",
+            "First letter: C",
+            "Vowel pattern: _VV__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b1-s06",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-02"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-02-pitch-r1160",
+            "english": "pitch"
+          },
+          "hints": [
+            "Topic: Sport",
+            "First letter: P",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b1-s07",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-02"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-02-green-r1165",
+            "english": "green"
+          },
+          "hints": [
+            "Topic: Sport",
+            "First letter: G",
+            "Vowel pattern: __VV_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b1-s08",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-02"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-02-clubs-r1166",
+            "english": "clubs"
+          },
+          "hints": [
+            "Topic: Sport",
+            "First letter: C",
+            "Vowel pattern: __V__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b1-s09",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-02"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-02-slope-r1168",
+            "english": "slope"
+          },
+          "hints": [
+            "Topic: Sport",
+            "First letter: S",
+            "Vowel pattern: __V_V"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b1-s10",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-02"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-02-track-r1172",
+            "english": "track"
+          },
+          "hints": [
+            "Topic: Sport",
+            "First letter: T",
+            "Vowel pattern: __V__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b1-s11",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-02"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-02-gears-r1181",
+            "english": "gears"
+          },
+          "hints": [
+            "Topic: Sport",
+            "First letter: G",
+            "Vowel pattern: _VV__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b1-s12",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-02"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-02-boxer-r1194",
+            "english": "boxer"
+          },
+          "hints": [
+            "Topic: People suffixes",
+            "First letter: B",
+            "Vowel pattern: _V_V_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b1-s13",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-02"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-02-rider-r1201",
+            "english": "rider"
+          },
+          "hints": [
+            "Topic: People suffixes",
+            "First letter: R",
+            "Vowel pattern: _V_V_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b1-s14",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-03"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-03-email-r1247",
+            "english": "email"
+          },
+          "hints": [
+            "Topic: Technology",
+            "First letter: E",
+            "Vowel pattern: V_VV_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b1-s15",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-03"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-03-photo-r1257",
+            "english": "photo"
+          },
+          "hints": [
+            "Topic: Technology",
+            "First letter: P",
+            "Vowel pattern: __V_V"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        }
+      ]
+    },
+    {
+      "block": 2,
+      "progression_units": [
+        4,
+        5,
+        6
+      ],
+      "sets": [
+        {
+          "set_id": "wordle-b2-b2-s01",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-09"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-09-newly-r1652",
+            "english": "newly"
+          },
+          "hints": [
+            "Topic: Adverbs",
+            "First letter: N",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b2-s02",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-10"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-10-trial-r1693",
+            "english": "trial"
+          },
+          "hints": [
+            "Topic: Punishment",
+            "First letter: T",
+            "Vowel pattern: __VV_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b2-s03",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-12"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-12-snack-r1762",
+            "english": "snack"
+          },
+          "hints": [
+            "Topic: Food and drink",
+            "First letter: S",
+            "Vowel pattern: __V__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b2-s04",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-12"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-12-glass-r1773",
+            "english": "glass"
+          },
+          "hints": [
+            "Topic: Food and drink",
+            "First letter: G",
+            "Vowel pattern: __V__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b2-s05",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-12"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-12-depth-r1818",
+            "english": "depth"
+          },
+          "hints": [
+            "Topic: Noun formation",
+            "First letter: D",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b2-s06",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-12"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-12-truth-r1819",
+            "english": "truth"
+          },
+          "hints": [
+            "Topic: Noun formation",
+            "First letter: T",
+            "Vowel pattern: __V__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b2-s07",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-12"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-12-sight-r1822",
+            "english": "sight"
+          },
+          "hints": [
+            "Topic: Noun formation",
+            "First letter: S",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b2-s08",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-12"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-12-proof-r1844",
+            "english": "proof"
+          },
+          "hints": [
+            "Topic: Noun formation",
+            "First letter: P",
+            "Vowel pattern: __VV_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b2-s09",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-04"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-04-scene-r1321",
+            "english": "scene"
+          },
+          "hints": [
+            "Topic: Film and review language",
+            "First letter: S",
+            "Vowel pattern: __V_V"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b2-s10",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-04"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-04-bored-r1337-v1",
+            "english": "bored"
+          },
+          "hints": [
+            "Topic: Participle adjectives and adverbs",
+            "First letter: B",
+            "Vowel pattern: _V_V_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b2-s11",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-04"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-04-tired-r1347-v1",
+            "english": "tired"
+          },
+          "hints": [
+            "Topic: Participle adjectives and adverbs",
+            "First letter: T",
+            "Vowel pattern: _V_V_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b2-s12",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-05"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-05-widen-r1432",
+            "english": "widen"
+          },
+          "hints": [
+            "Topic: Verbs with en- and -en",
+            "First letter: W",
+            "Vowel pattern: _V_V_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b2-s13",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-06"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-06-plump-r1505",
+            "english": "plump"
+          },
+          "hints": [
+            "Topic: Physical appearance",
+            "First letter: P",
+            "Vowel pattern: __V__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b2-s14",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-01"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-01-baggy-r1094",
+            "english": "baggy"
+          },
+          "hints": [
+            "Topic: Clothes and descriptions",
+            "First letter: B",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b2-s15",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-01"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-01-loose-r1103",
+            "english": "loose"
+          },
+          "hints": [
+            "Topic: Clothes and descriptions",
+            "First letter: L",
+            "Vowel pattern: _VV_V"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        }
+      ]
+    },
+    {
+      "block": 3,
+      "progression_units": [
+        7,
+        8,
+        9
+      ],
+      "sets": [
+        {
+          "set_id": "wordle-b2-b3-s01",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-08"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-08-foggy-r1623",
+            "english": "foggy"
+          },
+          "hints": [
+            "Topic: Adjective formation",
+            "First letter: F",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b3-s02",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-09"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-09-shyly-r1641",
+            "english": "shyly"
+          },
+          "hints": [
+            "Topic: Adverbs",
+            "First letter: S",
+            "Vowel pattern: _____"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b3-s03",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-09"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-09-fully-r1642",
+            "english": "fully"
+          },
+          "hints": [
+            "Topic: Adverbs",
+            "First letter: F",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b3-s04",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-09"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-09-truly-r1644",
+            "english": "truly"
+          },
+          "hints": [
+            "Topic: Adverbs",
+            "First letter: T",
+            "Vowel pattern: __V__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b3-s05",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-09"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-09-daily-r1645",
+            "english": "daily"
+          },
+          "hints": [
+            "Topic: Adverbs",
+            "First letter: D",
+            "Vowel pattern: _VV__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b3-s06",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-09"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-09-newly-r1652",
+            "english": "newly"
+          },
+          "hints": [
+            "Topic: Adverbs",
+            "First letter: N",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b3-s07",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-01"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-01-baggy-r1094",
+            "english": "baggy"
+          },
+          "hints": [
+            "Topic: Clothes and descriptions",
+            "First letter: B",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b3-s08",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-01"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-01-loose-r1103",
+            "english": "loose"
+          },
+          "hints": [
+            "Topic: Clothes and descriptions",
+            "First letter: L",
+            "Vowel pattern: _VV_V"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b3-s09",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-01"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-01-smart-r1106",
+            "english": "smart"
+          },
+          "hints": [
+            "Topic: Clothes and descriptions",
+            "First letter: S",
+            "Vowel pattern: __V__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b3-s10",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-01"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-01-plain-r1107",
+            "english": "plain"
+          },
+          "hints": [
+            "Topic: Clothes and descriptions",
+            "First letter: P",
+            "Vowel pattern: __VV_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b3-s11",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-02"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-02-court-r1156",
+            "english": "court"
+          },
+          "hints": [
+            "Topic: Sport",
+            "First letter: C",
+            "Vowel pattern: _VV__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b3-s12",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-02"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-02-clubs-r1166",
+            "english": "clubs"
+          },
+          "hints": [
+            "Topic: Sport",
+            "First letter: C",
+            "Vowel pattern: __V__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b3-s13",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-02"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-02-slope-r1168",
+            "english": "slope"
+          },
+          "hints": [
+            "Topic: Sport",
+            "First letter: S",
+            "Vowel pattern: __V_V"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b3-s14",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-02"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-02-track-r1172",
+            "english": "track"
+          },
+          "hints": [
+            "Topic: Sport",
+            "First letter: T",
+            "Vowel pattern: __V__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b3-s15",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-02"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-02-gears-r1181",
+            "english": "gears"
+          },
+          "hints": [
+            "Topic: Sport",
+            "First letter: G",
+            "Vowel pattern: _VV__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        }
+      ]
+    },
+    {
+      "block": 4,
+      "progression_units": [
+        10,
+        11,
+        12
+      ],
+      "sets": [
+        {
+          "set_id": "wordle-b2-b4-s01",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-04"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-04-scene-r1321",
+            "english": "scene"
+          },
+          "hints": [
+            "Topic: Film and review language",
+            "First letter: S",
+            "Vowel pattern: __V_V"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b4-s02",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-04"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-04-bored-r1337-v1",
+            "english": "bored"
+          },
+          "hints": [
+            "Topic: Participle adjectives and adverbs",
+            "First letter: B",
+            "Vowel pattern: _V_V_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b4-s03",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-04"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-04-tired-r1347-v1",
+            "english": "tired"
+          },
+          "hints": [
+            "Topic: Participle adjectives and adverbs",
+            "First letter: T",
+            "Vowel pattern: _V_V_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b4-s04",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-05"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-05-widen-r1432",
+            "english": "widen"
+          },
+          "hints": [
+            "Topic: Verbs with en- and -en",
+            "First letter: W",
+            "Vowel pattern: _V_V_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b4-s05",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-06"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-06-plump-r1505",
+            "english": "plump"
+          },
+          "hints": [
+            "Topic: Physical appearance",
+            "First letter: P",
+            "Vowel pattern: __V__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b4-s06",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-07-stock-r1511",
+            "english": "stock"
+          },
+          "hints": [
+            "Topic: Shopping",
+            "First letter: S",
+            "Vowel pattern: __V__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b4-s07",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-07-order-r1513",
+            "english": "order"
+          },
+          "hints": [
+            "Topic: Shopping",
+            "First letter: O",
+            "Vowel pattern: V__V_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b4-s08",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-07-price-r1514",
+            "english": "price"
+          },
+          "hints": [
+            "Topic: Shopping",
+            "First letter: P",
+            "Vowel pattern: __V_V"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b4-s09",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-07-occur-r1533",
+            "english": "occur"
+          },
+          "hints": [
+            "Topic: Paraphrasing language",
+            "First letter: O",
+            "Vowel pattern: V__V_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b4-s10",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-07-leafy-r1551",
+            "english": "leafy"
+          },
+          "hints": [
+            "Topic: Describing places",
+            "First letter: L",
+            "Vowel pattern: _VV__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b4-s11",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-08"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-08-foggy-r1623",
+            "english": "foggy"
+          },
+          "hints": [
+            "Topic: Adjective formation",
+            "First letter: F",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b4-s12",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-09"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-09-shyly-r1641",
+            "english": "shyly"
+          },
+          "hints": [
+            "Topic: Adverbs",
+            "First letter: S",
+            "Vowel pattern: _____"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b4-s13",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-09"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-09-fully-r1642",
+            "english": "fully"
+          },
+          "hints": [
+            "Topic: Adverbs",
+            "First letter: F",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b4-s14",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-09"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-09-truly-r1644",
+            "english": "truly"
+          },
+          "hints": [
+            "Topic: Adverbs",
+            "First letter: T",
+            "Vowel pattern: __V__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-b4-s15",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "ready-b2-first-unit-09"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "ready-b2-first-unit-09-daily-r1645",
+            "english": "daily"
+          },
+          "hints": [
+            "Topic: Adverbs",
+            "First letter: D",
+            "Vowel pattern: _VV__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        }
+      ]
+    }
+  ]
+}

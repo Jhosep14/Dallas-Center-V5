@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "bands": [
+    {"id": "pre-intermediate", "name": "Pre-intermediate", "available_from_level": "B1"},
+    {"id": "intermediate", "name": "Intermediate", "available_from_level": "B2"},
+    {"id": "advanced", "name": "Advanced", "available_from_level": "C1"}
+  ],
+  "pairs_per_group_per_set": 3,
+  "distinct_words_per_set": 12,
+  "maximum_uses_per_pair_in_bank": 3,
+  "set_revision": 1,
+  "required_related_pairs": [
+    ["green", "leafy"],
+    ["lively", "vibrant"],
+    ["neglected", "run-down"],
+    ["pretty", "picturesque"],
+    ["prosperous", "thriving"]
+  ],
+  "pair_identity": "unordered normalized adjective forms, independent of direction or relation group",
+  "tier_policy": "Draft whole-pair game difficulty, not a new formal CEFR classification. Reference profiles guide familiar vocabulary; frozen frequency and transparent-negative-prefix estimates cover missing references. Explicit sense/teaching overrides take precedence. Keep mixed-level pairs together.",
+  "reference_tiers": {"A1": "pre-intermediate", "A2": "pre-intermediate", "B1": "pre-intermediate", "B2": "intermediate", "C1": "advanced", "C2": "advanced"},
+  "frequency_estimate_thresholds": {"pre_intermediate_minimum_zipf": 4.1, "intermediate_minimum_zipf": 3.2},
+  "overrides": [
+    {"words": ["poor", "wealthy"], "band": "intermediate", "reason": "Financial-status contrast with a less familiar formal partner."},
+    {"words": ["clean", "spotless"], "band": "intermediate", "reason": "Concrete base-to-extreme cleanliness relationship used in the source upper-level vocabulary."},
+    {"words": ["big", "huge"], "band": "pre-intermediate", "reason": "Familiar, concrete size scale."},
+    {"words": ["big", "enormous"], "band": "pre-intermediate", "reason": "Familiar, concrete size scale."},
+    {"words": ["small", "tiny"], "band": "pre-intermediate", "reason": "Familiar, concrete size scale."},
+    {"words": ["tired", "exhausted"], "band": "pre-intermediate", "reason": "Everyday base-to-stronger feeling."},
+    {"words": ["hot", "boiling"], "band": "pre-intermediate", "reason": "Everyday informal temperature scale, with the original sense note retained."},
+    {"words": ["cold", "freezing"], "band": "pre-intermediate", "reason": "Everyday informal temperature scale."},
+    {"words": ["cold", "chilly"], "band": "pre-intermediate", "reason": "Familiar concrete temperature comparison; game tier overrides the reference profile's higher headword label."},
+    {"words": ["good", "excellent"], "band": "pre-intermediate", "reason": "Common evaluative scale."},
+    {"words": ["good", "fantastic"], "band": "pre-intermediate", "reason": "Common informal evaluative scale."},
+    {"words": ["bad", "awful"], "band": "pre-intermediate", "reason": "Common evaluative scale."},
+    {"words": ["bad", "terrible"], "band": "pre-intermediate", "reason": "Common evaluative scale."},
+    {"words": ["happy", "delighted"], "band": "pre-intermediate", "reason": "Common everyday emotional scale."},
+    {"words": ["sad", "miserable"], "band": "pre-intermediate", "reason": "Common everyday emotional scale."},
+    {"words": ["blue", "sad"], "band": "intermediate", "reason": "Requires the figurative emotional meaning of blue."},
+    {"words": ["green", "inexperienced"], "band": "intermediate", "reason": "Requires a figurative experience-related meaning of green."},
+    {"words": ["wooden", "stiff"], "band": "advanced", "reason": "Requires the figurative performance meaning rather than a material description."},
+    {"words": ["plastic", "pliable"], "band": "advanced", "reason": "Requires the shapeable-material sense and a less familiar partner."},
+    {"words": ["sharp", "keen"], "band": "advanced", "reason": "Requires the less common cutting-edge sense of keen."},
+    {"words": ["intolerant", "narrow-minded"], "band": "intermediate", "reason": "A transparent personality comparison suitable for the B2-unlocked game tier."}
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "version": "topics-open-v1",
+  "topics": {
+    "health": {
+      "positive": [
+        "human anatomy, symptoms of illness, medical conditions and injuries",
+        "healthcare professionals, hospitals, clinics and treatment of patients",
+        "medical diagnosis, examinations, laboratory tests, screening and prevention of disease",
+        "medicine, prescriptions, surgery, emergency care and recovery",
+        "medical devices, rehabilitation, dental care and mental health"
+      ],
+      "negative": [
+        "competitive sports, athletes, workouts and equipment for exercise",
+        "cooking ingredients, kitchen equipment and meals",
+        "wild animals, weather and geography",
+        "school lessons, job applications, consumer electronics and public transportation"
+      ]
+    },
+    "food": {
+      "positive": [
+        "food, ingredients, grains, herbs, spices, vegetables, fruit and dairy",
+        "cooking recipes, preparing meals, baking and culinary techniques",
+        "kitchen utensils, cookware and appliances used to prepare food",
+        "restaurant dishes, drinks, desserts, menus and cuisine"
+      ],
+      "negative": [
+        "home furniture, bedrooms, decorations, fixtures and cleaning supplies",
+        "medicine, disease, treatment and medical equipment",
+        "animals in the wild, breeding and habitats",
+        "computer devices, school supplies, sporting equipment and transport"
+      ]
+    },
+    "education": {
+      "positive": [
+        "schools, universities, classrooms, educational institutions and school supplies",
+        "teachers, pupils, students, school subjects and lessons",
+        "curriculum, assignments, homework, studying, examinations and academic grades",
+        "academic qualifications, degrees, scholarships and education administration"
+      ],
+      "negative": [
+        "job hunting, salaries, corporate offices, shifts and employees",
+        "computer hardware, software development and network equipment",
+        "medical treatment, kitchens, sports equipment and travel planning",
+        "animals, storms, outdoor landscapes and household furniture"
+      ]
+    },
+    "work": {
+      "positive": [
+        "jobs, occupations, professions, trades and careers",
+        "skilled tradespeople who install, maintain and repair equipment, including electricians, plumbers, technicians and mechanics",
+        "employment, job interviews, hiring, vacancies, contracts, salaries and promotions",
+        "workplaces, employees, colleagues, managers, shifts and professional duties",
+        "workplace organization, business operations and occupational conditions"
+      ],
+      "negative": [
+        "school curriculum, teachers, students, homework and academic exams",
+        "household furniture, cooking, pets and wild animals",
+        "weather, sports equipment, disease symptoms and transport infrastructure"
+      ]
+    },
+    "home": {
+      "positive": [
+        "rooms of a house, domestic spaces, floors, doors, windows and building fixtures",
+        "household furniture, seats, tables, beds, wardrobes and storage",
+        "domestic furnishings, décor, lighting, bedding and textiles",
+        "household cleaning, laundry, domestic appliances and everyday household objects"
+      ],
+      "negative": [
+        "cooking methods, recipes, ingredients and restaurant dishes",
+        "digital communication, computing hardware, software and internet services",
+        "hospital equipment, school subjects, wild animals and sporting activities",
+        "road infrastructure, airports, railway stations, weather and landscapes"
+      ]
+    },
+    "animals": {
+      "positive": [
+        "animals, species, mammals, birds, insects, fish, reptiles and amphibians",
+        "pets, livestock, wildlife and animal families",
+        "animal anatomy, behavioral traits, feeding, migration and reproduction",
+        "animal shelters, nests, burrows, habitats and social groups",
+        "seabirds and flightless birds such as penguins",
+        "elephants, bears, big cats and other wild mammals",
+        "polar bears, arctic wildlife and marine mammals"
+      ],
+      "negative": [
+        "plants, trees, botanical features, landscapes and weather systems",
+        "cooking, recipes and meal preparation",
+        "work, education, sports, transport and consumer technology"
+      ]
+    },
+    "sports": {
+      "positive": [
+        "competitive sports, athletic disciplines, team games and individual sports",
+        "exercise, fitness, training routines, strength and endurance",
+        "athletes, coaches, referees, tournaments, matches and sporting rules",
+        "sports equipment, facilities, protective gear, movements and techniques"
+      ],
+      "negative": [
+        "medicine, diseases, symptoms and treatment in a hospital",
+        "workplace employment, school qualifications and technical devices",
+        "household objects, foods, animals, weather and public transport"
+      ]
+    },
+    "nature": {
+      "positive": [
+        "weather, atmospheric conditions, clouds, rain, snow, storms and winds",
+        "landscapes, mountains, hills, valleys, rivers, oceans and natural landforms",
+        "plants, trees, flowers, seeds, forests and botany",
+        "climate, seasons, ecosystems and natural processes in the environment"
+      ],
+      "negative": [
+        "animal species, pets, livestock and animal anatomy",
+        "transport, roads, vehicles, airlines and city travel",
+        "recipes, indoor furniture, computer equipment and school supplies"
+      ]
+    },
+    "technology": {
+      "positive": [
+        "computers, processors, memory, storage and electronic devices",
+        "software, operating systems, coding, applications and digital services",
+        "computer networking, communications, internet, cybersecurity and data",
+        "smartphones, digital hardware, computer peripherals and electronics"
+      ],
+      "negative": [
+        "traditional furniture, house fixtures, household cleaning and cooking techniques",
+        "workplace occupations, salaries, classroom teaching and examinations",
+        "wildlife, plants, weather events and natural landscapes",
+        "medicine, sporting events and public transportation"
+      ]
+    }
+  }
+}

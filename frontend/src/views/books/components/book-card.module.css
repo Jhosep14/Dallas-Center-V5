@@ -1,0 +1,67 @@
+@reference "../../../styles/globals.css";
+@custom-variant dark (&:where(:global(.dark), :global(.dark) *));
+@layer components {
+  .book-card-item {
+    @apply bg-white dark:bg-zinc-900 border border-gray-200 dark:border-zinc-800 rounded-2xl p-4 shadow-sm hover:shadow-md hover:border-amber-500/50 dark:hover:border-amber-500/50 transition-all duration-200 flex flex-col justify-between gap-3;
+  }
+
+  .book-thumb-frame {
+    @apply relative w-full h-44 rounded-xl overflow-hidden bg-zinc-100 dark:bg-zinc-800/80 border border-gray-100 dark:border-zinc-800 flex items-center justify-center p-2;
+  }
+
+  .book-thumb-image {
+    @apply max-h-full max-w-full w-auto h-auto object-contain rounded transition-transform duration-200;
+  }
+
+  .book-card-item:hover .book-thumb-image {
+    @apply scale-105;
+  }
+
+  .book-series-pill {
+    @apply absolute top-2.5 left-2.5 px-2 py-0.5 rounded text-[10px] font-extrabold uppercase tracking-wide shadow-sm backdrop-blur-md;
+  }
+
+  .series-tag-gateways {
+    @apply bg-blue-600/90 text-white;
+  }
+
+  .series-tag-readyfor {
+    @apply bg-emerald-600/90 text-white;
+  }
+
+  .series-tag-cambridge-preparation {
+    @apply bg-orange-600/90 text-white;
+  }
+
+  .series-tag-voices {
+    @apply bg-purple-600/90 text-white;
+  }
+
+  .book-level-pill {
+    @apply absolute top-2.5 right-2.5 px-2 py-0.5 rounded text-[11px] font-bold bg-black/75 text-white backdrop-blur-md;
+  }
+
+  .book-details-box {
+    @apply flex flex-col gap-1.5;
+  }
+
+  .book-card-name {
+    @apply text-sm font-bold text-gray-900 dark:text-white line-clamp-2 transition-colors leading-snug;
+  }
+
+  .book-card-item:hover .book-card-name {
+    @apply text-amber-500;
+  }
+
+  .book-card-meta {
+    @apply text-xs text-gray-500 dark:text-gray-400 flex items-center gap-2;
+  }
+
+  .book-open-btn {
+    @apply w-full py-2 px-3 rounded-xl bg-gray-100 dark:bg-zinc-800 text-gray-800 dark:text-gray-200 hover:bg-amber-500 hover:text-black dark:hover:bg-amber-500 dark:hover:text-black text-xs font-bold flex items-center justify-center gap-1.5 transition-colors duration-150 text-center cursor-pointer;
+  }
+
+  .book-locked-status {
+    @apply flex w-full items-center justify-center gap-1.5 rounded-xl border border-amber-500/25 bg-amber-500/10 px-3 py-2 text-center text-xs font-bold text-amber-800 dark:text-amber-300;
+  }
+}

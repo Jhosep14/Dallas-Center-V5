@@ -1,0 +1,1124 @@
+{
+  "topicId": "travel",
+  "version": "2",
+  "modelRevision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+  "maxPlacesPerRound": 2,
+  "entries": [
+    {
+      "word": "airport",
+      "cefr": "A1",
+      "place": false,
+      "aliases": [
+        "airports"
+      ],
+      "similarity": 0.837172,
+      "multiplier": 1.0,
+      "milliPoints": 837
+    },
+    {
+      "word": "bicycle",
+      "cefr": "A1",
+      "place": false,
+      "aliases": [
+        "bicycles",
+        "bike",
+        "bikes"
+      ],
+      "similarity": 0.725617,
+      "multiplier": 1.0,
+      "milliPoints": 726
+    },
+    {
+      "word": "boat",
+      "cefr": "A1",
+      "place": false,
+      "aliases": [
+        "boats"
+      ],
+      "similarity": 0.765815,
+      "multiplier": 1.0,
+      "milliPoints": 766
+    },
+    {
+      "word": "bridge",
+      "cefr": "A1",
+      "place": false,
+      "aliases": [
+        "bridges"
+      ],
+      "similarity": 0.780079,
+      "multiplier": 1.0,
+      "milliPoints": 780
+    },
+    {
+      "word": "bus",
+      "cefr": "A1",
+      "place": false,
+      "aliases": [
+        "buses"
+      ],
+      "similarity": 0.793444,
+      "multiplier": 1.0,
+      "milliPoints": 793
+    },
+    {
+      "word": "car",
+      "cefr": "A1",
+      "place": false,
+      "aliases": [
+        "cars"
+      ],
+      "similarity": 0.811299,
+      "multiplier": 1.0,
+      "milliPoints": 811
+    },
+    {
+      "word": "coach",
+      "cefr": "A1",
+      "place": false,
+      "aliases": [
+        "coaches"
+      ],
+      "similarity": 0.777587,
+      "multiplier": 1.0,
+      "milliPoints": 778
+    },
+    {
+      "word": "hotel",
+      "cefr": "A1",
+      "place": false,
+      "aliases": [
+        "hotels"
+      ],
+      "similarity": 0.755702,
+      "multiplier": 1.0,
+      "milliPoints": 756
+    },
+    {
+      "word": "map",
+      "cefr": "A1",
+      "place": false,
+      "aliases": [
+        "maps"
+      ],
+      "similarity": 0.82186,
+      "multiplier": 1.0,
+      "milliPoints": 822
+    },
+    {
+      "word": "plane",
+      "cefr": "A1",
+      "place": false,
+      "aliases": [
+        "planes",
+        "airplane",
+        "airplanes",
+        "aeroplane",
+        "aeroplanes"
+      ],
+      "similarity": 0.78974,
+      "multiplier": 1.0,
+      "milliPoints": 790
+    },
+    {
+      "word": "ship",
+      "cefr": "A1",
+      "place": false,
+      "aliases": [
+        "ships"
+      ],
+      "similarity": 0.746872,
+      "multiplier": 1.0,
+      "milliPoints": 747
+    },
+    {
+      "word": "station",
+      "cefr": "A1",
+      "place": false,
+      "aliases": [
+        "stations",
+        "train station",
+        "train stations"
+      ],
+      "similarity": 0.793658,
+      "multiplier": 1.0,
+      "milliPoints": 794
+    },
+    {
+      "word": "subway",
+      "cefr": "A1",
+      "place": false,
+      "aliases": [
+        "subways",
+        "metro",
+        "metros"
+      ],
+      "similarity": 0.826333,
+      "multiplier": 1.0,
+      "milliPoints": 826
+    },
+    {
+      "word": "taxi",
+      "cefr": "A1",
+      "place": false,
+      "aliases": [
+        "taxis"
+      ],
+      "similarity": 0.66839,
+      "multiplier": 1.0,
+      "milliPoints": 668
+    },
+    {
+      "word": "ticket",
+      "cefr": "A1",
+      "place": false,
+      "aliases": [
+        "tickets"
+      ],
+      "similarity": 0.69486,
+      "multiplier": 1.0,
+      "milliPoints": 695
+    },
+    {
+      "word": "train",
+      "cefr": "A1",
+      "place": false,
+      "aliases": [
+        "trains"
+      ],
+      "similarity": 0.770639,
+      "multiplier": 1.0,
+      "milliPoints": 771
+    },
+    {
+      "word": "truck",
+      "cefr": "A1",
+      "place": false,
+      "aliases": [
+        "trucks",
+        "lorry",
+        "lorries"
+      ],
+      "similarity": 0.742591,
+      "multiplier": 1.0,
+      "milliPoints": 743
+    },
+    {
+      "word": "bus station",
+      "cefr": "A2",
+      "place": false,
+      "aliases": [
+        "bus stations"
+      ],
+      "similarity": 0.753528,
+      "multiplier": 1.0,
+      "milliPoints": 754
+    },
+    {
+      "word": "bus stop",
+      "cefr": "A2",
+      "place": false,
+      "aliases": [
+        "bus stops"
+      ],
+      "similarity": 0.784016,
+      "multiplier": 1.0,
+      "milliPoints": 784
+    },
+    {
+      "word": "cruise",
+      "cefr": "A2",
+      "place": false,
+      "aliases": [
+        "cruises"
+      ],
+      "similarity": 0.788358,
+      "multiplier": 1.0,
+      "milliPoints": 788
+    },
+    {
+      "word": "delay",
+      "cefr": "A2",
+      "place": false,
+      "aliases": [
+        "delays"
+      ],
+      "similarity": 0.737703,
+      "multiplier": 1.0,
+      "milliPoints": 738
+    },
+    {
+      "word": "fare",
+      "cefr": "A2",
+      "place": false,
+      "aliases": [
+        "fares"
+      ],
+      "similarity": 0.792202,
+      "multiplier": 1.0,
+      "milliPoints": 792
+    },
+    {
+      "word": "flight",
+      "cefr": "A2",
+      "place": false,
+      "aliases": [
+        "flights"
+      ],
+      "similarity": 0.833246,
+      "multiplier": 1.0,
+      "milliPoints": 833
+    },
+    {
+      "word": "highway",
+      "cefr": "A2",
+      "place": false,
+      "aliases": [
+        "highways"
+      ],
+      "similarity": 0.82553,
+      "multiplier": 1.0,
+      "milliPoints": 826
+    },
+    {
+      "word": "journey",
+      "cefr": "A2",
+      "place": false,
+      "aliases": [
+        "journeys"
+      ],
+      "similarity": 0.847085,
+      "multiplier": 1.0,
+      "milliPoints": 847
+    },
+    {
+      "word": "motorway",
+      "cefr": "A2",
+      "place": false,
+      "aliases": [
+        "motorways"
+      ],
+      "similarity": 0.79555,
+      "multiplier": 1.0,
+      "milliPoints": 796
+    },
+    {
+      "word": "passenger",
+      "cefr": "A2",
+      "place": false,
+      "aliases": [
+        "passengers"
+      ],
+      "similarity": 0.733174,
+      "multiplier": 1.0,
+      "milliPoints": 733
+    },
+    {
+      "word": "pilot",
+      "cefr": "A2",
+      "place": false,
+      "aliases": [
+        "pilots"
+      ],
+      "similarity": 0.761354,
+      "multiplier": 1.0,
+      "milliPoints": 761
+    },
+    {
+      "word": "road",
+      "cefr": "A2",
+      "place": false,
+      "aliases": [
+        "roads"
+      ],
+      "similarity": 0.816062,
+      "multiplier": 1.0,
+      "milliPoints": 816
+    },
+    {
+      "word": "roundabout",
+      "cefr": "A2",
+      "place": false,
+      "aliases": [
+        "roundabouts"
+      ],
+      "similarity": 0.793685,
+      "multiplier": 1.0,
+      "milliPoints": 794
+    },
+    {
+      "word": "suitcase",
+      "cefr": "A2",
+      "place": false,
+      "aliases": [
+        "suitcases"
+      ],
+      "similarity": 0.752011,
+      "multiplier": 1.0,
+      "milliPoints": 752
+    },
+    {
+      "word": "timetable",
+      "cefr": "A2",
+      "place": false,
+      "aliases": [
+        "timetables"
+      ],
+      "similarity": 0.807305,
+      "multiplier": 1.0,
+      "milliPoints": 807
+    },
+    {
+      "word": "tourist",
+      "cefr": "A2",
+      "place": false,
+      "aliases": [
+        "tourists"
+      ],
+      "similarity": 0.75016,
+      "multiplier": 1.0,
+      "milliPoints": 750
+    },
+    {
+      "word": "traffic",
+      "cefr": "A2",
+      "place": false,
+      "aliases": [],
+      "similarity": 0.793394,
+      "multiplier": 1.0,
+      "milliPoints": 793
+    },
+    {
+      "word": "tram",
+      "cefr": "A2",
+      "place": false,
+      "aliases": [
+        "trams"
+      ],
+      "similarity": 0.763763,
+      "multiplier": 1.0,
+      "milliPoints": 764
+    },
+    {
+      "word": "accessible",
+      "cefr": "B1",
+      "place": false,
+      "aliases": [],
+      "similarity": 0.726618,
+      "multiplier": 1.0,
+      "milliPoints": 727
+    },
+    {
+      "word": "airline",
+      "cefr": "B1",
+      "place": false,
+      "aliases": [
+        "airlines"
+      ],
+      "similarity": 0.850763,
+      "multiplier": 1.0,
+      "milliPoints": 851
+    },
+    {
+      "word": "arrival",
+      "cefr": "B1",
+      "place": false,
+      "aliases": [
+        "arrivals"
+      ],
+      "similarity": 0.763973,
+      "multiplier": 1.0,
+      "milliPoints": 764
+    },
+    {
+      "word": "backpacking",
+      "cefr": "B1",
+      "place": false,
+      "aliases": [],
+      "similarity": 0.774745,
+      "multiplier": 1.0,
+      "milliPoints": 775
+    },
+    {
+      "word": "border",
+      "cefr": "B1",
+      "place": false,
+      "aliases": [
+        "borders"
+      ],
+      "similarity": 0.838407,
+      "multiplier": 1.0,
+      "milliPoints": 838
+    },
+    {
+      "word": "cabin",
+      "cefr": "B1",
+      "place": false,
+      "aliases": [
+        "cabins"
+      ],
+      "similarity": 0.72865,
+      "multiplier": 1.0,
+      "milliPoints": 729
+    },
+    {
+      "word": "campsite",
+      "cefr": "B1",
+      "place": false,
+      "aliases": [
+        "campsites"
+      ],
+      "similarity": 0.722719,
+      "multiplier": 1.0,
+      "milliPoints": 723
+    },
+    {
+      "word": "carriage",
+      "cefr": "B1",
+      "place": false,
+      "aliases": [
+        "carriages"
+      ],
+      "similarity": 0.759044,
+      "multiplier": 1.0,
+      "milliPoints": 759
+    },
+    {
+      "word": "customs",
+      "cefr": "B1",
+      "place": false,
+      "aliases": [],
+      "similarity": 0.833383,
+      "multiplier": 1.0,
+      "milliPoints": 833
+    },
+    {
+      "word": "departure",
+      "cefr": "B1",
+      "place": false,
+      "aliases": [
+        "departures"
+      ],
+      "similarity": 0.754471,
+      "multiplier": 1.0,
+      "milliPoints": 754
+    },
+    {
+      "word": "destination",
+      "cefr": "B1",
+      "place": false,
+      "aliases": [
+        "destinations"
+      ],
+      "similarity": 0.790536,
+      "multiplier": 1.0,
+      "milliPoints": 791
+    },
+    {
+      "word": "ferry",
+      "cefr": "B1",
+      "place": false,
+      "aliases": [
+        "ferries"
+      ],
+      "similarity": 0.792068,
+      "multiplier": 1.0,
+      "milliPoints": 792
+    },
+    {
+      "word": "hostel",
+      "cefr": "B1",
+      "place": false,
+      "aliases": [
+        "hostels"
+      ],
+      "similarity": 0.790778,
+      "multiplier": 1.0,
+      "milliPoints": 791
+    },
+    {
+      "word": "luggage",
+      "cefr": "B1",
+      "place": false,
+      "aliases": [
+        "baggage"
+      ],
+      "similarity": 0.756621,
+      "multiplier": 1.0,
+      "milliPoints": 757
+    },
+    {
+      "word": "passport",
+      "cefr": "B1",
+      "place": false,
+      "aliases": [
+        "passports"
+      ],
+      "similarity": 0.808556,
+      "multiplier": 1.0,
+      "milliPoints": 809
+    },
+    {
+      "word": "platform",
+      "cefr": "B1",
+      "place": false,
+      "aliases": [
+        "platforms"
+      ],
+      "similarity": 0.69282,
+      "multiplier": 1.0,
+      "milliPoints": 693
+    },
+    {
+      "word": "port",
+      "cefr": "B1",
+      "place": false,
+      "aliases": [
+        "ports"
+      ],
+      "similarity": 0.695929,
+      "multiplier": 1.0,
+      "milliPoints": 696
+    },
+    {
+      "word": "railway",
+      "cefr": "B1",
+      "place": false,
+      "aliases": [
+        "railways",
+        "railroad",
+        "railroads"
+      ],
+      "similarity": 0.780252,
+      "multiplier": 1.0,
+      "milliPoints": 780
+    },
+    {
+      "word": "reservation",
+      "cefr": "B1",
+      "place": false,
+      "aliases": [
+        "reservations"
+      ],
+      "similarity": 0.726865,
+      "multiplier": 1.0,
+      "milliPoints": 727
+    },
+    {
+      "word": "runway",
+      "cefr": "B1",
+      "place": false,
+      "aliases": [
+        "runways"
+      ],
+      "similarity": 0.748782,
+      "multiplier": 1.0,
+      "milliPoints": 749
+    },
+    {
+      "word": "scenic",
+      "cefr": "B1",
+      "place": false,
+      "aliases": [],
+      "similarity": 0.875249,
+      "multiplier": 1.0,
+      "milliPoints": 875
+    },
+    {
+      "word": "sidewalk",
+      "cefr": "B1",
+      "place": false,
+      "aliases": [
+        "sidewalks",
+        "pavement",
+        "pavements"
+      ],
+      "similarity": 0.827817,
+      "multiplier": 1.0,
+      "milliPoints": 828
+    },
+    {
+      "word": "terminal",
+      "cefr": "B1",
+      "place": false,
+      "aliases": [
+        "terminals"
+      ],
+      "similarity": 0.748234,
+      "multiplier": 1.0,
+      "milliPoints": 748
+    },
+    {
+      "word": "tourism",
+      "cefr": "B1",
+      "place": false,
+      "aliases": [],
+      "similarity": 0.8232,
+      "multiplier": 1.0,
+      "milliPoints": 823
+    },
+    {
+      "word": "traffic jam",
+      "cefr": "B1",
+      "place": false,
+      "aliases": [
+        "traffic jams"
+      ],
+      "similarity": 0.787308,
+      "multiplier": 1.0,
+      "milliPoints": 787
+    },
+    {
+      "word": "trail",
+      "cefr": "B1",
+      "place": false,
+      "aliases": [
+        "trails"
+      ],
+      "similarity": 0.821359,
+      "multiplier": 1.0,
+      "milliPoints": 821
+    },
+    {
+      "word": "vehicle",
+      "cefr": "B1",
+      "place": false,
+      "aliases": [
+        "vehicles"
+      ],
+      "similarity": 0.757543,
+      "multiplier": 1.0,
+      "milliPoints": 758
+    },
+    {
+      "word": "visa",
+      "cefr": "B1",
+      "place": false,
+      "aliases": [
+        "visas"
+      ],
+      "similarity": 0.758063,
+      "multiplier": 1.0,
+      "milliPoints": 758
+    },
+    {
+      "word": "accommodation",
+      "cefr": "B2",
+      "place": false,
+      "aliases": [
+        "accommodations"
+      ],
+      "similarity": 0.744841,
+      "multiplier": 1.2,
+      "milliPoints": 894
+    },
+    {
+      "word": "aircraft",
+      "cefr": "B2",
+      "place": false,
+      "aliases": [],
+      "similarity": 0.800439,
+      "multiplier": 1.2,
+      "milliPoints": 961
+    },
+    {
+      "word": "caravan",
+      "cefr": "B2",
+      "place": false,
+      "aliases": [
+        "caravans"
+      ],
+      "similarity": 0.75255,
+      "multiplier": 1.2,
+      "milliPoints": 903
+    },
+    {
+      "word": "checkpoint",
+      "cefr": "B2",
+      "place": false,
+      "aliases": [
+        "checkpoints"
+      ],
+      "similarity": 0.737255,
+      "multiplier": 1.2,
+      "milliPoints": 885
+    },
+    {
+      "word": "domestic",
+      "cefr": "B2",
+      "place": false,
+      "aliases": [],
+      "similarity": 0.714467,
+      "multiplier": 1.2,
+      "milliPoints": 857
+    },
+    {
+      "word": "excursion",
+      "cefr": "B2",
+      "place": false,
+      "aliases": [
+        "excursions"
+      ],
+      "similarity": 0.782919,
+      "multiplier": 1.2,
+      "milliPoints": 940
+    },
+    {
+      "word": "helicopter",
+      "cefr": "B2",
+      "place": false,
+      "aliases": [
+        "helicopters"
+      ],
+      "similarity": 0.700294,
+      "multiplier": 1.2,
+      "milliPoints": 840
+    },
+    {
+      "word": "intersection",
+      "cefr": "B2",
+      "place": false,
+      "aliases": [
+        "intersections"
+      ],
+      "similarity": 0.753539,
+      "multiplier": 1.2,
+      "milliPoints": 904
+    },
+    {
+      "word": "long-distance",
+      "cefr": "B2",
+      "place": false,
+      "aliases": [],
+      "similarity": 0.825409,
+      "multiplier": 1.2,
+      "milliPoints": 990
+    },
+    {
+      "word": "navigation",
+      "cefr": "B2",
+      "place": false,
+      "aliases": [],
+      "similarity": 0.840389,
+      "multiplier": 1.2,
+      "milliPoints": 1008
+    },
+    {
+      "word": "pedestrian",
+      "cefr": "B2",
+      "place": false,
+      "aliases": [
+        "pedestrians"
+      ],
+      "similarity": 0.731357,
+      "multiplier": 1.2,
+      "milliPoints": 878
+    },
+    {
+      "word": "route",
+      "cefr": "B2",
+      "place": false,
+      "aliases": [
+        "routes"
+      ],
+      "similarity": 0.84683,
+      "multiplier": 1.2,
+      "milliPoints": 1016
+    },
+    {
+      "word": "scooter",
+      "cefr": "B2",
+      "place": false,
+      "aliases": [
+        "scooters"
+      ],
+      "similarity": 0.775786,
+      "multiplier": 1.2,
+      "milliPoints": 931
+    },
+    {
+      "word": "stopover",
+      "cefr": "B2",
+      "place": false,
+      "aliases": [
+        "stopovers"
+      ],
+      "similarity": 0.846089,
+      "multiplier": 1.2,
+      "milliPoints": 1015
+    },
+    {
+      "word": "toll",
+      "cefr": "B2",
+      "place": false,
+      "aliases": [
+        "tolls"
+      ],
+      "similarity": 0.640265,
+      "multiplier": 1.2,
+      "milliPoints": 768
+    },
+    {
+      "word": "transfer",
+      "cefr": "B2",
+      "place": false,
+      "aliases": [
+        "transfers"
+      ],
+      "similarity": 0.795176,
+      "multiplier": 1.2,
+      "milliPoints": 954
+    },
+    {
+      "word": "trial",
+      "cefr": "B2",
+      "place": false,
+      "aliases": [
+        "trials",
+        "trial run",
+        "trial runs"
+      ],
+      "similarity": 0.779313,
+      "multiplier": 1.2,
+      "milliPoints": 935
+    },
+    {
+      "word": "tunnel",
+      "cefr": "B2",
+      "place": false,
+      "aliases": [
+        "tunnels"
+      ],
+      "similarity": 0.689081,
+      "multiplier": 1.2,
+      "milliPoints": 827
+    },
+    {
+      "word": "turbulent",
+      "cefr": "B2",
+      "place": false,
+      "aliases": [],
+      "similarity": 0.717954,
+      "multiplier": 1.2,
+      "milliPoints": 862
+    },
+    {
+      "word": "winding",
+      "cefr": "B2",
+      "place": false,
+      "aliases": [],
+      "similarity": 0.792697,
+      "multiplier": 1.2,
+      "milliPoints": 951
+    },
+    {
+      "word": "yacht",
+      "cefr": "B2",
+      "place": false,
+      "aliases": [
+        "yachts"
+      ],
+      "similarity": 0.717644,
+      "multiplier": 1.2,
+      "milliPoints": 861
+    },
+    {
+      "word": "charter",
+      "cefr": "C1",
+      "place": false,
+      "aliases": [
+        "charters"
+      ],
+      "similarity": 0.748644,
+      "multiplier": 1.4,
+      "milliPoints": 1048
+    },
+    {
+      "word": "itinerary",
+      "cefr": "C1",
+      "place": false,
+      "aliases": [
+        "itineraries"
+      ],
+      "similarity": 0.893959,
+      "multiplier": 1.4,
+      "milliPoints": 1252
+    },
+    {
+      "word": "spacious",
+      "cefr": "C1",
+      "place": false,
+      "aliases": [],
+      "similarity": 0.673198,
+      "multiplier": 1.4,
+      "milliPoints": 942
+    },
+    {
+      "word": "suburban",
+      "cefr": "C1",
+      "place": false,
+      "aliases": [],
+      "similarity": 0.76793,
+      "multiplier": 1.4,
+      "milliPoints": 1075
+    },
+    {
+      "word": "terrain",
+      "cefr": "C1",
+      "place": false,
+      "aliases": [
+        "terrains"
+      ],
+      "similarity": 0.881924,
+      "multiplier": 1.4,
+      "milliPoints": 1235
+    },
+    {
+      "word": "transatlantic",
+      "cefr": "C1",
+      "place": false,
+      "aliases": [],
+      "similarity": 0.751253,
+      "multiplier": 1.4,
+      "milliPoints": 1052
+    },
+    {
+      "word": "transit",
+      "cefr": "C1",
+      "place": false,
+      "aliases": [],
+      "similarity": 0.851586,
+      "multiplier": 1.4,
+      "milliPoints": 1192
+    },
+    {
+      "word": "waterfront",
+      "cefr": "C1",
+      "place": false,
+      "aliases": [
+        "waterfronts"
+      ],
+      "similarity": 0.752415,
+      "multiplier": 1.4,
+      "milliPoints": 1053
+    },
+    {
+      "word": "arduous",
+      "cefr": "C2",
+      "place": false,
+      "aliases": [],
+      "similarity": 0.743335,
+      "multiplier": 1.6,
+      "milliPoints": 1189
+    },
+    {
+      "word": "autonomous",
+      "cefr": "C2",
+      "place": false,
+      "aliases": [],
+      "similarity": 0.696338,
+      "multiplier": 1.6,
+      "milliPoints": 1114
+    },
+    {
+      "word": "autopilot",
+      "cefr": "C2",
+      "place": false,
+      "aliases": [
+        "autopilots"
+      ],
+      "similarity": 0.713254,
+      "multiplier": 1.6,
+      "milliPoints": 1141
+    },
+    {
+      "word": "circumnavigation",
+      "cefr": "C2",
+      "place": false,
+      "aliases": [
+        "circumnavigations"
+      ],
+      "similarity": 0.81964,
+      "multiplier": 1.6,
+      "milliPoints": 1311
+    },
+    {
+      "word": "ecotourism",
+      "cefr": "C2",
+      "place": false,
+      "aliases": [
+        "eco tourism"
+      ],
+      "similarity": 0.831816,
+      "multiplier": 1.6,
+      "milliPoints": 1331
+    },
+    {
+      "word": "locomotive",
+      "cefr": "C2",
+      "place": false,
+      "aliases": [
+        "locomotives"
+      ],
+      "similarity": 0.687785,
+      "multiplier": 1.6,
+      "milliPoints": 1100
+    },
+    {
+      "word": "mariner",
+      "cefr": "C2",
+      "place": false,
+      "aliases": [
+        "mariners"
+      ],
+      "similarity": 0.700159,
+      "multiplier": 1.6,
+      "milliPoints": 1120
+    },
+    {
+      "word": "treacherous",
+      "cefr": "C2",
+      "place": false,
+      "aliases": [],
+      "similarity": 0.736867,
+      "multiplier": 1.6,
+      "milliPoints": 1179
+    },
+    {
+      "word": "Japan",
+      "cefr": null,
+      "place": true,
+      "aliases": [],
+      "similarity": 0.665957,
+      "multiplier": 0.2,
+      "milliPoints": 133
+    },
+    {
+      "word": "Lima",
+      "cefr": null,
+      "place": true,
+      "aliases": [],
+      "similarity": 0.665356,
+      "multiplier": 0.2,
+      "milliPoints": 133
+    },
+    {
+      "word": "London",
+      "cefr": null,
+      "place": true,
+      "aliases": [],
+      "similarity": 0.711985,
+      "multiplier": 0.2,
+      "milliPoints": 142
+    },
+    {
+      "word": "Peru",
+      "cefr": null,
+      "place": true,
+      "aliases": [],
+      "similarity": 0.705117,
+      "multiplier": 0.2,
+      "milliPoints": 141
+    }
+  ]
+}

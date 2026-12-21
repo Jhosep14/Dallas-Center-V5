@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Music at the morning market — Preview the context</title><desc id="desc">An original travel illustration for the Browser reading Music at the morning market.</desc>
+  <rect width="1200" height="720" fill="#1f3542"/><rect x="28" y="28" width="1144" height="664" rx="42" fill="none" stroke="#277da1" stroke-width="3" opacity=".45"/>
+  <circle cx="950" cy="150" r="170" fill="#90be6d" opacity=".18"/><path d="M0 610 Q270 500 520 610 T1040 590 T1200 610 V720 H0Z" fill="#f2f7f5" opacity=".12"/><path d="M130 535h770l145 75H80Z" fill="#f2f7f5" opacity=".26"/><path d="M260 470h510l120 65H165Z" fill="#277da1"/><circle cx="330" cy="548" r="55" fill="#90be6d"/><circle cx="750" cy="548" r="55" fill="#90be6d"/><path d="M400 350 900 180l-70 120-390 135Z" fill="#f2f7f5"/>
+  <g font-family="system-ui, -apple-system, sans-serif"><text x="72" y="90" fill="#f2f7f5" font-size="22" font-weight="700" letter-spacing="3">BROWSER · A1</text><text x="72" y="650" fill="#f2f7f5" font-size="34" font-weight="800">Music at the morning market</text><text x="1128" y="650" fill="#f2f7f5" font-size="18" text-anchor="end" opacity=".78">Preview the context</text></g>
+</svg>

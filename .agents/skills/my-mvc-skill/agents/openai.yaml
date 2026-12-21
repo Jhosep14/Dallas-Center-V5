@@ -1,0 +1,3 @@
+interface:
+  display_name: "My MVC Skill"
+  short_description: "Organize React MVC views and Tailwind styles"

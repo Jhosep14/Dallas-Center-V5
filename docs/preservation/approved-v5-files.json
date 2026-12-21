@@ -1,0 +1,550 @@
+[
+  {
+    "file": "frontend/src/components/games/GameRouter.tsx",
+    "sha256": "ea09c2fbd661afd1d52d45391bf02f16fbef6a229be62b704008a42f9a662a22"
+  },
+  {
+    "file": "frontend/src/components/games/browser/BrowserGame.tsx",
+    "sha256": "93c22f2f2b7e5ef6501b18acf1061f3a3f621671eabc0cfb816c56d3b8a6b7e9"
+  },
+  {
+    "file": "frontend/src/components/games/browser/browser-game.module.css",
+    "sha256": "1c98f49a9776ffcca13aaee472a522766bb795df2e986b561e47d26ff0b0f025"
+  },
+  {
+    "file": "frontend/src/components/games/catalog/components/AccountBanner.tsx",
+    "sha256": "cd2a77dc44dd67edcc69c059cd43c12f390073669b1bf862bf063ff54f095399"
+  },
+  {
+    "file": "frontend/src/components/games/catalog/components/GameCard.tsx",
+    "sha256": "0e8561fdb79516685073b65254f30de0dd7f4c5790408232ec1d89156e46d82a"
+  },
+  {
+    "file": "frontend/src/components/games/catalog/components/GamesCatalog.tsx",
+    "sha256": "a536799a75cb0bc5eb0dea90cd9cf104b594bde0327fe1c80afcf592687d9213"
+  },
+  {
+    "file": "frontend/src/components/games/catalog/components/account-banner.module.css",
+    "sha256": "923f8da4367964150f0c5725805273d91fee6ffa1b3dbe41ef0cf01398e6fe8a"
+  },
+  {
+    "file": "frontend/src/components/games/catalog/components/game-card.module.css",
+    "sha256": "d19690574807389576bceb24e9253749c88f670477a5820f17e99a04c20f1710"
+  },
+  {
+    "file": "frontend/src/components/games/catalog/components/games-catalog.module.css",
+    "sha256": "ecb79376153cf31e9b4dc7f2ffac2a78163ccd0f4ec3b05611040ef95cfa6e1c"
+  },
+  {
+    "file": "frontend/src/components/games/catalog/data/games-data.ts",
+    "sha256": "b5bee9100ca0c5a8319804c80793696c99d1a4c27bc6235c1cd333f3c64fd7cd"
+  },
+  {
+    "file": "frontend/src/components/games/catalog/types/catalog.types.ts",
+    "sha256": "3de3ac57a81dc18203fe1a071c7f9009c3adcf34ea8e488257a87f6d6209828b"
+  },
+  {
+    "file": "frontend/src/components/games/connections/ConnectionsGame.tsx",
+    "sha256": "2c93abb0a48052c31efba4d4f6befca5d7350e4f256a8fa940cfc5c76ec36b95"
+  },
+  {
+    "file": "frontend/src/components/games/connections/README.md",
+    "sha256": "6f328f9e87708332ef072a2ab6355002e3883ecda193d2775f5930a34893a60d"
+  },
+  {
+    "file": "frontend/src/components/games/connections/REFERENCE-ANALYSIS.md",
+    "sha256": "acf07e354d393d260d9f70aab73bb732c665a25d195b0713b788e51782c79cd3"
+  },
+  {
+    "file": "frontend/src/components/games/connections/connections.module.css",
+    "sha256": "c704e161e781ad352bd32aa5c13c70739fc78f7bd0f1025dfae4fe1cd3fcd2bf"
+  },
+  {
+    "file": "frontend/src/components/games/connections/content.ts",
+    "sha256": "1300cd50aeece68435ad2bbaa3cf297b99ad6c83c09599187ba18c2e63629276"
+  },
+  {
+    "file": "frontend/src/components/games/deep-vocabulary/DeepSeaScene.tsx",
+    "sha256": "b862055c1852bec417d8287fa52a67757c85e91ab447981489f8f73af4d12e18"
+  },
+  {
+    "file": "frontend/src/components/games/deep-vocabulary/DeepVocabularyGame.tsx",
+    "sha256": "f1db54de1397da67c944fda8359d1c37661869cc89f8a6998881441a647f1f54"
+  },
+  {
+    "file": "frontend/src/components/games/deep-vocabulary/README.md",
+    "sha256": "f5571814f4031f8039d05e68b68faf2d1928da68242ec894eeeffb7f3f28561e"
+  },
+  {
+    "file": "frontend/src/components/games/deep-vocabulary/REFERENCE-ANALYSIS.md",
+    "sha256": "011255c9836a0ee7cf13beb500020eb2a6c2bf9961cf4229e3f186cdd0153d0c"
+  },
+  {
+    "file": "frontend/src/components/games/deep-vocabulary/content.ts",
+    "sha256": "df1470faabd58ea5af9fc07cfad60aa6771d46479254e843e35f426915f9d16f"
+  },
+  {
+    "file": "frontend/src/components/games/deep-vocabulary/deep-vocabulary.module.css",
+    "sha256": "0489995a756fc6fe92c05aa9b3006d651c85516685eb5190e36362c086f9941e"
+  },
+  {
+    "file": "frontend/src/components/games/empty-content.ts",
+    "sha256": "0e9895dc2a396c7aa9b5ca9a967b885782c4d5ad36202cb56e3607ea123a42ec"
+  },
+  {
+    "file": "frontend/src/components/games/hidden-words/CardFlight.tsx",
+    "sha256": "b22093227ee55a085ccadd9b2de86de08c0a80e151ffa2b83410a7872fdc2d39"
+  },
+  {
+    "file": "frontend/src/components/games/hidden-words/HiddenVocabularyGame.tsx",
+    "sha256": "3374dcbb41a12203e9d7504916ebaea95d9fb562ecb8914c5281fd270fc00faf"
+  },
+  {
+    "file": "frontend/src/components/games/hidden-words/MatryoshkaDoll.tsx",
+    "sha256": "eeb84e35082acb61f7cb54831400bd523b6aab92e8fd82dec4f2f64333a42ddd"
+  },
+  {
+    "file": "frontend/src/components/games/hidden-words/README.md",
+    "sha256": "bf8d6e9e173da6786a15e33ac94e7f3b36b85056634a4187d8038fa35c274aba"
+  },
+  {
+    "file": "frontend/src/components/games/hidden-words/REFERENCE-ANALYSIS.md",
+    "sha256": "74449d44ccf10139bd7c2bfc82706d8ae3b0a882f1810508e41a44201406b8f3"
+  },
+  {
+    "file": "frontend/src/components/games/hidden-words/card-flight.module.css",
+    "sha256": "cd2907938ecc2ce68608dcbc537c8fc0192b0e87fad2ab5500ef0911ae3e2942"
+  },
+  {
+    "file": "frontend/src/components/games/hidden-words/content.ts",
+    "sha256": "62b8348e3fadd7598e6251f02f722df48b18b61ceb76e47f7e738c58027a2391"
+  },
+  {
+    "file": "frontend/src/components/games/hidden-words/hidden-vocabulary.module.css",
+    "sha256": "e444e4a134c9201e62bbc379ef85d51a0306e7d5f8ca95a173fd90d6369e365c"
+  },
+  {
+    "file": "frontend/src/components/games/hidden-words/matryoshka-doll.module.css",
+    "sha256": "9d513394e82bc42709808b75ccc3fc713829c50e835cd0b083afc7d0b76172ca"
+  },
+  {
+    "file": "frontend/src/components/games/party-pop/PartyPopGame.tsx",
+    "sha256": "ac3793bb8b8c2bcf23624e872134e31e47ffea12bf0c0e3f9800b40ac640cdfd"
+  },
+  {
+    "file": "frontend/src/components/games/party-pop/balloon-motion.d.mts",
+    "sha256": "4ae8164fd2c3df724f09cff37bf7b024cef41e49e72c2c4c81ef6e3c5d2420cd"
+  },
+  {
+    "file": "frontend/src/components/games/party-pop/balloon-motion.mjs",
+    "sha256": "280ade7afe9ac17f43a3ea4a9db3e08df268aa309e7cb73a69539973db9bc561"
+  },
+  {
+    "file": "frontend/src/components/games/party-pop/core.d.mts",
+    "sha256": "e45b899c9596ac7f634026d6c174430314ae8c40b6be1c68127d4269e078b8cd"
+  },
+  {
+    "file": "frontend/src/components/games/party-pop/core.mjs",
+    "sha256": "14f0697b13e187f0e0378a84e1d83b909dc84431c73415f5fb683393cbaa5e5f"
+  },
+  {
+    "file": "frontend/src/components/games/party-pop/engine.d.mts",
+    "sha256": "0d8393646db41d0ec43949eb13891799336c39d8249b14f38b95a6a4a8e6ad04"
+  },
+  {
+    "file": "frontend/src/components/games/party-pop/engine.mjs",
+    "sha256": "1729de82de3793741bc2cc0d6dabd7eda3ca2afc1668db1a0ab39c07bed401c8"
+  },
+  {
+    "file": "frontend/src/components/games/party-pop/party-pop.module.css",
+    "sha256": "07b47226912c2884f7218a8d310e02348c84e45e621cc2b600c1632f2c3b9cee"
+  },
+  {
+    "file": "frontend/src/components/games/party-pop/set-revision.json",
+    "sha256": "b1fdc3fe66d5df7d0beb1638bbda2f367af1d07d6ce5416aabd4cbbb472bc48a"
+  },
+  {
+    "file": "frontend/src/components/games/party-pop/useBalloonMotion.ts",
+    "sha256": "74d66425e6b72300b42871c359fed6a6fc6cd6c178b4bae6ff6836ad349471d3"
+  },
+  {
+    "file": "frontend/src/components/games/processing-information/README.md",
+    "sha256": "40aadf13118dc7f34ed0c123a6efcd49fc665bf3dca856d21547c29ccc655ad3"
+  },
+  {
+    "file": "frontend/src/components/games/processing-information/ReadingRaceGame.tsx",
+    "sha256": "d256d456c46d6d87aa99b3bf8f089107b1781eaae7c8d7336b78f903394e9588"
+  },
+  {
+    "file": "frontend/src/components/games/processing-information/content.ts",
+    "sha256": "94338a1164a5d7cc20bbd85808aeecc26041270ba2d4868e0bda6750413ad150"
+  },
+  {
+    "file": "frontend/src/components/games/processing-information/reading-race.module.css",
+    "sha256": "32c2d65b70e526d35930b3393e4135bb0c8fcf8d62112e316c63ebe505b8604b"
+  },
+  {
+    "file": "frontend/src/components/games/shared/GameLevelPicker.tsx",
+    "sha256": "8215af194c7af0cc5ae795a703663db69912698c1e1a281624708e9b8faa52ea"
+  },
+  {
+    "file": "frontend/src/components/games/shared/GameLoading.tsx",
+    "sha256": "54e0bea1fec75868b88ed09aab6dbf6250b9f087e060434380b5e08f803adc85"
+  },
+  {
+    "file": "frontend/src/components/games/shared/GamePrimitives.tsx",
+    "sha256": "1bd87a5d0874c8d40f664ad63936ef1b89421ba7df4f8486527d2f8cbcd0c0aa"
+  },
+  {
+    "file": "frontend/src/components/games/shared/assignments.ts",
+    "sha256": "75af6f0a400bd9b31107bb23ee16c8cd7797c896b0d0518225e444278c23415c"
+  },
+  {
+    "file": "frontend/src/components/games/shared/game-loading.module.css",
+    "sha256": "4e516da0341be4795824beb6bbcbdaf02c37f6d09561f298303d7a743dbd0e98"
+  },
+  {
+    "file": "frontend/src/components/games/shared/game-shell.module.css",
+    "sha256": "daa927eff6c31f34b18805e32d297f29383c988ad5dd9c9aaa056422e2c8b290"
+  },
+  {
+    "file": "frontend/src/components/games/shared/playable.ts",
+    "sha256": "6b2a67df5ee03819fdfa1fd77826daa427a99d84ebc79b82931148bc38c5892f"
+  },
+  {
+    "file": "frontend/src/components/games/shared/points.ts",
+    "sha256": "b6aeff4b95fd048cee8e2ea48e087fe9b47e170d3748b3d5bf5b8a63fa785350"
+  },
+  {
+    "file": "frontend/src/components/games/shared/progression-client.ts",
+    "sha256": "d5ebe60af5496bb4c8f685b0812363bd1de8a92b1c0cf2e29bf736c70fbc5899"
+  },
+  {
+    "file": "frontend/src/components/games/shared/progression.ts",
+    "sha256": "c087d557e0b36cfb64a64c8dff332a1a3c0672ea20da931a15a636a48e04ec9b"
+  },
+  {
+    "file": "frontend/src/components/games/shared/randomize.ts",
+    "sha256": "b54a90ed897651bc86384be1b85c99674cbd0963fff67c125fdea40ec78bf18d"
+  },
+  {
+    "file": "frontend/src/components/games/shared/useGameSession.ts",
+    "sha256": "db4801066513f138cb233729d0045eca69dca8139e1d1ef180dad497c599439a"
+  },
+  {
+    "file": "frontend/src/components/games/shared/vocabulary/assets/vocabularyImages.ts",
+    "sha256": "8c419861d6a6edc8599f8070e58533e4acdf2a290c2745e09ba7ee9997a6fff5"
+  },
+  {
+    "file": "frontend/src/components/games/shared/vocabulary/game-eligibility.ts",
+    "sha256": "10f598772b7a235dbe82f7bdb8cbeb7c3aae6d596fe11d011df48e7a5d9e9613"
+  },
+  {
+    "file": "frontend/src/components/games/shared/vocabulary/vocabulary.data.ts",
+    "sha256": "eeddf74d29ce710a73790c0e7c738a01bbe6803bd58cbdcc08340004c9fc8a0a"
+  },
+  {
+    "file": "frontend/src/components/games/shared/vocabulary/vocabulary.types.ts",
+    "sha256": "676ba55764dac5a062f059667faace421234cafa929dd816d6444ce06863e869"
+  },
+  {
+    "file": "frontend/src/components/games/spelling-bee/README.md",
+    "sha256": "0d890a3d14ee8c2191c020a44757e6d29d504cc6430fca781414b842e12c80de"
+  },
+  {
+    "file": "frontend/src/components/games/spelling-bee/REFERENCE-ANALYSIS.md",
+    "sha256": "8ac4eb6e067ac59483bb6a55ce01e4cf686bad0c49c5dab1412a9e61ae0748f2"
+  },
+  {
+    "file": "frontend/src/components/games/spelling-bee/SpellingBeeGame.tsx",
+    "sha256": "3b69b35427b4dda50f2b10ac04d0dc12c18236a4309eeb4bec5f634746e50299"
+  },
+  {
+    "file": "frontend/src/components/games/spelling-bee/content.ts",
+    "sha256": "5f913d135962c20dfed1b76ecb92f758441824b9dd64d34f1b7ef0a788f7e474"
+  },
+  {
+    "file": "frontend/src/components/games/spelling-bee/level-window.d.mts",
+    "sha256": "ff09f12a5673450b26dda28c10992ed85b230e0720d708eca1c54655ebd79be5"
+  },
+  {
+    "file": "frontend/src/components/games/spelling-bee/level-window.mjs",
+    "sha256": "cca1dcba6741b0add238aac87c6303ca077bd867a1ab1f3487dfb9e775a0ba29"
+  },
+  {
+    "file": "frontend/src/components/games/spelling-bee/spelling-bee.module.css",
+    "sha256": "b1e2989b5a8e7616c630346ba6a70dedf8dc1fb9007b66246b70ed144cdc9424"
+  },
+  {
+    "file": "frontend/src/components/games/strands/README.md",
+    "sha256": "0a7650c8629fb74a7c70d97bc1673237ea5345daabfd3599c4a28ba72a3abdd7"
+  },
+  {
+    "file": "frontend/src/components/games/strands/REFERENCE-ANALYSIS.md",
+    "sha256": "9f81fbf2894686e25fa186584ae27d49772322d51a70a573f3214e03e998bc24"
+  },
+  {
+    "file": "frontend/src/components/games/strands/StrandsGame.tsx",
+    "sha256": "5d92923589cefbf800fbac4124d83b27f8eb934b2f9d8236aec243a1c6d67af0"
+  },
+  {
+    "file": "frontend/src/components/games/strands/content.ts",
+    "sha256": "d1ce7b749dec5d259047a06e3edf16a97204d0d5d648fac8c239eca831d136f2"
+  },
+  {
+    "file": "frontend/src/components/games/strands/strands.module.css",
+    "sha256": "28fe846a68f820f870c1603588fc84ee70a675d213896ad3670b3e54515c4d0d"
+  },
+  {
+    "file": "frontend/src/components/games/the-grammar/GrammarTopicDialog.tsx",
+    "sha256": "34aa149910124528e231765b1f660a8e9ef7069d166ccca93bc937ace0d724f4"
+  },
+  {
+    "file": "frontend/src/components/games/the-grammar/README.md",
+    "sha256": "36973e131d96339d154704b601cc51ade45555d47f706a2b4fe2227213bd881a"
+  },
+  {
+    "file": "frontend/src/components/games/the-grammar/REFERENCE-ANALYSIS.md",
+    "sha256": "bab249e72dd0c1f6501d7d7d23c36ba076182187710899b33b448219faca528d"
+  },
+  {
+    "file": "frontend/src/components/games/the-grammar/SyntaxGame.tsx",
+    "sha256": "9e68045a73daf41467d19abc6d082d73652f62ef4b2f58398ba3a9471ad56945"
+  },
+  {
+    "file": "frontend/src/components/games/the-grammar/content.ts",
+    "sha256": "4748bce27732dc005a883c35b85556b96e3fe2cc0c296d87fc14c5ab214d09c9"
+  },
+  {
+    "file": "frontend/src/components/games/the-grammar/syntax.module.css",
+    "sha256": "da77004cabbd5b3e4019a820471daf71a3bbedf5684640c3217ddc187bc0821d"
+  },
+  {
+    "file": "frontend/src/components/games/word-association/WordAssociationGame.tsx",
+    "sha256": "b831e449432993b83044a6c92c2e6dc296429932a3f09d95ad37e2f55aad50b5"
+  },
+  {
+    "file": "frontend/src/components/games/word-association/core.d.mts",
+    "sha256": "dcbd05ba1b1d76f1a55ba838748f7e19c28ba00153ab78e427b1244c2bd40b9f"
+  },
+  {
+    "file": "frontend/src/components/games/word-association/core.mjs",
+    "sha256": "a41f614f8356ad1bb50e0f8c50b75037ae52c022d9f43ff41bfdb112d6de69d4"
+  },
+  {
+    "file": "frontend/src/components/games/word-association/moonshineRecognition.ts",
+    "sha256": "516cbbc3d6cf256f8a4b8f313a0c1ed9f6731cfe5238b578f51585027ae1028c"
+  },
+  {
+    "file": "frontend/src/components/games/word-association/sherpaRecognition.ts",
+    "sha256": "5822b75c68625806d56c4486cbfb7e77058e8d4e7b3ad6291fdc1e47ae611e90"
+  },
+  {
+    "file": "frontend/src/components/games/word-association/topic-references.json",
+    "sha256": "d23a9614512fc3e43ddd47f23dcbb65379fb5bd25c17c47929bc6e95c64e9dc8"
+  },
+  {
+    "file": "frontend/src/components/games/word-association/topics.ts",
+    "sha256": "dcd6c14aebe4454d63d5f06ad7364669da6fb194219f868a7c2e359b6db5fc60"
+  },
+  {
+    "file": "frontend/src/components/games/word-association/travel-references.json",
+    "sha256": "10ba6b33e6022bfdb56332b9ef96298eac59140c19502641bb4bddfb4a19f4cc"
+  },
+  {
+    "file": "frontend/src/components/games/word-association/travel-scores.json",
+    "sha256": "301f5d94a8f53d4a762eebd749be5fdfd80d9bec94f38226eba1a3a83ab9d735"
+  },
+  {
+    "file": "frontend/src/components/games/word-association/travelScoring.d.mts",
+    "sha256": "d5b03cf2afb38860a4314814d17238a86bd2e508f67f8cbd98dadccb395c969b"
+  },
+  {
+    "file": "frontend/src/components/games/word-association/travelScoring.mjs",
+    "sha256": "3d2ec29a4a2d065306b5783d97cbeb2ffd8d6e7ff96562b345a77cc4a0f5b45b"
+  },
+  {
+    "file": "frontend/src/components/games/word-association/useWordAssociation.ts",
+    "sha256": "723aa56fcdf7069d85fb53a86b37aa7ec2ea1c73abf90b3219efd4be1db6a790"
+  },
+  {
+    "file": "frontend/src/components/games/word-association/word-association.module.css",
+    "sha256": "72001571892df91afd94e8e5c35b7fa4b9d02401867e975047de2760237f1c1c"
+  },
+  {
+    "file": "frontend/src/components/games/wordle/README.md",
+    "sha256": "36e2473269ffa23f0fb90604d7238e4377415ce30c9e11a41667fe3206d400b7"
+  },
+  {
+    "file": "frontend/src/components/games/wordle/REFERENCE-ANALYSIS.md",
+    "sha256": "5d2a4b20b71198e01a8a7304c9e7038f0cb70c18457614b8fe12e28bf228a90c"
+  },
+  {
+    "file": "frontend/src/components/games/wordle/WordleGame.tsx",
+    "sha256": "f409653d312b3004030e3fb93c0fc83e0acfea91f449c6da12939273a36f3629"
+  },
+  {
+    "file": "frontend/src/components/games/wordle/content.ts",
+    "sha256": "3742d44226d4f4216286a734db24daaf4fcedc6c6018ee628562066502696702"
+  },
+  {
+    "file": "frontend/src/components/games/wordle/wordle.module.css",
+    "sha256": "372aa1935dfbbf34eda3d250c39c1bf2dab487c186ce4723c58d97bb5cc33cbc"
+  },
+  {
+    "file": "frontend/src/components/books/components/BookCard.tsx",
+    "sha256": "d66b4ffed24614ef7ed51998846ec15d1691bb751c10907a035c3c10879f9212"
+  },
+  {
+    "file": "frontend/src/components/books/components/BookFilters.tsx",
+    "sha256": "4b865e9da6b54951105a51c90cb6b845e7c67e25bf51f07791db9b54e8d22e7a"
+  },
+  {
+    "file": "frontend/src/components/books/components/BooksCatalog.tsx",
+    "sha256": "68159e0094cafe22b97b1e96b2f90f2e7d4d30881bb60b7be0d8a164b064121c"
+  },
+  {
+    "file": "frontend/src/components/books/components/book-card.module.css",
+    "sha256": "54a6f60b1a5cca7a3855054f9b0006121f0b868c196503607d84e6fe0aeb7033"
+  },
+  {
+    "file": "frontend/src/components/books/components/book-filters.module.css",
+    "sha256": "560458037f8fb54087f56fd13d6d4d885d5dd50df5bb628b1b7a15f6b2ccf043"
+  },
+  {
+    "file": "frontend/src/components/books/components/books-catalog.module.css",
+    "sha256": "75a0ed43a0cedff7379797db5ab3bc99ba7435c4dc1de93f9a95a62ce991b358"
+  },
+  {
+    "file": "frontend/src/components/books/components/options.ts",
+    "sha256": "41dd3186bd7f92870641fc54ececba47fb006a3c5e8463ce20116f60300af801"
+  },
+  {
+    "file": "frontend/src/components/books/types/books.types.ts",
+    "sha256": "44e99a344d23a0bf24b85999648edef789b8aee9a19a1638b0c0bae2bf125c51"
+  },
+  {
+    "file": "frontend/src/components/exams/ExamModeProvider.tsx",
+    "sha256": "ffbfd95f33b31ec4386c5cddc866dcbb45b8a3394122c50fb77d8327c8969b17"
+  },
+  {
+    "file": "frontend/src/components/exams/components/ExamAttentionWarning.tsx",
+    "sha256": "53c3ad3795b4ff833addd16be94bfd138be500080cfc00e83cf591c17a3636bb"
+  },
+  {
+    "file": "frontend/src/components/exams/components/ExamEditor.tsx",
+    "sha256": "7233ef27ec92aea488c9fcffa32b52a812c5f402c845f4982a88b9ac328bc33a"
+  },
+  {
+    "file": "frontend/src/components/exams/components/InstructorSignIn.tsx",
+    "sha256": "ce120e094978b56fb450eab6ce480413d4d9440e1c79cfb3e3b83cf6d2c1d503"
+  },
+  {
+    "file": "frontend/src/components/exams/components/ListeningPaper.tsx",
+    "sha256": "c14ece7fb703b0b709c4d2e5f0ce83d3e63b2b2529349b9550929ab97a152a35"
+  },
+  {
+    "file": "frontend/src/components/exams/components/ReadingPaper.tsx",
+    "sha256": "1fd2f96a1d07020dfff8e8398e8d600b43165318b4bca1a2dd501777de8315b0"
+  },
+  {
+    "file": "frontend/src/components/exams/components/SpeakingScreen.tsx",
+    "sha256": "65214940e9adc7aed732215ed2c1ab8a5c22891d4ae9ed0616fe4478ba927c67"
+  },
+  {
+    "file": "frontend/src/components/exams/components/SpeakingTimer.tsx",
+    "sha256": "fceb2912b20106d08d93be80711f257705e64a76ed3fc1c350663d21da7546c1"
+  },
+  {
+    "file": "frontend/src/components/exams/components/TestWorkspace.tsx",
+    "sha256": "cb4801caaa459810741e9250e3318ddbef4ef5592d397279092da0e4e3cb2fed"
+  },
+  {
+    "file": "frontend/src/components/exams/components/TestingDashboard.tsx",
+    "sha256": "d8dcaff5e251fbc60c0cb96bd3608d710d0f720969c6aebfa8fbce3390e12d4b"
+  },
+  {
+    "file": "frontend/src/components/exams/components/WritingPaper.tsx",
+    "sha256": "51b8ed70000ddf023eb0d82e58dbcd8cab4f0c80b18c50ad111696b0e8d74226"
+  },
+  {
+    "file": "frontend/src/components/exams/components/exam-attention.module.css",
+    "sha256": "be094d48396c62650724c600356b8bb7b8281ac55b3a067127f4a7c2547aa237"
+  },
+  {
+    "file": "frontend/src/components/exams/components/exam-attention.ts",
+    "sha256": "48ba7954294021d74eaeea864b0039e05c40d9a136b4d142b5c5ed10a02b0157"
+  },
+  {
+    "file": "frontend/src/components/exams/components/listening-paper.module.css",
+    "sha256": "e0241a02399d602779da81ceec4c5fb34807d0285ab4a4d1aab96b49f7ebca0b"
+  },
+  {
+    "file": "frontend/src/components/exams/components/reading-paper.module.css",
+    "sha256": "8cde6be0d9eb198a29c34a350e83b60bdbd50b0f9ea831c63ca51803ea717439"
+  },
+  {
+    "file": "frontend/src/components/exams/components/speaking-screen.module.css",
+    "sha256": "6eb03119a6cc2945627b089ce24403c5f4d809aa321f8725e54f18046edf9fdf"
+  },
+  {
+    "file": "frontend/src/components/exams/components/test.module.css",
+    "sha256": "c334f8c131907460e9457eb9e20ac3cf5cd693206cc3b4b00dc934a72bbf5169"
+  },
+  {
+    "file": "frontend/src/components/exams/components/testing-dashboard.module.css",
+    "sha256": "d985096f4f6b7db3ca70cbeea13be92d8479819f4332a95daddbf64c9e2ef665"
+  },
+  {
+    "file": "frontend/src/components/exams/components/useExamActivity.ts",
+    "sha256": "68f432df7bf8c792101fc23c621365efd2d7ede34f9de8854e4b3bab2c03590b"
+  },
+  {
+    "file": "frontend/src/components/exams/components/useExamTabTracking.ts",
+    "sha256": "d558e88af6c9cec5b4b4a906b9003ebc27409707b328c87227dad474033f27dd"
+  },
+  {
+    "file": "frontend/src/components/exams/components/writing-paper.module.css",
+    "sha256": "9b58664628ff83af5ba2e3e10e1df6ab27176fad3349a8f8d9a2910578b93906"
+  },
+  {
+    "file": "frontend/src/components/exams/types.ts",
+    "sha256": "858b21393d9b44b2a5685361de5e2384e8d53b0a7dfdf94c4a292760657f0050"
+  },
+  {
+    "file": "frontend/src/components/home/BearTracker.tsx",
+    "sha256": "386b6c6eaa51d143459ff822bb9e0a295379ebf218d3e52bd0ab612fa09b32e0"
+  },
+  {
+    "file": "frontend/src/components/home/BeeCursor.tsx",
+    "sha256": "8f511c19adaff9c2c28691a0080de36edebbcc300e9eff4b326490252e99f0a5"
+  },
+  {
+    "file": "frontend/src/components/home/README.md",
+    "sha256": "b98f6e9934952d92c38bb50958933311fea9ca83c10a9164ef9433e43e488f37"
+  },
+  {
+    "file": "frontend/src/components/home/bear-tracker.module.css",
+    "sha256": "4f81438f4e12cd4ebf23be76b9640cd5262e7bf8dc5ff138b90eebcf6400d753"
+  },
+  {
+    "file": "frontend/src/components/home/bee-cursor.module.css",
+    "sha256": "def2152160526690c000f4a26652640476baa1b4c92395f1f8c483c0d50580d5"
+  },
+  {
+    "file": "frontend/src/components/home/home.module.css",
+    "sha256": "992445b3a91c82beaa582f35259eeeb64d88d5167ddbe117063e3a763b1a0488"
+  },
+  {
+    "file": "frontend/src/app/page.tsx",
+    "sha256": "20142350af6217dbb69bf53b5761e872e1fd77479cb32024474d6fb53c7b34ac"
+  },
+  {
+    "file": "frontend/src/styles/globals.css",
+    "sha256": "f41d0a94f48d0d2db82e88c34d24ee54f10afc721e8a824ee3693a10c3c38bfa"
+  },
+  {
+    "file": "frontend/src/components/layout/SiteHeader.tsx",
+    "sha256": "ecad4c1071c042a18ba89e29a23bcdc0368563d7222297955cb52d85e06b0cc5"
+  }
+]

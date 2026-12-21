@@ -1,0 +1,40 @@
+{
+  "copied_sources": [
+    {
+      "snapshot": "a1-a2plus-vocabulary-review.csv",
+      "original_project": "Dallas Center Games",
+      "original_path": "game-documentation/a1-a2plus/vocabulary-review.csv",
+      "sha256": "2414836f1e58aaa7117dd9dabd3c9f35d428031873d309ac9701d8b8c42bd1cb"
+    },
+    {
+      "snapshot": "b1-b2plus-vocabulary-review.csv",
+      "original_project": "Dallas Center Games",
+      "original_path": "game-documentation/b1-b2plus/vocabulary-review.csv",
+      "sha256": "a135087a1ab510bc1d0b9ee273a4cc1a1db37c2862c77af572064faad2518387"
+    },
+    {
+      "snapshot": "ideas-vocabulary-bank.json",
+      "original_project": "Dallas Center Games",
+      "original_path": "game-documentation/ideas-vocabulary-bank.json",
+      "sha256": "628742d756ac765b3da52b42b6a87ca3283e93950ce768267da85c5c10fca0e6"
+    }
+  ],
+  "history_content_revisions": [
+    "e70f8a4d933a74c5fed0db017f140b04049a524a",
+    "0be0e0ac064aaaba89b78b96c31a9b15e45222b8",
+    "cef1c769ada9fac2ba9ef046858117fc47616697",
+    "fb05cd871d4dc399fb4f43766d27b0e6cf7f29d4",
+    "774483b01e6bd78982cca82c5bbf153a1f269bf2",
+    "fbd1e922de211c319f1487196f864e531ea67c87",
+    "a7b5761528c08eb394b056867cd11837c386078b",
+    "6973b292f9ab410ca58c0540255cfb55ae238621"
+  ],
+  "unique_git_blobs_examined": 103,
+  "projected_documents": 68,
+  "excluded": [
+    "V2 catalog UI (no lexical database)",
+    "learning-path sample sentences (not a vocabulary list)",
+    "reading prose and questions",
+    "ungraded WordNet and recognition lexicons"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "verifiedAt": "2026-12-16T20:07:02.809Z",
+  "originalUsersUnchanged": true,
+  "existingUsers": 7,
+  "originalHistoryCountsUnchanged": true,
+  "newTables": 37,
+  "newIndexes": 23,
+  "booksAvailable": 21,
+  "booksExpected": 21,
+  "pdfRangeReadable": true,
+  "foreignKeyErrors": 0,
+  "liveAppMutationsDuringVerification": 0
+}

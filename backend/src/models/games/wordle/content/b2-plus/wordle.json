@@ -1,0 +1,1614 @@
+{
+  "schema_version": "2.0",
+  "review_status": "assistant_reviewed_pending_user_approval",
+  "game": "Wordle",
+  "game_key": "wordle",
+  "level": "B2+",
+  "source_book_id": "gateway-b2plus",
+  "source_book_title": "Gateway to the World B2+ Student's Book",
+  "printed_cefr": "B2+",
+  "mapping_status": "direct; source has 10 units, so progression units 11-12 remain unmapped",
+  "sets_per_block": 15,
+  "blocks": [
+    {
+      "block": 1,
+      "progression_units": [
+        1,
+        2,
+        3
+      ],
+      "sets": [
+        {
+          "set_id": "wordle-b2-plus-b1-s01",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-07-loose-r2258",
+            "english": "loose"
+          },
+          "hints": [
+            "Topic: Describing clothes and fashion",
+            "First letter: L",
+            "Vowel pattern: _VV_V"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b1-s02",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-07-match-r2260",
+            "english": "match"
+          },
+          "hints": [
+            "Topic: Describing clothes and fashion",
+            "First letter: M",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b1-s03",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-07-plain-r2267",
+            "english": "plain"
+          },
+          "hints": [
+            "Topic: Describing clothes and fashion",
+            "First letter: P",
+            "Vowel pattern: __VV_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b1-s04",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-07-smart-r2271",
+            "english": "smart"
+          },
+          "hints": [
+            "Topic: Describing clothes and fashion",
+            "First letter: S",
+            "Vowel pattern: __V__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b1-s05",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-07-tight-r2279",
+            "english": "tight"
+          },
+          "hints": [
+            "Topic: Describing clothes and fashion",
+            "First letter: T",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b1-s06",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-08"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-08-break-r2293",
+            "english": "break"
+          },
+          "hints": [
+            "Topic: Words with more than one meaning",
+            "First letter: B",
+            "Vowel pattern: __VV_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b1-s07",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-08"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-08-catch-r2294",
+            "english": "catch"
+          },
+          "hints": [
+            "Topic: Words with more than one meaning",
+            "First letter: C",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b1-s08",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-08"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-08-clear-r2295",
+            "english": "clear"
+          },
+          "hints": [
+            "Topic: Words with more than one meaning",
+            "First letter: C",
+            "Vowel pattern: __VV_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b1-s09",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-08"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-08-cover-r2296",
+            "english": "cover"
+          },
+          "hints": [
+            "Topic: Words with more than one meaning",
+            "First letter: C",
+            "Vowel pattern: _V_V_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b1-s10",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-08"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-08-point-r2302",
+            "english": "point"
+          },
+          "hints": [
+            "Topic: Words with more than one meaning",
+            "First letter: P",
+            "Vowel pattern: _VV__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b1-s11",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-08"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-08-since-r2303",
+            "english": "since"
+          },
+          "hints": [
+            "Topic: Words with more than one meaning",
+            "First letter: S",
+            "Vowel pattern: _V__V"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b1-s12",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-01"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-01-actor-r1860",
+            "english": "actor"
+          },
+          "hints": [
+            "Topic: Word formation - noun suffixes",
+            "First letter: A",
+            "Vowel pattern: V__V_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b1-s13",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-01"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-01-owner-r1870",
+            "english": "owner"
+          },
+          "hints": [
+            "Topic: Word formation - noun suffixes",
+            "First letter: O",
+            "Vowel pattern: V__V_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b1-s14",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-01"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-01-groan-r1904",
+            "english": "groan"
+          },
+          "hints": [
+            "Topic: Ways of talking",
+            "First letter: G",
+            "Vowel pattern: __VV_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b1-s15",
+          "block": 1,
+          "progression_units": [
+            1,
+            2,
+            3
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-01"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-01-whine-r1908",
+            "english": "whine"
+          },
+          "hints": [
+            "Topic: Ways of talking",
+            "First letter: W",
+            "Vowel pattern: __V_V"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        }
+      ]
+    },
+    {
+      "block": 2,
+      "progression_units": [
+        4,
+        5,
+        6
+      ],
+      "sets": [
+        {
+          "set_id": "wordle-b2-plus-b2-s01",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-06"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-06-villa-r2132",
+            "english": "villa"
+          },
+          "hints": [
+            "Topic: Accommodation",
+            "First letter: V",
+            "Vowel pattern: _V__V"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b2-s02",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-06"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-06-hilly-r2149",
+            "english": "hilly"
+          },
+          "hints": [
+            "Topic: Describing cities and towns",
+            "First letter: H",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b2-s03",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-01"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-01-actor-r1860",
+            "english": "actor"
+          },
+          "hints": [
+            "Topic: Word formation - noun suffixes",
+            "First letter: A",
+            "Vowel pattern: V__V_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b2-s04",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-01"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-01-owner-r1870",
+            "english": "owner"
+          },
+          "hints": [
+            "Topic: Word formation - noun suffixes",
+            "First letter: O",
+            "Vowel pattern: V__V_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b2-s05",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-01"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-01-groan-r1904",
+            "english": "groan"
+          },
+          "hints": [
+            "Topic: Ways of talking",
+            "First letter: G",
+            "Vowel pattern: __VV_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b2-s06",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-01"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-01-whine-r1908",
+            "english": "whine"
+          },
+          "hints": [
+            "Topic: Ways of talking",
+            "First letter: W",
+            "Vowel pattern: __V_V"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b2-s07",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-03"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-03-fazed-r1964",
+            "english": "fazed"
+          },
+          "hints": [
+            "Topic: The human mind",
+            "First letter: F",
+            "Vowel pattern: _V_V_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b2-s08",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-03"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-03-grasp-r1967",
+            "english": "grasp"
+          },
+          "hints": [
+            "Topic: The human mind",
+            "First letter: G",
+            "Vowel pattern: __V__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b2-s09",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-07-flyer-r2183",
+            "english": "flyer"
+          },
+          "hints": [
+            "Topic: Advertising and selling",
+            "First letter: F",
+            "Vowel pattern: ___V_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b2-s10",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-07-baggy-r2240",
+            "english": "baggy"
+          },
+          "hints": [
+            "Topic: Describing clothes and fashion",
+            "First letter: B",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b2-s11",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-07-check-r2243",
+            "english": "check"
+          },
+          "hints": [
+            "Topic: Describing clothes and fashion",
+            "First letter: C",
+            "Vowel pattern: __V__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b2-s12",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-07-loose-r2258",
+            "english": "loose"
+          },
+          "hints": [
+            "Topic: Describing clothes and fashion",
+            "First letter: L",
+            "Vowel pattern: _VV_V"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b2-s13",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-07-match-r2260",
+            "english": "match"
+          },
+          "hints": [
+            "Topic: Describing clothes and fashion",
+            "First letter: M",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b2-s14",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-07-plain-r2267",
+            "english": "plain"
+          },
+          "hints": [
+            "Topic: Describing clothes and fashion",
+            "First letter: P",
+            "Vowel pattern: __VV_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b2-s15",
+          "block": 2,
+          "progression_units": [
+            4,
+            5,
+            6
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-07-smart-r2271",
+            "english": "smart"
+          },
+          "hints": [
+            "Topic: Describing clothes and fashion",
+            "First letter: S",
+            "Vowel pattern: __V__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        }
+      ]
+    },
+    {
+      "block": 3,
+      "progression_units": [
+        7,
+        8,
+        9
+      ],
+      "sets": [
+        {
+          "set_id": "wordle-b2-plus-b3-s01",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-03"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-03-grasp-r1967",
+            "english": "grasp"
+          },
+          "hints": [
+            "Topic: The human mind",
+            "First letter: G",
+            "Vowel pattern: __V__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b3-s02",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-05"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-05-court-r2056",
+            "english": "court"
+          },
+          "hints": [
+            "Topic: Minor offences and punishment",
+            "First letter: C",
+            "Vowel pattern: _VV__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b3-s03",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-05"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-05-judge-r2064",
+            "english": "judge"
+          },
+          "hints": [
+            "Topic: Minor offences and punishment",
+            "First letter: J",
+            "Vowel pattern: _V__V"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b3-s04",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-05"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-05-valid-r2076",
+            "english": "valid"
+          },
+          "hints": [
+            "Topic: Minor offences and punishment",
+            "First letter: V",
+            "Vowel pattern: _V_V_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b3-s05",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-05"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-05-arise-r2094",
+            "english": "arise"
+          },
+          "hints": [
+            "Topic: More formal vocabulary",
+            "First letter: A",
+            "Vowel pattern: V_V_V"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b3-s06",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-06"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-06-villa-r2132",
+            "english": "villa"
+          },
+          "hints": [
+            "Topic: Accommodation",
+            "First letter: V",
+            "Vowel pattern: _V__V"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b3-s07",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-06"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-06-hilly-r2149",
+            "english": "hilly"
+          },
+          "hints": [
+            "Topic: Describing cities and towns",
+            "First letter: H",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b3-s08",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-07-flyer-r2183",
+            "english": "flyer"
+          },
+          "hints": [
+            "Topic: Advertising and selling",
+            "First letter: F",
+            "Vowel pattern: ___V_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b3-s09",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-07-baggy-r2240",
+            "english": "baggy"
+          },
+          "hints": [
+            "Topic: Describing clothes and fashion",
+            "First letter: B",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b3-s10",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-07-check-r2243",
+            "english": "check"
+          },
+          "hints": [
+            "Topic: Describing clothes and fashion",
+            "First letter: C",
+            "Vowel pattern: __V__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b3-s11",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-07-loose-r2258",
+            "english": "loose"
+          },
+          "hints": [
+            "Topic: Describing clothes and fashion",
+            "First letter: L",
+            "Vowel pattern: _VV_V"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b3-s12",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-07-match-r2260",
+            "english": "match"
+          },
+          "hints": [
+            "Topic: Describing clothes and fashion",
+            "First letter: M",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b3-s13",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-07-plain-r2267",
+            "english": "plain"
+          },
+          "hints": [
+            "Topic: Describing clothes and fashion",
+            "First letter: P",
+            "Vowel pattern: __VV_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b3-s14",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-07-smart-r2271",
+            "english": "smart"
+          },
+          "hints": [
+            "Topic: Describing clothes and fashion",
+            "First letter: S",
+            "Vowel pattern: __V__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b3-s15",
+          "block": 3,
+          "progression_units": [
+            7,
+            8,
+            9
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-07-tight-r2279",
+            "english": "tight"
+          },
+          "hints": [
+            "Topic: Describing clothes and fashion",
+            "First letter: T",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        }
+      ]
+    },
+    {
+      "block": 4,
+      "progression_units": [
+        10,
+        11,
+        12
+      ],
+      "sets": [
+        {
+          "set_id": "wordle-b2-plus-b4-s01",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-05"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-05-valid-r2076",
+            "english": "valid"
+          },
+          "hints": [
+            "Topic: Minor offences and punishment",
+            "First letter: V",
+            "Vowel pattern: _V_V_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b4-s02",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-05"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-05-arise-r2094",
+            "english": "arise"
+          },
+          "hints": [
+            "Topic: More formal vocabulary",
+            "First letter: A",
+            "Vowel pattern: V_V_V"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b4-s03",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-06"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-06-villa-r2132",
+            "english": "villa"
+          },
+          "hints": [
+            "Topic: Accommodation",
+            "First letter: V",
+            "Vowel pattern: _V__V"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b4-s04",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-06"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-06-hilly-r2149",
+            "english": "hilly"
+          },
+          "hints": [
+            "Topic: Describing cities and towns",
+            "First letter: H",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b4-s05",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-07-flyer-r2183",
+            "english": "flyer"
+          },
+          "hints": [
+            "Topic: Advertising and selling",
+            "First letter: F",
+            "Vowel pattern: ___V_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b4-s06",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-07-baggy-r2240",
+            "english": "baggy"
+          },
+          "hints": [
+            "Topic: Describing clothes and fashion",
+            "First letter: B",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b4-s07",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-07-check-r2243",
+            "english": "check"
+          },
+          "hints": [
+            "Topic: Describing clothes and fashion",
+            "First letter: C",
+            "Vowel pattern: __V__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b4-s08",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-07-loose-r2258",
+            "english": "loose"
+          },
+          "hints": [
+            "Topic: Describing clothes and fashion",
+            "First letter: L",
+            "Vowel pattern: _VV_V"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b4-s09",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-07-match-r2260",
+            "english": "match"
+          },
+          "hints": [
+            "Topic: Describing clothes and fashion",
+            "First letter: M",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b4-s10",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-07-plain-r2267",
+            "english": "plain"
+          },
+          "hints": [
+            "Topic: Describing clothes and fashion",
+            "First letter: P",
+            "Vowel pattern: __VV_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b4-s11",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-07-smart-r2271",
+            "english": "smart"
+          },
+          "hints": [
+            "Topic: Describing clothes and fashion",
+            "First letter: S",
+            "Vowel pattern: __V__"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b4-s12",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-07"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-07-tight-r2279",
+            "english": "tight"
+          },
+          "hints": [
+            "Topic: Describing clothes and fashion",
+            "First letter: T",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b4-s13",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-08"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-08-break-r2293",
+            "english": "break"
+          },
+          "hints": [
+            "Topic: Words with more than one meaning",
+            "First letter: B",
+            "Vowel pattern: __VV_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b4-s14",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-08"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-08-catch-r2294",
+            "english": "catch"
+          },
+          "hints": [
+            "Topic: Words with more than one meaning",
+            "First letter: C",
+            "Vowel pattern: _V___"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        },
+        {
+          "set_id": "wordle-b2-plus-b4-s15",
+          "block": 4,
+          "progression_units": [
+            10,
+            11,
+            12
+          ],
+          "source_unit_ids": [
+            "gateway-b2plus-unit-08"
+          ],
+          "coverage_cycle": 1,
+          "target": {
+            "term_id": "gateway-b2plus-unit-08-clear-r2295",
+            "english": "clear"
+          },
+          "hints": [
+            "Topic: Words with more than one meaning",
+            "First letter: C",
+            "Vowel pattern: __VV_"
+          ],
+          "visible_controls": [
+            "delete",
+            "enter"
+          ]
+        }
+      ]
+    }
+  ]
+}

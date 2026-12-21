@@ -1,0 +1,1 @@
+export const POINTS_PER_COMPLETED_GAME = 50;

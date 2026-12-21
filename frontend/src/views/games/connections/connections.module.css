@@ -1,0 +1,61 @@
+@reference "../../../styles/globals.css";
+
+.connections-grid.is-shaking {
+  animation: connections-shake 0.42s ease both;
+}
+
+@keyframes connections-shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-10px);
+  }
+  50% {
+    transform: translateX(10px);
+  }
+  75% {
+    transform: translateX(-5px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .connections-grid.is-shaking {
+    animation: none;
+  }
+}
+
+@layer utilities {
+  .solvedGroup {
+    @apply grid min-h-[76px] place-content-center gap-1 rounded-[10px] text-center;
+  }
+
+  .mistakes {
+    @apply flex items-center gap-[11px] text-[15px] leading-none text-[#5a5b57] max-[760px]:text-xs;
+  }
+
+  .shuffle {
+    @apply min-h-[46px] rounded-full border-[1.5px] border-[#17181a] bg-transparent px-[22px] text-[13px] font-semibold leading-none text-[#17181a] max-[420px]:min-h-[42px] max-[420px]:px-[15px] max-[420px]:text-[11px];
+  }
+
+  .deselect {
+    @apply min-h-[46px] rounded-full border-[1.5px] border-[#17181a] bg-transparent px-[22px] text-[13px] font-semibold leading-none text-[#17181a] opacity-100 disabled:cursor-default disabled:opacity-[.38] max-[420px]:min-h-[42px] max-[420px]:px-[15px] max-[420px]:text-[11px];
+  }
+
+  .submit {
+    @apply min-h-[46px] rounded-full border-[1.5px] border-[#17181a] bg-[#17181a] px-[22px] text-[13px] font-semibold leading-none text-[#f8f6ef] disabled:cursor-default disabled:opacity-[.38] max-[420px]:min-h-[42px] max-[420px]:px-[15px] max-[420px]:text-[11px];
+  }
+
+  .stage {
+    @apply grid h-dvh min-h-dvh grid-rows-[auto_1fr_auto] overflow-y-auto bg-[#f8f6ef] px-8 pb-[clamp(22px,5vh,42px)] pt-[clamp(58px,8vh,90px)] text-[#15171a] max-[900px]:h-auto max-[900px]:min-h-dvh max-[900px]:px-[18px] max-[760px]:px-4 max-[760px]:pt-[76px] max-[760px]:pb-6;
+  }
+
+  .tile {
+    @apply grid min-h-[clamp(68px,11vh,112px)] place-items-center [overflow-wrap:anywhere] rounded-[10px] border-0 bg-[#ebe9df] p-3 text-center text-[clamp(13px,1.35vw,18px)] font-extrabold leading-[1.1] tracking-[.035em] text-[#1b1d20] shadow-[0_2px_0_rgba(20,20,15,.04)] transition-[transform,background-color,color] duration-150 hover:-translate-y-[3px] hover:outline-2 hover:outline-[#161719] hover:outline-offset-2 focus-visible:-translate-y-[3px] focus-visible:outline-2 focus-visible:outline-[#161719] focus-visible:outline-offset-2 max-[900px]:min-h-[clamp(64px,10vh,92px)] max-[760px]:min-h-[84px] max-[760px]:p-2 max-[760px]:text-[11px] max-[420px]:min-h-[68px] max-[420px]:text-xs;
+  }
+
+  .tile[aria-pressed="true"] {
+    @apply bg-red-500 text-white -translate-y-0.5;
+  }
+}
