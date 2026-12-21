@@ -20,7 +20,7 @@ export function SiteFooter() {
     classAccess =
       session && ["student", "teacher", "admin"].includes(session.role);
   return (
-    <div className="bg-white dark:bg-black">
+    <div>
       <footer id="footer" className={styles.footer}>
         <div className={styles.container}>
           <div className="mvc-footer-col mvc-footer-brand">

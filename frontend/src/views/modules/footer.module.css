@@ -1,8 +1,10 @@
 @reference "../../styles/globals.css";
+@custom-variant dark (&:where(:global(.dark), :global(.dark) *));
 
 /* The shared footer keeps the MVC layout and its existing navigation hooks. */
 .footer {
-  @apply bg-black px-[60px] pt-[80px] pb-[100px] text-white leading-normal [font-family:Plus_Jakarta_Sans,sans-serif];
+  @apply bg-white px-[60px] pt-[80px] pb-[100px] text-black dark:bg-black dark:text-white leading-normal;
+  font-family: "Plus Jakarta Sans", sans-serif;
 }
 
 .container {
@@ -14,7 +16,7 @@
 }
 
 .footer h3 {
-  @apply mb-2 text-[1rem] font-bold tracking-[0.02em] text-white;
+  @apply mb-2 text-[1rem] font-bold tracking-[0.02em] text-black dark:text-white;
 }
 
 .footer ul {
@@ -22,7 +24,10 @@
 }
 
 .footer li a {
-  @apply inline-flex items-center gap-[0.4rem] text-[0.9rem] font-normal text-[#b0b0b0] no-underline [transition:color_0.2s_ease,transform_0.2s_ease];
+  @apply inline-flex items-center gap-[0.4rem] text-[0.9rem] font-normal text-[#5A5A5A] dark:text-[#b0b0b0] no-underline;
+  transition:
+    color 0.2s ease,
+    transform 0.2s ease;
 }
 
 .signIn {
@@ -43,7 +48,10 @@
 }
 
 .footer :global(.mvc-social-icons) a {
-  @apply flex items-center justify-center text-white [transition:transform_0.2s_ease,opacity_0.2s_ease];
+  @apply flex items-center justify-center text-black dark:text-white;
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease;
 }
 
 .footer :global(.mvc-social-icons) a:hover {
