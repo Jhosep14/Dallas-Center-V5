@@ -2,6 +2,7 @@ import { randomUUID } from "node:crypto";
 import { batch, one } from "../../../db/queries";
 import { getAppSession, limaDay, sha256 } from "../../auth/session";
 import { persistSnapshot } from "./progress.model";
+import { currentUsage, usageSubjectId } from "./rounds.model";
 import { GAME_IDS, PRACTICE_GAME_IDS } from "./catalog";
 export async function startGame(input: any) {
   const game = input.gameId;
@@ -27,22 +28,10 @@ export async function startGame(input: any) {
       input.deviceToken.length > 200)
   )
     throw new Error("A guest browser token is required.");
-  const subjectId = s ? s.id : await sha256(input.deviceToken),
+  const subjectId = s
+      ? usageSubjectId(s, input.requestId)
+      : await sha256(input.deviceToken),
     day = limaDay();
-  const existing = await one<any>(
-    "SELECT * FROM usage_events WHERE request_id=?",
-    input.requestId,
-  );
-  if (existing) {
-    if (
-      existing.subject_id !== subjectId ||
-      existing.subject_type !== subjectType ||
-      existing.game_code !== game ||
-      existing.lima_day !== day
-    )
-      throw new Error("This round belongs to another request.");
-    return { allowed: true, consumed: false, usageId: existing.id };
-  }
   const id = randomUUID(),
     now = new Date().toISOString();
   await batch([
@@ -77,6 +66,17 @@ export async function startGame(input: any) {
         ? "You have already played this game today. Come back tomorrow."
         : "Guests can play two different games each day, once each. Sign in to play each game once daily.",
     };
+  // A concurrent retry can win the insert. Never hand out a different user's
+  // cookie or the discarded UUID from this request.
+  if (
+    accepted.subject_id !== subjectId ||
+    accepted.subject_type !== subjectType ||
+    accepted.game_code !== game ||
+    accepted.lima_day !== day
+  )
+    throw new Error("This round belongs to another request.");
+  if (s?.role === "admin" || accepted.id !== id)
+    return { allowed: true, consumed: false, usageId: accepted.id };
   return {
     allowed: true,
     consumed: true,
@@ -123,14 +123,7 @@ export async function saveProgress(input: any) {
         : input.level !== s.level)
   )
     throw new Error("This game level is not assigned to you.");
-  const usage = await one<any>(
-    "SELECT id FROM usage_events WHERE subject_type='user' AND subject_id=? AND game_code=? AND lima_day=?",
-    s.id,
-    input.game,
-    limaDay(),
-  );
-  if (!usage)
-    throw new Error("Start a valid game round before saving progress.");
+  const usage = await currentUsage(input.game);
   const a = input.attempt,
     now = new Date().toISOString();
   const round = await one<any>(

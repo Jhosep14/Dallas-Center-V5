@@ -16,6 +16,24 @@ export function guestToken() {
   return token;
 }
 
+export async function requestGameStart(
+  gameId: string,
+  requestId: string,
+  signal?: AbortSignal,
+) {
+  const response = await apiFetch("/api/usage/start", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    signal,
+    body: JSON.stringify({ gameId, requestId, deviceToken: guestToken() }),
+  });
+  return (await response.json()) as {
+    allowed?: boolean;
+    error?: string;
+    onboardingRequired?: boolean;
+  };
+}
+
 export function useGameSession(
   gameId: VocabularyGameCode | PracticeGame["id"],
   enabled = true,
@@ -38,18 +56,8 @@ export function useGameSession(
   useEffect(() => {
     if (!enabled) return;
     const controller = new AbortController();
-    void apiFetch("/api/usage/start", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      signal: controller.signal,
-      body: JSON.stringify({ gameId, requestId, deviceToken: guestToken() }),
-    })
-      .then(async (response) => {
-        const payload = (await response.json()) as {
-          allowed?: boolean;
-          error?: string;
-          onboardingRequired?: boolean;
-        };
+    void requestGameStart(gameId, requestId, controller.signal)
+      .then((payload) => {
         setState({
           loading: false,
           allowed: Boolean(payload.allowed),

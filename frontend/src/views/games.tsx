@@ -108,14 +108,14 @@ export function GamesCatalog() {
               ? canPlayPartyPop("pre-intermediate", session?.level, {
                   developer: session?.role === "admin",
                 })
-              : (session?.role === "admin" && game.id !== "word-association") ||
+              : session?.role === "admin" ||
                 levelRank(effectiveLevel) >= levelRank(minLevel);
           const isAvailable = levelAllowsGame;
 
           return (
             <GameCard
               assignment={assignment}
-              eager={index < 2}
+              eager={index < 3}
               game={game}
               isAvailable={isAvailable}
               key={game.id}

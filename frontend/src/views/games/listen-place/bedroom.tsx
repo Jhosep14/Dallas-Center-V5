@@ -1,4 +1,6 @@
 "use client";
+import Link from "next/link";
+import Image from "next/image";
 import {
   useEffect,
   useRef,
@@ -7,6 +9,7 @@ import {
   type PointerEvent,
 } from "react";
 import {
+  ArrowLeft,
   ArrowRight,
   AudioLines,
   Check,
@@ -56,9 +59,17 @@ function Sprite({ name }: { name: keyof typeof sprites }) {
 }
 type Panel = "help" | "results" | Mode;
 type Drag = { id: number; word: Item; x: number; y: number; moved: boolean };
-export default function Bedroom({ tracks }: { tracks: Track[] }) {
+export default function Bedroom({
+  tracks,
+  initialMode,
+  catalog,
+}: {
+  tracks: Track[];
+  initialMode: Mode;
+  catalog: boolean;
+}) {
   const [order, setOrder] = useState(() => shuffle(tracks));
-  const [mode, setMode] = useState<Mode>("practice");
+  const [mode, setMode] = useState<Mode>(initialMode);
   const [answers, setAnswers] = useState<Answer[]>([]);
   const [plays, setPlays] = useState<number[]>([]);
   const [mistakes, setMistakes] = useState<Set<number>>(new Set());
@@ -81,6 +92,8 @@ export default function Bedroom({ tracks }: { tracks: Track[] }) {
   const advance = useRef<ReturnType<typeof setTimeout>>(undefined);
   const generation = useRef(0);
   const exercise = mode === "practice";
+  const fromAssessment = initialMode === "assessment";
+  const returnHref = fromAssessment ? "/games/assessment" : "/games";
   const total = tracks.length;
   const done = answers.length === total;
   const index = Math.min(answers.length, total - 1);
@@ -370,10 +383,33 @@ export default function Bedroom({ tracks }: { tracks: Track[] }) {
       <div className={s.layout}>
         <header className={s.header}>
           <h1 lang="en">
-            <span className={s.mark}>
-              <AudioLines />
-            </span>
-            Listen &amp; Place
+            {catalog ? (
+              <>
+                <Link
+                  className={s.mark}
+                  href={returnHref}
+                  aria-label={
+                    fromAssessment ? "Back to Assessment" : "Back to games"
+                  }
+                >
+                  <ArrowLeft />
+                </Link>
+                <Image
+                  className={s.logo}
+                  alt="DRAGOP"
+                  src="/assets/listen-place/dragop.png"
+                  width={384}
+                  height={216}
+                />
+              </>
+            ) : (
+              <>
+                <span className={s.mark}>
+                  <AudioLines />
+                </span>
+                Listen &amp; Place
+              </>
+            )}
           </h1>
           <div className={s.topic} lang="en">
             Bedroom <b>A1</b>
@@ -629,6 +665,12 @@ export default function Bedroom({ tracks }: { tracks: Track[] }) {
               <RotateCcw />
               Jugar otra vez
             </button>
+            {catalog && (
+              <Link className={s.returnLink} href={returnHref}>
+                <ArrowLeft size={17} />{" "}
+                {fromAssessment ? "Volver a Assessment" : "Volver a juegos"}
+              </Link>
+            )}
           </>
         ) : (
           panel && (

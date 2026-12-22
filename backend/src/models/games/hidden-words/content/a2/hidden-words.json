@@ -9999,7 +9999,17 @@
             },
             {
               "term_id": "replacement-windy",
-              "english": "windy"
+              "english": "windy",
+              "image": {
+                "asset_id": "modern-wind-4a0f466d",
+                "src": "/assets/hidden-words/modern-photos/wind.webp",
+                "alt": "A lone tree bending in the wind.",
+                "caption": "Photo by Khamkéo",
+                "creator": "Khamkéo",
+                "license": "Unsplash License",
+                "license_url": "https://unsplash.com/license",
+                "source_url": "https://unsplash.com/photos/trees-with-wind-photo-WtwSsqwYlA0"
+              }
             },
             {
               "term_id": "replacement-running",
@@ -10411,7 +10421,17 @@
             },
             {
               "term_id": "replacement-a-bunch",
-              "english": "A bunch"
+              "english": "A bunch",
+              "image": {
+                "asset_id": "modern-a-bunch-of-36aa7328",
+                "src": "/assets/hidden-words/modern-photos/a-bunch-of.webp",
+                "alt": "A bunch of ripe bananas.",
+                "caption": "Photo by LaNette",
+                "creator": "LaNette",
+                "license": "Pexels License",
+                "license_url": "https://www.pexels.com/license/",
+                "source_url": "https://www.pexels.com/photo/fresh-organic-ripe-bananas-close-up-image-39056034/"
+              }
             },
             {
               "term_id": "replacement-apartment-flat",
@@ -11505,7 +11525,7 @@
               "a2-u10-use-a-computer"
             ],
             [
-              "a2-u10-understand-feelings",
+              "replacement-work-in-a-team",
               "a2-u10-ride-a-bicycle",
               "a2-u10-communicate",
               "a2-u10-drive-a-car",
@@ -11514,7 +11534,7 @@
             [
               "a2-u10-play-a-musical-instrument",
               "replacement-ask-for-help",
-              "replacement-work-in-a-team",
+              "a2-u10-understand-feelings",
               "a2-u10-use-a-computer",
               "replacement-work-in-a-team",
               "a2-u10-ride-a-bicycle"

@@ -157,6 +157,61 @@ test("local platform integration", async (t) => {
       for (const { name } of tables) sqlite.exec(`DROP VIEW temp."v5_${name}"`);
     },
   );
+  await t.test(
+    "only admins can fetch the assessment catalog and speaking scenario",
+    async () => {
+      async function ask(client: Client, field: string) {
+        const response = await fetch(base + "/graphql", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            cookie: [...client.cookies]
+              .map(([key, value]) => key + "=" + value)
+              .join("; "),
+          },
+          body: JSON.stringify({ query: "{ " + field + " }" }),
+        });
+        return (await response.json()) as {
+          data?: Record<string, any>;
+          errors?: unknown[];
+        };
+      }
+      const catalog = "assessmentUnits {number activities{href}}";
+      const scenario = "vacationAssessment {goals{id}}";
+      for (const field of [catalog, scenario]) {
+        for (const client of [guest, visitor, student, teacher]) {
+          const response = await ask(client, field);
+          assert.ok(response.errors?.length);
+          assert.ok(!response.data);
+        }
+      }
+      const units = (await ask(admin, catalog)).data?.assessmentUnits;
+      assert.deepEqual(
+        units.map((unit: { number: number }) => unit.number),
+        [1, 2],
+      );
+      assert.equal(
+        (await ask(admin, scenario)).data?.vacationAssessment.goals.length,
+        8,
+      );
+      for (const [group, ids] of [
+        ["female", ["02", "04"]],
+        ["male", ["01", "03"]],
+      ] as const) {
+        const query = `vacationAssessment(group: ${group}) { profile { id name portrait } brief { title objectives { goals } } goals { id value } }`;
+        const result = await ask(admin, query);
+        assert.equal(result.errors, undefined);
+        const card = result.data?.vacationAssessment;
+        assert.ok(ids.some((id) => id === card.profile.id));
+        assert.equal(card.goals[0].value, card.profile.name);
+        assert.equal(card.brief.objectives.length, 3);
+        assert.ok((await ask(student, query)).errors?.length);
+      }
+      const withoutRound = await ask(guest, "listenPlacePractice {word}");
+      assert.ok(withoutRound.errors?.length);
+      assert.ok(!withoutRound.data);
+    },
+  );
   await t.test("visitor has empty books and no classroom", async () => {
     assert.deepEqual((await visitor.call("/api/books")).body.books, []);
     assert.equal((await visitor.call("/api/classroom")).status, 403);
@@ -216,6 +271,56 @@ test("local platform integration", async (t) => {
       429,
     );
   });
+  await t.test(
+    "admin replays keep distinct authorized rounds and results",
+    async () => {
+      const start = (requestId: string) =>
+        admin.call("/api/usage/start", "POST", { gameId: "wordle", requestId });
+      const requestId = crypto.randomUUID();
+      const [first, retry] = await Promise.all([
+        start(requestId),
+        start(requestId),
+      ]);
+      assert.equal(first.body.allowed, true);
+      assert.equal(first.body.consumed, false);
+      assert.equal(first.body.usageId, retry.body.usageId);
+      const finish = async (level: string) => {
+        const play = await admin.call("/api/game-content", "GET", undefined, {
+          game: "wordle",
+          level,
+          block: 1,
+        });
+        assert.equal(play.status, 200, JSON.stringify(play.body));
+        const saved = await admin.call("/api/progress", "POST", {
+          game: "wordle",
+          level,
+          block: 1,
+          attempt: { setId: play.body.set.id, correct: 1, total: 1 },
+        });
+        assert.equal(saved.body.persisted, true, JSON.stringify(saved.body));
+      };
+      await finish("A2");
+      const second = await start(crypto.randomUUID());
+      assert.equal(second.body.allowed, true);
+      assert.notEqual(first.body.usageId, second.body.usageId);
+      await finish("B2");
+      const results = rawDatabase()
+        .prepare("SELECT user_id FROM game_results WHERE id IN (?,?)")
+        .all(first.body.usageId, second.body.usageId);
+      assert.equal(results.length, 2);
+      assert.equal(results[0].user_id, results[1].user_id);
+      const stolen = new Client();
+      stolen.cookies = new Map(teacher.cookies);
+      const key = "dallas-round-wordle";
+      stolen.cookies.set(key, admin.cookies.get(key)!);
+      const denied = await stolen.call("/api/game-content", "GET", undefined, {
+        game: "wordle",
+        level: "B2",
+        block: 1,
+      });
+      assert.equal(denied.status, 403);
+    },
+  );
   await t.test("content requires a valid authorized play", async () => {
     const r = await teacher.call("/api/game-content", "GET", undefined, {
       game: "wordle",
@@ -402,6 +507,24 @@ test("local platform integration", async (t) => {
       assert.equal(dashboard.body.assignments[0].user_id, "a2-1");
       assert.equal(games.body.assignments[0].remainingSets, 2);
       assert.equal(history.body.results[0].user_id, "a2-1");
+    },
+  );
+  await t.test(
+    "DRAGOP shares the daily limit except for authenticated admins",
+    async () => {
+      const start = (client: Client) =>
+        client.call("/api/usage/start", "POST", {
+          gameId: "dragop",
+          requestId: crypto.randomUUID(),
+          role: "admin",
+        });
+      for (const client of [student, teacher, admin]) {
+        assert.equal((await start(client)).status, 200);
+        assert.equal(
+          (await start(client)).status,
+          client === admin ? 200 : 429,
+        );
+      }
     },
   );
   await t.test("schedule rejects overlaps and invalid times", async () => {

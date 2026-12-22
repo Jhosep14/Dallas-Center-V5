@@ -1,5 +1,13 @@
+import {
+  assessmentUnits,
+  vacationAssessment,
+} from "../controllers/assessment.controller";
 import { GraphQLError } from "graphql";
-import { listenPlaceDemo } from "../controllers/listen-place.controller";
+import { hiddenWordsDemo } from "../controllers/hidden-words.controller";
+import {
+  listenPlaceDemo,
+  listenPlacePractice,
+} from "../controllers/listen-place.controller";
 import {
   meteorDefenseDemo,
   meteorDefensePractice,
@@ -23,8 +31,21 @@ export const coreTypeDefs = `
  input LoginInput {usernameOrEmail:String! password:String!}
  input RegistrationInput {name:String! email:String! username:String! password:String!}
  type SignOutResult {ok:Boolean!}
+ type HiddenWordsPicture {id:ID! english:String! src:String! alt:String!}
+ extend type Query {hiddenWordsDemo:[[HiddenWordsPicture!]!]!}
+ type SpeakingLine {id:ID! text:String!}
+ type SpeakingGoal {id:ID! label:String! value:String! example:String! fact:String sentence:String fragment:String}
+ enum RoleGroup {female male any}
+ type RoleProfile {id:ID! portrait:Int! name:String! mood:String! origin:String! home:String! nationality:String! city:String! job:String! phone:String!}
+ type SpeakingObjective {title:String! text:String! goals:[ID!]!}
+ type SpeakingBrief {level:String! unit:Int! skill:String! title:String! situation:String! objectives:[SpeakingObjective!]! note:String! action:String!}
+ type SpeakingScenario {lines:[SpeakingLine!]! goals:[SpeakingGoal!]! profile:RoleProfile! brief:SpeakingBrief!}
+ type AssessmentDescription {en:String! es:String!}
+ type AssessmentActivity {skill:String! title:String! description:AssessmentDescription! href:String! image:String! portrait:String}
+ type AssessmentUnit {level:String! number:Int! name:String! activities:[AssessmentActivity!]!}
+ extend type Query {assessmentUnits:[AssessmentUnit!]! vacationAssessment(group:RoleGroup! = any):SpeakingScenario!}
  type ListeningPrompt {word:String! place:String! english:String! spanish:String! audio:String!}
- extend type Query {listenPlaceDemo:[ListeningPrompt!]!}
+ extend type Query {listenPlaceDemo:[ListeningPrompt!]! listenPlacePractice:[ListeningPrompt!]!}
  type MeteorDemoWord {english:String! spanish:String!}
  extend type Query {meteorDefenseDemo:[[MeteorDemoWord!]!]! meteorDefensePractice:[[MeteorDemoWord!]!]!}
  type WordBlastPrompt {english:String! spanish:String! gaps:[Int!]!}
@@ -49,7 +70,11 @@ export function coreResolvers(registry: typeof operations, invoke: Invoke) {
   }
   return {
     Query: {
+      hiddenWordsDemo,
+      assessmentUnits,
+      vacationAssessment,
       listenPlaceDemo,
+      listenPlacePractice,
       meteorDefenseDemo,
       meteorDefensePractice,
       wordBlastDemo,

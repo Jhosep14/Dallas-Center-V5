@@ -1,0 +1,26 @@
+{
+  "level": "A1",
+  "unit": 1,
+  "skill": "Speaking",
+  "title": "Nice to meet you!",
+  "situation": "You meet Sophie by the pool in Positano. Play the person on your ID card.",
+  "objectives": [
+    {
+      "title": "Introduce yourself",
+      "text": "Say your name and how you feel.",
+      "goals": ["name", "mood"]
+    },
+    {
+      "title": "Talk about home",
+      "text": "Say where you’re from. Give your nationality. Name the country and city you live in now.",
+      "goals": ["origin", "nationality", "home", "city"]
+    },
+    {
+      "title": "Give your job and phone number",
+      "text": "Say what you do for work. Say the phone number on your card one digit at a time.",
+      "goals": ["job", "phone"]
+    }
+  ],
+  "note": "Use the fictional details on your card. Keep your own information private.",
+  "action": "Meet Sophie"
+}

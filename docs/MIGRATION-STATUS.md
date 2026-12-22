@@ -8,7 +8,8 @@ V5 runs locally against the approved `v5_` tables in live Cloudflare D1 and exis
 - V4 bear/bee homepage animation, removed access cards, account-specific greeting; MVC logo and favicon.
 - MVC footer layout with the selected V4 social icons, Dallas Center Group wordmark, and separate Copyright, Terms of Service and Privacy Policy routes.
 - All eleven game screens and their original browser interactions, raster assets and backend content banks.
-- Guest quota: two different games per Lima day, once each. Signed-in quota: one play of each game per Lima day. No Silver/Gold plans, class access codes or lifetime six-set hold.
+- Guests can play two different games per Lima day, once each. Signed-in visitors, students and teachers can play each game once per Lima day. Admins have unlimited plays across available levels. No Silver/Gold plans, class access codes or lifetime six-set hold.
+- The Games catalog includes DRAGOP with seven locally rendered Kokoro tracks. Games → Assessment is admin-only. Its A1 unit reviews cover [introductions with Sophie](AI-TUTOR.md) and the bedroom listening activity. Sophie uses a session-only choice of ID group, a random Sunrise card, and a reusable objectives dialog. The same editable profile supplies the answers for all eight details. Review feedback lasts for the session. Neither activity posts exam grades.
 - Database-backed quota checks, request retry handling, account-bound daily rounds, and recorded game progress. Browser progress caches are account-specific; server results determine saved block progression.
 - Visitor, Student, Teacher and Admin permissions. Guest is the signed-out state. Admins skip the first-login learner profile. The learner form excludes avatars and class codes.
 - Public account creation, credential sign-in, profile/password settings and imported Google OAuth configuration. The header account popover uses the original MVC treatment and approved role links.

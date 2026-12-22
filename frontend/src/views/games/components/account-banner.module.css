@@ -80,6 +80,28 @@
   padding-top: 0.5rem;
 }
 
+.actions {
+  display: grid;
+  gap: 0.85rem;
+  position: relative;
+}
+.assessments {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.8rem 1rem;
+  border-radius: 1rem;
+  color: #18181b;
+  background: #fbbf24;
+  font-weight: 700;
+  font-size: 0.94rem;
+}
+.assessments:hover {
+  background: #f59e0b;
+}
+.assessments svg:last-child {
+  margin-left: auto;
+}
 .games-search-box {
   width: 100%;
   position: relative;

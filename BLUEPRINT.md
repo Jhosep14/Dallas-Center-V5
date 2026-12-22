@@ -64,10 +64,10 @@ Use MVC styling. Signed-out users see Sign in, opening the MVC-style login dialo
 ## 3. Daily game limits
 
 - Guest: two different eligible games per day, one play of each.
-- Signed-in account: one play of each eligible game per day.
+- Signed-in visitors, students and teachers have one play of each eligible game per day.
 - Website/game access is free. Remove Free/Silver/Gold plan logic, subscription activation, and class-code entitlements.
 - Remove the old hold after six completed sets. Assignment completion targets do not impose a lifetime play cap.
-- Normal signed-in play uses the stated account limit; no staff exemption has been agreed.
+- Admins can start fresh rounds without a daily cap and select any available game level. Only admins can open Games → Assessment and its unit reviews.
 - Carry forward the existing daily boundary: midnight in Lima.
 - Carry forward start-based counting: a round consumes a play when it starts. Retrying the same start request does not consume another play.
 - Enforce limits in the backend, including concurrent requests. Party Pop must use the same central session/progress/usage path as the other games.

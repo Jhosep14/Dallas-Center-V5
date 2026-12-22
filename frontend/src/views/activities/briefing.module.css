@@ -1,0 +1,248 @@
+.dialog {
+  font-family: Barlow, "Segoe UI", sans-serif;
+  margin: auto;
+  width: min(984px, 94vw);
+  border: 0;
+  border-radius: 26px;
+  padding: 0;
+  max-height: 94dvh;
+  overflow: auto;
+  overscroll-behavior: contain;
+  color: #102e43;
+  background: #fffdf8;
+  box-shadow: 0 30px 100px #03243259;
+}
+.dialog::backdrop {
+  background: rgba(5, 30, 46, 0.55);
+  backdrop-filter: blur(8px);
+}
+.dialog button {
+  cursor: pointer;
+  font: inherit;
+  border: 0;
+}
+.dialog .close {
+  position: absolute;
+  top: 13px;
+  right: 13px;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  color: #18384b;
+  background: transparent;
+}
+.dialog .close:hover {
+  background: #042d420d;
+}
+.panel {
+  display: flex;
+}
+.identity {
+  background: linear-gradient(152deg, #e4f4ef, #bfded9);
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px;
+  flex-shrink: 0;
+}
+.info {
+  padding: 40px;
+  flex: 1;
+  min-width: 0;
+}
+.meta,
+.info h3 {
+  text-transform: uppercase;
+  color: #046661;
+  letter-spacing: 0.13em;
+  font-weight: 700;
+  font-size: 13px;
+}
+.info h2 {
+  font:
+    600 clamp(30px, 3.4vw, 40px)/1.05 Georgia,
+    serif;
+  letter-spacing: -0.045em;
+  margin: 14px 0 10px;
+}
+.info p,
+.note {
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.38;
+  margin: 0;
+  color: #4b626d;
+}
+.info h3 {
+  margin: 24px 0 18px;
+  border-top: 1px solid #dfe3df;
+  padding-top: 22px;
+}
+.info ol {
+  list-style: none;
+  display: grid;
+  gap: 16px;
+  padding: 0;
+  margin: 0;
+}
+.info li {
+  display: flex;
+  gap: 13px;
+  line-height: 1.15;
+}
+.info li span {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  flex-shrink: 0;
+  background: #e0f1eb;
+  width: 27px;
+  height: 27px;
+  color: #036459;
+  font-size: 15px;
+  font-weight: 700;
+}
+.info li strong {
+  display: block;
+  margin: 2px 0 4px;
+  font-size: 18px;
+}
+.info li p {
+  font-size: 16px;
+}
+.note {
+  display: flex;
+  gap: 10px;
+  font-size: 14px;
+  color: #435f68;
+  margin: 23px 0 18px;
+}
+.note svg {
+  color: #096c6a;
+  flex-shrink: 0;
+}
+.dialog .start {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border-radius: 99px;
+  font-size: 17px;
+  font-weight: 600;
+  width: 100%;
+  padding: 15px 1rem;
+  background: #006c6d;
+  color: white;
+}
+.dialog .start:hover {
+  background: #065659;
+}
+@media (max-width: 850px) {
+  .dialog {
+    width: min(94vw, 520px);
+  }
+  .panel {
+    flex-direction: column;
+  }
+  .info {
+    padding: 18px 25px 24px;
+  }
+  .identity {
+    width: 100%;
+    padding: 44px 14px 18px;
+  }
+  .info h3 {
+    margin: 16px 0 14px;
+    padding-top: 16px;
+  }
+  .info li {
+    gap: 8px;
+  }
+  .info li p,
+  .info p {
+    font-size: 15px;
+  }
+}
+
+.disclosure {
+  display: block;
+  text-align: center;
+  color: #425967;
+  font-size: 13px;
+  margin-top: 10px;
+}
+.dialog button:focus-visible {
+  outline: 3px solid #e59229;
+  outline-offset: 3px;
+}
+
+@media (max-width: 850px), (max-height: 755px) {
+  .info {
+    padding: 24px 26px;
+  }
+  .info h2 {
+    margin: 10px 0 8px;
+  }
+  .info h3 {
+    margin: 14px 0 12px;
+    padding-top: 12px;
+  }
+  .info ol {
+    gap: 12px;
+  }
+  .info li strong {
+    font-size: 17px;
+  }
+  .note {
+    margin: 16px 0 14px;
+  }
+  .dialog .start {
+    padding: 12px 16px;
+  }
+}
+@media (max-width: 560px) {
+  .dialog {
+    max-height: 96dvh;
+    border-radius: 20px;
+  }
+  .dialog .close {
+    top: 2px;
+    right: 4px;
+  }
+  .identity {
+    padding: 40px 14px 12px;
+  }
+  .info {
+    padding: 14px 18px 16px;
+  }
+  .info h2 {
+    font-size: 28px;
+    margin: 6px 0;
+  }
+  .info h3 {
+    margin: 10px 0;
+    padding-top: 10px;
+  }
+  .info p,
+  .info li p {
+    line-height: 1.26;
+  }
+  .info ol {
+    gap: 10px;
+  }
+  .info li strong {
+    font-size: 16px;
+    margin: 2px 0 3px;
+  }
+  .note {
+    margin: 12px 0;
+    line-height: 1.25;
+  }
+  .disclosure {
+    margin-top: 7px;
+    font-size: 12px;
+  }
+}
