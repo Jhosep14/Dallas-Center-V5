@@ -4,6 +4,7 @@ import { apiFetch } from "@/graphql/client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useAccount } from "@/views/components/AccountProvider";
+import { useRoundSource } from "./round-source";
 import {
   GAME_MINIMUM_LEVEL,
   getGameContentLevels,
@@ -20,6 +21,8 @@ const PROGRESS_STORAGE_PREFIX = "dallas-games:progress:v1:";
 export function useGameLevel(gameCode: VocabularyGameCode): ProgressionLevel {
   const levels = getGameContentLevels(gameCode);
   const { activeLevel, session } = useAccount();
+  const source = useRoundSource();
+  if (source) return source.level;
   const selectedLevel =
     session?.role === "student"
       ? (session.assignedGameLevels[gameCode] ?? activeLevel)
@@ -101,6 +104,7 @@ export function usePlayableSet<T>(
   fallback: T,
 ) {
   const { session } = useAccount();
+  const source = useRoundSource();
   const owner = session?.id ?? "guest";
   const contextKey = `${owner}:${game}:${level}:${block}`;
   const [content, setContent] = useState<T>(fallback);
@@ -161,13 +165,23 @@ export function usePlayableSet<T>(
 
   // The request intentionally hydrates the client-only set after SSR.
   useEffect(() => {
+    if (source) return;
     currentSetId.current = null;
     // eslint-disable-next-line react-hooks/set-state-in-effect
     void load();
     return () => {
       latestRequest.current += 1;
     };
-  }, [load]);
+  }, [load, source]);
+  if (source)
+    return {
+      content: source.content as T,
+      setId: source.setId,
+      setCount: 1,
+      loading: false,
+      error: null,
+      reload: async () => source.replay(),
+    };
   const matchesActiveContext = loadedContextKey === contextKey;
   return {
     content,

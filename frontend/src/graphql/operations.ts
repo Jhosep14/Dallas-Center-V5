@@ -135,6 +135,17 @@ export const operations = [
     method: "POST",
     field: "writeAssignmentGroupsPost",
   },
+  { path: "/api/path", method: "GET", field: "readPath" },
+  {
+    path: "/api/path/activity",
+    method: "GET",
+    field: "readPathActivity",
+  },
+  {
+    path: "/api/path/complete",
+    method: "POST",
+    field: "writePathCompletePost",
+  },
   {
     path: "/api/usage/start",
     method: "POST",

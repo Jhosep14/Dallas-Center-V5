@@ -145,10 +145,18 @@ function Results({ game, sounds }: { game: Game; sounds: Sounds }) {
 export default function WordBlast({
   deck,
   onExit,
+  exitLabel = "Volver a juegos",
+  onFinish,
 }: {
   deck: Prompt[];
   onExit?: () => void;
+  exitLabel?: string;
+  onFinish?: (won: boolean) => void;
 }) {
+  const finish = useRef(onFinish);
+  useEffect(() => {
+    finish.current = onFinish;
+  }, [onFinish]);
   const [game, setGame] = useState(() => new Game(deck));
   const [sounds] = useState(() => new Sounds());
   const [panel, setPanel] = useState<Dialog>(null);
@@ -198,7 +206,10 @@ export default function WordBlast({
       return;
     }
     game.onChange = () => {
-      if (game.finished) show("result");
+      if (game.finished) {
+        show("result");
+        finish.current?.(game.phase === "won");
+      }
       refresh();
     };
     game.onCue = (cue, group) => {
@@ -350,11 +361,7 @@ export default function WordBlast({
       <header className={s.top}>
         <div className={s.logo}>
           {onExit && (
-            <button
-              aria-label="Volver a juegos"
-              title="Volver a juegos"
-              onClick={onExit}
-            >
+            <button aria-label={exitLabel} title={exitLabel} onClick={onExit}>
               <ArrowLeft />
             </button>
           )}
@@ -549,7 +556,7 @@ export default function WordBlast({
             (onExit ? (
               <button onClick={onExit}>
                 <ArrowLeft />
-                Volver a juegos
+                {exitLabel}
               </button>
             ) : (
               <button onClick={reset}>

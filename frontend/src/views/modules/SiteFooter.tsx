@@ -59,6 +59,9 @@ export function SiteFooter() {
                 </Link>
               </li>
               <li>
+                <Link href="/path">Path</Link>
+              </li>
+              <li>
                 <Link href="/games">{es ? "Juegos" : "Games"}</Link>
               </li>
               {classAccess && (

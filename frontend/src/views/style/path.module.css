@@ -1,0 +1,238 @@
+@reference "../../styles/globals.css";
+
+/* 3-column Path shell: Left Sidebar | Center Path Canvas | Right 2-part Rail */
+.pathLayout {
+  @apply relative flex min-h-screen w-full items-stretch;
+  --right-rail-w: 288px;
+  background-color: #fbf6ee;
+  color: #1f2421;
+}
+
+:global(.dark) .pathLayout {
+  background-color: #09090b;
+  color: #f4f4f5;
+}
+
+.pathMain {
+  @apply relative min-w-0 flex-1;
+  min-height: 100vh;
+  padding-top: 1.25rem;
+  padding-bottom: 4rem;
+}
+
+/* Right column split vertically into 2 blank reserved areas (top & bottom) */
+.rightRail {
+  @apply sticky top-0 flex h-[100dvh] shrink-0 flex-col gap-4 border-l border-solid border-[#e7dccb] p-5;
+  width: var(--right-rail-w);
+}
+
+:global(.dark) .rightRail {
+  @apply border-[#27272a];
+}
+
+.rightSlot {
+  @apply flex flex-1 flex-col rounded-2xl border border-dashed border-[#e3d6c2] bg-[#fffdf8]/60 p-4;
+}
+
+:global(.dark) .rightSlot {
+  @apply border-[#27272a] bg-[#141418]/60;
+}
+
+.sectionHeaderWrap {
+  @apply sticky top-0 z-30 mx-auto w-full px-4 pt-3 pb-2;
+  max-width: 680px;
+  background: linear-gradient(
+    to bottom,
+    #fbf6ee 0%,
+    rgba(251, 246, 238, 0.94) 72%,
+    rgba(251, 246, 238, 0) 100%
+  );
+}
+
+:global(.dark) .sectionHeaderWrap {
+  background: linear-gradient(
+    to bottom,
+    #09090b 0%,
+    rgba(9, 9, 11, 0.94) 72%,
+    rgba(9, 9, 11, 0) 100%
+  );
+}
+
+.sectionHeaderCard {
+  @apply flex flex-col gap-0.5 rounded-2xl px-6 py-4 text-white;
+  background-color: var(--sec-color);
+  border-bottom: 4px solid var(--sec-color-dark);
+  box-shadow:
+    0 12px 28px -6px color-mix(in srgb, var(--sec-color) 40%, transparent),
+    0 4px 10px rgba(0, 0, 0, 0.12);
+  transition:
+    background-color 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+:global(.dark) .sectionHeaderCard {
+  box-shadow:
+    0 14px 32px -6px color-mix(in srgb, var(--sec-color) 36%, transparent),
+    0 6px 18px rgba(0, 0, 0, 0.55);
+}
+
+.sectionEyebrow {
+  @apply text-[0.72rem] font-extrabold tracking-[0.14em] text-white/85 uppercase;
+}
+
+.sectionTitle {
+  @apply truncate font-[family-name:Georgia,serif] text-2xl leading-tight font-normal tracking-tight text-white sm:text-[1.75rem];
+}
+
+.notice {
+  @apply flex min-h-[50vh] flex-col items-center justify-center gap-3 px-6 text-center;
+}
+
+.trailStage {
+  @apply relative mx-auto w-full;
+  max-width: 680px;
+}
+
+.connectorSvg {
+  @apply pointer-events-none absolute inset-0 h-full w-full;
+}
+
+.connectorLine {
+  fill: none;
+  stroke-width: 2.4;
+  stroke-dasharray: 5 10;
+  stroke-linecap: round;
+  opacity: 0.34;
+}
+
+:global(.dark) .connectorLine {
+  opacity: 0.42;
+}
+
+.sectionDivider {
+  @apply pointer-events-none absolute inset-x-6 z-10 flex items-center gap-3;
+  transform: translateY(-50%);
+}
+
+.sectionDividerLine {
+  @apply h-0 flex-1 border-t-2 border-dashed;
+  border-color: color-mix(in srgb, var(--sec-color) 42%, transparent);
+}
+
+.sectionDividerLabel {
+  @apply flex items-center gap-2 rounded-full px-3.5 py-1 text-xs font-extrabold tracking-wide uppercase;
+  color: var(--sec-color);
+  background-color: rgba(251, 246, 238, 0.96);
+  border: 1.5px solid color-mix(in srgb, var(--sec-color) 50%, transparent);
+  white-space: nowrap;
+}
+
+:global(.dark) .sectionDividerLabel {
+  background-color: rgba(9, 9, 11, 0.94);
+}
+
+.sectionDividerDot {
+  @apply inline-block size-2 rounded-full;
+  background-color: var(--sec-color);
+}
+
+/* Floating side arrow anchored at the right edge of the center Path column */
+.jumpCurrentBtn {
+  @apply pointer-events-none fixed z-40 flex size-12 cursor-pointer items-center justify-center rounded-full border-0 text-white opacity-0;
+  bottom: 1.75rem;
+  right: calc(var(--right-rail-w) + 1.5rem);
+  background-color: var(--jump-color);
+  border-bottom: 3px solid color-mix(in srgb, var(--jump-color) 65%, #120d08);
+  box-shadow:
+    0 10px 24px -4px color-mix(in srgb, var(--jump-color) 48%, transparent),
+    0 4px 10px rgba(0, 0, 0, 0.18);
+  transform: translateY(10px) scale(0.9);
+  transition:
+    opacity 0.24s ease,
+    transform 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.2s ease;
+}
+
+.jumpCurrentVisible {
+  @apply pointer-events-auto opacity-100;
+  transform: translateY(0) scale(1);
+}
+
+.jumpCurrentVisible:hover {
+  transform: translateY(-2px) scale(1.06);
+}
+
+.jumpCurrentVisible:active {
+  transform: translateY(1px) scale(0.96);
+}
+
+.jumpCurrentBtn:focus-visible {
+  outline: 3px solid var(--jump-color);
+  outline-offset: 3px;
+}
+
+:global(.dark) .jumpCurrentBtn {
+  box-shadow:
+    0 12px 26px -4px color-mix(in srgb, var(--jump-color) 44%, transparent),
+    0 6px 18px rgba(0, 0, 0, 0.65);
+}
+
+@media (max-width: 1240px) {
+  .pathLayout {
+    --right-rail-w: 244px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .pathLayout {
+    @apply flex-col;
+    --right-rail-w: 0px;
+  }
+
+  .rightRail {
+    @apply hidden;
+  }
+
+  .sectionHeaderWrap {
+    top: 72px;
+  }
+
+  .jumpCurrentBtn {
+    right: 1.25rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .pathMain {
+    padding-top: 0.75rem;
+  }
+
+  .sectionHeaderWrap {
+    @apply px-3 pt-2.5 pb-1.5;
+  }
+
+  .sectionHeaderCard {
+    @apply rounded-xl px-4 py-3.5;
+  }
+
+  .sectionDivider {
+    @apply inset-x-3 gap-2;
+  }
+
+  .sectionDividerLabel {
+    @apply px-2.5 py-1 text-[0.68rem];
+  }
+
+  .jumpCurrentBtn {
+    bottom: 1.25rem;
+    right: 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sectionHeaderCard,
+  .jumpCurrentBtn {
+    transition: none;
+  }
+}

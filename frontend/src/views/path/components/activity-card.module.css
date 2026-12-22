@@ -1,0 +1,90 @@
+@reference "../../../styles/globals.css";
+
+.card {
+  @apply absolute z-30 flex w-[256px] flex-col gap-1.5 rounded-2xl p-4 text-white shadow-xl;
+  transform: translateY(-50%);
+  border-bottom: 4px solid color-mix(in srgb, var(--card-color) 70%, #120d08);
+  background-color: var(--card-color);
+  animation: cardSlideIn 0.18s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.cardRight {
+  left: min(calc(var(--node-x) + 66px), calc(100% - 264px));
+}
+
+.cardLeft {
+  right: min(calc(100% - var(--node-x) + 66px), calc(100% - 264px));
+}
+
+/* Subtle directional pointer toward the selected cube */
+.cardRight::before,
+.cardLeft::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 12px;
+  height: 12px;
+  background-color: var(--card-color);
+  transform: translateY(-50%) rotate(45deg);
+  border-radius: 2px;
+}
+
+.cardRight::before {
+  left: -5px;
+}
+
+.cardLeft::before {
+  right: -5px;
+}
+
+.label {
+  @apply text-[0.7rem] font-extrabold tracking-wider text-white/85 uppercase;
+}
+
+.scoreBadge {
+  @apply mt-0.5 inline-flex w-fit items-center gap-1.5 rounded-lg bg-black/20 px-2.5 py-1 text-xs font-bold text-white tabular-nums;
+}
+
+.action {
+  @apply mt-2 flex min-h-11 items-center justify-center rounded-xl bg-white px-4 font-extrabold text-[#1f2421] focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-white;
+}
+
+@keyframes cardSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-50%) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(-50%) scale(1);
+  }
+}
+
+/* On narrow mobile screens, dock cleanly to the opposite edge beside the cube */
+@media (max-width: 640px) {
+  .card {
+    width: min(228px, calc(100% - 24px));
+    padding: 0.875rem;
+  }
+
+  .cardRight {
+    left: auto;
+    right: 12px;
+  }
+
+  .cardLeft {
+    right: auto;
+    left: 12px;
+  }
+
+  .cardRight::before,
+  .cardLeft::before {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    animation: none;
+  }
+}

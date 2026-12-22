@@ -1,0 +1,26 @@
+@reference "../../../styles/globals.css";
+
+.video {
+  @apply relative flex min-h-[100svh] flex-col items-center justify-center bg-[#fbf6ee] px-5 py-20 text-[#1f2421] dark:bg-[#09090b] dark:text-zinc-100;
+}
+
+.primary {
+  @apply inline-flex min-h-12 items-center justify-center rounded-xl bg-[#1d7f63] px-6 font-extrabold text-white hover:bg-[#145e49] disabled:opacity-60;
+}
+
+.back,
+.backLight {
+  @apply absolute top-5 left-5 z-[120] grid size-[46px] place-items-center rounded-[14px] border max-[760px]:top-[14px] max-[760px]:left-[14px] max-[760px]:size-[42px];
+}
+
+.back {
+  @apply border-white/24 bg-[rgba(13,16,23,.58)] text-[#f7f4ed] hover:bg-[rgba(13,16,23,.8)];
+}
+
+.backLight {
+  @apply border-black/15 bg-white/85 text-zinc-700 hover:bg-white dark:border-white/20 dark:bg-zinc-900/85 dark:text-zinc-100 dark:hover:bg-zinc-900;
+}
+
+.result {
+  @apply fixed inset-x-0 bottom-0 z-[130] flex flex-wrap items-center justify-center gap-x-6 gap-y-3 bg-white px-5 py-4 text-[#1f2421] shadow-[0_-8px_30px_rgba(0,0,0,.25)];
+}

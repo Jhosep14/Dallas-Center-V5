@@ -9,6 +9,7 @@ import { useAccount } from "@/views/components/AccountProvider";
 import { useExamMode } from "@/views/test/ExamModeProvider";
 import styles from "./header.module.css";
 import { ThemeButton } from "./ThemeButton";
+
 export function SiteHeader() {
   const { active } = useExamMode(),
     { session, locale } = useAccount(),
@@ -21,6 +22,7 @@ export function SiteHeader() {
     ["/", es ? "Inicio" : "Home"],
     ["/about", es ? "Nosotros" : "About Us"],
     ["/courses", es ? "Cursos" : "Courses"],
+    ["/path", "Path"],
     ["/games", es ? "Juegos" : "Games"],
     ...(session
       ? [

@@ -1,0 +1,174 @@
+@reference "../../../styles/globals.css";
+
+.evalAnchor {
+  @apply absolute z-20 flex flex-col items-center;
+  transform: translate(-50%, -50%);
+}
+
+.evalButton {
+  @apply relative flex cursor-pointer flex-col items-center border-0 bg-transparent p-0 select-none;
+  width: 146px;
+  transition:
+    transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.22s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.evalButton:hover {
+  transform: translateY(-4px) scale(1.05);
+}
+
+.evalButton:active {
+  transform: translateY(0) scale(0.98);
+}
+
+.evalButton:focus-visible {
+  outline: none;
+}
+
+.evalButton:focus-visible .evalImage {
+  filter: drop-shadow(0 0 10px var(--eval-color));
+}
+
+.evalImage {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  user-select: none;
+  filter: drop-shadow(0 8px 14px rgba(31, 24, 16, 0.16));
+  transition: filter 0.22s ease;
+}
+
+:global(.dark) .evalImage {
+  filter: drop-shadow(0 0 1px rgba(249, 247, 243, 0.35))
+    drop-shadow(0 10px 18px rgba(0, 0, 0, 0.62));
+}
+
+.evalTag {
+  @apply mt-1.5 inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-[0.68rem] font-extrabold tracking-wide uppercase;
+  color: var(--eval-color);
+  background-color: rgba(251, 246, 238, 0.94);
+  border: 1.5px solid color-mix(in srgb, var(--eval-color) 55%, transparent);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+  white-space: nowrap;
+}
+
+:global(.dark) .evalTag {
+  background-color: rgba(18, 18, 22, 0.94);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.evalTagDot {
+  @apply inline-block size-1.5 rounded-full;
+  background-color: var(--eval-color);
+}
+
+/* Evaluation card opening beside the illustration */
+.evalCard {
+  @apply absolute z-30 flex w-[248px] flex-col gap-1.5 rounded-2xl p-4 text-white shadow-xl;
+  transform: translateY(-50%);
+  background-color: var(--eval-color);
+  border-bottom: 4px solid var(--eval-color-dark);
+  animation: evalCardIn 0.18s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.evalCardRight {
+  left: min(calc(var(--eval-x) + 84px), calc(100% - 256px));
+}
+
+.evalCardLeft {
+  right: min(calc(100% - var(--eval-x) + 84px), calc(100% - 256px));
+}
+
+.evalCardRight::before,
+.evalCardLeft::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 12px;
+  height: 12px;
+  background-color: var(--eval-color);
+  transform: translateY(-50%) rotate(45deg);
+  border-radius: 2px;
+}
+
+.evalCardRight::before {
+  left: -5px;
+}
+
+.evalCardLeft::before {
+  right: -5px;
+}
+
+.evalCardEyebrow {
+  @apply text-[0.7rem] font-extrabold tracking-wider text-white/85 uppercase;
+}
+
+.evalCardTitle {
+  @apply text-lg leading-tight font-extrabold;
+}
+
+.evalCardCopy {
+  @apply text-xs leading-relaxed text-white/90;
+}
+
+.evalCardAction {
+  @apply mt-2 flex min-h-10 items-center justify-center rounded-xl bg-white px-4 text-sm font-extrabold text-[#1f2421] focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-white;
+}
+
+@keyframes evalCardIn {
+  from {
+    opacity: 0;
+    transform: translateY(-50%) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(-50%) scale(1);
+  }
+}
+
+@media (max-width: 640px) {
+  .evalButton {
+    width: 108px;
+  }
+
+  .evalTag {
+    @apply px-2 py-0.5 text-[0.62rem];
+  }
+
+  .evalCard {
+    width: min(224px, calc(100% - 24px));
+    padding: 0.875rem;
+  }
+
+  .evalCardRight {
+    left: auto;
+    right: 12px;
+  }
+
+  .evalCardLeft {
+    right: auto;
+    left: 12px;
+  }
+
+  .evalCardRight::before,
+  .evalCardLeft::before {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .evalButton,
+  .evalImage {
+    transition: none;
+  }
+
+  .evalButton:hover {
+    transform: none;
+  }
+
+  .evalCard {
+    animation: none;
+  }
+}

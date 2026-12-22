@@ -4,6 +4,7 @@ import { apiFetch } from "@/graphql/client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useAccount } from "@/views/components/AccountProvider";
+import { useRoundSource } from "./round-source";
 import type { ProgressionLevel } from "./vocabulary/vocabulary.types";
 
 export const PROGRESSION_THRESHOLD = 0.85;
@@ -108,12 +109,14 @@ function writeSnapshot(
 /** LocalStorage contains only a compact progress queue; exercise content stays server-side. */
 export function useGameProgress(game: string, level: ProgressionLevel) {
   const { refreshSession, session } = useAccount();
+  const source = useRoundSource();
   const owner = session?.id ?? "guest";
   const [snapshot, setSnapshot] = useState<GameProgressSnapshot>(() =>
     defaultSnapshot(level),
   );
   const [hydrated, setHydrated] = useState(false);
   useEffect(() => {
+    if (source) return;
     // eslint-disable-next-line react-hooks/set-state-in-effect
     setSnapshot(readSnapshot(game, level, owner));
     let active = true;
@@ -134,7 +137,7 @@ export function useGameProgress(game: string, level: ProgressionLevel) {
     return () => {
       active = false;
     };
-  }, [game, level, owner]);
+  }, [game, level, owner, source]);
 
   const persist = useCallback(
     (next: GameProgressSnapshot, attempt?: RoundAttempt) => {
@@ -257,7 +260,31 @@ export function useGameProgress(game: string, level: ProgressionLevel) {
       }),
     [persist, snapshot],
   );
-  return { snapshot, hydrated, recordSet, unlockNextBlock, enterReviewMode };
+  const controller = {
+    snapshot,
+    hydrated,
+    recordSet,
+    unlockNextBlock,
+    enterReviewMode,
+  };
+  if (!source) return controller;
+  const sourced: typeof controller = {
+    snapshot: { ...defaultSnapshot(source.level), block: source.block },
+    hydrated: true,
+    recordSet: (
+      _setId,
+      correct,
+      total,
+      _setsInBlock,
+      threshold = PROGRESSION_THRESHOLD,
+    ) => {
+      source.report(correct, total);
+      return total > 0 && correct / total >= threshold;
+    },
+    unlockNextBlock: () => false,
+    enterReviewMode: () => undefined,
+  };
+  return sourced;
 }
 
 export type GameProgressController = ReturnType<typeof useGameProgress>;

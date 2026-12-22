@@ -35,6 +35,7 @@ import * as m13 from "../controllers/hidden-image-review.controller";
 import * as m11 from "../controllers/learning.controller";
 import * as m2 from "../controllers/onboarding.controller";
 import * as m19 from "../controllers/party-pop-round.controller";
+import * as m43 from "../controllers/path.controller";
 import * as m6 from "../controllers/schedules.controller";
 import * as m1 from "../controllers/settings.controller";
 import * as m8 from "../controllers/users.controller";
@@ -193,6 +194,19 @@ export const operations = [
     method: "POST",
     field: "writeAssignmentGroupsPost",
     handler: m9.saveAssignmentGroup,
+  },
+  { path: "/api/path", method: "GET", field: "readPath", handler: m43.path },
+  {
+    path: "/api/path/activity",
+    method: "GET",
+    field: "readPathActivity",
+    handler: m43.activity,
+  },
+  {
+    path: "/api/path/complete",
+    method: "POST",
+    field: "writePathCompletePost",
+    handler: m43.complete,
   },
   {
     path: "/api/usage/start",

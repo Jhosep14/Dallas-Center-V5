@@ -1,0 +1,242 @@
+@reference "../../../styles/globals.css";
+
+.nodeButton {
+  @apply absolute z-10 flex cursor-pointer flex-col items-center border-0 bg-transparent p-0 select-none;
+  width: 108px;
+  height: 108px;
+  transform: translate(-50%, -50%);
+  transition:
+    transform 0.2s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.2s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.nodeButton:hover:not(.nodeActive) {
+  transform: translate(-50%, calc(-50% - 3px)) scale(1.03);
+}
+
+.nodeButton:active:not(.nodeActive) {
+  transform: translate(-50%, calc(-50% - 1px)) scale(0.99);
+}
+
+.nodeButton:focus-visible {
+  outline: none;
+}
+
+.nodeButton:focus-visible .cubeCanvas {
+  filter: drop-shadow(0 0 0.5px var(--cube-color))
+    drop-shadow(0 0 10px var(--cube-color));
+}
+
+/* Active cube stays completely steady and solid as the bear's standing floor */
+.nodeActive {
+  transform: translate(-50%, -50%);
+}
+
+.cubeCanvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  transition: filter 0.2s ease;
+}
+
+.nodeActive .cubeCanvas {
+  filter: drop-shadow(
+    0 0 10px color-mix(in srgb, var(--cube-color) 32%, transparent)
+  );
+}
+
+:global(.dark) .nodeActive .cubeCanvas {
+  filter: drop-shadow(
+    0 0 14px color-mix(in srgb, var(--cube-color) 42%, transparent)
+  );
+}
+
+/* Badge: line-art unfilled check on open, inked solid check on done, line-art lock on locked */
+.stepBadge {
+  @apply pointer-events-none absolute flex items-center justify-center rounded-full;
+  bottom: -4px;
+  left: 41%;
+  transform: translateX(-50%);
+  width: 1.55rem;
+  height: 1.55rem;
+  color: var(--cube-color);
+  background-color: #fbf6ee;
+  border: 1.75px solid var(--cube-color);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  transition:
+    background-color 0.28s ease,
+    color 0.28s ease,
+    transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:global(.dark) .stepBadge {
+  background-color: #09090b;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.55);
+}
+
+.nodeButton[data-state="done"] .stepBadge {
+  color: #ffffff;
+  background-color: var(--cube-color);
+}
+
+/* Locked cubes stay 100% opaque so the dashed trail never shows behind them */
+.nodeButton[data-state="locked"] {
+  opacity: 1;
+}
+
+.nodeButton[data-state="locked"] .stepBadge {
+  color: var(--cube-color);
+  border-color: var(--cube-color);
+}
+
+/* Minimalist artistic completion sparkle & ink-stamp pop */
+.nodeCelebrating .stepBadge {
+  animation: badgeStampPop 0.56s cubic-bezier(0.22, 1.35, 0.36, 1) both;
+}
+
+.sparkleBurst {
+  @apply pointer-events-none absolute;
+  inset: -18px;
+  width: calc(100% + 36px);
+  height: calc(100% + 36px);
+  overflow: visible;
+  z-index: 25;
+}
+
+.sparkleRing {
+  fill: none;
+  stroke: var(--cube-color);
+  stroke-width: 1.8;
+  stroke-dasharray: 4 7;
+  stroke-linecap: round;
+  transform-origin: 80px 80px;
+  animation: ringBloom 0.95s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.sparkItem,
+.sparkDot {
+  transform-box: fill-box;
+  transform-origin: center;
+  opacity: 0;
+}
+
+.sparkAccent {
+  fill: var(--cube-color);
+}
+
+.sparkLight {
+  fill: #fde68a;
+  stroke: var(--cube-color);
+  stroke-width: 0.9;
+}
+
+.sparkDot {
+  fill: var(--cube-color);
+}
+
+.spark1 {
+  animation: sparkFloat 0.95s 0.04s cubic-bezier(0.18, 0.9, 0.25, 1) forwards;
+}
+
+.spark2 {
+  animation: sparkFloat 1.02s 0.1s cubic-bezier(0.18, 0.9, 0.25, 1) forwards;
+}
+
+.spark3 {
+  animation: sparkFloat 0.98s 0.14s cubic-bezier(0.18, 0.9, 0.25, 1) forwards;
+}
+
+.spark4 {
+  animation: sparkFloat 1.05s 0.08s cubic-bezier(0.18, 0.9, 0.25, 1) forwards;
+}
+
+.spark5 {
+  animation: sparkFloat 0.88s 0.16s cubic-bezier(0.18, 0.9, 0.25, 1) forwards;
+}
+
+.spark6 {
+  animation: sparkFloat 0.92s 0.12s cubic-bezier(0.18, 0.9, 0.25, 1) forwards;
+}
+
+@keyframes badgeStampPop {
+  0% {
+    transform: translateX(-50%) scale(0.75);
+  }
+  55% {
+    transform: translateX(-50%) scale(1.24);
+  }
+  100% {
+    transform: translateX(-50%) scale(1);
+  }
+}
+
+@keyframes ringBloom {
+  0% {
+    opacity: 0.72;
+    transform: scale(0.76);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.28);
+  }
+}
+
+@keyframes sparkFloat {
+  0% {
+    opacity: 0;
+    transform: translateY(6px) scale(0.35) rotate(-18deg);
+  }
+  28% {
+    opacity: 0.95;
+    transform: translateY(-4px) scale(1.12) rotate(6deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-16px) scale(0.55) rotate(22deg);
+  }
+}
+
+.milestoneDot {
+  @apply pointer-events-none absolute rounded-full;
+  top: 10px;
+  right: 12px;
+  width: 9px;
+  height: 9px;
+  background-color: var(--cube-color);
+  box-shadow: 0 0 0 3px rgba(251, 246, 238, 0.92);
+}
+
+:global(.dark) .milestoneDot {
+  box-shadow: 0 0 0 3px rgba(9, 9, 11, 0.9);
+}
+
+@media (max-width: 640px) {
+  .nodeButton {
+    width: 94px;
+    height: 94px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nodeButton,
+  .cubeCanvas,
+  .stepBadge {
+    transition: none;
+  }
+
+  .nodeCelebrating .stepBadge,
+  .sparkleRing,
+  .sparkItem,
+  .sparkDot {
+    animation: none;
+  }
+
+  .sparkleBurst {
+    display: none;
+  }
+
+  .nodeButton:hover:not(.nodeActive) {
+    transform: translate(-50%, -50%);
+  }
+}
