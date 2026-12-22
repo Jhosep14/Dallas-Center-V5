@@ -106,7 +106,11 @@ function writeSnapshot(
 }
 
 /** LocalStorage contains only a compact progress queue; exercise content stays server-side. */
-export function useGameProgress(game: string, level: ProgressionLevel) {
+export function useGameProgress(
+  game: string,
+  level: ProgressionLevel,
+  { waitForSnapshot = false } = {},
+) {
   const { refreshSession, session } = useAccount();
   const owner = session?.id ?? "guest";
   const [snapshot, setSnapshot] = useState<GameProgressSnapshot>(() =>
@@ -129,12 +133,15 @@ export function useGameProgress(game: string, level: ProgressionLevel) {
             writeSnapshot(game, level, payload.snapshot, owner);
           }
         })
-        .catch(() => undefined);
-    setHydrated(true);
+        .catch(() => undefined)
+        .finally(() => {
+          if (active && waitForSnapshot) setHydrated(true);
+        });
+    if (!waitForSnapshot || owner === "guest") setHydrated(true);
     return () => {
       active = false;
     };
-  }, [game, level, owner]);
+  }, [game, level, owner, waitForSnapshot]);
 
   const persist = useCallback(
     (next: GameProgressSnapshot, attempt?: RoundAttempt) => {

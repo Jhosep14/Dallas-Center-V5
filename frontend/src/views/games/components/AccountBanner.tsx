@@ -1,4 +1,6 @@
 "use client";
+import Link from "next/link";
+import { ArrowRight, ClipboardCheck } from "lucide-react";
 
 import type { ChangeEvent } from "react";
 import { useEffect } from "react";
@@ -73,8 +75,8 @@ export function AccountBanner({ query, onQueryChange }: AccountBannerProps) {
             <p className={cx(styles, "games-banner-subtitle")}>
               {session.role === "admin"
                 ? spanish
-                  ? "Revisa y prueba todos los juegos en cualquier nivel disponible."
-                  : "Review and test the complete game corpus at any available level."
+                  ? "Prueba todos los juegos en cualquier nivel disponible, sin límite diario."
+                  : "Test every game at any available level, with no daily limit."
                 : spanish
                   ? `Tu nivel asignado es ${session.level}. Los juegos y contenidos se adaptan a este perfil.`
                   : `Your assigned learning level is ${session.level}. Games and content are matched to this profile.`}
@@ -150,22 +152,32 @@ export function AccountBanner({ query, onQueryChange }: AccountBannerProps) {
         </div>
       )}
 
-      <div className={cx(styles, "games-search-box")}>
-        <span className={cx(styles, "games-search-icon")} aria-hidden="true">
-          🔍
-        </span>
-        <input
-          id="game-search-input"
-          type="text"
-          className={cx(styles, "games-search-input")}
-          placeholder={
-            spanish
-              ? "Busca juegos por título o tema..."
-              : "Search games by title or topic..."
-          }
-          value={query}
-          onChange={(e) => onQueryChange(e.target.value)}
-        />
+      <div className={styles.actions}>
+        {session?.role === "admin" && (
+          <Link href="/games/assessment" className={styles.assessments}>
+            <ClipboardCheck size={19} aria-hidden="true" />
+            Assessment
+            <ArrowRight size={18} aria-hidden="true" />
+          </Link>
+        )}
+        <div className={cx(styles, "games-search-box")}>
+          <span className={cx(styles, "games-search-icon")} aria-hidden="true">
+            🔍
+          </span>
+          <input
+            id="game-search-input"
+            aria-label={spanish ? "Buscar juegos" : "Search games"}
+            type="text"
+            className={cx(styles, "games-search-input")}
+            placeholder={
+              spanish
+                ? "Busca juegos por título o tema..."
+                : "Search games by title or topic..."
+            }
+            value={query}
+            onChange={(e) => onQueryChange(e.target.value)}
+          />
+        </div>
       </div>
     </div>
   );

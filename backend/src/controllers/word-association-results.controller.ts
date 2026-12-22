@@ -1,5 +1,6 @@
 import { databaseErrorResponse, getDatabase } from "../db/client";
 import { getAppSession, sha256 } from "../models/auth/session";
+import { usageSubjectId } from "../models/games/shared/rounds.model";
 import { validateResult } from "../models/games/word-association/core.mjs";
 import topicReferences from "../models/games/word-association/topic-references.json";
 import { WORD_TOPICS } from "../models/games/word-association/topics";
@@ -55,7 +56,12 @@ export async function POST(request: Request) {
       .prepare(
         "SELECT id FROM usage_events WHERE request_id = ? AND subject_type = ? AND subject_id = ? AND game_code = ?",
       )
-      .bind(result.requestId, subjectType, subjectId, "word-association")
+      .bind(
+        result.requestId,
+        subjectType,
+        session ? usageSubjectId(session, result.requestId) : subjectId,
+        "word-association",
+      )
       .first();
     if (!usage)
       return Response.json(

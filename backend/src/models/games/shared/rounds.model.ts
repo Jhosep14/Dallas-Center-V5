@@ -2,6 +2,16 @@ import { randomUUID } from "node:crypto";
 import { one, run } from "../../../db/queries";
 import { cookies } from "../../../middleware/request-context";
 import { getAppSession, limaDay } from "../../auth/session";
+import type { AppSession } from "../../users.types";
+
+// usage_events enforces one game per subject per Lima day. An admin reviews
+// each play independently. Only the authenticated role can create this scope.
+// Rounds and results still belong to the real account.
+export function usageSubjectId(account: AppSession, requestId: string) {
+  return account.role === "admin"
+    ? "admin:" + JSON.stringify([account.id, requestId])
+    : account.id;
+}
 
 export async function authorizeRound(game: string, usageId: string) {
   (await cookies()).set(`dallas-round-${game}`, usageId, {
@@ -23,14 +33,15 @@ export async function currentUsage(game: string) {
   if (
     !usage ||
     (account
-      ? usage.subject_type !== "user" || usage.subject_id !== account.id
+      ? usage.subject_type !== "user" ||
+        usage.subject_id !== usageSubjectId(account, usage.request_id)
       : usage.subject_type !== "guest")
   )
     throw Object.assign(
       new Error("Start an authorized game session before loading a round."),
       { status: 403 },
     );
-  return usage;
+  return { ...usage, subject_id: account?.id ?? usage.subject_id };
 }
 /** The same play is returned on transport retries; a completed play cannot load a second set. */
 export async function serveRound(

@@ -27,6 +27,9 @@ const MeteorDefense = dynamic(
 const WordBlast = dynamic(() => import("@/views/games/word-blast/preview"), {
   loading: () => <GameLoading />,
 });
+const Dragop = dynamic(() => import("@/views/games/listen-place/preview"), {
+  loading: () => <GameLoading />,
+});
 
 const PartyPopGame = dynamic(
   () => import("@/views/games/party-pop/party-pop").then((m) => m.PartyPopGame),
@@ -104,7 +107,12 @@ const WordAssociationGame = dynamic(
 export default function GameRouter({
   game,
   turboPreview = false,
-}: Readonly<{ game: VocabularyGame | PracticeGame; turboPreview?: boolean }>) {
+  assessment = false,
+}: Readonly<{
+  game: VocabularyGame | PracticeGame;
+  turboPreview?: boolean;
+  assessment?: boolean;
+}>) {
   const { activeLevel, locale, session, ready } = useAccount();
   if (!ready)
     return (
@@ -115,8 +123,9 @@ export default function GameRouter({
   if ("title" in game)
     return (
       <PlayableGame
-        key={`${session?.id ?? "guest"}-${game.id}`}
+        key={JSON.stringify([session?.id, game.id, assessment])}
         game={game}
+        assessment={assessment}
         turboPreview={false}
       />
     );
@@ -128,10 +137,7 @@ export default function GameRouter({
     session?.role === "student"
       ? (session.assignedGameLevels[game.id] ?? activeLevel)
       : activeLevel;
-  if (
-    (!isDeveloper || game.id === "word-association") &&
-    !isGameAvailableAtLevel(game.id, learnerLevel)
-  ) {
+  if (!isDeveloper && !isGameAvailableAtLevel(game.id, learnerLevel)) {
     const firstLevel = getGameContentLevels(game.id)[0];
     return (
       <div className="relative min-h-[100svh]" lang={gameLocale}>
@@ -170,7 +176,7 @@ export default function GameRouter({
   }
   return (
     <PlayableGame
-      key={session?.id ?? "guest"}
+      key={JSON.stringify([session?.id, game.id, isDeveloper && activeLevel])}
       game={localizedGame}
       turboPreview={turboPreview}
     />
@@ -180,7 +186,12 @@ export default function GameRouter({
 function PlayableGame({
   game,
   turboPreview,
-}: Readonly<{ game: VocabularyGame | PracticeGame; turboPreview: boolean }>) {
+  assessment = false,
+}: Readonly<{
+  game: VocabularyGame | PracticeGame;
+  turboPreview: boolean;
+  assessment?: boolean;
+}>) {
   const { locale, openAuth, session } = useAccount();
   const isDeveloper = session?.role === "admin";
   const gameSession = useGameSession(
@@ -242,6 +253,8 @@ function PlayableGame({
   if (game.id === "meteor-defense")
     return <MeteorDefense initialMode="en" catalog />;
   if (game.id === "word-blast") return <WordBlast catalog />;
+  if (game.id === "dragop") return <Dragop catalog assessment={assessment} />;
+  if (game.id === "hidden-words") return <HiddenVocabularyGame />;
 
   let gameView: React.ReactNode;
   switch (game.id) {
@@ -262,9 +275,6 @@ function PlayableGame({
       break;
     case "deep-vocabulary":
       gameView = <DeepVocabularyGame game={game} />;
-      break;
-    case "hidden-words":
-      gameView = <HiddenVocabularyGame game={game} />;
       break;
     case "the-grammar":
       gameView = <SyntaxGame game={game} />;

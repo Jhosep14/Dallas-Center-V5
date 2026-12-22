@@ -1,6 +1,7 @@
 "use client";
 
 import { apiFetch } from "@/graphql/client";
+import { requestGameStart } from "./useGameSession";
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useAccount } from "@/views/components/AccountProvider";
@@ -111,20 +112,30 @@ export function usePlayableSet<T>(
   const [error, setError] = useState<string | null>(null);
   const currentSetId = useRef<string | null>(null);
   const latestRequest = useRef(0);
+  const admin = session?.role === "admin";
+  const authorizedContext = useRef(contextKey);
 
   const load = useCallback(
-    async (nextSeed?: number) => {
+    async (replay = false) => {
       const requestId = ++latestRequest.current;
       setLoading(true);
       setError(null);
       try {
+        if (admin && (replay || authorizedContext.current !== contextKey)) {
+          const play = await requestGameStart(game, crypto.randomUUID());
+          if (requestId !== latestRequest.current) return;
+          if (!play.allowed) {
+            setError(play.error || "Could not start another round.");
+            return;
+          }
+          authorizedContext.current = contextKey;
+        }
         const progress = progressSelection(game, level, block, owner);
         const query = new URLSearchParams({
           game,
           level,
           block: String(block),
         });
-        if (typeof nextSeed === "number") query.set("seed", String(nextSeed));
         if (progress.completed.length)
           query.set("completedSetIds", progress.completed.join(","));
         if (progress.failed.length)
@@ -156,7 +167,7 @@ export function usePlayableSet<T>(
         if (requestId === latestRequest.current) setLoading(false);
       }
     },
-    [block, contextKey, game, level, owner],
+    [admin, block, contextKey, game, level, owner],
   );
 
   // The request intentionally hydrates the client-only set after SSR.
@@ -177,6 +188,7 @@ export function usePlayableSet<T>(
     error,
     reload: () => {
       setLoadedContextKey(null);
+      if (admin) return load(true);
       setError(
         "You have played this game today. Come back tomorrow for your next round.",
       );

@@ -349,7 +349,7 @@ function PartyPopSession({
   ]);
 
   async function start(replay = false) {
-    if (round) {
+    if (round && !access.developer) {
       dispatch({
         type: "failed",
         message:
@@ -358,6 +358,7 @@ function PartyPopSession({
       return;
     }
     if (!unlocked || state.phase === "loading") return;
+    if (round) usageRequest.current = null;
     setShowHelp(false);
     requestRef.current?.abort();
     const controller = new AbortController();

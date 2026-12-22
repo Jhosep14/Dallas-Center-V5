@@ -5,18 +5,26 @@ import Bedroom from "./bedroom";
 import type { Track } from "./board";
 import s from "./bedroom.module.css";
 
-export default function Preview() {
+export default function Preview({
+  catalog = false,
+  assessment = false,
+}: {
+  catalog?: boolean;
+  assessment?: boolean;
+}) {
   const [tracks, setTracks] = useState<Track[]>();
   const [failed, setFailed] = useState(false);
   useEffect(() => {
     const controller = new AbortController();
     async function load() {
       const result = await requestGraphQL(
-        "query ListenPlaceDemo { listenPlaceDemo { word place english spanish audio } }",
+        catalog
+          ? "query Dragop { tracks: listenPlacePractice { word place english spanish audio } }"
+          : "query ListenPlaceDemo { tracks: listenPlaceDemo { word place english spanish audio } }",
         {},
         { signal: controller.signal },
       );
-      const data: Track[] = result.data?.listenPlaceDemo;
+      const data: Track[] = result.data?.tracks;
       if (data?.length !== 7) throw Error("Missing tracks");
       if (!controller.signal.aborted) setTracks(data);
     }
@@ -24,9 +32,13 @@ export default function Preview() {
       if (!controller.signal.aborted) setFailed(true);
     });
     return () => controller.abort();
-  }, []);
+  }, [catalog]);
   return tracks ? (
-    <Bedroom tracks={tracks} />
+    <Bedroom
+      tracks={tracks}
+      initialMode={assessment ? "assessment" : "practice"}
+      catalog={catalog}
+    />
   ) : (
     <main className={s.loading}>
       {failed ? (

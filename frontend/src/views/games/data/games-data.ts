@@ -27,6 +27,18 @@ export const practiceGames = [
     features: ["Word Blast", "Jungle", "Missing letters", "Vocabulary"],
     href: "/games/word-blast",
   },
+  {
+    id: "dragop",
+    title: "DRAGOP",
+    note: "A1",
+    category: "Listening",
+    categoryClass: "category-vocab",
+    images: ["/assets/listen-place/dragop.png"],
+    description:
+      "Listen to seven clues and drag each object to its place in the bedroom. Practise furniture and prepositions.",
+    features: ["Bedroom", "Drag and drop", "Furniture", "Prepositions"],
+    href: "/games/dragop",
+  },
 ] as const satisfies readonly GameItem[];
 
 export type PracticeGame = (typeof practiceGames)[number];
@@ -123,13 +135,13 @@ export const GAMES: readonly GameItem[] = [
   {
     id: "hidden-words",
     title: "Hidden Words",
-    note: "⏱️ Speed",
+    note: "Visual memory",
     category: "Word Puzzles",
     categoryClass: "category-puzzles",
     images: ["/games/hidden-words-lm.webp", "/games/hidden-words-dm.webp"],
     description:
-      "Build visual word recognition and retrieval speed by connecting vocabulary to the images and patterns where you find it.",
-    features: ["Visual Search", "Timed Attack", "Pattern Finding"],
+      "Match English words to pictures and fill four nesting dolls before you lose all three hearts.",
+    features: ["Picture matching", "Visual memory", "Vocabulary"],
     href: "/games/hidden-words",
   },
   {
@@ -185,6 +197,19 @@ const SPANISH_GAME_COPY: Record<
       "Escribe la palabra en inglés para destruir cada meteorito. Practica vocabulario A1 con palabras en inglés o pistas en español.",
     features: ["SOS", "Meteor Defense", "Ortografía", "Traducción"],
   },
+  dragop: {
+    note: "A1",
+    category: "Comprensión auditiva",
+    description:
+      "Escucha siete pistas y arrastra cada objeto a su lugar en el dormitorio. Practica los muebles y las preposiciones.",
+    features: [
+      "Dormitorio",
+      "Arrastrar y soltar",
+      "Muebles",
+      "Preposiciones",
+      "Listening",
+    ],
+  },
   "word-blast": {
     note: "A1",
     category: "Ortografía y memoria",
@@ -235,11 +260,11 @@ const SPANISH_GAME_COPY: Record<
     features: ["Combinaciones", "Pistas de contexto", "Léxico avanzado"],
   },
   "hidden-words": {
-    note: "⏱️ Velocidad",
+    note: "Memoria visual",
     category: "Juegos de palabras",
     description:
-      "Mejora el reconocimiento visual y la velocidad al conectar vocabulario con imágenes y patrones.",
-    features: ["Búsqueda visual", "Contrarreloj", "Patrones"],
+      "Relaciona cada palabra en inglés con su imagen y llena las cuatro matrioshkas antes de perder tus tres vidas.",
+    features: ["Asociación de imágenes", "Memoria visual", "Vocabulario"],
   },
   "the-grammar": {
     note: "🎯 Exactitud",

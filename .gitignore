@@ -16,3 +16,6 @@ next-env.d.ts
 .next-review-build/
 __pycache__/
 *.pyc
+
+# Optional on-device speech and language model cache
+/frontend/public/assets/vacation/models/

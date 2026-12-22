@@ -103,6 +103,11 @@
     Arial,
     sans-serif;
 }
+.logo {
+  width: 6.7em;
+  height: auto;
+  margin-block: -1.02em;
+}
 .mark {
   display: grid;
   place-items: center;
@@ -445,6 +450,16 @@
 .dialog::backdrop {
   background: #0a0a0bb8;
   backdrop-filter: blur(5px);
+}
+.returnLink {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 0.7rem;
+  min-height: 2.5rem;
+  font-weight: 600;
+  color: var(--gold);
 }
 .dialog .close {
   position: absolute;

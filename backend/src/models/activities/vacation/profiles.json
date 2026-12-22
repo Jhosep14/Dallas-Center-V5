@@ -1,0 +1,54 @@
+[
+  {
+    "id": "01",
+    "portrait": 0,
+    "name": "Alex Rivera",
+    "mood": "Great",
+    "origin": "Peru",
+    "home": "Canada",
+    "nationality": "Peruvian",
+    "city": "Toronto",
+    "job": "Teacher",
+    "phone": "416 555 0142",
+    "gender": "male"
+  },
+  {
+    "id": "02",
+    "portrait": 1,
+    "name": "Mia Chen",
+    "mood": "Happy",
+    "origin": "China",
+    "home": "Canada",
+    "nationality": "Chinese",
+    "city": "Vancouver",
+    "job": "Nurse",
+    "phone": "604 555 0118",
+    "gender": "female"
+  },
+  {
+    "id": "03",
+    "portrait": 2,
+    "name": "Daniel Costa",
+    "mood": "Fine",
+    "origin": "Brazil",
+    "home": "USA",
+    "nationality": "Brazilian",
+    "city": "Miami",
+    "job": "Chef",
+    "phone": "305 555 0166",
+    "gender": "male"
+  },
+  {
+    "id": "04",
+    "portrait": 3,
+    "name": "Emma Laurent",
+    "mood": "Excited",
+    "origin": "France",
+    "home": "USA",
+    "nationality": "French",
+    "city": "Chicago",
+    "job": "Designer",
+    "phone": "312 555 0193",
+    "gender": "female"
+  }
+]
