@@ -1,9 +1,73 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useRef, type CSSProperties } from "react";
-import type { PathSectionEvaluation } from "../data/path-nodes";
+import {
+  useEffect,
+  useRef,
+  useSyncExternalStore,
+  type CSSProperties,
+} from "react";
+import type {
+  PathEvaluationMedia,
+  PathSectionEvaluation,
+} from "../data/path-nodes";
 import styles from "./section-evaluation.module.css";
+
+function subscribeReducedMotion(callback: () => void) {
+  const mql = window.matchMedia("(prefers-reduced-motion: reduce)");
+  mql.addEventListener("change", callback);
+  return () => mql.removeEventListener("change", callback);
+}
+
+function getReducedMotion(): boolean {
+  return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+}
+
+export function EvaluationVisual({
+  media,
+  alt,
+  className,
+}: {
+  media: PathEvaluationMedia;
+  alt: string;
+  className?: string;
+}) {
+  const reducedMotion = useSyncExternalStore(
+    subscribeReducedMotion,
+    getReducedMotion,
+    () => false,
+  );
+
+  if (media.kind === "video" && !reducedMotion) {
+    return (
+      <video
+        autoPlay
+        loop
+        muted
+        playsInline
+        preload="auto"
+        poster={media.posterSrc}
+        aria-label={alt}
+        className={className}
+      >
+        <source src={media.movSrc} type='video/mp4; codecs="hvc1"' />
+        <source src={media.webmSrc} type="video/webm" />
+      </video>
+    );
+  }
+
+  const src = media.kind === "video" ? media.posterSrc : media.src;
+  return (
+    <img
+      src={src}
+      alt={alt}
+      width={176}
+      height={176}
+      className={className}
+      draggable={false}
+    />
+  );
+}
 
 interface SectionEvaluationProps {
   evaluation: PathSectionEvaluation;
@@ -56,8 +120,8 @@ export function SectionEvaluation({
     "--eval-x": `${evaluation.xPercent}%`,
   } as CSSProperties;
 
-  // Card opens inward toward the center/open side so it stays comfortably inside the stage.
   const openCardOnRight = evaluation.side === "left";
+  const isAnimated = evaluation.media.kind === "video";
 
   const label = es
     ? `Evaluación de la sección ${evaluation.unitNumber}: ${evaluation.title}`
@@ -76,15 +140,14 @@ export function SectionEvaluation({
           aria-expanded={open}
           onClick={onToggle}
           style={vars}
-          className={styles.evalButton}
+          className={`${styles.evalButton} ${
+            isAnimated ? styles.evalButtonAnimated : ""
+          }`}
         >
-          <img
-            src={evaluation.imageSrc}
+          <EvaluationVisual
+            media={evaluation.media}
             alt={label}
-            width={146}
-            height={146}
             className={styles.evalImage}
-            draggable={false}
           />
           <span className={styles.evalTag}>
             <span className={styles.evalTagDot} aria-hidden="true" />

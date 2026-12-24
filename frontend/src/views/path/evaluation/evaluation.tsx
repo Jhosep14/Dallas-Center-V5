@@ -4,32 +4,15 @@ import { ArrowLeft } from "lucide-react";
 import Link from "next/link";
 import { useAccount } from "@/views/components/AccountProvider";
 import { PageShell } from "@/views/modules/PageShell";
+import { EvaluationVisual } from "../components/SectionEvaluation";
+import { getEvaluationMedia } from "../data/path-nodes";
 import styles from "./evaluation.module.css";
 
-const UNIT_META: Record<
-  number,
-  { title: string; imageSrc: string; color: string }
-> = {
-  1: {
-    title: "Hello",
-    imageSrc: "/assets/path/evaluations/unit-1-hello.png",
-    color: "#d97706",
-  },
-  2: {
-    title: "My home",
-    imageSrc: "/assets/path/evaluations/unit-2-my-home.png",
-    color: "#1d7f63",
-  },
-  3: {
-    title: "My stuff",
-    imageSrc: "/assets/path/evaluations/unit-3-my-stuff.png",
-    color: "#1e7e8c",
-  },
-  4: {
-    title: "Habits",
-    imageSrc: "/assets/path/evaluations/unit-4-habits.png",
-    color: "#c24136",
-  },
+const UNIT_META: Record<number, { title: string; color: string }> = {
+  1: { title: "Hello", color: "#d97706" },
+  2: { title: "My home", color: "#1d7f63" },
+  3: { title: "My stuff", color: "#1e7e8c" },
+  4: { title: "Habits", color: "#c24136" },
 };
 
 export default function PathEvaluationView({
@@ -43,21 +26,15 @@ export default function PathEvaluationView({
   const es = locale === "es";
   const meta = UNIT_META[unitNumber] ?? {
     title: es ? `Sección ${unitNumber}` : `Section ${unitNumber}`,
-    imageSrc: UNIT_META[1].imageSrc,
     color: "#d97706",
   };
+  const media = getEvaluationMedia(unitNumber);
 
   return (
     <PageShell>
       <main className={styles.page}>
         <section className={styles.card}>
-          <img
-            src={meta.imageSrc}
-            alt={meta.title}
-            width={164}
-            height={164}
-            className={styles.art}
-          />
+          <EvaluationVisual media={media} alt={meta.title} className={styles.art} />
           <span className={styles.eyebrow} style={{ color: meta.color }}>
             {es
               ? `Evaluación · ${level} · Sección ${unitNumber}`

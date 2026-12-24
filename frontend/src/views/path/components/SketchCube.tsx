@@ -82,8 +82,6 @@ interface SketchCubeProps {
   /** True right after returning from completing this activity on /path/[activityId]. */
   justCompleted?: boolean;
   locale: "es" | "en";
-  /** Optional debug overlay showing the cube's top-face floor polygon & bounds. */
-  showFloorBounds?: boolean;
   onSelect: (node: PathNode) => void;
 }
 
@@ -92,7 +90,6 @@ export function SketchCube({
   active,
   justCompleted = false,
   locale,
-  showFloorBounds = false,
   onSelect,
 }: SketchCubeProps) {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
@@ -105,8 +102,8 @@ export function SketchCube({
   useEffect(() => {
     const canvas = canvasRef.current;
     if (!canvas) return;
-    paintHandDrawnCube(canvas, { node, dark, showFloorBounds });
-  }, [node, dark, showFloorBounds]);
+    paintHandDrawnCube(canvas, { node, dark });
+  }, [node, dark]);
 
   useEffect(() => {
     const transitionedToDone =

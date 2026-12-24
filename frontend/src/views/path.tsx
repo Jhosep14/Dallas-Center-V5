@@ -17,7 +17,6 @@ import { useAccount } from "./components/AccountProvider";
 import { SiteFooter } from "./modules/SiteFooter";
 import { ActivityCard } from "./path/components/ActivityCard";
 import { LevelStrip } from "./path/components/LevelStrip";
-import { PathBear } from "./path/components/PathBear";
 import { PathSidebar } from "./path/components/PathSidebar";
 import { SectionEvaluation } from "./path/components/SectionEvaluation";
 import { SketchCube } from "./path/components/SketchCube";
@@ -76,7 +75,6 @@ function PathTrail({
   const [jumpDirection, setJumpDirection] = useState<"up" | "down" | null>(
     null,
   );
-  const [hopTick, setHopTick] = useState(0);
   const stageRef = useRef<HTMLDivElement>(null);
   const closeCard = useCallback(() => setCardIndex(null), []);
   const closeEval = useCallback(() => setOpenEvalUnit(null), []);
@@ -146,7 +144,6 @@ function PathTrail({
   function moveTo(index: number) {
     const node = nodes[index];
     if (!node || node.state === "locked") return;
-    if (index !== activeIndex) setHopTick((tick) => tick + 1);
     setActiveIndex(index);
     reveal(node, "smooth");
   }
@@ -168,7 +165,6 @@ function PathTrail({
     closeEval();
     if (activeIndex !== frontierIndex) {
       setActiveIndex(frontierIndex);
-      setHopTick((tick) => tick + 1);
     }
     reveal(frontierNode, "smooth", true);
   }
@@ -257,8 +253,6 @@ function PathTrail({
             onSelect={selectCube}
           />
         ))}
-
-        <PathBear node={nodes[activeIndex]} hopTick={hopTick} locale={locale} />
 
         {cardIndex !== null && (
           <ActivityCard

@@ -18,12 +18,24 @@ export type PathIconKind =
   | "hive"
   | "crown";
 
+export type PathEvaluationMedia =
+  | {
+      kind: "video";
+      webmSrc: string;
+      movSrc: string;
+      posterSrc: string;
+    }
+  | {
+      kind: "image";
+      src: string;
+    };
+
 export interface PathSectionEvaluation {
   unitNumber: number;
   title: string;
   color: string;
   colorDark: string;
-  imageSrc: string;
+  media: PathEvaluationMedia;
   /** Horizontal placement (%) in the concave pocket opposite the section's C-arc. */
   xPercent: number;
   /** Vertical midpoint of the section in pixels. */
@@ -55,8 +67,8 @@ export interface PathNode {
 
 export const PATH_STEP_Y = 114;
 export const PATH_SECTION_GAP_Y = 104;
-const TOP_PADDING = 132;
-const BOTTOM_PADDING = 210;
+const TOP_PADDING = 92;
+const BOTTOM_PADDING = 200;
 
 const SECTION_COLORS = [
   ["#d97706", "#b45309"],
@@ -67,11 +79,25 @@ const SECTION_COLORS = [
 ] as const;
 const LOCKED_COLORS = ["#8b8d93", "#6b6d73"] as const;
 
-const EVALUATION_IMAGES = [
-  "/assets/path/evaluations/unit-1-hello.png",
-  "/assets/path/evaluations/unit-2-my-home.png",
-  "/assets/path/evaluations/unit-3-my-stuff.png",
-  "/assets/path/evaluations/unit-4-habits.png",
+export const EVALUATION_MEDIA: readonly PathEvaluationMedia[] = [
+  {
+    kind: "video",
+    webmSrc: "/assets/path/animations/saludando.webm",
+    movSrc: "/assets/path/animations/saludando_safari.mov",
+    posterSrc: "/assets/path/animations/saludando-poster.webp",
+  },
+  {
+    kind: "image",
+    src: "/assets/path/evaluations/unit-2-my-home.png",
+  },
+  {
+    kind: "image",
+    src: "/assets/path/evaluations/unit-3-my-stuff.png",
+  },
+  {
+    kind: "image",
+    src: "/assets/path/evaluations/unit-4-habits.png",
+  },
 ] as const;
 
 const GAME_ICONS: Record<
@@ -91,7 +117,7 @@ function iconFor({ topic, game }: PathActivityData): PathIconKind {
 }
 
 /**
- * Per-section smooth C-arc matching the reference video:
+ * Per-section smooth C-arc:
  * - Always starts at exact center (50%) on the first node of a section
  * - Curves smoothly outward to one side (alternating right/left per section)
  * - Always returns to exact center (50%) on the final node of the section
@@ -109,6 +135,11 @@ function curveXInUnit(
   return Math.round(x * 10) / 10;
 }
 
+export function getEvaluationMedia(unitNumber: number): PathEvaluationMedia {
+  const index = Math.max(0, unitNumber - 1) % EVALUATION_MEDIA.length;
+  return EVALUATION_MEDIA[index];
+}
+
 export function buildPath(units: PathUnitData[]) {
   const sections: PathSection[] = [];
   const nodes: PathNode[] = [];
@@ -117,7 +148,6 @@ export function buildPath(units: PathUnitData[]) {
   units.forEach((unit, unitIndex) => {
     if (unitIndex) y += PATH_SECTION_GAP_Y;
     const palette = SECTION_COLORS[unitIndex % SECTION_COLORS.length];
-    // Preserve each section's distinctive color on its header & divider even when locked.
     const [color, colorDark] = palette;
     const unitStartY = y;
     const count = unit.activities.length;
@@ -125,7 +155,6 @@ export function buildPath(units: PathUnitData[]) {
     unit.activities.forEach((activity, activityIndex) => {
       const index = nodes.length;
       const isFirstInUnit = activityIndex === 0;
-      // Keep the distinctive section color on the first cube of every section, even when locked.
       const nodeColor =
         activity.state === "locked" && !isFirstInUnit
           ? LOCKED_COLORS[0]
@@ -149,8 +178,6 @@ export function buildPath(units: PathUnitData[]) {
     const unitEndY = Math.max(unitStartY, y - PATH_STEP_Y);
     const arcGoesRight = unitIndex % 2 === 0;
     const evaluationSide: "left" | "right" = arcGoesRight ? "left" : "right";
-    const imageSrc =
-      EVALUATION_IMAGES[(unit.number - 1) % EVALUATION_IMAGES.length];
 
     sections.push({
       number: unit.number,
@@ -163,7 +190,7 @@ export function buildPath(units: PathUnitData[]) {
         title: unit.title,
         color,
         colorDark,
-        imageSrc,
+        media: getEvaluationMedia(unit.number),
         xPercent: arcGoesRight ? 23 : 77,
         yPx: Math.round((unitStartY + unitEndY) / 2),
         side: evaluationSide,

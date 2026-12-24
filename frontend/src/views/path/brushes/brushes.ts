@@ -1,4 +1,4 @@
-import type { Point2D } from "../physics/cube-floor";
+import type { Point2D } from "./cube-geometry";
 import { createRng, hexToRgb, mixRgb, rgba, valueNoise2D, type RgbColor } from "./rng";
 
 /**

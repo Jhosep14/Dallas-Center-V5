@@ -3,7 +3,7 @@ import {
   CUBE_LOGICAL_SIZE,
   getCubeProjection,
   type Point2D,
-} from "../physics/cube-floor";
+} from "./cube-geometry";
 import {
   drawBrushStroke,
   makeHandLine,
@@ -410,8 +410,6 @@ function paintFrontIcon(
 export interface PaintCubeOptions {
   node: PathNode;
   dark: boolean;
-  /** Optional debug overlay showing the exact top-face floor polygon & walkable bounds. */
-  showFloorBounds?: boolean;
 }
 
 /**
@@ -421,7 +419,7 @@ export interface PaintCubeOptions {
  */
 export function paintHandDrawnCube(
   canvas: HTMLCanvasElement,
-  { node, dark, showFloorBounds = false }: PaintCubeOptions,
+  { node, dark }: PaintCubeOptions,
 ) {
   const dpr = Math.min(window.devicePixelRatio || 1, 2);
   const pixelSize = Math.round(CUBE_LOGICAL_SIZE * dpr);
@@ -614,21 +612,5 @@ export function paintHandDrawnCube(
       false,
       seed + 44,
     );
-  }
-
-  // Optional debug gizmo showing the exact walkable floor surface & center anchor
-  if (showFloorBounds) {
-    ctx.save();
-    traceFacePath(ctx, projection.floor.walkablePolygon);
-    ctx.strokeStyle = "rgba(34, 197, 94, 0.9)";
-    ctx.lineWidth = 1.5;
-    ctx.setLineDash([4, 3]);
-    ctx.stroke();
-
-    ctx.fillStyle = "rgba(34, 197, 94, 0.95)";
-    ctx.beginPath();
-    ctx.arc(projection.floor.center.x, projection.floor.center.y, 3, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.restore();
   }
 }

@@ -14,6 +14,10 @@
   -webkit-tap-highlight-color: transparent;
 }
 
+.evalButtonAnimated {
+  width: 184px;
+}
+
 .evalButton:hover {
   transform: translateY(-4px) scale(1.05);
 }
@@ -131,6 +135,10 @@
 @media (max-width: 640px) {
   .evalButton {
     width: 108px;
+  }
+
+  .evalButtonAnimated {
+    width: 136px;
   }
 
   .evalTag {
